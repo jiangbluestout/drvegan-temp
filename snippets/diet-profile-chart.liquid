@@ -1,0 +1,73 @@
+<diet-profile-chart
+  customer-response="{{ customer_response }}"
+  class="flex flex-col justify-between snap-start shrink-0 grow-0 w-full border p-4"
+>
+  <h3 class="font-medium text-center">{{ title }}</h3>
+  <div>
+    <div class="grid place-items-center p-4 isolate">
+      <svg
+        viewBox="0 0 100 100"
+        xmlns="http://www.w3.org/2000/svg"
+        class="row-[1] col-[1] w-2/3 mx-auto rounded-full z-10"
+      >
+        <foreignObject x="0" y="0" width="100" height="100">
+          <div
+            xmlns="http://www.w3.org/1999/xhtml"
+            class="size-full"
+            style="background: conic-gradient(var(--conic-gradient))">
+          </div>
+        </foreignObject>
+        <circle cx="50" cy="50" r="30" class="fill-white"></circle>
+      </svg>
+      {% comment %}
+        <svg
+          viewBox="0 0 100 100"
+          xmlns="http://www.w3.org/2000/svg"
+          class="row-[1] col-[1] w-2/3 mx-auto rounded-full scale-110"
+        >
+          <foreignObject x="0" y="0" width="100" height="100">
+            <div
+              xmlns="http://www.w3.org/1999/xhtml"
+              class="size-full"
+              style="background: conic-gradient(var(--conic-outer-gradient))">
+            </div>
+          </foreignObject>
+          <circle cx="50" cy="50" r="47" class="fill-white"></circle>
+        </svg>
+      {% endcomment %}
+    </div>
+    <ul class="list-none flex-1 max-sm:ml-0 max-sm:text-sm">
+      {% for item in legend.value %}
+        {% if item.set.size > 0 %}
+          {% assign set = item.set %}
+        {% else %}
+          {% assign set = item.set | times: 1 %}
+          {% assign customer_response = customer_response | times: 1 %}
+        {% endif %}
+        <li class="{% if set == customer_response %}font-medium{% endif %} flex items-start justify-between gap-4">
+          <div class="flex items-start gap-2">
+            <div
+              style="--background-color: var(--color-navy-{{ forloop.index | times: 100 }})"
+              class="block w-1.5 h-1.5 rounded-full mt-[7px] bg-[var(--background-color)]"
+            >
+              &nbsp;
+            </div>
+            <p>{{ item.name }}</p>
+          </div>
+          <div class="flex gap-2 text-sm items-center">
+            {% if set == customer_response %}
+              <p class="text-teal">You →</p>
+            {% endif %}
+            <span class="text-base">{{ item.value | append: '%' }}</span>
+          </div>
+        </li>
+      {% endfor %}
+    </ul>
+  </div>
+  <script
+    type="application/json"
+    class="hidden"
+  >
+    {{ legend.value | json }}
+  </script>
+</diet-profile-chart>

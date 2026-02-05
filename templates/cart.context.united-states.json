@@ -1,0 +1,26 @@
+{
+  "parent": "cart.json",
+  "context": {
+    "market": "united-states"
+  },
+  "sections": {
+    "template": {
+      "settings": {
+        "continue_shopping_url": "shopify:\/\/collections\/all",
+        "product_list": [
+          "vegan-omega-3-us",
+          "curcumin-and-turmeric-us",
+          "daily-multivitamin-us",
+          "brain-fuel-us",
+          "debloat-detox-us",
+          "glucobalance-us",
+          "gut-works-us",
+          "heart-pro-us",
+          "skin-saviour-us",
+          "stay-calm-us"
+        ]
+      },
+      "blocks": {}
+    }
+  }
+}

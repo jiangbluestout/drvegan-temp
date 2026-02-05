@@ -1,0 +1,149 @@
+{{ 'hb-text-with-image.css' | asset_url | stylesheet_tag }}
+<div class="hb_text-with-image">
+    <div class="page-width">
+        <div class="hb_text-with-image__wrapper">
+            <div class="hb_text-with-image__grid-item">
+                <div class="hb_text-with-image__alpha">
+                    {% assign article = section.settings.article %}
+                    <a href="{{ article.url }}" class="hb_text-with-image__col">
+                        {%- if section.settings.article != blank -%}
+                            {%- if article.image -%}
+                                <div class="hb_text-with-image__image">
+                                    <img src="{{ article.image | image_url: width: '2000x' }}" alt="{{ article.title }}">
+                                </div>
+                            {%- endif -%}
+                            <h2 class="hb_text-with-image__title main-title">{{ article.title }}</h2>
+                            <div class="hb_text-with-image__description main-para">{{ article.excerpt }}</div>  
+                        {%- endif -%}
+                    </a>
+                </div>
+                <div class="hb_text-with-image__beta">
+                        <div class="swiper-container">
+                            <div class="swiper-wrapper">
+                                {%- for block in section.blocks -%}
+                                    {% assign listArticles = block.settings.choose_article %}
+                                    <div class="swiper-slide">
+                                        <div  class="hb_text-with-image__content-area">
+                                            {%- if listArticles.image -%}
+                                                <a href="{{ listArticles.url }}" class="hb_text-with-image__mini-image">
+                                                    <img src="{{ listArticles.image | image_url: width: '400x' }}" alt="{{ listArticles.title }}">
+                                                </a>
+                                            {%- endif -%}
+                                            <div class="hb_text-with-image__text-wrap">
+                                                <a href="{{ listArticles.url }}" class="hb_text-with-image__title title">{{ listArticles.title }}</a>  
+                                                <div class="hb_text-with-image__description para super-script-available">{{ listArticles.excerpt }}</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                {%- endfor -%}
+                            </div>
+                        </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<style>
+    .hb_text-with-image {
+        padding-top: {{ section.settings.padding_top_desktop }}px; 
+        padding-bottom: {{ section.settings.padding_bottom_desktop }}px;
+     }
+    @media screen and (max-width:767px) {
+        .hb_text-with-image {
+            padding-top: {{ section.settings.padding_top_mobile}}px; 
+            padding-bottom: {{ section.settings.padding_bottom_mobile }}px;
+     } 
+    }
+</style>
+<script>
+//  document.addEventListener("DOMContentLoaded", function () {
+//     if (window.innerWidth <= 990) {
+//         new Swiper('.hb_text-with-image__beta .swiper-container', {
+//             slidesPerView: 2.5,
+//             spaceBetween: 11,
+//             breakpoints: {
+//                 0: {
+//                     slidesPerView: 2,
+//                 },
+//                 768: {
+//                     slidesPerView: 2.5, 
+//                 },
+//             },
+//         });
+//     }
+// });
+
+</script>
+{% schema %}
+    {
+      "name": "Text with Image",
+      "settings": [  
+        {
+          "type": "article",
+          "id": "article",
+          "label": "Choose Article"
+        },
+        {
+          "type": "range",
+          "id": "padding_top_desktop",
+          "label": "Padding Top (Desktop)",
+          "default": 100,
+          "min": 50,
+          "max": 150,
+          "step": 1,
+          "unit": "px"
+        },
+        {
+          "type": "range",  
+          "id": "padding_bottom_desktop",
+          "label": "Padding Bottom (Desktop)",
+          "default": 100,  
+          "min": 50,
+          "max": 150,
+          "step": 1,
+          "unit": "px"
+        },
+        {
+          "type": "range",
+          "id": "padding_top_mobile",
+          "label": "Padding Top (Mobile)",
+          "default": 50,
+          "min": 10,
+          "max": 100,
+          "step": 1,
+          "unit": "px"
+        },
+        {
+          "type": "range",
+          "id": "padding_bottom_mobile",
+          "label": "Padding Bottom (Mobile)",
+          "default": 50,
+          "min": 10,
+          "max": 100,
+          "step": 1,
+          "unit": "px"
+        }
+      ],
+      "blocks": [
+        {
+            "type": "article",
+            "name": "Article",
+            "settings": [
+                {
+                    "type": "article",
+                    "id": "choose_article",
+                    "label": "Choose Article"
+                }
+            ]
+        }
+      ],
+      "presets": [
+        {
+          "name": "Text with Image"
+        }
+      ]
+    }
+{% endschema %}
+    
+    
+    

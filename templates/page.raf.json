@@ -1,0 +1,99 @@
+{
+  "sections": {
+    "collabs": {
+      "type": "apps",
+      "blocks": {
+        "d78d3604-b4ad-4821-af45-0afa4cc6e83b": {
+          "type": "shopify:\/\/apps\/collabs\/blocks\/application-page\/54758706-9f25-4fa9-a553-64720a4c998b",
+          "settings": {
+            "heading": "The DR.VEGAN® Club",
+            "show_square_logo": true,
+            "show_partnership_info": false,
+            "button_text": "Apply now",
+            "number_of_images": "4",
+            "logo_position": "above",
+            "corner_style": "square",
+            "button_background_color": "#008d9d",
+            "button_label_color": "#ffffff",
+            "link_color": "#2c6ecb"
+          }
+        }
+      },
+      "block_order": [
+        "d78d3604-b4ad-4821-af45-0afa4cc6e83b"
+      ],
+      "settings": {}
+    },
+    "984e48af-a8e7-4555-88ad-62078a7187d1": {
+      "type": "rich-text",
+      "settings": {
+        "title": "Benefits of joining the DR.VEGAN® Club",
+        "content": "<p>Get access to free products. <\/p><p>Get a unique discount code for your friends, family and followers.<\/p><p>Get commission for ever sale generated via your link + the chance to earn more.<\/p><p>Receive our monthly exclusive newsletters with new product announcements, content ideas and ongoing support.<\/p><p>And... social collabs with our engaged community!<\/p>",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "e52541ef-bce6-4082-9a8a-b4768ed09cca": {
+      "type": "rich-text",
+      "settings": {
+        "title": "Who can become a member?",
+        "content": "<p>We're looking for people with a community, following or an engaged audience, who are happy to share their experience and inspire others to make healthier choices!<\/p><p>You can...<\/p><p>Live anywhere in the world<\/p><p>Be any age 18 or over<\/p><p>Above all, you must love DR.VEGAN® and everything we stand for. <\/p>",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "page_gut_punch_click_video_v2_mw8eTr": {
+      "type": "Page-gut-punch-click-video-v2",
+      "blocks": {
+        "video_show_yNKpF3": {
+          "type": "video_show",
+          "settings": {
+            "video": "shopify:\/\/files\/videos\/feel the difference.mp4",
+            "video_url": "",
+            "enable_video_looping": false
+          }
+        },
+        "video_show_pRHK3m": {
+          "type": "video_show",
+          "settings": {
+            "video_url": "https:\/\/www.youtube.com\/watch?v=DSJlGqz3JyA",
+            "enable_video_looping": false
+          }
+        }
+      },
+      "block_order": [
+        "video_show_yNKpF3",
+        "video_show_pRHK3m"
+      ],
+      "settings": {}
+    }
+  },
+  "order": [
+    "collabs",
+    "984e48af-a8e7-4555-88ad-62078a7187d1",
+    "e52541ef-bce6-4082-9a8a-b4768ed09cca",
+    "page_gut_punch_click_video_v2_mw8eTr"
+  ]
+}

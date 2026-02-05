@@ -1,0 +1,31 @@
+{
+  "sections": {
+    "sf-hero": {
+      "type": "sf-hero",
+      "settings": {
+        "hero_section_title": "Your Recommendations",
+        "hero_description": "<p>Based on your input, our intelligent tool analyses the data and suggests a curated list of supplements that match your goals based on nutritionist recommendations. <\/p>",
+        "background_color": "#f9fafb"
+      }
+    },
+    "product-features": {
+      "type": "product-features",
+      "settings": {
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 16,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 16,
+        "background_color": "#f9fafb"
+      }
+    },
+    "template": {
+      "type": "sf-recommendations",
+      "settings": {}
+    }
+  },
+  "order": [
+    "sf-hero",
+    "product-features",
+    "template"
+  ]
+}

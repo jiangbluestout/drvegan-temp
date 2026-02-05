@@ -1,0 +1,27 @@
+
+
+<div class="col-span-full">
+  <div class="py-12">
+    <div class="px-4 flex items-center justify-between sm:px-6 lg:px-0">
+      <h2 class="h2 text-gray-900">Complete with...</h2>
+    </div>
+    <div class="mt-8 relative">
+      <div class="relative w-full pb-6 -mb-6 overflow-x-auto">
+        <div class="mx-4 inline-flex space-x-4 sm:mx-6 lg:mx-0 lg:space-x-0 xl:grid lg:grid-cols-4 lg:gap-x-4 snap-mandatory snap-x">
+          {% for product in product.metafields.product_metafields.related_products.value %}
+            {% render 'product-card-related' with product as product %}
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Related products",
+  "settings": [
+
+  ]
+}
+{% endschema %}

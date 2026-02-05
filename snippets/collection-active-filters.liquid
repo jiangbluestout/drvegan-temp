@@ -1,0 +1,31 @@
+<collection-active-filters
+  id="collection-active-filters"
+  data-products="{{ collection.products.size }}"
+  class="pb-4 max-lg:flex hidden max-lg:overflow-scroll snap-x snap-mandatory scrollbar-hidden max-md:scroll-ps-4 max-md:px-4 max-lg:scroll-ps-6 max-lg:px-6 gap-2.5 empty:hidden z-20 bg-white"
+>
+  {%- for filter in collection.filters -%}
+    {%- for active_value in filter.active_values -%}
+      <button
+        type="button"
+        data-name="{{ filter.param_name }}"
+        data-value="{{ active_value.value }}"
+        class="bg-gray-100 hover:bg-gray-200/60 relative snap-start inline-flex rounded-full border items-center justify-center py-1 pl-3 pr-2 "
+      >
+        <span class="whitespace-nowrap font-medium text-sm text-gray-700 hover:text-black pointer-events-none">
+          {% if active_value.label == 'pms' %}
+            {{- active_value.label | upcase -}}
+          {% else %}
+            {{- active_value.label | capitalize | replace: '®', '<sup>&reg;</sup>' -}}
+          {% endif %}
+        </span>
+        <span
+          class="flex-shrink-0 ml-1 -my-1 -mr-1 size-5 rounded-full grid place-items-center text-gray-400 hover:bg-gray-200 hover:text-gray-500 pointer-events-none"
+        >
+          <svg class="size-2 pointer-events-none" stroke="currentColor" fill="none" viewBox="0 0 8 8">
+            <path stroke-linecap="round" stroke-width="1.5" d="M1 1l6 6m0-6L1 7"></path>
+          </svg>
+        </span>
+      </button>
+    {%- endfor -%}
+  {%- endfor -%}
+</collection-active-filters>

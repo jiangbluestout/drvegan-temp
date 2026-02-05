@@ -1,0 +1,5 @@
+{% liquid
+  assign title = 'cart.message.title' | t
+  assign description = 'cart.message.description' | t
+%}
+{% render 'cart-item-list', title: title, description: description %}

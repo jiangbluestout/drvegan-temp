@@ -1,0 +1,42 @@
+{
+  "sections": {
+    "template": {
+      "type": "template-page",
+      "settings": {
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "background": "#ffffff"
+      }
+    },
+    "custom_html_rcrE4G": {
+      "type": "custom-html",
+      "name": "Custom HTML",
+      "settings": {
+        "custom_html": "<style>\n  \/* Scoped styles *\/\n  #supplement-label-checker{\n    font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;\n    max-width:900px;\n    margin:28px auto;\n    padding:0 18px;\n    color:#111\n  }\n  #supplement-label-checker h1{font-size:20px;margin-bottom:4px}\n  #supplement-label-checker textarea{\n    width:100%;\n    height:140px;\n    padding:10px;\n    font-size:14px;\n    border:1px solid #ddd;\n    border-radius:8px;\n    box-sizing:border-box\n  }\n  #supplement-label-checker .row{display:flex;gap:12px;margin-top:12px}\n  #supplement-label-checker button{\n    padding:10px 12px;\n    border-radius:8px;\n    border:0;\n    background:#173f72;\n    color:white;\n    cursor:pointer\n  }\n  #supplement-label-checker .results{margin-top:18px}\n  #supplement-label-checker .category{\n    background:#f6f9ff;\n    border:1px solid #e2edff;\n    padding:14px;\n    border-radius:12px;\n    margin-bottom:14px\n  }\n\n  \/* ✅ UPDATED ISSUE CARD STYLING *\/\n  #supplement-label-checker .tag{\n    display:block;\n    margin:12px 0;\n    padding:14px 16px;\n    border-radius:12px;\n    background:#fff;\n    border:1px solid #eee;\n    box-shadow:0 1px 2px rgba(0,0,0,0.04);\n  }\n\n  #supplement-label-checker .orig{\n    white-space:pre-wrap;\n    margin-top:12px;\n    padding:12px;\n    border-radius:8px;\n    border:1px dashed #ddd\n  }\n  #supplement-label-checker mark{\n    background:#fffb91;\n    padding:0 .12em;\n    border-radius:3px\n  }\n  #supplement-label-checker .muted{color:#777;font-size:13px}\n<\/style>\n\n<div id=\"supplement-label-checker\">\n  <h1>Supplement Label Checker<\/h1>\n  <div class=\"muted\">Paste the ingredient list below (comma\/newline separated).<\/div>\n\n  <textarea id=\"slc-ingredients\" placeholder=\"Ingredients: Maltodextrin, Milk thistle, Magnesium stearate\"><\/textarea>\n\n  <div class=\"row\">\n    <button id=\"slc-check\">Check ingredients<\/button>\n    <button id=\"slc-clear\" style=\"background:#eee;color:#111;\">Clear<\/button>\n  <\/div>\n\n  <div class=\"results\" id=\"slc-results\"><\/div>\n<\/div>\n\n<script>\n(() => {\n  const root = document.getElementById('supplement-label-checker');\n  const $ = (sel) => root.querySelector(sel);\n\n  const blacklist = [\n    {key: \/talc\/i, label: 'Talc', category: 'Talc & fillers'},\n    {key: \/\\bgelatin\\b\/i, label: 'Gelatin', category: 'Animal-derived'},\n    {key: \/\\b(porcine|bovine|beef|pork)\\b\/i, label: 'Animal source mention', category: 'Animal-derived'},\n\n    {key: \/\\b(fd&c|d&c|allura|carmine|annatto|tartrazine|caramel color)\\b\/i, label: 'Colourant', category: 'Colourants'},\n    {key: \/\\bE\\d{2,3}\\b\/i, label: 'E-number additive', category: 'Colourants'},\n\n    {key: \/\\b(natural flavour|natural flavor|artificial flavour|artificial flavor)\\b\/i, label: 'Flavouring', category: 'Flavourants'},\n\n    {key: \/\\bpalm(oil|olein|kernel)?\\b\/i, label: 'Palm oil', category: 'Palm oil'},\n\n    {key: \/\\b(wheat|rye|barley|spelt|kamut)\\b\/i, label: 'Gluten grain', category: 'Gluten'},\n\n    {key: \/\\b(dairy|lactose|whey|casein)\\b\/i, label: 'Milk \/ Dairy', category: 'Allergens'},\n    {key: \/\\bmilk\\b(?!\\s*thistle\\b)\/i, label: 'Milk', category: 'Allergens'},\n\n    {key: \/\\b(soy|soya|soybean)\\b\/i, label: 'Soy', category: 'Allergens'},\n    {key: \/\\b(egg|albumin)\\b\/i, label: 'Egg', category: 'Allergens'},\n    {key: \/\\b(peanut|groundnut)\\b\/i, label: 'Peanut', category: 'Allergens'},\n    {key: \/\\b(sesame)\\b\/i, label: 'Sesame', category: 'Allergens'},\n\n    {key: \/\\b(magnesium stearate|microcrystalline cellulose|maltodextrin|silica)\\b\/i,\n     label: 'Excipient \/ binder', category: 'Excipients'},\n\n    {key: \/\\b(ethanol|alcohol|propylene glycol|glycerin)\\b\/i, label: 'Solvent', category: 'Processing'}\n  ];\n\n  function chunkIngredients(text){\n    return text.split(\/[,;\\n]+\/).map(s=>s.trim()).filter(Boolean);\n  }\n\n  function findMatches(text){\n    const chunks = chunkIngredients(text);\n    const found = {};\n\n    blacklist.forEach(entry=>{\n      chunks.forEach(chunk=>{\n        if (entry.key.test(chunk)){\n          const cat = entry.category || 'Other';\n          found[cat] = found[cat] || [];\n          found[cat].push({ label: entry.label, chunk });\n        }\n      });\n    });\n    return found;\n  }\n\n  function escapeHtml(str){\n    return str.replace(\/&\/g,'&amp;').replace(\/<\/g,'&lt;').replace(\/>\/g,'&gt;');\n  }\n\n  function highlightText(original, found){\n    let out = original;\n    const chunks = [...new Set(Object.values(found).flat().map(m=>m.chunk))];\n    chunks.sort((a,b)=>b.length - a.length).forEach(c=>{\n      const re = new RegExp(c.replace(\/[.*+?^${}()|[\\\\]\\\\\\\\]\/g,'\\\\\\\\$&'),'ig');\n      out = out.replace(re, s=>`<mark>${s}<\/mark>`);\n    });\n    return out;\n  }\n\n  $('#slc-check').addEventListener('click', ()=>{\n    const input = $('#slc-ingredients').value.trim();\n    const results = $('#slc-results');\n    results.innerHTML = '';\n\n    if (!input){\n      results.innerHTML = '<div class=\"muted\">Paste some ingredients first.<\/div>';\n      return;\n    }\n\n    const found = findMatches(input);\n\n    if (!Object.keys(found).length){\n      results.innerHTML = '<div class=\"category\"><strong>No flagged ingredients found.<\/strong><\/div>';\n      return;\n    }\n\n    Object.entries(found).forEach(([cat,items])=>{\n      const box = document.createElement('div');\n      box.className = 'category';\n      box.innerHTML = `<strong>${cat}<\/strong>`;\n      items.forEach(i=>{\n        const tag = document.createElement('div');\n        tag.className = 'tag';\n        tag.innerHTML = `<strong>${i.label}<\/strong><div class=\"muted\">Found in: ${escapeHtml(i.chunk)}<\/div>`;\n        box.appendChild(tag);\n      });\n      results.appendChild(box);\n    });\n\n    const orig = document.createElement('div');\n    orig.className = 'orig';\n    orig.innerHTML = `<strong>Original (highlighted):<\/strong><br>` + highlightText(escapeHtml(input), found);\n    results.appendChild(orig);\n  });\n\n  $('#slc-clear').addEventListener('click', ()=>{\n    $('#slc-ingredients').value = '';\n    $('#slc-results').innerHTML = '';\n  });\n})();\n<\/script>",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 40,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 40,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 16,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 16,
+        "background": "#ffffff"
+      }
+    }
+  },
+  "order": [
+    "template",
+    "custom_html_rcrE4G"
+  ]
+}

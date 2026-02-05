@@ -1,0 +1,96 @@
+{% liquid
+  assign timeline = product.metafields.product_metafields.what_to_expect.value
+%}
+{% if timeline != blank %}
+  <div
+    style="
+      --padding-top: {{ section.settings.padding_top | append: 'px' }};
+      --padding-bottom: {{ section.settings.padding_bottom | append: 'px' }};
+    "
+    class="max-sm:py-6 pt-[var(--padding-top)] pb-[var(--padding-bottom)]"
+  >
+    <h2 class="lg:text-center">
+      {{ section.settings.title | replace: '®', '<sup>®</sup>' }}
+    </h2>
+    <div class="grid grid-cols-5 lg:grid-cols-9 max-w-4xl mx-auto mt-8">
+      <div class="col-span-4 max-lg:hidden">
+        {% for slot in timeline %}
+          {% assign even = forloop.index | modulo: 2 %}
+          <div class="-mt-1.5 pb-8 lg:pb-4 space-y-2 {% unless even == 0 %}invisible{% endunless %}">
+            <h4 class="h4">
+              {{ slot.title | replace: '®', '<sup>®</sup>' }}
+            </h4>
+            <div class="font-light">
+              {{ slot.description | metafield_tag | replace: '®', '<sup>®</sup>' }}
+            </div>
+          </div>
+        {% endfor %}
+      </div>
+      <div class="col-span-5">
+        {%- for slot in timeline -%}
+          <div class="flex">
+            <div class="relative isolate w-1/5">
+              <div class="w-2 h-2 rounded-full bg-teal mx-auto ring-1 ring-teal">&nbsp;</div>
+              {% unless forloop.last %}
+                <div class="w-0.5 h-full pt-2 relative -z-10 bg-gray-200 mx-auto">&nbsp;</div>
+              {% endunless %}
+            </div>
+            {% assign even = forloop.index | modulo: 2 %}
+            <div class="-mt-2.5 pb-8 lg:pb-4 space-y-2 {% if even == 0 %}lg:invisible{% endif %} w-4/5">
+              <h4>{{ slot.title | replace: '®', '<sup>®</sup>' }}</h4>
+              <div>
+                {% if slot.description contains '<sup>®</sup>' %}
+                  {{ slot.description | metafield_tag }}
+                {% else %}
+                  {{ slot.description | metafield_tag | replace: '®', '<sup>®</sup>' }}
+                {% endif %}
+              </div>
+            </div>
+          </div>
+        {%- endfor -%}
+      </div>
+    </div>
+  </div>
+{% endif %}
+
+{% schema %}
+{
+  "name": "Product Timeline",
+  "tag": "section",
+  "class": "template-section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "What to expect"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 64,
+      "step": 8,
+      "unit": "px",
+      "label": "Padding top",
+      "default": 48
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 64,
+      "step": 8,
+      "unit": "px",
+      "label": "Padding bottom",
+      "default": 48
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product Timeline",
+      "settings": {}
+    }
+  ]
+}
+{% endschema %}

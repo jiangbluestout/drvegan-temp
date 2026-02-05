@@ -1,0 +1,489 @@
+{
+  "sections": {
+    "1736510052609e14d8": {
+      "type": "apps",
+      "settings": {}
+    },
+    "template": {
+      "type": "template-product",
+      "blocks": {
+        "title_PDK4mi": {
+          "type": "title",
+          "settings": {
+            "show_dosage": true
+          }
+        },
+        "prescription_hg6CDr": {
+          "type": "prescription",
+          "settings": {}
+        },
+        "rating": {
+          "type": "rating",
+          "settings": {}
+        },
+        "benefits_ex6eBL": {
+          "type": "benefits",
+          "settings": {}
+        },
+        "description_iEbFzB": {
+          "type": "description",
+          "settings": {}
+        },
+        "highlights_wefrfn": {
+          "type": "highlights",
+          "settings": {}
+        },
+        "custom_html_Y7kd7Y": {
+          "type": "custom-html",
+          "disabled": true,
+          "settings": {
+            "html": "<div class=\"hydrate-container\" style=\"font-family: inherit;\">\n  <h3 class=\"heading\">Hydrate+ tasting notes<\/h3>\n\n  <div class=\"hydrate-text\">\n    <p>Hydrate+ doesn't taste like other electrolytes. Why not? Because Hydrate+ contains MORE nutrients which your body needs, and no stevia, sucralose, sugar or artificial sweeteners like 99% of other electrolytes which can disrupt your gut microbiome.<\/p>\n\n    <p>Hydrate+ is a serious formula for serious hydration, physical and mental performance, and recovery.<\/p>\n\n    <p>Whether you mix Hydrate+ with 250ml or 750ml of water, Hydrate+ is different.<\/p>\n  <\/div>\n\n  <div class=\"hydrate-grid\">\n    <div class=\"expand-card\">\n      <div class=\"card-inner\">\n        <div class=\"icon\">🍊🍋<\/div>\n        <div class=\"title\">Sweetness<\/div>\n        <div class=\"content\">\n          Hydrate+ doesn't taste too sweet because it contains <strong>Monk Fruit Extract<\/strong>, an ancient fruit with a sweetness without the sugar and a natural alternative to sweeteners and stevia. \n        <\/div>\n      <\/div>\n    <\/div>\n\n    <div class=\"expand-card\">\n      <div class=\"card-inner\">\n        <div class=\"icon\">💧<\/div>\n        <div class=\"title\">Texture<\/div>\n        <div class=\"content\">\n          Unlike standard electrolytes, Hydrate+ is <strong>packed full of nutrients<\/strong> for optimal hydration, so it may feel there's more to it than other electrolytes which have only small doses of active ingredients. \n        <\/div>\n      <\/div>\n    <\/div>\n\n    <div class=\"expand-card\">\n      <div class=\"card-inner\">\n        <div class=\"icon\">🌀<\/div>\n        <div class=\"title\">Residue?<\/div>\n        <div class=\"content\">\n          If there is any residue when you finish your drink, that's the good stuff!! <strong>Magnesium Glycinate,<\/strong> which is highly bioavailable for the body, meaning it gets to work faster, can take longer to dissolve than other forms of magnesium. Give your drink a final swirl and your body will love it. \n        <\/div>\n      <\/div>\n    <\/div>\n  <\/div>\n<\/div>\n\n<style>\n  .hydrate-container {\n    background: linear-gradient(135deg, #e0f7ff, #f5faff);\n    font-family: inherit;\n    color: #333;\n    text-align: center;\n    padding: 50px;\n    margin: 0 auto;\n    max-width: 1280px;\n    border-radius: 8px;\n    box-sizing: border-box;\n  }\n\n  .heading {\n    font-size: 1.5rem; \/* 24px *\/\n    font-weight: bold;\n    margin-bottom: 2rem;\n    user-select: none;\n  }\n\n  .hydrate-text p {\n    margin-bottom: 1rem;\n    font-size: 0.875rem; \/* 14px *\/\n    line-height: 1.6;\n    color: #333;\n    text-align: center;\n  }\n\n  .hydrate-grid {\n    display: grid;\n    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));\n    gap: 1.2rem;\n    align-items: start;\n    margin-top: 2rem;\n  }\n\n  .expand-card {\n    background: white;\n    color: #333;\n    border-radius: 16px;\n    box-shadow: 0 4px 10px rgba(0,0,0,0.05);\n    padding: 1.5rem;\n    cursor: pointer;\n    transition: all 0.3s ease;\n    text-align: center;\n    display: flex;\n    flex-direction: column;\n    justify-content: flex-start;\n  }\n\n  .card-inner {\n    display: flex;\n    flex-direction: column;\n    align-items: center;\n    justify-content: flex-start;\n  }\n\n  .expand-card .icon {\n    font-size: 1.8rem;\n    margin-bottom: 0.5rem;\n  }\n\n  .expand-card .title {\n    font-weight: 600;\n    font-size: 0.875rem; \/* 14px *\/\n    margin-bottom: 0.5rem;\n  }\n\n  .expand-card .content {\n    overflow: hidden;\n    max-height: 0;\n    transition: max-height 0.3s ease, margin-top 0.3s ease;\n    margin-top: 0;\n    color: #444;\n    font-size: 0.875rem; \/* 14px *\/\n    line-height: 1.5;\n    max-width: 260px;\n  }\n\n  .expand-card.open .content {\n    max-height: 300px;\n    margin-top: 0.8rem;\n  }\n\n  @media (max-width: 600px) {\n    .hydrate-container {\n      padding: 30px 15px;\n      border-radius: 0;\n    }\n\n    .heading {\n      font-size: 1.125rem; \/* 18px *\/\n      margin-bottom: 1.5rem;\n    }\n\n    .hydrate-text p {\n      font-size: 0.8125rem; \/* ~13px *\/\n    }\n\n    .expand-card .title,\n    .expand-card .content {\n      font-size: 0.8125rem; \/* ~13px *\/\n    }\n\n    .hydrate-grid {\n      grid-template-columns: 1fr;\n    }\n  }\n<\/style>\n\n<script>\n  document.addEventListener(\"DOMContentLoaded\", function () {\n    const cards = document.querySelectorAll(\".expand-card\");\n\n    cards.forEach(card => {\n      card.addEventListener(\"click\", () => {\n        card.classList.toggle(\"open\");\n      });\n    });\n  });\n<\/script>"
+          }
+        },
+        "custom_html_TkJ6iz": {
+          "type": "custom-html",
+          "disabled": true,
+          "settings": {
+            "html": "<div class=\"klaviyo-form-YhQFDE\"><\/div>"
+          }
+        },
+        "product_form_EQgwGz": {
+          "type": "product-form",
+          "disabled": true,
+          "settings": {
+            "bundles_button_text": "I'm in a bundle! Upgrade now to start saving"
+          }
+        },
+        "subscription_benefits_ixCnXB": {
+          "type": "subscription-benefits",
+          "disabled": true,
+          "settings": {
+            "heading": "Benefits of subscribing",
+            "image_1": "shopify:\/\/shop_images\/change_delivery.png",
+            "title_1": "Change the delivery frequency",
+            "image_2": "shopify:\/\/shop_images\/pause_subscription.png",
+            "title_2": "Delay or pause at any time",
+            "image_3": "shopify:\/\/shop_images\/cancel_anytime.png",
+            "title_3": "Cancel at any time"
+          }
+        },
+        "tabs_twxJmB": {
+          "type": "tabs",
+          "settings": {}
+        },
+        "modal_WbQqbT": {
+          "type": "modal",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "title_PDK4mi",
+        "prescription_hg6CDr",
+        "rating",
+        "benefits_ex6eBL",
+        "description_iEbFzB",
+        "highlights_wefrfn",
+        "custom_html_Y7kd7Y",
+        "custom_html_TkJ6iz",
+        "product_form_EQgwGz",
+        "subscription_benefits_ixCnXB",
+        "tabs_twxJmB",
+        "modal_WbQqbT"
+      ],
+      "settings": {
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 16
+      }
+    },
+    "index_nutrient_amount_new_fqVw3Q": {
+      "type": "Index-nutrient-amount-new",
+      "settings": {
+        "bg-color": "#f9fafb"
+      }
+    },
+    "reviews": {
+      "type": "product-reviews",
+      "settings": {
+        "title": "Read customer reviews",
+        "button": "Read all reviews",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 16,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 16,
+        "background": "#ffffff"
+      }
+    },
+    "custom_html_zfWgGz": {
+      "type": "custom-html",
+      "disabled": true,
+      "name": "Custom HTML",
+      "settings": {
+        "custom_html": "<div class=\"hydrate-container\" style=\"font-family: inherit;\">\n  <h3 class=\"heading\">Hydrate+ tasting notes<\/h3>\n\n  <div class=\"hydrate-text\">\n    <p>Hydrate+ doesn't taste like other electrolytes. Why not? Because Hydrate+ contains MORE nutrients which your body needs, and no stevia, sucralose, sugar or artificial sweeteners like 99% of other electrolytes which can disrupt your gut microbiome.<\/p>\n\n    <p>Hydrate+ is a serious formula for serious hydration, physical and mental performance, and recovery.<\/p>\n\n    <p>Whether you mix Hydrate+ with 250ml or 750ml of water, Hydrate+ is different.<\/p>\n  <\/div>\n\n  <div class=\"hydrate-grid\">\n    <div class=\"expand-card\">\n      <div class=\"card-inner\">\n        <div class=\"icon\">🍊🍋<\/div>\n        <div class=\"title\">Sweetness<\/div>\n        <div class=\"content\">\n          Hydrate+ doesn't taste too sweet because it contains <strong>Monk Fruit Extract<\/strong>, an ancient fruit with a sweetness without the sugar and a natural alternative to sweeteners and stevia. \n        <\/div>\n      <\/div>\n    <\/div>\n\n    <div class=\"expand-card\">\n      <div class=\"card-inner\">\n        <div class=\"icon\">💧<\/div>\n        <div class=\"title\">Texture<\/div>\n        <div class=\"content\">\n          Unlike standard electrolytes, Hydrate+ is <strong>packed full of nutrients<\/strong> for optimal hydration, so it may feel there's more to it than other electrolytes which have only small doses of active ingredients. \n        <\/div>\n      <\/div>\n    <\/div>\n\n    <div class=\"expand-card\">\n      <div class=\"card-inner\">\n        <div class=\"icon\">🌀<\/div>\n        <div class=\"title\">Residue?<\/div>\n        <div class=\"content\">\n          If there is any residue when you finish your drink, that's the good stuff!! <strong>Magnesium Glycinate,<\/strong> which is highly bioavailable for the body, meaning it gets to work faster, can take longer to dissolve than other forms of magnesium. Give your drink a final swirl and your body will love it. \n        <\/div>\n      <\/div>\n    <\/div>\n  <\/div>\n<\/div>\n\n<style>\n  .hydrate-container {\n    background: linear-gradient(135deg, #e0f7ff, #f5faff);\n    font-family: inherit;\n    color: #333;\n    text-align: center;\n    padding: 50px;\n    margin: 0 auto;\n    max-width: 1280px;\n    border-radius: 8px;\n    box-sizing: border-box;\n  }\n\n  .heading {\n    font-size: 1.5rem; \/* 24px *\/\n    font-weight: bold;\n    margin-bottom: 2rem;\n    user-select: none;\n  }\n\n  .hydrate-text p {\n    margin-bottom: 1rem;\n    font-size: 0.875rem; \/* 14px *\/\n    line-height: 1.6;\n    color: #333;\n    text-align: center;\n  }\n\n  .hydrate-grid {\n    display: grid;\n    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));\n    gap: 1.2rem;\n    align-items: start;\n    margin-top: 2rem;\n  }\n\n  .expand-card {\n    background: white;\n    color: #333;\n    border-radius: 16px;\n    box-shadow: 0 4px 10px rgba(0,0,0,0.05);\n    padding: 1.5rem;\n    cursor: pointer;\n    transition: all 0.3s ease;\n    text-align: center;\n    display: flex;\n    flex-direction: column;\n    justify-content: flex-start;\n  }\n\n  .card-inner {\n    display: flex;\n    flex-direction: column;\n    align-items: center;\n    justify-content: flex-start;\n  }\n\n  .expand-card .icon {\n    font-size: 1.8rem;\n    margin-bottom: 0.5rem;\n  }\n\n  .expand-card .title {\n    font-weight: 600;\n    font-size: 0.875rem; \/* 14px *\/\n    margin-bottom: 0.5rem;\n  }\n\n  .expand-card .content {\n    overflow: hidden;\n    max-height: 0;\n    transition: max-height 0.3s ease, margin-top 0.3s ease;\n    margin-top: 0;\n    color: #444;\n    font-size: 0.875rem; \/* 14px *\/\n    line-height: 1.5;\n    max-width: 260px;\n  }\n\n  .expand-card.open .content {\n    max-height: 300px;\n    margin-top: 0.8rem;\n  }\n\n  @media (max-width: 600px) {\n    .hydrate-container {\n      padding: 30px 15px;\n      border-radius: 0;\n    }\n\n    .heading {\n      font-size: 1.125rem; \/* 18px *\/\n      margin-bottom: 1.5rem;\n    }\n\n    .hydrate-text p {\n      font-size: 0.8125rem; \/* ~13px *\/\n    }\n\n    .expand-card .title,\n    .expand-card .content {\n      font-size: 0.8125rem; \/* ~13px *\/\n    }\n\n    .hydrate-grid {\n      grid-template-columns: 1fr;\n    }\n  }\n<\/style>\n\n<script>\n  document.addEventListener(\"DOMContentLoaded\", function () {\n    const cards = document.querySelectorAll(\".expand-card\");\n\n    cards.forEach(card => {\n      card.addEventListener(\"click\", () => {\n        card.classList.toggle(\"open\");\n      });\n    });\n  });\n<\/script>",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 16,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 16,
+        "background": "#ffffff"
+      }
+    },
+    "custom_html_pA6fbm": {
+      "type": "custom-html",
+      "disabled": true,
+      "settings": {
+        "custom_html": "<style>\n  .svg-wrapper {\n    display: flex;\n    justify-content: center; \n    align-items: center; \n    height: 100%; \n  }\n\n  .svg-container {\n    width: 200px; \n    height: auto; \n  }\n\n  @media (max-width: 768px) { \n    .svg-container {\n      width: 250px; \n    }\n  }\n\n  @media (min-width: 769px) { \n    .svg-container {\n      width: 300px; \n    }\n  }\n<\/style>\n\n<div class=\"svg-wrapper\">\n  <a href=\"https:\/\/uk.trustpilot.com\/review\/drvegan.com\" target=\"_blank\" rel=\"noopener noreferrer\">\n    <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0358\/4501\/3642\/files\/tp.svg?v=1734465238\" class=\"svg-container\" alt=\"Trustpilot Review\">\n  <\/a>\n<\/div>",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 16,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 16,
+        "background": "#ffffff"
+      }
+    },
+    "product-features": {
+      "type": "product-features",
+      "settings": {
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 16,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background_color": "#ffffff"
+      }
+    },
+    "ingredients-slider": {
+      "type": "content-slider",
+      "blocks": {
+        "slide_rHGGLJ": {
+          "type": "slide",
+          "repeater": "{{ product.metafields.product_metafields.ingredients_slider.value }}",
+          "settings": {
+            "image": "{{ block.repeater.image.value }}",
+            "title": "{{ block.repeater.title.value }}",
+            "description": "{{ block.repeater.description | metafield_tag }}",
+            "url": "{{ block.repeater.url.value }}"
+          }
+        }
+      },
+      "block_order": [
+        "slide_rHGGLJ"
+      ],
+      "settings": {
+        "custom_ID": "",
+        "title": "Effective ingredients",
+        "text_alignment": "text-center",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "background": "#ffffff"
+      }
+    },
+    "research": {
+      "type": "product-research",
+      "settings": {
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_padding_left": 32,
+        "desktop_padding_right": 32,
+        "mobile_padding_left": 32,
+        "mobile_padding_right": 32
+      }
+    },
+    "advantages": {
+      "type": "product-advantages",
+      "settings": {
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32
+      }
+    },
+    "media_logos": {
+      "type": "media-logos",
+      "blocks": {
+        "logo_iR6kaL": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/the_standard_media_logos_81d8b3e9-8cc0-40b9-8bcb-4b5ed8c694af.png",
+            "content": "\"Dr Vegan in my opinion is one of the best brands around.\""
+          }
+        },
+        "logo_kymUPx": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/stylist_media_logos.png",
+            "content": "\"DR.VEGAN are progressive and nutritionally astounding.\""
+          }
+        },
+        "logo_687ekQ": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/the_gaurdian_media_logos.png",
+            "content": "\"DR.VEGAN is pioneering sustainable wellness, providing the quality you deserve.\""
+          }
+        },
+        "logo_z9T9DF": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/mail_online_media_logos.png",
+            "content": "\"Dr Vegan puts its consumers first. And we love to see it.\""
+          }
+        }
+      },
+      "block_order": [
+        "logo_iR6kaL",
+        "logo_kymUPx",
+        "logo_687ekQ",
+        "logo_z9T9DF"
+      ],
+      "settings": {
+        "title": "",
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 40,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background_color": "#ffffff"
+      }
+    },
+    "timeline": {
+      "type": "product-timeline",
+      "settings": {
+        "title": "What to look forward to",
+        "padding_top": 48,
+        "padding_bottom": 48
+      }
+    },
+    "incentives_bfj4UN": {
+      "type": "incentives",
+      "blocks": {
+        "block_WAdHUM": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/cancel_anytime.png",
+            "title": "Cancel at any time",
+            "content": "With no fee, all online in your account. No ties, no contracts."
+          }
+        },
+        "block_BzbVe8": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/change_delivery.png",
+            "title": "Change the delivery frequency",
+            "content": "Select a frequency that suits you, between 28-90 days."
+          }
+        },
+        "block_TYmP7C": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/pause_subscription.png",
+            "title": "Delay or pause at any time",
+            "content": "If you need to, we understand you may want a break."
+          }
+        }
+      },
+      "block_order": [
+        "block_WAdHUM",
+        "block_BzbVe8",
+        "block_TYmP7C"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "Subscribe and save 15%",
+        "content": "When you subscribe to any DR.VEGAN® supplement, you're in complete control.",
+        "button": "Learn more",
+        "link": "https:\/\/drvegan.com\/pages\/dr-vegan-subscriptions",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_margin_top": 16,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "product-upsells": {
+      "type": "product-upsells",
+      "settings": {
+        "title": "Frequently paired with...",
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16
+      }
+    },
+    "faq": {
+      "type": "product-faq",
+      "blocks": {
+        "faq_8iJNmj": {
+          "type": "faq",
+          "repeater": "{{ product.metafields.product_metafields.faq.value }}",
+          "settings": {
+            "question": "{{ block.repeater.question.value }}",
+            "answer": "{{ block.repeater.answer | metafield_tag }}"
+          }
+        }
+      },
+      "block_order": [
+        "faq_8iJNmj"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "Questions? We have answers:"
+      }
+    },
+    "call-to-action-AshwSs": {
+      "type": "product-call-to-action",
+      "disabled": true,
+      "settings": {
+        "image": "shopify:\/\/shop_images\/page_blocks_diet_profile_new_aug_24.jpg",
+        "image_mobile": "shopify:\/\/shop_images\/page_blocks_mobile_aug_24.jpg",
+        "title": "<br>NOT SURE WHAT YOUR DIET IS MISSING?",
+        "description": "Discover the nutrients your body needs and what it may be missing with our free Diet Profile.",
+        "button": "Create your free Diet Profile",
+        "link": "shopify:\/\/pages\/virtual-nutritionist",
+        "text_alignment": "left",
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 16,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "text_color": "#ffffff",
+        "button_color": "#ffffff",
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "text_color_mobile": "#ffffff",
+        "button_color_mobile": "#ffffff"
+      }
+    },
+    "call-to-action-8iJNmj": {
+      "type": "product-call-to-action",
+      "disabled": true,
+      "settings": {
+        "image": "shopify:\/\/shop_images\/page_blocks_sustainability_new_aug_24.jpg",
+        "image_mobile": "shopify:\/\/shop_images\/page_blocks_mobile_sustainablity_aug_24.jpg",
+        "title": "PLANET POSITIVE",
+        "description": "<strong>\"Sustainable packaging too which is important as most places use too much plastic!\"<\/strong><p> - Jakob, DR.VEGAN® customer.<\/p><p>\n<br>It's easy to make the right choice and help protect our planet. Our customers have already helped save over 20 tonnes of plastic waste.<\/p>",
+        "button": "",
+        "link": "",
+        "text_alignment": "right",
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 16,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "text_color": "#ffffff",
+        "button_color": "#ffffff",
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "text_color_mobile": "#ffffff",
+        "button_color_mobile": "#ffffff"
+      }
+    },
+    "articles-slider": {
+      "type": "content-slider",
+      "blocks": {
+        "slide_fHnFTD": {
+          "type": "slide",
+          "repeater": "{{ product.metafields.product_metafields.articles_slider.value }}",
+          "settings": {
+            "image": "{{ block.repeater.image.value }}",
+            "title": "{{ block.repeater.title.value }}",
+            "description": "{{ block.repeater.description | metafield_tag }}",
+            "url": "{{ block.repeater.url.value }}"
+          }
+        }
+      },
+      "block_order": [
+        "slide_fHnFTD"
+      ],
+      "settings": {
+        "custom_ID": "",
+        "title": "Hear from our expert nutritionists",
+        "text_alignment": "text-center",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "background": "#ffffff"
+      }
+    },
+    "logo-clouds": {
+      "type": "logo-clouds",
+      "disabled": true,
+      "settings": {
+        "title": "As seen in..."
+      }
+    }
+  },
+  "order": [
+    "1736510052609e14d8",
+    "template",
+    "index_nutrient_amount_new_fqVw3Q",
+    "reviews",
+    "custom_html_zfWgGz",
+    "custom_html_pA6fbm",
+    "product-features",
+    "ingredients-slider",
+    "research",
+    "advantages",
+    "media_logos",
+    "timeline",
+    "incentives_bfj4UN",
+    "product-upsells",
+    "faq",
+    "call-to-action-AshwSs",
+    "call-to-action-8iJNmj",
+    "articles-slider",
+    "logo-clouds"
+  ]
+}

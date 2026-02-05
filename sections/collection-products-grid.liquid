@@ -1,0 +1,40 @@
+{%- if collection.products.size > 0 -%}
+  {%- paginate collection.products by 8 -%}
+    <products-grid
+      data-pages="{{- paginate.pages -}}"
+      data-loading="false"
+      id="collection-products-grid"
+      class="max-sm:px-4 max-lg:px-6 group relative grid xl:grid-cols-2 sm:col-span-3 lg:col-span-2 xl:col-span-3 grid-flow-row auto-rows-min gap-4"
+    >
+      {%- for product in collection.products -%}
+        {%- render 'product-card', product: product, index: forloop.index, show_rating: settings.show_rating | default: true -%}
+      {%- endfor -%}
+      <div class="group-data-[loading=true]:grid hidden place-items-center w-full h-full col-span-full order-last py-6">
+        <div class="flex items-center gap-1.5">
+          <svg
+            class="animate-spin size-4 text-teal"
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            width="24"
+            height="24"
+          >
+            <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+            <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+          </svg>
+          <p>Loading...</p>
+        </div>
+      </div>
+    </products-grid>
+  {%- endpaginate -%}
+{%- else -%}
+  <products-grid
+    id="collection-products-grid"
+    class="px-4 sm:px-6 lg:px-8 py-4 xl:grid-cols-2 sm:col-span-3 lg:col-span-2 xl:col-span-3"
+  >
+    <div class="max-sm:px-4 max-md:px-6 py-16 grid place-items-center sm:col-span-3 lg:col-span-2 border-2 border-dashed rounded-sm">
+      {% render 'icon-funnel', classes: 'size-12 text-gray-500' %}
+      <p>No products found. Reset your filters.</p>
+    </div>
+  </products-grid>
+{%- endif -%}

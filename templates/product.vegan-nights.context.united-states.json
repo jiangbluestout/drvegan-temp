@@ -1,0 +1,12 @@
+{
+  "parent": "product.vegan-nights.json",
+  "context": {
+    "market": "united-states"
+  },
+  "sections": {
+    "template": {
+      "settings": {},
+      "blocks": {}
+    }
+  }
+}

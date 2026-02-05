@@ -1,0 +1,12 @@
+{
+  "parent": "product.generic-product-template.json",
+  "context": {
+    "market": "united-states"
+  },
+  "sections": {
+    "template": {
+      "settings": {},
+      "blocks": {}
+    }
+  }
+}

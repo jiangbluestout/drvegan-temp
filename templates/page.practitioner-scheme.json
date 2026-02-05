@@ -1,0 +1,176 @@
+{
+  "sections": {
+    "image_full_width": {
+      "type": "image-full-width",
+      "disabled": true,
+      "settings": {
+        "image": "shopify:\/\/shop_images\/practitioner_banner_c74b50f8-2926-485a-bdfd-d3cf1d6ac000.jpg",
+        "mobile_image": "shopify:\/\/shop_images\/practitioner_banner_mobile_1ab40038-d7c2-431b-8217-d7d49d4192bc.jpg",
+        "title": "",
+        "description": "",
+        "button": "",
+        "link": "",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "text": "",
+        "button_text": "",
+        "background": "",
+        "button_background": ""
+      }
+    },
+    "template": {
+      "type": "template-page",
+      "settings": {
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "background": "#ffffff"
+      }
+    },
+    "custom_html_VeViPe": {
+      "type": "custom-html",
+      "disabled": true,
+      "settings": {
+        "custom_html": "<div style=\"padding: 20px; margin: 0 auto; max-width: 1280px;\">\n  <div class=\"klaviyo-form-YsZrPz\"><\/div>\n<\/div>",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 16,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 16,
+        "background": "#ffffff"
+      }
+    },
+    "incentives_V6JK7J": {
+      "type": "incentives",
+      "blocks": {
+        "block_D4DnQ4": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/practitioner_benefits-01.png",
+            "title": "Discount for your clients",
+            "content": ""
+          }
+        },
+        "block_QAkkke": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/practitioner_benefits-02.png",
+            "title": "Commission",
+            "content": ""
+          }
+        },
+        "block_qFFkQz": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/practitioner_benefits-03.png",
+            "title": "Free products to try",
+            "content": ""
+          }
+        }
+      },
+      "block_order": [
+        "block_D4DnQ4",
+        "block_QAkkke",
+        "block_qFFkQz"
+      ],
+      "settings": {
+        "title": "What's in it for you?",
+        "content": "Our practitioner scheme comes with many benefits including:",
+        "button": "",
+        "link": "",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 32,
+        "desktop_margin_top": 16,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "rich_text_TF4h9P": {
+      "type": "rich-text",
+      "settings": {
+        "title": "Stay informed and inspired with DR.VEGAN®",
+        "content": "",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "quick_links_EKG6RX": {
+      "type": "quick-links",
+      "blocks": {
+        "link_ihXiwg": {
+          "type": "link",
+          "settings": {
+            "title": "Visit our DR.VEGAN® Practitioner Hub",
+            "description": "A space dedicated to help professionals learn, assist in clinics, and provide practical help and support with clients from a diverse range of backgrounds.",
+            "text_color": "#1d1d1b",
+            "button": "Explore now",
+            "link": "https:\/\/professionals.drvegan.com\/",
+            "button_color": "#ffffff",
+            "button_text_color": "#1d1d1b",
+            "background_type": "color",
+            "background": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "link_ihXiwg"
+      ],
+      "settings": {
+        "shape": "rectangle",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 16,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 16,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 16
+      }
+    }
+  },
+  "order": [
+    "image_full_width",
+    "template",
+    "custom_html_VeViPe",
+    "incentives_V6JK7J",
+    "rich_text_TF4h9P",
+    "quick_links_EKG6RX"
+  ]
+}

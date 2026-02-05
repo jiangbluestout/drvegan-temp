@@ -1,0 +1,443 @@
+<script src="{{ 'case-studies.js' | asset_url }}" defer></script>
+{% liquid
+  assign items = ''
+  assign title = section.settings.title
+  for block in section.blocks
+    assign category = block.settings.category
+    assign items = items | append: category | append: ' '
+  endfor
+  assign items = items | split: ' ' | uniq
+  assign items_per_category = ''
+%}
+<case-studies
+  data-categories="{{ items_per_category }}"
+  style="
+    --desktop-padding-top: {{ section.settings.desktop_padding_top | default: 64 }}px;
+    --desktop-padding-bottom: {{ section.settings.desktop_padding_bottom | default: 64 }}px;
+    --mobile-padding-top: {{ section.settings.mobile_padding_top | default: 32 }}px;
+    --mobile-padding-bottom: {{ section.settings.mobile_padding_bottom | default: 32 }}px;
+  "
+  class="block pb-[var(--mobile-padding-bottom)] pt-[var(--mobile-padding-top)] lg:pb-[var(--desktop-padding-bottom)] lg:pt-[var(--desktop-padding-top)]"
+>
+  <div class="mx-auto max-w-6xl 2xl:max-w-7xl">
+    <div class="flex flex-col gap-6">
+      <h2 class="text-center max-lg:px-6 max-md:px-4">{{ title }}</h2>
+      {% if items.size > 0 %}
+        <div class="scrollbar-hidden z-10 flex snap-x snap-mandatory scroll-ps-4 gap-2.5 overflow-x-scroll max-lg:px-6 max-md:px-4 sm:scroll-ps-6 md:justify-center lg:scroll-ps-8 xl:scroll-px-0">
+          <button
+            aria-label="All case studies"
+            data-filter
+            data-active
+            class="inline-flex items-center whitespace-nowrap rounded-full border border-gray-200 px-3 py-1.5 text-sm font-medium data-[active]:bg-gray-100"
+          >
+            All
+          </button>
+          {%- for item in items -%}
+            <button
+              aria-label="{{ item | replace: '-', ' ' | append: ' case studies' }}"
+              data-filter
+              class="inline-flex items-center whitespace-nowrap rounded-full border border-gray-200 px-3 py-1.5 text-sm font-medium data-[active]:bg-gray-100"
+            >
+              {% liquid
+                case item
+                  when 'hair-skin-nails'
+                    echo 'Hair, skin & nails'
+                  else
+                    echo item | capitalize | replace: '-', ' '
+                endcase
+              %}
+            </button>
+          {%- endfor -%}
+        </div>
+        <div
+          data-slide
+          data-active
+          class="relative hidden data-[active]:block"
+        >
+          <div
+            data-track
+            class="scrollbar-hidden mx-auto grid max-w-6xl snap-x snap-mandatory auto-cols-[minmax(calc(100%_-_1rem),_1fr)] grid-flow-col gap-4 overflow-x-scroll max-xl:scroll-ps-6 max-xl:px-6 max-md:scroll-ps-4 max-md:px-4 sm:auto-cols-[minmax(calc((100%_-_1rem)/2),_1fr)] lg:max-xl:auto-cols-[minmax(calc((100%_-_2rem)/3),_1fr)] xl:auto-cols-[minmax(calc((100%_-_3rem)/4),_1fr)] 2xl:max-w-7xl"
+          >
+            {% for block in section.blocks %}
+              {% liquid
+                assign title = block.settings.title | replace: '®', '<sup>&reg;</sup>'
+                assign image = block.settings.image
+                assign content = block.settings.content | replace: '®', '<sup>&reg;</sup>'
+                assign product = block.settings.product
+                assign stars = product.metafields.product_metafields.rating
+                if forloop.first and forloop.length == 1
+                  assign slide_margin_classes = 'sm:mx-auto'
+                elsif forloop.first and forloop.length > 1
+                  assign slide_margin_classes = 'md:ml-auto'
+                elsif forloop.last
+                  assign slide_margin_classes = 'md:mr-auto'
+                else
+                  assign slide_margin_classes = 'md:mx-auto'
+                endif
+              %}
+              <div
+                data-slide-item
+                class="flex w-[var(--slide-item-width)] snap-start flex-col gap-4 sm:min-w-[17.25rem] sm:max-w-[26rem] {{ slide_margin_classes }}"
+              >
+                {% if image != blank %}
+                  {{
+                    image
+                    | image_url: width: 640
+                    | image_tag: class: 'aspect-square object-center object-cover w-full'
+                  }}
+                {% endif %}
+                {% if title != blank %}
+                  {{ title | link_to: 'www.google.com', class: 'h4' }}
+                {% endif %}
+                {% if content != blank %}
+                  <p class="text-balance">
+                    {{ content | truncate: 128 }}
+                    {{
+                      'Read full study'
+                      | link_to: 'www.google.com',
+                        class: 'underline decoration-1 underline-offset-2 focus:outline-none focus-visible:outline-none'
+                    }}
+                  </p>
+                {% endif %}
+                {% if product != blank %}
+                  <div class=" border-y border-gray-200">
+                    {% render 'product-card-upsell', product: product, stars: stars, show_product_image: false %}
+                  </div>
+                {% endif %}
+              </div>
+            {% endfor %}
+          </div>
+          <div data-track-controls class="absolute -top-[7.375rem] right-0 mx-auto hidden max-xl:right-4 lg:flex">
+            <button
+              aria-label="Previous slide"
+              class="p-2 opacity-100 transition-all focus-visible:outline-none disabled:opacity-50"
+            >
+              {% render 'icon-chevron-left', classes: 'size-6 pointer-events-none text-gray-700' %}
+            </button>
+            <button
+              aria-label="Next slide"
+              class="p-2 opacity-100 transition-all focus-visible:outline-none disabled:opacity-50"
+            >
+              {% render 'icon-chevron-right', classes: 'size-6 pointer-events-none text-gray-700' %}
+            </button>
+          </div>
+        </div>
+        {% for item in items %}
+          <div
+            data-slide
+            class="relative hidden data-[active]:flex"
+          >
+            <div
+              data-track
+              class="scrollbar-hidden mx-auto grid max-w-6xl snap-x snap-mandatory auto-cols-[minmax(calc(100%_-_1rem),_1fr)] grid-flow-col gap-4 overflow-x-scroll max-xl:scroll-ps-6 max-xl:px-6 max-md:scroll-ps-4 max-md:px-4 sm:auto-cols-[minmax(calc((100%_-_1rem)/2),_1fr)] lg:max-xl:auto-cols-[minmax(calc((100%_-_2rem)/3),_1fr)] xl:auto-cols-[minmax(calc((100%_-_3rem)/4),_1fr)] 2xl:max-w-7xl"
+            >
+              {% for block in section.blocks %}
+                {% liquid
+                  assign title = block.settings.title | replace: '®', '<sup>&reg;</sup>'
+                  assign image = block.settings.image
+                  assign content = block.settings.content | replace: '®', '<sup>&reg;</sup>'
+                  assign link = block.settings.link
+                  assign product = block.settings.product
+                  assign stars = product.metafields.product_metafields.rating
+                  if forloop.first and forloop.length == 1
+                    assign slide_margin_classes = 'sm:mx-auto'
+                  elsif forloop.first and forloop.length > 1
+                    assign slide_margin_classes = 'md:ml-auto'
+                  elsif forloop.last
+                    assign slide_margin_classes = 'md:mr-auto'
+                  else
+                    assign slide_margin_classes = 'md:mx-auto'
+                  endif
+                %}
+                {% if block.settings.category == item %}
+                  <div
+                    data-slide-item
+                    class="flex w-[var(--slide-item-width)] snap-start flex-col gap-4 sm:min-w-[17.25rem] sm:max-w-[26rem] {{ slide_margin_classes }}"
+                  >
+                    {% if image != blank %}
+                      {{
+                        image
+                        | image_url: width: 640
+                        | image_tag: class: 'aspect-square object-center object-cover w-full'
+                      }}
+                    {% endif %}
+                    {% if title != blank %}
+                      {{ title | link_to: link, class: 'h4' }}
+                    {% endif %}
+                    {% if content != blank %}
+                      <p class="text-balance">
+                        {{ content | truncate: 128 }}
+                        {{
+                          'Read full study'
+                          | link_to: link,
+                            class: 'underline decoration-1 underline-offset-2 focus:outline-none focus-visible:outline-none'
+                        }}
+                      </p>
+                    {% endif %}
+                    {% if product != blank %}
+                      <div class=" border-y border-gray-200">
+                        {% render 'product-card-upsell', product: product, stars: stars, show_product_image: false %}
+                      </div>
+                    {% endif %}
+                  </div>
+                {% endif %}
+              {% endfor %}
+            </div>
+            <div data-track-controls class="absolute -top-[7.375rem] right-0 mx-auto hidden max-xl:right-4 lg:flex">
+              <button
+                aria-label="Previous slide"
+                class="p-2 opacity-100 transition-all focus-visible:outline-none disabled:opacity-50"
+              >
+                {% render 'icon-chevron-left', classes: 'size-6 pointer-events-none text-gray-700' %}
+              </button>
+              <button
+                aria-label="Next slide"
+                class="p-2 opacity-100 transition-all focus-visible:outline-none disabled:opacity-50"
+              >
+                {% render 'icon-chevron-right', classes: 'size-6 pointer-events-none text-gray-700' %}
+              </button>
+            </div>
+          </div>
+        {% endfor %}
+      {% endif %}
+    </div>
+  </div>
+</case-studies>
+{% schema %}
+{
+  "name": "Case studies",
+  "tag": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title"
+    },
+    {
+      "type": "header",
+      "content": "Styling"
+    },
+    {
+      "type": "range",
+      "id": "desktop_padding_top",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Desktop padding top",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "desktop_padding_bottom",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Desktop padding bottom",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_top",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Mobile padding top",
+      "default": 32
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_bottom",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Mobile padding bottom",
+      "default": 32
+    }
+  ],
+  "blocks": [
+    {
+      "type": "case_study",
+      "name": "Case study",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "inline_richtext",
+          "id": "content",
+          "label": "Content"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Link"
+        },
+        {
+          "type": "product",
+          "id": "product",
+          "label": "Product"
+        },
+        {
+          "type": "select",
+          "id": "category",
+          "label": "Category",
+          "options": [
+            {
+              "value": "energy",
+              "label": "Energy"
+            },
+            {
+              "value": "stress",
+              "label": "Stress"
+            },
+            {
+              "value": "sleep",
+              "label": "Sleep"
+            },
+            {
+              "value": "hair-skin-nails",
+              "label": "Hair, Skin & Nails"
+            },
+            {
+              "value": "bones",
+              "label": "Bones"
+            },
+            {
+              "value": "muscles",
+              "label": "Muscles"
+            },
+            {
+              "value": "mental-performance",
+              "label": "Mental Performance"
+            },
+            {
+              "value": "brain",
+              "label": "Brain"
+            },
+            {
+              "value": "heart",
+              "label": "Heart"
+            },
+            {
+              "value": "immunity",
+              "label": "Immunity"
+            },
+            {
+              "value": "digestion",
+              "label": "Digestion"
+            },
+            {
+              "value": "eyes",
+              "label": "Eyes"
+            },
+            {
+              "value": "liver",
+              "label": "Liver"
+            },
+            {
+              "value": "blood-sugar",
+              "label": "Blood Sugar"
+            },
+            {
+              "value": "vaginal-health",
+              "label": "Vaginal Health"
+            },
+            {
+              "value": "libido",
+              "label": "Libido"
+            },
+            {
+              "value": "prostate",
+              "label": "Prostate"
+            },
+            {
+              "value": "testosterone",
+              "label": "Testosterone"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Case studies",
+      "settings": {
+        "title": "Case studies",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32
+      },
+      "blocks": [
+        {
+          "type": "case_study",
+          "settings": {
+            "title": "Transforming Energy Levels",
+            "image": "shopify:\/\/shop_images\/1A2A8544.jpg",
+            "content": "John, a busy professional, struggled with constant fatigue and low energy levels. After incorporating our vegan B12 supplements into his daily routine, he experienced a significant increase in energy and productivity, allowing him to excel in both his personal and professional life.",
+            "product": "vitamin-b12",
+            "category": "energy",
+            "link": "https://www.google.com"
+          }
+        },
+        {
+          "type": "case_study",
+          "settings": {
+            "title": "Enhancing Athletic Performance",
+            "image": "shopify:\/\/shop_images\/1A2A8544.jpg",
+            "content": "Emily, an avid runner, sought a natural way to improve her stamina and recovery time. By using our vegan protein powder and omega-3 supplements, she noticed faster recovery times, enhanced endurance, and better overall performance in her training and races.",
+            "product": "bone-muscle-support",
+            "category": "bones",
+            "link": "https://www.google.com"
+          }
+        },
+        {
+          "type": "case_study",
+          "settings": {
+            "title": "Supporting a Healthy Pregnancy",
+            "image": "shopify:\/\/shop_images\/1A2A8544.jpg",
+            "content": "Sarah, a soon-to-be mom, wanted to ensure she and her baby received the best nutrition possible. She turned to our vegan prenatal vitamins, which provided the essential nutrients needed for a healthy pregnancy. Sarah enjoyed a smooth pregnancy journey, with peace of mind knowing she was supporting her baby’s development.",
+            "product": "pregnancy",
+            "category": "vaginal-health",
+            "link": "https://www.google.com"
+          }
+        },
+        {
+          "type": "case_study",
+          "settings": {
+            "title": "Improving Mental Clarity",
+            "image": "shopify:\/\/shop_images\/1A2A8544.jpg",
+            "content": "Debra, a university student, found it challenging to maintain focus and clarity during her studies. After starting a regimen of our vegan DHA and multivitamin supplements, she experienced improved concentration, sharper memory, and overall better academic performance.",
+            "product": "brain-health-bundle",
+            "category": "brain",
+            "link": "https://www.google.com"
+          }
+        },
+        {
+          "type": "case_study",
+          "settings": {
+            "title": "Enhancing Immune Support",
+            "image": "shopify:\/\/shop_images\/1A2A8544.jpg",
+            "content": "Lisa, a healthcare worker, was looking for a natural way to bolster her immune system, especially during the cold and flu season. She started taking our vegan immune support supplements, rich in vitamins C, D, and zinc. As a result, Lisa noticed a marked improvement in her overall health, with fewer sick days and a stronger immune response.",
+            "product": "immunity-bundle",
+            "category": "immunity",
+            "link": "https://www.google.com"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

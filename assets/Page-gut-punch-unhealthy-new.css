@@ -1,0 +1,240 @@
+.Page_gut_punch_unhealthy_card_new {
+    padding: 0px 0px 120px;
+}  
+.Page_gut_punch_unhealthy_card_new > .page-width {
+    max-width: 100%;
+    padding: 0 30px;
+    width: 100%;
+    margin: 0 auto;
+}
+.Page_gut_punch_unhealthy_card_inner_cards_main_new {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 1fr;
+    grid-column-gap: 30px;
+    grid-row-gap: 30px;
+}
+.Page_gut_punch_unhealthy_card_inner_cards_main_details_new {
+    background: #F9FAFC;
+    padding: 34px 40px;
+}  
+.Page_gut_punch_unhealthy_card_inner_cards_main_details_flex_new{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}  
+
+.Page_gut_punch_unhealthy_card_inner_cards_new {
+    padding: 0px 97px 55px;
+} 
+.Page_gut_punch_unhealthy_card_inner_cards_title h2 {
+    margin: 0;
+    color: #000;
+    text-transform: capitalize;
+    text-align:center;
+    font-weight: 400 !important;
+}  
+.Page_gut_punch_unhealthy_card_inner_cards_image img {
+    max-width: 166px;
+    width: 100%;
+    height:200px;
+    margin: auto;
+}
+.Page_gut_punch_unhealthy_container {
+    height: 325px;
+    position: relative;
+}
+.Page_gut_punch_unhealthy_container_inner {
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    transition: transform 1s;
+    transform-style: preserve-3d;
+}
+.Page_gut_punch_unhealthy_card_inner_cards_main_details_new {
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    backface-visibility: hidden;
+}
+.card__face--back {
+    transform: rotateY(180deg);
+    padding: 52px 53px 34px 52px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card__face--front .Page_gut_punch_unhealthy_card_inner_cards_title {
+    font-size: 16px;
+    text-align: center;
+    line-height: 1.5;
+    font-weight: 400 !important;
+    letter-spacing: 0;
+    margin-bottom: 20px;  
+    color: #000000;
+    overflow-y: auto;
+    overflow-x: clip;
+}
+.card__face--front .Page_gut_punch_unhealthy_card_inner_cards_title a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.card__face--front .Page_gut_punch_unhealthy_card_inner_cards_title::-webkit-scrollbar {
+    display: none;
+}
+.card__face--front .Page_gut_punch_unhealthy_container_icon {
+    max-width: 32px;
+    flex: 32px;
+    height: 29px;
+}
+.card__face--front .Page_gut_punch_unhealthy_container_icon svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+/* changing */
+.Page_gut_punch_unhealthy_card_inner-title-icon-wrap {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: center;
+    column-gap: 34px;
+    margin-top: 36px;
+  flex-direction:row-reverse;
+    row-gap: 10px;
+}
+.card__face--front .Page_gut_punch_unhealthy_container_icon {
+    max-width: 23px;
+    flex: 23px;
+    height: 22px;
+}
+.Page_gut_punch_unhealthy_card_inner-title-icon-wrap .Page_gut_punch_unhealthy_card_inner_cards_title {
+    margin-bottom: 0px;
+    height: fit-content;
+}
+.Page_gut_punch_unhealthy_container.active .Page_gut_punch_unhealthy_container_inner {
+    transform: rotateY( 180deg );
+    transition: transform 0.5s;
+}
+@media screen and (max-width:1535px) {
+  .Page_gut_punch_unhealthy_card_inner_cards_new {
+    padding: 0 40px 55px;
+  }
+}
+@media screen and (min-width:768px) {
+    .Page_gut_punch_unhealthy_container:hover .Page_gut_punch_unhealthy_container_inner {
+        transform: rotateY( 180deg );
+        transition: transform 0.5s;
+    }
+}
+@media screen and (max-width:1420px) {
+    .Page_gut_punch_unhealthy_card_inner_cards_main_new {
+        grid-column-gap: 60px;
+        grid-row-gap: 30px;
+    }
+    .Page_gut_punch_unhealthy_card_inner_cards_main_details_new {
+        padding: 34px 11px;
+    }
+    .Page_gut_punch_unhealthy_card_inner-title-icon-wrap {
+        column-gap: 16px;
+        margin-top: 26px;
+    }
+}
+@media (max-width: 1150px){
+
+.Page_gut_punch_unhealthy_card_inner_cards_main_new {
+    grid-column-gap: 20px;
+}
+.Page_gut_punch_unhealthy_card_inner_cards_new {
+    padding: 0px 40px 55px;
+}
+.card__face--back {
+    padding: 52px 24px 34px 23px;
+}
+}  
+
+@media (max-width: 989px){
+.Page_gut_punch_unhealthy_card_inner_cards_main_new {
+    grid-column-gap: 12px;
+    grid-template-columns: repeat(2, 1fr);
+    grid-row-gap: 10px;
+} 
+}  
+
+@media (min-width: 750px){
+  .Page_gut_punch_unhealthy_card_inner_new {
+    border-radius: 50px;
+    max-width: 72rem;
+    margin: 0 auto;
+}
+}
+@media (min-width: 1536px){
+  .Page_gut_punch_unhealthy_card_inner_new {
+    max-width: 80rem; 
+}
+}
+  
+@media (max-width: 749px) {
+  .Page_gut_punch_unhealthy_card_inner_cards_main_new {
+      grid-template-columns: repeat(1, 1fr);
+  }
+    .Page_gut_punch_unhealthy_card_inner_cards_main_details_new {
+                padding: 15px 20px;
+        display: flex
+;
+        justify-content: center;
+        align-items: center;
+    }
+    .Page_gut_punch_unhealthy_card_inner_cards_title h2 {
+        margin-top: 0;
+        font-size: 20px;
+    }
+    .Page_gut_punch_unhealthy_card_inner_cards_image img {
+        max-width: 100px;
+        height:unset;
+    } 
+    .Page_gut_punch_unhealthy_card_inner_cards_new {
+        padding: 0px;
+    }  
+    .Page_gut_punch_unhealthy_card_new {
+        padding: 0px 0px 60px;
+    }
+    .Page_gut_punch_unhealthy_container {
+        height: 320px;
+    }
+    .Page_gut_punch_unhealthy_card_inner_cards_main_details_new.card__face--back {
+        padding: 12px 22px;
+    }
+    .card__face--front .Page_gut_punch_unhealthy_card_inner_cards_title {
+        font-size: 16px;
+        line-height: 1.3;
+        margin-bottom: 10px;
+    }
+    .Page_gut_punch_unhealthy_card_inner-title-icon-wrap .Page_gut_punch_unhealthy_card_inner_cards_title {
+        margin-bottom: 0px;
+        height: fit-content;
+    }
+    .card__face--front .Page_gut_punch_unhealthy_container_icon {
+        max-width: 20px;
+        flex: 20px;
+        height: 20px;
+        margin-top: 10px;
+    }
+    .custom-outer-rotate-icon {
+        bottom: 12px;
+    }
+    .Page_gut_punch_unhealthy_card_inner-title-icon-wrap {
+        column-gap: 12px;
+        margin-top: 17px;
+        flex-wrap: wrap-reverse;
+        flex-direction: column-reverse;
+    }
+    .Page_gut_punch_unhealthy_card_new > .page-width {
+        padding: 0 25px;
+    }
+    .Page_gut_punch_unhealthy_card_new .Page_gut_page_rich_text_inner_new .page-width {
+        padding: 0;
+    }
+}  
+

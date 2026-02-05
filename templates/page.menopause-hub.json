@@ -1,0 +1,1267 @@
+{
+  "sections": {
+    "template": {
+      "type": "template-page",
+      "disabled": true,
+      "settings": {
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "background": "#ffffff"
+      }
+    },
+    "page_gut_punch_rich_text_new_d96azk": {
+      "type": "Page-gut-punch-rich-text-new",
+      "settings": {
+        "class-name": "rich-text-with-heading",
+        "heading": "Welcome to the Menopause Hub",
+        "highlighted_word_color": "#008d9d",
+        "description": "<p>Whether you're navigating symptoms, looking for lifestyle tips, or just want to feel more in control, we’re here to support you every step of the way.<\/p>",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32
+      }
+    },
+    "custom_html_6Wq8gy": {
+      "type": "custom-html",
+      "settings": {
+        "custom_html": "<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n<title>Menopause Flowchart<\/title>\n<link rel=\"stylesheet\" href=\"https:\/\/fonts.googleapis.com\/css2?family=YourThemeFont&amp;display=swap\"> <!-- Replace with your theme font -->\n<style>\n    .flowchart-wrapper {\n        font-family: 'YourThemeFont', sans-serif;\n        font-size: 16px;\n        color: #173f72;\n        margin: 20px auto;\n        padding: 20px;\n        max-width: 1080px;\n        background-color: #fafafa;\n        border-radius: 5px;\n        text-align: center;\n    }\n\n    .flowchart-wrapper h2 {\n        font-size: 2rem;\n        font-weight: bold;\n        color: #000000;\n    }\n\n    .question {\n        display: none;\n        margin-top: 20px;\n        font-size: 1.2rem;\n    }\n\n    .question button {\n        margin: 10px;\n        padding: 10px 20px;\n        cursor: pointer;\n        background-color: #173f72;\n        color: white;\n        border: none;\n        border-radius: 5px;\n        font-size: 1rem;\n        display: inline-block;\n    }\n\n    .question button:hover {\n        background-color: #1c4e8a;\n    }\n\n    .back-button {\n        display: block;\n        margin-top: 10px;\n        color: #173f72;\n        text-decoration: underline;\n        cursor: pointer;\n        font-size: 1rem;\n    }\n\n    .back-button:hover {\n        color: #1c4e8a;\n    }\n\n    .result {\n        font-weight: bold;\n        color: #173f72;\n        display: none;\n        font-size: 1.5rem;\n        margin-top: 20px;\n    }\n\n    \/* Mobile font adjustments *\/\n    @media (max-width: 767px) {\n        .flowchart-wrapper {\n            font-size: 14px;\n            padding: 15px;\n        }\n\n        .flowchart-wrapper h2 {\n            font-size: 1.5rem;\n        }\n\n        .question {\n            font-size: 1rem;\n        }\n\n        .question button {\n            font-size: 0.9rem;\n            padding: 8px 16px;\n        }\n\n        .back-button {\n            font-size: 0.9rem;\n        }\n\n        .result {\n            font-size: 1.2rem;\n        }\n    }\n<\/style>\n\n<div class=\"flowchart-wrapper\">\n    <h2>How to know if you're entering menopause<\/h2>\n\n    <div id=\"q1\" class=\"question\" style=\"display: block;\">\n        <p>Have you had a period in the last 12 months?<\/p>\n        <button onclick=\"nextQuestion('q2', 'q1')\">Yes<\/button>\n        <button onclick=\"showResult('You are in menopause.', 'q1')\">No<\/button>\n    <\/div>\n\n    <div id=\"q2\" class=\"question\">\n        <p>Do you struggle with irregular periods, hot flashes, or mood changes?<\/p>\n        <button onclick=\"nextQuestion('q3', 'q2')\">Yes<\/button>\n        <button onclick=\"showResult('Your cycle is still regular, but changes may come soon.', 'q2')\">No<\/button>\n        <span class=\"back-button\" onclick=\"goBack('q1', 'q2')\">Back<\/span>\n    <\/div>\n\n    <div id=\"q3\" class=\"question\">\n        <p>Are you experiencing significant changes in your cycle or symptoms?<\/p>\n        <button onclick=\"showResult('You may be in early perimenopause.', 'q3')\">Yes<\/button>\n        <button onclick=\"showResult('You are in late perimenopause or menopause.', 'q3')\">No<\/button>\n        <span class=\"back-button\" onclick=\"goBack('q2', 'q3')\">Back<\/span>\n    <\/div>\n\n    <p id=\"result\" class=\"result\"><\/p>\n<\/div>\n\n<script>\n    function nextQuestion(next, current) {\n        document.getElementById(current).style.display = 'none';\n        document.getElementById(next).style.display = 'block';\n    }\n\n    function showResult(message, current) {\n        document.getElementById(current).style.display = 'none';\n        document.getElementById('result').innerText = message;\n        document.getElementById('result').style.display = 'block';\n    }\n\n    function goBack(previous, current) {\n        document.getElementById(current).style.display = 'none';\n        document.getElementById(previous).style.display = 'block';\n    }\n<\/script>",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 16,
+        "mobile_padding_right": 16,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 16,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 16,
+        "background": "#ffffff"
+      }
+    },
+    "page_gut_punch_rich_text_new_H8LYkE": {
+      "type": "Page-gut-punch-rich-text-new",
+      "settings": {
+        "class-name": "rich-text-with-heading",
+        "heading": "Stages of menopause",
+        "highlighted_word_color": "#008d9d",
+        "description": "<p>Menopause is complex and it affects every women differently. While there are more than 20 common signs of menopause, there are over 100 official signs associated with perimenopause, menopause and postmenopause.<\/p><p>Many women believe the menopause is something that affects them in the mid-late 40s, but hormonal changes marking the beginning of the menopause can start years before. In fact, it is not uncommon for these changes to start in your late 30s or a decade before your actual menopause.<\/p>",
+        "desktop_padding_top": 18,
+        "desktop_padding_bottom": 16,
+        "mobile_padding_top": 12,
+        "mobile_padding_bottom": 14
+      }
+    },
+    "quick_links_dGfLar": {
+      "type": "quick-links",
+      "blocks": {
+        "link_N3b49B": {
+          "type": "link",
+          "settings": {
+            "title": "Perimenopause",
+            "description": "A transitional period that usually begins 4-10 years before menopause.",
+            "text_color": "#582c73",
+            "button": "Common signs of perimenopause",
+            "link": "shopify:\/\/blogs\/articles\/common-signs-of-perimenopause",
+            "button_color": "#815d96",
+            "button_text_color": "#ffffff",
+            "background_type": "color",
+            "background": "#f6f4fd"
+          }
+        },
+        "link_Nie7t8": {
+          "type": "link",
+          "settings": {
+            "title": "Menopause",
+            "description": "Menopause lasts for one day - the day you have been 12 consecutive months without a period.",
+            "text_color": "#582c73",
+            "button": "Understanding menopause",
+            "link": "shopify:\/\/blogs\/articles\/12-most-common-symptoms-of-menopause",
+            "button_color": "#815d96",
+            "button_text_color": "#ffffff",
+            "background_type": "color",
+            "background": "#f6f4fd"
+          }
+        },
+        "link_FKxfdW": {
+          "type": "link",
+          "settings": {
+            "title": "Postmenopause",
+            "description": "Postmenopause is the next day after menopause and beyond.",
+            "text_color": "#582c73",
+            "button": "Postmenopause explained",
+            "link": "shopify:\/\/blogs\/articles\/what-is-postmenopause",
+            "button_color": "#815d96",
+            "button_text_color": "#ffffff",
+            "background_type": "color",
+            "background": "#f6f4fd"
+          }
+        }
+      },
+      "block_order": [
+        "link_N3b49B",
+        "link_Nie7t8",
+        "link_FKxfdW"
+      ],
+      "settings": {
+        "shape": "rectangle",
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 16,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 16,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 16
+      }
+    },
+    "quick_links_KhafcH": {
+      "type": "quick-links",
+      "blocks": {
+        "link_6j8aEC": {
+          "type": "link",
+          "settings": {
+            "title": "Surgical-induced menopause",
+            "description": "Surgical-induced menopause, also known as medically induced menopause, occurs when a woman's ovaries are surgically removed or when their function is intentionally halted.",
+            "text_color": "#582c73",
+            "button": "Learn more",
+            "link": "shopify:\/\/blogs\/articles\/surgical-induced-menopause-what-you-need-to-know",
+            "button_color": "#815d96",
+            "button_text_color": "#ffffff",
+            "background_type": "color",
+            "background": "#f6f4fd"
+          }
+        }
+      },
+      "block_order": [
+        "link_6j8aEC"
+      ],
+      "settings": {
+        "shape": "rectangle",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 40,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 16,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 16
+      }
+    },
+    "quick_links_Wxae3h": {
+      "type": "quick-links",
+      "blocks": {
+        "link_xfhYW4": {
+          "type": "link",
+          "settings": {
+            "title": "How to talk to your doctor about menopause",
+            "description": "Our daily vitamins are formulated to keep you energized and vibrant. Discover the perfect blend of natural ingredients to enhance your daily routine and promote overall well-being.",
+            "text_color": "#1d1d1b",
+            "button": "Shop now",
+            "link": "\/collections\/all",
+            "button_color": "#ffffff",
+            "button_text_color": "#1d1d1b",
+            "background_type": "color",
+            "background": "#f9fafb"
+          }
+        }
+      },
+      "block_order": [
+        "link_xfhYW4"
+      ],
+      "disabled": true,
+      "settings": {
+        "shape": "rectangle",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 16,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 16
+      }
+    },
+    "page_gut_punch_unhealthy_new_JttCBw": {
+      "type": "Page-gut-punch-unhealthy-new",
+      "blocks": {
+        "add_card_VRmpJ4": {
+          "type": "Add-Card",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/period_changes.svg",
+            "title": "Period changes",
+            "description": "<p>A more obvious symptom that may alert you to hormonal changes is an alteration in your menstrual cycle. Periods can become heavier or lighter, or they can become more or less frequent as a result of changes and fluctuations in hormones, and eventually menstruation will stop.<\/p>"
+          }
+        },
+        "add_card_zTwrhT": {
+          "type": "Add-Card",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/brain_fog.svg",
+            "title": "Brain fog",
+            "description": "<p>Many women experience the inability to focus, often with confusion, poor memory and a lack of mental clarity. This can be due to hormone changes and exacerbated by poor sleep, stress, and diet. In our menopause survey, 82% of women reported having experienced it.*<\/p>"
+          }
+        },
+        "add_card_6VTKLU": {
+          "type": "Add-Card",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/hot_flushes.svg",
+            "title": "Hot flushes",
+            "description": "<p>Hot flushes are a sudden and often intense feeling of warmth and sometimes sweating, usually on the chest and face. This can be due to changing hormones. 75% of women in our menopause survey experienced hot flushes.*<\/p>"
+          }
+        },
+        "add_card_FVCKNi": {
+          "type": "Add-Card",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/poor_sleep.svg",
+            "title": "Poor sleep",
+            "description": "<p>Poor sleep can occur as a result of hormonal changes that affect your thermoregulation. This can lead to night sweats and an increased frequency of needing to urinate, which gets you up in the night. 75% of women in our menopause survey experienced poor sleep.*<\/p>"
+          }
+        },
+        "add_card_yyfFyJ": {
+          "type": "Add-Card",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/weight_gain.svg",
+            "title": "Weight gain",
+            "description": "<p>Insulin resistance can occur during menopause, resulting in what's called 'central obesity.' Other hormones can play a role in weight gain too, such as low or high testosterone, low progesterone or an underactive thyroid. 69% of women in our menopause survey experienced weight gain.*<\/p>"
+          }
+        },
+        "add_card_Bnjk9P": {
+          "type": "Add-Card",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/mood_swings.svg",
+            "title": "Mood swings",
+            "description": "<p>Oestrogen, progesterone, and testosterone affect serotonin and dopamine levels, influencing mood during menopause. Hormonal changes, sleep, stress, diet and lifestyle can also impact emotional regulation, causing mood swings. In our menopause survey, 80% of women reported mood swings.*<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "add_card_VRmpJ4",
+        "add_card_zTwrhT",
+        "add_card_6VTKLU",
+        "add_card_FVCKNi",
+        "add_card_yyfFyJ",
+        "add_card_Bnjk9P"
+      ],
+      "settings": {
+        "class-name": "rich-text-with-heading",
+        "heading": "Signs of perimenopause and menopause",
+        "highlighted_word_color": "#008d9d",
+        "description": "<p>While some women will sail through menopause with no signs at all. The majority of women will experience a variety of signs, and the impact of these on physical and mental health can be devastating on lives, relationships and jobs.<\/p>",
+        "btn_text": "Learn more",
+        "btn_link": "shopify:\/\/blogs\/articles\/12-most-common-symptoms-of-menopause",
+        "background_color": "#ffffff",
+        "text_color": "#374151",
+        "desktop_padding_top": 86,
+        "desktop_padding_bottom": 44,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 34
+      }
+    },
+    "impact_two_parts_r9ddXj": {
+      "type": "impact-two-parts",
+      "blocks": {
+        "add_food_TjcGD3": {
+          "type": "Add-Food",
+          "settings": {
+            "food-image": "shopify:\/\/shop_images\/fibre.png",
+            "food-title": "Fibre",
+            "category": "gut-nourishers",
+            "overlay_content": "<p>Fibre helps to maintain gut health and to remove toxins and waste. In our menopause survey, it was found that one of the most effective changes in diet during the menopause was increasing fibre intake.* Example: Brown rice, quinoa, black beans, chickpeas, nuts and seeds. <\/p>"
+          }
+        },
+        "add_food_YMyaGn": {
+          "type": "Add-Food",
+          "settings": {
+            "food-image": "shopify:\/\/shop_images\/avo_27bde205-3e91-46c8-ad0a-da2859d3dac3.png",
+            "food-title": "Healthy fats",
+            "category": "gut-nourishers",
+            "overlay_content": "<p>Healthy fats are needed to produce hormones as well as maintain hormone function, and have been shown to reduce inflammation, improve skin, brain function, stabilise blood sugar and improve joint health. Example: Nuts and seeds, avocados and olive oil.<\/p>"
+          }
+        },
+        "add_food_tHTbbe": {
+          "type": "Add-Food",
+          "settings": {
+            "food-image": "shopify:\/\/shop_images\/chickpeas.png",
+            "food-title": "Protein",
+            "category": "gut-nourishers",
+            "overlay_content": "<p>Protein is needed to make hormones, is important to help build muscle, bones, cartilage, skin and blood, and can help balance blood sugar levels. Example: Nuts, seeds, dairy and legumes.<\/p>"
+          }
+        },
+        "add_food_79GiGz": {
+          "type": "Add-Food",
+          "settings": {
+            "food-image": "shopify:\/\/shop_images\/water.png",
+            "food-title": "Stay hydrated",
+            "category": "gut-nourishers",
+            "overlay_content": "<p>Dehydration symptoms can occur with the loss of just 2% of your body’s usual water volume, and can leave you feeling lethargic, with poor concentration and mood, and may affect your skin and digestion.<\/p>"
+          }
+        },
+        "add_food_6A4bbe": {
+          "type": "Add-Food",
+          "settings": {
+            "food-image": "shopify:\/\/shop_images\/veg.png",
+            "food-title": "Cruciferous vegetables",
+            "category": "gut-nourishers",
+            "overlay_content": "<p>Cruciferous vegetables including broccoli, cabbage, sprouts and kale can help to support oestrogen balance and reduce inflammation.<\/p>"
+          }
+        },
+        "add_food_TFLVgK": {
+          "type": "Add-Food",
+          "settings": {
+            "food-image": "shopify:\/\/shop_images\/drink.png",
+            "food-title": "Alcohol",
+            "category": "gut-troublers",
+            "overlay_content": "<p>Drinking can be a primary trigger, aggravating many menopausal symptoms. Alcohol can also have an impact on the effectiveness of HRT because your liver metabolises them both. In our menopause survey, reducing or avoiding alcohol was one of the most effective changes to diet during the menopause.*<\/p>"
+          }
+        },
+        "add_food_Pc9C8n": {
+          "type": "Add-Food",
+          "settings": {
+            "food-image": "shopify:\/\/shop_images\/sugar.png",
+            "food-title": "Sugar",
+            "category": "gut-troublers",
+            "overlay_content": "<p>Sugar can play havoc on symptoms such as sleep problems, hot flushes, mood swings, weight and energy levels. <\/p>"
+          }
+        },
+        "add_food_UKyQKe": {
+          "type": "Add-Food",
+          "settings": {
+            "food-image": "shopify:\/\/shop_images\/chilli.png",
+            "food-title": "Spicy foods",
+            "category": "gut-troublers",
+            "overlay_content": "<p>Spicy foods exacerbate menopausal symptoms such as hot flushes.<\/p>"
+          }
+        },
+        "add_food_MERbAf": {
+          "type": "Add-Food",
+          "settings": {
+            "food-image": "shopify:\/\/shop_images\/coffee_9c56cf67-fc60-42c6-a884-d53b97e67084.png",
+            "food-title": "Caffeine",
+            "category": "gut-troublers",
+            "overlay_content": "<p>Caffeine can exacerbate menopausal symptoms, so avoiding or cutting them down can help. In our menopause survey, reducing or avoiding caffeine was one of the most common changes to diet during the menopause.*<\/p>"
+          }
+        },
+        "add_food_yjbBrq": {
+          "type": "Add-Food",
+          "settings": {
+            "food-image": "shopify:\/\/shop_images\/red_meat.png",
+            "food-title": "Red meat",
+            "category": "gut-troublers",
+            "overlay_content": "<p>Saturated fats can exacerbate menopausal symptoms. These include red meat, full-fat dairy and fried food. In our menopause survey, reducing or avoiding red meat or dairy was one of the most common changes to diet during the menopause.*<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "add_food_TjcGD3",
+        "add_food_YMyaGn",
+        "add_food_tHTbbe",
+        "add_food_79GiGz",
+        "add_food_6A4bbe",
+        "add_food_TFLVgK",
+        "add_food_Pc9C8n",
+        "add_food_UKyQKe",
+        "add_food_MERbAf",
+        "add_food_yjbBrq"
+      ],
+      "settings": {
+        "heading": "How food impacts the menopause",
+        "highlighted_word_color": "#008d9d",
+        "description": "<p>Our diet is the foundation of our health and wellbeing and it is even more important when going through menopause. What we eat and avoid can have a <em>significant <\/em>impact on menopause signs. In a menopause survey of 1,526 women, 82% had made changes to their diet to help with symptoms of menopause, and <strong>66% found these changes effective<\/strong>.* Discover the best foods to reach for and avoid during menopause to manage signs.<\/p>",
+        "gut_nourishers_title": "Foods to reach for",
+        "gut_troublers_title": "Foods to avoid",
+        "btn_text": "Learn more",
+        "btn_link": "shopify:\/\/blogs\/articles\/nutrition-for-the-menopause",
+        "background_color": "#ffffff",
+        "text_color": "#374151",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 12,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32
+      }
+    },
+    "quick_links_Tbnwe7": {
+      "type": "quick-links",
+      "blocks": {
+        "link_7ndgL9": {
+          "type": "link",
+          "settings": {
+            "title": "",
+            "description": "",
+            "text_color": "#1d1d1b",
+            "button": "5 Benefits of a plant-based diet during menopause",
+            "link": "shopify:\/\/blogs\/articles\/5-benefits-of-a-plant-based-diet-during-menopause",
+            "button_color": "#ffffff",
+            "button_text_color": "#1d1d1b",
+            "background_type": "color",
+            "background": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "link_7ndgL9"
+      ],
+      "settings": {
+        "shape": "rectangle",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0
+      }
+    },
+    "quick_links_B4eGkk": {
+      "type": "quick-links",
+      "blocks": {
+        "link_HXdGP4": {
+          "type": "link",
+          "settings": {
+            "title": "",
+            "description": "",
+            "text_color": "#1d1d1b",
+            "button": "Best changes in diet during menopause",
+            "link": "shopify:\/\/blogs\/articles\/best-changes-in-diet-during-menopause",
+            "button_color": "#ffffff",
+            "button_text_color": "#1d1d1b",
+            "background_type": "color",
+            "background": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "link_HXdGP4"
+      ],
+      "settings": {
+        "shape": "rectangle",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0
+      }
+    },
+    "page_gut_punch_rich_text_new_k7fWGg": {
+      "type": "Page-gut-punch-rich-text-new",
+      "settings": {
+        "class-name": "rich-text-with-heading",
+        "heading": "Starting the conversation about menopause",
+        "highlighted_word_color": "#008d9d",
+        "description": "<p>Menopause affects every family in the world, and it can no longer be a taboo subject. While not everyone is comfortable talking about personal experiences of menopause, it is important for women to know they can talk about it without being judged or shamed and ultimately be given the opportunity to speak.<\/p><p>Hear seven women <strong>#BreakTheTaboo<\/strong> on menopause in our 'Menopause Roundtable'. The conversation includes their menopause signs and the impact it has on their daily lives at home and work.<\/p>",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32
+      }
+    },
+    "page_gut_punch_click_video_arXArK": {
+      "type": "Page-gut-punch-click-video",
+      "settings": {}
+    },
+    "content_slider_LNKVNR": {
+      "type": "content-slider",
+      "blocks": {
+        "slide_6aydN6": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/sarah_a77e9fca-c7d4-4dee-b711-237c4a1ce35e.jpg",
+            "title": "Sarah Parish discusses the impact of menopause",
+            "description": "<p>Read how Sarah Parish navigated the menopause while acting.<\/p>",
+            "url": "shopify:\/\/blogs\/real-stories\/sarah-parish"
+          }
+        },
+        "slide_wUVetD": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/emma_skeets.jpg",
+            "title": "How I lost 5 stone through menopause",
+            "description": "<p>Learn how Emma Skeates lost 5 stone after going into surgical menopause at the age of 44.<\/p>",
+            "url": "shopify:\/\/blogs\/real-stories\/how-i-lost-5-stone-through-menopause"
+          }
+        },
+        "slide_z3wKjA": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/claire.png",
+            "title": "Claire's journey: Navigating horrific menopause symptoms",
+            "description": "<p>Executive Menopause Coach, Claire Hattrick, tells her story on suffering through menopause.<\/p>",
+            "url": "shopify:\/\/blogs\/real-stories\/claires-health-journey-navigating-horrific-menopause-symptoms"
+          }
+        },
+        "slide_UkBzpC": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Headshot_Sue_85b701da-2360-4b4b-9bcf-5191fe3e5621.jpg",
+            "title": "A positive view of menopause",
+            "description": "<p>Sue Potgieter, a nutritional therapist, shares her story and expertise on menopause.<\/p>",
+            "url": "shopify:\/\/blogs\/real-stories\/a-positive-view-of-menopause"
+          }
+        },
+        "slide_tNV9KX": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/alison.jpg",
+            "title": "Alison's journey: Practicing self-care during the menopause",
+            "description": "<p>Alison shares her experience going through the menopause and how mindful self-care rituals can help. <\/p>",
+            "url": "shopify:\/\/blogs\/real-stories\/alisons-journey"
+          }
+        },
+        "slide_V8Y4LT": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/janine.jpg",
+            "title": "Janine's journey: Finding confidence during the menopause",
+            "description": "<p>Discover how Janine found confidence through the menopause journey.<\/p>",
+            "url": "shopify:\/\/blogs\/real-stories\/janines-journey-finding-confidence-during-the-menopause"
+          }
+        },
+        "slide_AGai9V": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/carole.jpg",
+            "title": "Carole's journey: From postnatal depression to menopause",
+            "description": "<p>Carole tells her story on postnatal depression and her journey with the menopause.<\/p>",
+            "url": "shopify:\/\/blogs\/real-stories\/caroles-health-journey-from-postnatal-depression-to-menopause"
+          }
+        },
+        "slide_8MUBwd": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/mmm.jpg",
+            "title": "Emma Skeets on surgically-induced menopause",
+            "description": "<p>Emma Skeets, also known as Menopausal Mayhem Mothers, shares her surgically-induced menopause experience.<\/p>",
+            "url": "shopify:\/\/blogs\/real-stories\/emma-skeets-emma-on-surgically-induced-menopause"
+          }
+        }
+      },
+      "block_order": [
+        "slide_6aydN6",
+        "slide_wUVetD",
+        "slide_z3wKjA",
+        "slide_UkBzpC",
+        "slide_tNV9KX",
+        "slide_V8Y4LT",
+        "slide_AGai9V",
+        "slide_8MUBwd"
+      ],
+      "settings": {
+        "custom_ID": "",
+        "title": "Real stories",
+        "text_alignment": "text-center",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 56,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "background": "#ffffff"
+      }
+    },
+    "page_gut_puch_faq_fa4CMg": {
+      "type": "page-gut-puch-faq",
+      "blocks": {
+        "faq_item_ni9cfB": {
+          "type": "faq_item",
+          "settings": {
+            "question": "You cannot work during menopause",
+            "answer": "This is one of the biggest misconceptions about menopause. The majority of women successfully work through the menopause, either through changes in their diet and lifestyle, or with support from a menopause supplement, HRT or a combination of all these changes."
+          }
+        },
+        "faq_item_9MkJDe": {
+          "type": "faq_item",
+          "settings": {
+            "question": "All women have hot flushes",
+            "answer": "Not true. Not all women have hot flushes, and not all women experience symptoms of menopause. Some women will experience mild symptoms only. The drop in female sex hormones interferes with the function of the adrenal glands, and this combination of low oestrogen, progesterone and disrupted adrenal glands triggers hot flushes. There is some research that suggests that consuming isoflavones during menopause can reduce the incidence of hot flushes."
+          }
+        },
+        "faq_item_xNBAXf": {
+          "type": "faq_item",
+          "settings": {
+            "question": "All doctors are experts in menopause medicine",
+            "answer": "Unfortunately this is far from the case. Only 40% of medical schools in the UK have menopause in the curriculum. This is because it is a natural occurrence and not a disease (even though it can feel like one), and therefore is not prioritised in the medical curriculum. There are however some specialist practitioners such as endocrinologists who can be very helpful, so don’t rule out everyone in the medical profession. Many women also find great help from alternative and complementary therapists such as Nutritional Therapists, Herbalists and Acupuncturists. Again, remember that menopause in the medical profession is a specialism so look for someone who specialises in hormone health and menopause."
+          }
+        },
+        "faq_item_rgmpAf": {
+          "type": "faq_item",
+          "settings": {
+            "question": "You know when menopause is happening",
+            "answer": "Many women do not realise that the menopause is setting in until much later during menopause, often because the symptoms may be confused for something else. \n\nThe menopause does not always set in during the late 40s to 50s - some women can go through early menopause after just one period. There are several conditions that can lead to early menopause, so it is always best to get consult your GP or a specialist if you are unsure. Your GP can check your hormone levels in your blood and tell you if you are approaching the menopause or going through it."
+          }
+        },
+        "faq_item_AiUEch": {
+          "type": "faq_item",
+          "settings": {
+            "question": "You will have mood swings",
+            "answer": "It's not easy mentally to be approaching or going through the menopause. In addition, hormones can play havoc with moods and the changes that are occurring can themselves cause more stress and confusion, especially if it is unexpected. You may enjoy '5 foods to improve your mood'.\n\nHowever some women sail through the menopause mentally and physically, and although it is not just a state of mind (think about how hormones cause PMS!), there are things you can do to help you transition through menopause and alleviate mood swings. \n\nMenopause supplements can be of real benefit, so too can HRT, but there are other options including counselling, cognitive behavioural therapy (CBT) for menopause, meditation and yoga."
+          }
+        },
+        "faq_item_kHVWHJ": {
+          "type": "faq_item",
+          "settings": {
+            "question": "Sex is difficult during menopause",
+            "answer": "Although some women find sex a little more difficult during the menopause, many women find that the increase in testosterone levels can actually increase libido.\n\nIf you are suffering from vaginal dryness there are some great natural lubricants on the market which can help. If vaginal atrophy (VA) or thinning is a problem, consider taking Vitamin D supplements as these have been shown in research to help reduce dryness of the vaginal atrophy due to menopause. Try to maintain an active sex life because regular sex can help to alleviate these symptoms or at least keep them at bay."
+          }
+        },
+        "faq_item_kpC7Nh": {
+          "type": "faq_item",
+          "settings": {
+            "question": "Exercise won't be as easy as before",
+            "answer": "Exercise is really important before and after menopause. However you may need to make a few changes to your routine because 'menopause fatigue' is a real thing.\n\nExercise, especially weight-bearing exercise, is essential though the menopause. Due to the decline in oestrogen, the bones start to lose Calcium, and you can slow down the rate of loss in Calcium through exercise, so ensure you build exercise into your weekly routine."
+          }
+        }
+      },
+      "block_order": [
+        "faq_item_ni9cfB",
+        "faq_item_9MkJDe",
+        "faq_item_xNBAXf",
+        "faq_item_rgmpAf",
+        "faq_item_AiUEch",
+        "faq_item_kHVWHJ",
+        "faq_item_kpC7Nh"
+      ],
+      "settings": {
+        "title": "Myths about the menopause",
+        "description": "<p>Learn common myths surrounding menopause and how you can overcome symptoms so you can lead life to its fullest!<\/p>",
+        "highlighted_word_color": "#008d9d",
+        "desktop-image": "shopify:\/\/shop_images\/meno_1e7a71b0-8e41-45c7-aae3-948c0296f18c.jpg",
+        "mobile-image": "shopify:\/\/shop_images\/meno_1e7a71b0-8e41-45c7-aae3-948c0296f18c.jpg",
+        "btn_text": "Learn more",
+        "btn_url": "shopify:\/\/blogs\/articles\/7-myths-about-menopause",
+        "background_color": "#ffffff",
+        "text_color": "#374151"
+      }
+    },
+    "page_gut_punch_rich_text_new_DENUHF": {
+      "type": "Page-gut-punch-rich-text-new",
+      "settings": {
+        "class-name": "rich-text-with-heading",
+        "heading": "Resources",
+        "highlighted_word_color": "#008d9d",
+        "description": "<p>We are passionate about supporting women to thrive through life, including menopause. Our expert team provide resources on what happens before, during and after menopause to support women through all stages of menopause.<\/p>",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32
+      }
+    },
+    "content_slider_JBLCXR": {
+      "type": "content-slider",
+      "blocks": {
+        "slide_NQEBpA": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/talking_to_your_gp_about_menopause_fe2168e9-eac8-48a0-b39e-193647c493ad.jpg",
+            "title": "How to talk to your doctor about menopause",
+            "description": "<p>Dr. Katie Hodgkinson provides tips for a productive GP appointment.<\/p>",
+            "url": "shopify:\/\/blogs\/articles\/how-to-talk-to-your-doctor-about-menopause"
+          }
+        },
+        "slide_d3JUWX": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/peri-menopause_article_headers.jpg",
+            "title": "How to know if you’re starting perimenopause",
+            "description": "<p>Learn how to recognise the early signs.<\/p>",
+            "url": "shopify:\/\/blogs\/articles\/how-to-know-if-you-re-starting-menopause"
+          }
+        },
+        "slide_LwczLn": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/signs_of_peri.jpg",
+            "title": "Common signs of perimenopause",
+            "description": "<p>The physical, emotional and psychological changes that happen during perimenopause.<\/p>",
+            "url": "shopify:\/\/blogs\/articles\/common-signs-of-perimenopause"
+          }
+        },
+        "slide_ytYK88": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/perimenopause.jpg",
+            "title": "Getting ready for perimenopause",
+            "description": "<p>8 lifestyle changes to help you prepare for the perimenopause<\/p>",
+            "url": "shopify:\/\/blogs\/articles\/get-menopause-ready-in-your-30s"
+          }
+        },
+        "slide_cCMzPa": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/perimenopause_periods.jpg",
+            "title": "Understanding perimenopause periods",
+            "description": "<p>What to expect as your periods change during perimenopause and answer 6 common questions.<\/p>",
+            "url": "shopify:\/\/blogs\/articles\/understanding-perimenopause-periods"
+          }
+        },
+        "slide_fPAkg7": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/peri.jpg",
+            "title": "Top tips for thriving through perimenopause",
+            "description": "<p>The Menopause Mentor shares her top tips to help you thrive through perimenopause.<\/p>",
+            "url": "shopify:\/\/blogs\/articles\/top-tips-for-thriving-through-perimenopause"
+          }
+        },
+        "slide_XEEgHy": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/diabetes_and_menopause_article_images.jpg",
+            "title": "The link between diabetes & early menopause",
+            "description": "<p>The link between diabetes and early menopause is a complex and intriguing one.<\/p>",
+            "url": "shopify:\/\/blogs\/articles\/the-link-between-diabetes-early-menopause"
+          }
+        }
+      },
+      "block_order": [
+        "slide_NQEBpA",
+        "slide_d3JUWX",
+        "slide_LwczLn",
+        "slide_ytYK88",
+        "slide_cCMzPa",
+        "slide_fPAkg7",
+        "slide_XEEgHy"
+      ],
+      "settings": {
+        "custom_ID": "",
+        "title": "Preparing for perimenopause",
+        "text_alignment": "text-center",
+        "desktop_padding_top": 40,
+        "desktop_padding_bottom": 40,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "background": "#ffffff"
+      }
+    },
+    "quick_links_qEGtaN": {
+      "type": "quick-links",
+      "blocks": {
+        "link_TEeREd": {
+          "type": "link",
+          "settings": {
+            "title": "Free menopause tracker",
+            "description": "",
+            "text_color": "#173f72",
+            "button": "Get it now",
+            "link": "https:\/\/cdn.shopify.com\/s\/files\/1\/0358\/4501\/3642\/files\/DR.VEGAN_Menopause_Tracker.pdf?v=1741934710",
+            "button_color": "#173f72",
+            "button_text_color": "#ffffff",
+            "background_type": "color",
+            "background": "#f5faff"
+          }
+        }
+      },
+      "block_order": [
+        "link_TEeREd"
+      ],
+      "settings": {
+        "shape": "rectangle",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 64,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 32
+      }
+    },
+    "content_slider_d7DaJi": {
+      "type": "content-slider",
+      "blocks": {
+        "slide_pbagyp": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/DSC03359-Edit.jpg",
+            "title": "The importance of exercise for bone health in menopause",
+            "description": "<p>Learn how movement can transform your body and mind during menopause.<\/p>",
+            "url": "shopify:\/\/blogs\/articles\/the-importance-of-exercise-for-bone-health-in-menopause"
+          }
+        },
+        "slide_iUUVX3": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/meno_article_updated_images_4.jpg",
+            "title": "Does menopause cause gut issues?",
+            "description": "<p>Discover the most common changes in gut health during perimenopause and menopause.<\/p>",
+            "url": "shopify:\/\/blogs\/articles\/menopause-gut-health-changes-the-research"
+          }
+        },
+        "slide_gxQWcD": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/menopause_weight_gain.jpg",
+            "title": "Navigating weight gain during menopause",
+            "description": "<p>A holistic approach to weight gain during perimenopause and menopause.<\/p>",
+            "url": "shopify:\/\/blogs\/articles\/navigating-weight-gain-during-menopause"
+          }
+        },
+        "slide_qyL347": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/adhd_menopause.jpg",
+            "title": "How menopause affects ADHD",
+            "description": "<p>Oestrogen levels can impact and exacerbate ADHD symptoms. ADHD expert, Dr. Rachel Gow, explains how.<\/p>",
+            "url": "shopify:\/\/blogs\/articles\/how-menopause-affects-adhd"
+          }
+        },
+        "slide_pYHfet": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/vaginal_dryness.png",
+            "title": "Vaginal dryness: causes, signs & remedies",
+            "description": "<p>How to treat vaginal dryness.<\/p>",
+            "url": "shopify:\/\/blogs\/articles\/vaginal-dryness-causes-symptoms-remedies"
+          }
+        },
+        "slide_AR4awF": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/meno_gut_research_symptoms_worst.jpg",
+            "title": "8 Severe signs of menopause: what are the worst signs?",
+            "description": "<p>The most severe signs of menopause and the worst physical signs of menopause revealed.<\/p>",
+            "url": "shopify:\/\/blogs\/articles\/8-severe-symptoms-of-menopause-what-are-the-worst-symptoms"
+          }
+        },
+        "slide_xjLaxh": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/fomication.jpg",
+            "title": "8 Unusual Signs of the Menopause",
+            "description": "<p>Discover the less common symptoms of menopause.<\/p>",
+            "url": "shopify:\/\/blogs\/articles\/8-unusual-symptoms-of-the-menopause"
+          }
+        },
+        "slide_6TeHcm": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/meno_article.png",
+            "title": "How to reduce belly fat during menopause",
+            "description": "<p>Personal trainer, nutritionist and menopause practitioner Emma Watts shares her tips.<\/p>",
+            "url": "shopify:\/\/blogs\/articles\/how-to-reduce-belly-fat-during-menopause"
+          }
+        },
+        "slide_9aAUVG": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/moodswings_meno.jpg",
+            "title": "Why menopause causes stress & mood swings",
+            "description": "<p>Learn how menopause can cause mood swings.<\/p>",
+            "url": "shopify:\/\/blogs\/articles\/impact-of-diet-lifestyle-on-anxiety-during-menopause"
+          }
+        },
+        "slide_BYHhjN": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/vaginal_atrophy.jpg",
+            "title": "What is vaginal atrophy?",
+            "description": "<p>Understanding Vaginal atrophy (VA), a common symptom of menopause and post-menopause<\/p>",
+            "url": "shopify:\/\/blogs\/articles\/what-is-vaginal-atrophy"
+          }
+        },
+        "slide_QaUNiG": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/bone_product_block_images.png",
+            "title": "Why is bone health so important in menopause?",
+            "description": "<p>How oestrogen changes impact bone density and explore the best nutrients to support bone health.<\/p>",
+            "url": "shopify:\/\/blogs\/articles\/why-is-bone-health-so-important-in-menopause"
+          }
+        },
+        "slide_nXzcpd": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/menopause_skincare_b73d7726-a0be-4b22-8742-b90eef5b4c31.jpg",
+            "title": "Caring for your skin during menopause",
+            "description": "<p>How to care for skin during the menopause.<\/p>",
+            "url": "shopify:\/\/blogs\/articles\/caring-for-your-skin-during-menopause"
+          }
+        },
+        "slide_dMnYaC": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/meno_hair_and_skin.jpg",
+            "title": "How menopause affects your skin and hair",
+            "description": "<p>How to overcome hair thinning and hair loss and enjoy healthier skin and hair during menopause.<\/p>",
+            "url": "shopify:\/\/blogs\/articles\/how-menopause-impacts-your-skin-and-hair"
+          }
+        },
+        "slide_9mgKVL": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/menopause_exercise_product_block_images.png",
+            "title": "Why exercise helps through menopause",
+            "description": "<p>Kate Rowe-Ham explains why exercise is so important during menopause and the best exercises to do...<\/p>",
+            "url": "shopify:\/\/blogs\/articles\/why-exercise-helps-through-menopause"
+          }
+        },
+        "slide_LR6rwa": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/meno_gut.jpg",
+            "title": "How menopause affects gut health",
+            "description": "<p>Dr Katherine Hodgkinson explains how the gut microbiome changes during menopause and how to nurture it.<\/p>",
+            "url": "shopify:\/\/blogs\/articles\/how-gut-health-changes-during-menopause"
+          }
+        },
+        "slide_YyWmmR": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/hormones_2.jpg",
+            "title": "Estrobolome, your gut & oestrogen",
+            "description": "<p>Disruption of the estrobolome can lead hormonal imbalances. Learn what it is and how it can affect women...<\/p>",
+            "url": "shopify:\/\/blogs\/articles\/what-is-the-estrobolome"
+          }
+        },
+        "slide_ia6p6j": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/peri_meno_drinking.jpg",
+            "title": "Does alcohol affect the menopause?",
+            "description": "<p>Read The Menopause Mentor's top tips for supporting your menopausal body during the festive period.<\/p>",
+            "url": "shopify:\/\/blogs\/articles\/does-alcohol-affect-the-menopause"
+          }
+        },
+        "slide_JKQ98U": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/acid_reflux_meno.jpg",
+            "title": "Acid reflux and menopause: What's the connection?",
+            "description": "<p>Dr. Katie Hodgkinson explains the connection between acid reflux and menopause.<\/p>",
+            "url": "shopify:\/\/blogs\/articles\/acid-reflux-and-menopause-whats-the-connection"
+          }
+        },
+        "slide_aKRd3W": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/heart_menopause.jpg",
+            "title": "Heart disease and menopause: What women need to know",
+            "description": "<p>Hormone health and menopause expert Dr. Katie Hodgkinson, explains the risks of heart disease for women after menopause.<\/p>",
+            "url": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_pbagyp",
+        "slide_iUUVX3",
+        "slide_gxQWcD",
+        "slide_qyL347",
+        "slide_pYHfet",
+        "slide_AR4awF",
+        "slide_xjLaxh",
+        "slide_6TeHcm",
+        "slide_9aAUVG",
+        "slide_BYHhjN",
+        "slide_QaUNiG",
+        "slide_nXzcpd",
+        "slide_dMnYaC",
+        "slide_9mgKVL",
+        "slide_LR6rwa",
+        "slide_YyWmmR",
+        "slide_ia6p6j",
+        "slide_JKQ98U",
+        "slide_aKRd3W"
+      ],
+      "settings": {
+        "custom_ID": "",
+        "title": "Understanding the physical & mental effects of menopause",
+        "text_alignment": "text-center",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "background": "#ffffff"
+      }
+    },
+    "content_slider_Kt3FLq": {
+      "type": "content-slider",
+      "blocks": {
+        "slide_3VU84P": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/hrt_article_images_feb_3.jpg",
+            "title": "Top 10 questions about HRT answered",
+            "description": "<p>Dr. Katie Hodgkinson answers the top 10 most frequently asked questions about HRT.<\/p>",
+            "url": "shopify:\/\/blogs\/articles\/top-10-questions-about-hrt"
+          }
+        },
+        "slide_4JVYLX": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/coming_off_hrt.jpg",
+            "title": "Coming off HRT safely",
+            "description": "<p>How to stop HRT and the side effects.<\/p>",
+            "url": "shopify:\/\/blogs\/articles\/coming-off-hrt-safely"
+          }
+        },
+        "slide_Af7Pra": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/hrt_side_effects.jpg",
+            "title": "HRT side effects & how to deal with them",
+            "description": "<p>Discover common side effects of HRT, how long they last and how to manage them.<\/p>",
+            "url": "shopify:\/\/blogs\/articles\/hrt-side-effects-how-to-deal-with-them"
+          }
+        },
+        "slide_Y7RyM4": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/hrt_b38fe6b1-e333-4737-84ba-3fab9a5184fc.jpg",
+            "title": "A survey into the effectiveness of HRT",
+            "description": "<p>A look into the effectiveness of HRT<\/p>",
+            "url": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_3VU84P",
+        "slide_4JVYLX",
+        "slide_Af7Pra",
+        "slide_Y7RyM4"
+      ],
+      "settings": {
+        "custom_ID": "",
+        "title": "What you need to know about HRT",
+        "text_alignment": "text-center",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "background": "#ffffff"
+      }
+    },
+    "content_slider_eDcnyj": {
+      "type": "content-slider",
+      "blocks": {
+        "slide_ByxykM": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/postmeno_square.jpg",
+            "title": "What is postmenopause?",
+            "description": "<p>How to know if you are in postmenopause.<\/p>",
+            "url": "shopify:\/\/blogs\/articles\/what-is-postmenopause"
+          }
+        },
+        "slide_T9Pehm": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/postmeno_nutritiion.jpg",
+            "title": "Nutrition after menopause: What your body needs now",
+            "description": "<p>How to nourish your body after menopause to support strong bones, energy and wellbeing.<\/p>",
+            "url": "shopify:\/\/blogs\/articles\/nutrition-after-menopause-what-your-body-needs-now"
+          }
+        },
+        "slide_cDTrUj": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/joint_article.jpg",
+            "title": "Joint pain and postmenopause: what’s really going on and what can help",
+            "description": "<p>Find out why it happens, how it’s linked to your gut health, and the proven ways to ease pain and protect your joints for the long term.<\/p>",
+            "url": "shopify:\/\/blogs\/articles\/joint-pain-and-postmenopause-what-s-really-going-on-what-can-help"
+          }
+        },
+        "slide_M3Xk9e": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/protein_postmeno.jpg",
+            "title": "Protein and postmenopause: Why it matters more than ever",
+            "description": "<p>Everything you need to know about protein intake postmenopause.<\/p>",
+            "url": "shopify:\/\/blogs\/articles\/protein-and-postmenopause-why-it-matters-more-than-ever"
+          }
+        },
+        "slide_JEApEb": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/postmenopause_weight_gain.jpg",
+            "title": "Does postmenopause cause weight gain?",
+            "description": "<p>Discover the factors of postmenopausal weight gain and how to get rid of it.<\/p>",
+            "url": "shopify:\/\/blogs\/articles\/does-postmenopause-cause-weight-gain"
+          }
+        },
+        "slide_AAAjFz": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/postmenopausal_sex_drive_image.webp",
+            "title": "Postmenopausal sex drive",
+            "description": "<p>Learn the possible changes in your sex drive after menopause.<\/p>",
+            "url": "shopify:\/\/blogs\/articles\/postmenopausal-sex-drive-the-changes-and-the-solutions"
+          }
+        }
+      },
+      "block_order": [
+        "slide_ByxykM",
+        "slide_T9Pehm",
+        "slide_cDTrUj",
+        "slide_M3Xk9e",
+        "slide_JEApEb",
+        "slide_AAAjFz"
+      ],
+      "settings": {
+        "custom_ID": "",
+        "title": "Dealing with postmenopause",
+        "text_alignment": "text-center",
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "background": "#ffffff"
+      }
+    },
+    "rich_text_bU3tak": {
+      "type": "rich-text",
+      "settings": {
+        "title": "Menopause in the workplace",
+        "content": "<p>According to a <a href=\"https:\/\/www.nhsconfed.org\/publications\/womens-health-economics\" target=\"_blank\" title=\"https:\/\/www.nhsconfed.org\/publications\/womens-health-economics\">report by the NHS Confederation<\/a>, around <strong>60, 000 women in the UK are unable to work<\/strong> because of the impact of menopause symptoms on their overall physical and mental health. It's important for all employees to feel safe, valued and respected. In some countries there is a stigma surrounding menopause; it is therefore even more important that companies are explicit about supporting employees and there is a clear and accessible pathway to seek help.<\/p><p>In our <a href=\"https:\/\/drvegan.com\/blogs\/articles\/shocking-effects-of-menopause\" target=\"_blank\" title=\"https:\/\/drvegan.com\/blogs\/articles\/shocking-effects-of-menopause\">menopause research<\/a>, only 10% believed that employers provide enough support for women going through menopause, and just 30% believed employers are understanding of how menopause affects them at work.*<\/p><h4>Resources to help write a menopause policy:<\/h4><p><a href=\"https:\/\/drvegan.com\/blogs\/articles\/menopause-in-the-workplace-how-to-support-employees\" target=\"_blank\" title=\"https:\/\/drvegan.com\/blogs\/articles\/menopause-in-the-workplace-how-to-support-employees\">Menopause in the workplace: How to support employees and write a menopause policy<\/a><\/p><p><a href=\"https:\/\/drvegan.com\/blogs\/articles\/menopause-in-the-workplace-what-are-your-employee-rights\" target=\"_blank\" title=\"https:\/\/drvegan.com\/blogs\/articles\/menopause-in-the-workplace-what-are-your-employee-rights\">Menopause in the workplace: what are your employee rights?<\/a><\/p><p><a href=\"https:\/\/www.unison.org.uk\/content\/uploads\/2019\/10\/25831.pdf\" target=\"_blank\" title=\"menopause policy how to write guide template\">Menopause guidance and model policy<\/a><\/p><p><a href=\"https:\/\/www.bespokehr.com\/how-to-write-a-menopause-policy\/\" target=\"_blank\" title=\"HR menopause policy how to write\">HR Manager's guide to writing a menopause policy<\/a><\/p><p><a href=\"https:\/\/www.menopausematters.co.uk\/menopause_at_work.php\" target=\"_blank\" title=\"menopause workplace support\">Menopause initiatives to support women in the workplace<\/a><\/p><p><a href=\"https:\/\/www.nhsemployers.org\/articles\/menopause-and-workplace\" target=\"_blank\" title=\"menopause workplace guide nhs\">NHS guide to menopause in the workplace<\/a><\/p>",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#f9fafb"
+      }
+    },
+    "quick_links_6NWGJm": {
+      "type": "quick-links",
+      "blocks": {
+        "link_fUXdjy": {
+          "type": "link",
+          "settings": {
+            "title": "Looking for a 1:1 consultation?",
+            "description": "We recommend these experts in our practitioner directory",
+            "text_color": "#1d1d1b",
+            "button": "Practitioner Directory",
+            "link": "shopify:\/\/pages\/practitioner-directory",
+            "button_color": "#173f72",
+            "button_text_color": "#ffffff",
+            "background_type": "color",
+            "background": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "link_fUXdjy"
+      ],
+      "name": "Quick links",
+      "settings": {
+        "shape": "rectangle",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 16,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 16,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 16
+      }
+    },
+    "faq_JcePyB": {
+      "type": "faq",
+      "blocks": {
+        "question_48dpPX": {
+          "type": "question",
+          "settings": {
+            "title": "We recommend these hormone health & menopause experts",
+            "answer": "<ul><li><strong>Dr Katie Hodgkinson<\/strong> from Hampshire Health & Hormones: <a href=\"https:\/\/healthandhormones.co.uk\/\" target=\"_blank\" title=\"https:\/\/healthandhormones.co.uk\/\">https:\/\/healthandhormones.co.uk\/<\/a><\/li><li><strong>Dr Laura Wyness<\/strong>: <a href=\"https:\/\/www.laurawyness.com\/\" target=\"_blank\" title=\"https:\/\/www.laurawyness.com\/\">https:\/\/www.laurawyness.com\/<\/a><\/li><li><strong>Richa Puri<\/strong> from The Fertility Pharmacist: <a href=\"https:\/\/www.thefertilitypharmacist.co.uk\/\" target=\"_blank\" title=\"https:\/\/www.thefertilitypharmacist.co.uk\/\">https:\/\/www.thefertilitypharmacist.co.uk\/<\/a><\/li><li><strong>Kat & Val <\/strong>from The Health Boost: <a href=\"https:\/\/www.thehealthboost.co.uk\/\" target=\"_blank\" title=\"https:\/\/www.thehealthboost.co.uk\/\">https:\/\/www.thehealthboost.co.uk\/<\/a><\/li><li><strong>Emma Watts<\/strong>, The Menopause Mentor: <a href=\"https:\/\/www.themenopausementor.com\/\" title=\"https:\/\/www.themenopausementor.com\/\">https:\/\/www.themenopausementor.com\/<\/a><\/li><li><strong>Gail Madalena<\/strong> from The Natural Balance: <a href=\"https:\/\/www.thenaturalbalance.net\/\" target=\"_blank\" title=\"https:\/\/www.thenaturalbalance.net\/\">https:\/\/www.thenaturalbalance.net\/<\/a><\/li><li><strong>Charlotte Hunter<\/strong>: <a href=\"https:\/\/charlottehunternutrition.co.uk\/\" target=\"_blank\" title=\"https:\/\/charlottehunternutrition.co.uk\/\">https:\/\/charlottehunternutrition.co.uk\/<\/a><\/li><li><strong>Alex Gear<\/strong> from Nutrition for Life: <a href=\"https:\/\/www.nutritionforlife.co.uk\/\" target=\"_blank\" title=\"https:\/\/www.nutritionforlife.co.uk\/\">https:\/\/www.nutritionforlife.co.uk\/<\/a><\/li><li><strong>Karen Mason & Kamala Kinesiology:<\/strong>  <a href=\"https:\/\/kamalakinesiology.com\" target=\"_blank\" title=\"https:\/\/kamalakinesiology.com\">https:\/\/kamalakinesiology.com<\/a><\/li><li><strong>Kim Parker: <\/strong><a href=\"http:\/\/www.kimparkernutrition.com\/\" target=\"_blank\" title=\"http:\/\/www.kimparkernutrition.com\/\">http:\/\/www.kimparkernutrition.com\/<\/a><\/li><li><strong>Nudrat Chagtai:<\/strong> <a href=\"http:\/\/www.nourishbynudrat.com\/\" target=\"_blank\" title=\"http:\/\/www.nourishbynudrat.com\/\">http:\/\/www.nourishbynudrat.com\/<\/a><\/li><li><strong>Virginia Hills: <\/strong><a href=\"https:\/\/virginiahillsnutrition.com\/\" target=\"_blank\" title=\"https:\/\/virginiahillsnutrition.com\/\">https:\/\/virginiahillsnutrition.com\/<\/a><\/li><li><strong>Olianna Gourlis Clinic of Nutritional & Functional Medicine:<\/strong> <a href=\"http:\/\/www.naturopathy-med.com\/\" target=\"_blank\" title=\"http:\/\/www.naturopathy-med.com\">http:\/\/www.naturopathy-med.com<\/a><\/li><li><strong>Deb Armstrong:<\/strong> <a href=\"http:\/\/dpptrainfit.com\/\" target=\"_blank\" title=\"http:\/\/dpptrainfit.com\/\">http:\/\/dpptrainfit.com\/<\/a><\/li><\/ul>"
+          }
+        }
+      },
+      "block_order": [
+        "question_48dpPX"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "Looking for personalised advice?"
+      }
+    },
+    "rich_text_ght3mG": {
+      "type": "rich-text",
+      "settings": {
+        "title": "",
+        "content": "<p><em><strong>Menopause survey:<\/strong><\/em><em> Based on a UK survey conducted by DR.VEGAN® of 1500 women, nationally representative, during February 2024. All customer survey findings reflect our own efforts and have not been influenced or verified by any external organisations or third-party entities.<\/em><\/p>",
+        "desktop_padding_top": 8,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    }
+  },
+  "order": [
+    "template",
+    "page_gut_punch_rich_text_new_d96azk",
+    "custom_html_6Wq8gy",
+    "page_gut_punch_rich_text_new_H8LYkE",
+    "quick_links_dGfLar",
+    "quick_links_KhafcH",
+    "quick_links_Wxae3h",
+    "page_gut_punch_unhealthy_new_JttCBw",
+    "impact_two_parts_r9ddXj",
+    "quick_links_Tbnwe7",
+    "quick_links_B4eGkk",
+    "page_gut_punch_rich_text_new_k7fWGg",
+    "page_gut_punch_click_video_arXArK",
+    "content_slider_LNKVNR",
+    "page_gut_puch_faq_fa4CMg",
+    "page_gut_punch_rich_text_new_DENUHF",
+    "content_slider_JBLCXR",
+    "quick_links_qEGtaN",
+    "content_slider_d7DaJi",
+    "content_slider_Kt3FLq",
+    "content_slider_eDcnyj",
+    "rich_text_bU3tak",
+    "quick_links_6NWGJm",
+    "faq_JcePyB",
+    "rich_text_ght3mG"
+  ]
+}

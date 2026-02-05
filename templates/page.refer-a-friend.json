@@ -1,0 +1,295 @@
+{
+  "sections": {
+    "image_full_width_ymzpye": {
+      "type": "image-full-width",
+      "disabled": true,
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Refer_a_friend.jpg",
+        "mobile_image": "shopify:\/\/shop_images\/refer_a_friend_mobile.jpg",
+        "title": "",
+        "description": "",
+        "button": "",
+        "link": "",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "text": "",
+        "button_text": "",
+        "background": "",
+        "button_background": ""
+      }
+    },
+    "template": {
+      "type": "template-page",
+      "settings": {
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "background": "#ffffff"
+      }
+    },
+    "1761059187bd9cef98": {
+      "type": "apps",
+      "blocks": {
+        "influence_io_loyalty_rewards_fullpage_widget_Q9bQdf": {
+          "type": "shopify:\/\/apps\/influence-io-loyalty-rewards\/blocks\/fullpage-widget\/7f1703c2-e0cb-4bd4-bb47-6548c1722f52",
+          "disabled": true,
+          "settings": {
+            "show_header": true,
+            "show_points_activity": true,
+            "show_rewards": true,
+            "show_earn_rules": true,
+            "show_redeem_rules": true,
+            "show_loyalty_tiers": true,
+            "show_referrals": true
+          }
+        }
+      },
+      "block_order": [
+        "influence_io_loyalty_rewards_fullpage_widget_Q9bQdf"
+      ],
+      "settings": {}
+    },
+    "image_with_text_4TWLCL": {
+      "type": "image-with-text",
+      "settings": {
+        "order": "image-first",
+        "image": "shopify:\/\/shop_images\/RAF_ac67e57c-5239-4382-9379-a03a847cc125.jpg",
+        "title": "Give £10 off, get £10 off",
+        "description": "<p>Our Refer a Friend programme gives customers £10 off their order simply by referring a friend to DR.VEGAN®. When you refer a friend, they will also get £10 off their first order.<\/p><p>It's our way of saying 'Welcome' and 'Thank you'.<\/p><p>To give friends £10 off and to earn £10 off for yourself, simply login to your account and share your unique referral link with as many people as you can. The more you share, the more you earn — it’s a simple win-win!<\/p>",
+        "button": "Share the love",
+        "link": "https:\/\/drvegan.com\/account\/login",
+        "desktop_padding_top": 40,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "text": "#000000",
+        "background": "",
+        "accent": "#008d9d"
+      }
+    },
+    "incentives_EJ3gLD": {
+      "type": "incentives",
+      "blocks": {
+        "block_htiQbb": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/login.jpg",
+            "title": "Step 1",
+            "content": "Log in to your DR.VEGAN® account and get your unique referral link"
+          }
+        },
+        "block_ejpqAf": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/get_RAF_link.jpg",
+            "title": "Step 2",
+            "content": "Share your unique link with friends and family"
+          }
+        },
+        "block_B3TzMw": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/coupon-01.png",
+            "title": "Step 3",
+            "content": "Get £10 off when they purchase on our website using your link, it’s as easy as that!"
+          }
+        }
+      },
+      "block_order": [
+        "block_htiQbb",
+        "block_ejpqAf",
+        "block_B3TzMw"
+      ],
+      "settings": {
+        "title": "How it works",
+        "content": "",
+        "button": "Get sharing",
+        "link": "https:\/\/drvegan.com\/account\/login",
+        "desktop_padding_top": 24,
+        "desktop_padding_bottom": 24,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_margin_top": 16,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "faq_DeHc7e": {
+      "type": "faq",
+      "blocks": {
+        "question_nRdXRf": {
+          "type": "question",
+          "settings": {
+            "title": "How do I find my Refer a Friend link?",
+            "answer": "<p>To find your Refer a Friend link, simply log in to your account and click 'Refer a Friend' in your dashboard. You can share this with friends by copying and pasting. You will need to be an existing customer.<\/p>"
+          }
+        },
+        "question_taEDpV": {
+          "type": "question",
+          "settings": {
+            "title": "How does my friend redeem their code?",
+            "answer": "<p>When your friend receives your link, they need to enter their details. They'll then receive a £10 discount code to use on their first order. For each new friend who joins DR.VEGAN®, you will receive £10 credit to your account to use towards your next order. Alternatively, you can let your credit build up over time.  <\/p>"
+          }
+        },
+        "question_HfciNV": {
+          "type": "question",
+          "settings": {
+            "title": "How do you redeem your 'Refer a Friend' credits?",
+            "answer": "<p>To redeem your Refer a Friend credits you can simply apply them to your next order. For subscription orders, you can do this in your portal. For one-time purchases, you'll be able to apply the credit at checkout. If you have trouble, just reach out to team@drvegan.com.<\/p>"
+          }
+        },
+        "question_RJXmAM": {
+          "type": "question",
+          "settings": {
+            "title": "How many friends can I invite?",
+            "answer": "<p>As many as you want to! The more friends you refer, the more credit you earn.<\/p>"
+          }
+        },
+        "question_embzzK": {
+          "type": "question",
+          "settings": {
+            "title": "Where can I see my rewards?",
+            "answer": "<p>Log in to your account <a href=\"https:\/\/drvegan.com\/account\/login?error=login_required\" title=\"https:\/\/drvegan.com\/account\/login?error=login_required\">here<\/a> and click 'Refer a Friend' in your account dashboard. There, you will be able to view your unique referral code and see the credit you've built up by referring friends.<\/p>"
+          }
+        },
+        "question_E7yYzi": {
+          "type": "question",
+          "settings": {
+            "title": "How does the credit work?",
+            "answer": "<p>Each time you refer a friend and they make a purchase using your unique referral link, you will receive £10 credit to your account, which can be redeemed on your next order or built up over time. The more people you refer, the more credit you will earn!<\/p>"
+          }
+        },
+        "question_JkVhfP": {
+          "type": "question",
+          "disabled": true,
+          "settings": {
+            "title": "How do I use my discount coupons?",
+            "answer": ""
+          }
+        },
+        "question_pUDxD7": {
+          "type": "question",
+          "disabled": true,
+          "settings": {
+            "title": "Can I use my discount on all products?",
+            "answer": ""
+          }
+        },
+        "question_c6ynJP": {
+          "type": "question",
+          "settings": {
+            "title": "Can I combine codes?",
+            "answer": "<p>No, refer a friend codes for new customers cannot be combined or used in conjunction with other offers.<\/p>"
+          }
+        },
+        "question_krTgaE": {
+          "type": "question",
+          "disabled": true,
+          "settings": {
+            "title": "How do I track my referrals?",
+            "answer": "<p>Simply log in to your DR.VEGAN® account and click on refer a friend in the dashboard. A pop up will appear with your activity. <\/p>"
+          }
+        },
+        "question_mjja9T": {
+          "type": "question",
+          "disabled": true,
+          "settings": {
+            "title": "What happens if a person uses my code then cancels their order?",
+            "answer": ""
+          }
+        },
+        "question_AQdPnU": {
+          "type": "question",
+          "disabled": true,
+          "settings": {
+            "title": "How does the person I refer get the discount?",
+            "answer": ""
+          }
+        },
+        "question_iqL6Ye": {
+          "type": "question",
+          "settings": {
+            "title": "Am I allowed to refer friends if they are already customers?",
+            "answer": "<p>No, refer a friend only applies to new customers.<\/p>"
+          }
+        },
+        "question_mKHe8r": {
+          "type": "question",
+          "settings": {
+            "title": "How will I know when the person I referred has made a purchase?",
+            "answer": "<p>Once your friend has used your code, you will get notified via email. You can log in to your DR.VEGAN® account and click 'Refer a Friend' to see your credit.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_nRdXRf",
+        "question_taEDpV",
+        "question_HfciNV",
+        "question_RJXmAM",
+        "question_embzzK",
+        "question_E7yYzi",
+        "question_JkVhfP",
+        "question_pUDxD7",
+        "question_c6ynJP",
+        "question_krTgaE",
+        "question_mjja9T",
+        "question_AQdPnU",
+        "question_iqL6Ye",
+        "question_mKHe8r"
+      ],
+      "settings": {
+        "title": "FAQ"
+      }
+    },
+    "rich_text_CH8qnR": {
+      "type": "rich-text",
+      "settings": {
+        "title": "T&Cs",
+        "content": "<p>Excludes gift cards, travel packs or pill tin. Cannot be combined with offers.<\/p>",
+        "desktop_padding_top": 8,
+        "desktop_padding_bottom": 8,
+        "mobile_padding_top": 8,
+        "mobile_padding_bottom": 8,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    }
+  },
+  "order": [
+    "image_full_width_ymzpye",
+    "template",
+    "1761059187bd9cef98",
+    "image_with_text_4TWLCL",
+    "incentives_EJ3gLD",
+    "faq_DeHc7e",
+    "rich_text_CH8qnR"
+  ]
+}

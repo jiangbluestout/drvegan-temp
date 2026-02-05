@@ -1,0 +1,763 @@
+.donut-ring {
+  stroke: #f3f4f6;
+}
+
+.donut-segment {
+  transform-origin: top left;
+  stroke: #173F72;
+}
+
+/* .donut-segment-0 {
+  @apply animate-[donut0_3s];
+}
+
+.donut-segment-15 {
+  @apply animate-[donut15_3s];
+}
+
+.donut-segment-30 {
+  @apply animate-[donut30_3s];
+}
+
+.donut-segment-35 {
+  @apply animate-[donut35_3s];
+}
+
+.donut-segment-50 {
+  @apply animate-[donut50_3s];
+}
+
+.donut-segment-65 {
+  @apply animate-[donut65_3s];
+}
+
+.donut-segment-70 {
+  @apply animate-[donut70_3s];
+}
+
+.donut-segment-85 {
+  @apply animate-[donut85_3s];
+}
+
+.donut-segment-100 {
+  @apply animate-[donut100_3s];
+} */
+
+.donut image {
+  animation: donutfadelong 1s;
+}
+
+.bodysneeds [class*="donut-segment-"],
+.dietsnutrients [class*="donut-segment-"] {
+  stroke: rgb(23 63 114 / 0.7);
+}
+
+@keyframes donutfade {
+  0% {
+    opacity: 0.2;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes donutfadelong {
+  0% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes donut0 {
+  0% {
+    stroke-dasharray: 0, 100;
+  }
+
+  100% {
+    stroke-dasharray: 0, 100;
+  }
+}
+
+@keyframes donut15 {
+  0% {
+    stroke-dasharray: 0, 100;
+  }
+
+  100% {
+    stroke-dasharray: 15, 85;
+  }
+}
+
+@keyframes donut30 {
+  0% {
+    stroke-dasharray: 0, 100;
+  }
+
+  100% {
+    stroke-dasharray: 30, 70;
+  }
+}
+
+@keyframes donut35 {
+  0% {
+    stroke-dasharray: 0, 100;
+  }
+
+  100% {
+    stroke-dasharray: 35, 65;
+  }
+}
+
+@keyframes donut50 {
+  0% {
+    stroke-dasharray: 0, 100;
+  }
+
+  100% {
+    stroke-dasharray: 50, 50;
+  }
+}
+
+@keyframes donut65 {
+  0% {
+    stroke-dasharray: 0, 100;
+  }
+
+  100% {
+    stroke-dasharray: 65, 35;
+  }
+}
+
+@keyframes donut70 {
+  0% {
+    stroke-dasharray: 0, 100;
+  }
+
+  100% {
+    stroke-dasharray: 70, 30;
+  }
+}
+
+@keyframes donut85 {
+  0% {
+    stroke-dasharray: 0, 100;
+  }
+
+  100% {
+    stroke-dasharray: 85, 15;
+  }
+}
+
+@keyframes donut100 {
+  0% {
+    stroke-dasharray: 0, 100;
+  }
+
+  100% {
+    stroke-dasharray: 100, 0;
+  }
+}
+
+#dietprofile {
+  --color-navy-100: #173f72;
+  --color-navy-200: #45658e;
+  --color-navy-300: #748caa;
+  --color-navy-400: #a2b2c7;
+  --color-navy-500: #d1d9e3;
+}
+
+
+
+
+/*------------- NEW CSS(15 Feb)-------------*/
+
+.result-summary-wrapper {
+    border: 1px solid #eaeef1;
+    border-radius: 20px;
+    padding: 12px 12px 26px 12px;
+}
+
+.result-heading-wrapper p {
+  margin-top:24px;
+}
+.result-nutrient-wrapper {
+    border: 1px solid #eaeef1;
+    border-radius: 20px;
+    padding: 12px 12px 26px 12px;
+    margin-top: 24px;
+    margin-bottom: 50px;
+}
+.result-recommendations-wrapper .recommendations-subtitle {
+    padding-bottom: 16px;
+    padding-top: 16px;
+}
+.result-recommendations-wrapper .recommendations-middle-part {
+   margin-bottom: 16px;
+}
+.result-recommendations-wrapper .btn-recommendations {
+    border: 1px solid #e5e7eb;
+    padding: 6px 47px;
+    border-radius: 6px;
+    font-size: .875rem;
+    line-height: 1.25rem;
+    font-weight: 500;
+    letter-spacing: -.025em;
+    color: rgb(55 65 81);
+    margin-top: 16px;
+     width: 220px;
+}
+.result-recommendations-wrapper .btn-recommendations.btn-loading {
+    pointer-events: none;
+    opacity: 0.5;
+    position: relative;
+    font-size: 0;
+}
+.result-recommendations-wrapper .btn-recommendations.btn-loading:before {
+    content: "Adding";
+    position: absolute;
+    text-align: center;
+    font-size: .875rem;
+    line-height: 1.25rem;
+    font-weight: 500;
+    letter-spacing: -.025em;
+    left: 50%;
+    transform: translate(-50%);
+}
+.result-recommendations-wrapper .hidden {
+  display:none !important;
+}
+.result-recommendations-wrapper .error-message {
+    margin-top: 16px;
+}
+
+.result-recommendations-blog-wrapper .sub-title {
+    margin-top: 24px;
+}
+.result-recommendations-blog-wrapper .slider-arrow {
+    top: -29px;
+    right: 0;
+    margin: 0 !important;
+}
+.result-recommendations-blog-wrapper content-slider {
+      position: relative;
+}
+
+.result-recommendations-blog-wrapper .content-slider-inner {
+    margin-top: 16px !important;
+}
+
+.result-recommendations-blog-wrapper .btn-discover {
+   border: 1px solid #e5e7eb;
+    padding: 6px 47px;
+    border-radius: 6px;
+    font-size: .875rem;
+    line-height: 1.25rem;
+    font-weight: 500;
+    letter-spacing: -.025em;
+    color: rgb(55 65 81);
+    margin-top: 16px;
+     width: 220px;
+}
+.result-recommendations-blog-wrapper .rounded-sm.overflow-clip {
+    position: relative;
+    height: 276px;
+    overflow: hidden;
+    width: 100%;
+}
+.result-recommendations-blog-wrapper .rounded-sm.overflow-clip img {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.result-nutrient-wrapper .tabify-header .tab {
+    padding: 6px 12px;
+    border: 1px solid rgb(229 231 235);
+    border-radius: 9999px;
+    font-size: .875rem;
+    line-height: 1.25rem;
+    text-align: center;
+    cursor: pointer;
+    font-weight: 500;
+}
+.result-nutrient-wrapper .tabify-header .tab.active {
+    border: 2px solid #173F72;
+}
+.result-nutrient-wrapper .tabify-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 24px auto 35px;
+    max-width: 1000px;
+}
+.result-nutrient-wrapper .tabify-content-inner {
+    display:none;
+}
+.result-nutrient-wrapper .tabify-content-inner.active {
+    display:block;
+}
+.result-nutrient-wrapper .tabify-content-inner p a {
+    text-decoration-line: underline;
+    text-decoration-color: var(--accent-color);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 2px;
+}
+.result-nutrient-wrapper .tabify-content-inner p {
+    color: rgb(107 114 128);
+}
+.result-nutrient-wrapper .progress-bar {
+    display: block;
+    height: 35px;
+    /* background: rgba(23, 63, 114, 0.1); */
+    background: #f5f5f5;
+    border-radius: 20px;
+    max-width: 1000px;
+        /* margin: 100px auto 85px auto; */
+      margin: 150px auto 120px;
+    position: relative;
+}
+.result-nutrient-wrapper .progress-bar .progress {
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-radius: 20px;
+    height: 100%;
+}
+.result-nutrient-wrapper .progress-bar .progress span {
+    position: absolute;
+    right: -45px;
+    width: 130px;
+    color: #6b7280;
+    font-size: 12px;
+    line-height: 16px;
+    background: #fff;
+    text-transform: capitalize;
+}
+.result-nutrient-wrapper .progress-bar .progress span:before {
+    content: "";
+    position: absolute;
+    width: 1px;
+    height: 25px;
+    background: #6b7280;
+    right: 50%;
+    transform: translateX(-50%);
+    z-index: -1;
+}
+
+.result-nutrient-wrapper .progress-bar .progress.first span, .result-nutrient-wrapper .progress-bar .progress.third span {
+    top: 60px;
+}
+.result-nutrient-wrapper .progress-bar .progress.second span, .result-nutrient-wrapper .progress-bar .progress.fourth span {
+    bottom: 60px;
+}
+.result-nutrient-wrapper .progress-bar .progress.first span:before, .result-nutrient-wrapper .progress-bar .progress.third span:before {
+   top: -26px;
+}
+.result-nutrient-wrapper .progress-bar .progress.second span:before, .result-nutrient-wrapper .progress-bar .progress.fourth span:before {
+   bottom: -26px;
+}
+
+ .result-nutrient-wrapper .progress-bar .progress.third span:before {
+    height: 80px;
+    top: -75px;
+ }
+ .result-nutrient-wrapper .progress-bar .progress.fourth span:before {
+    height: 80px;
+    bottom: -75px;
+}
+.result-nutrient-wrapper .progress-bar .progress.third span {
+    top: 110px;
+ }
+.result-nutrient-wrapper .progress-bar .progress.fourth span {
+    bottom: 110px;
+ }
+.result-nutrient-wrapper .progress-bar .progress.fourth.adjust span {
+    right: auto;
+    left: -45px;
+ }
+.result-nutrient-wrapper .progress-bar .progress.third.adjust span {
+    right: 20px;
+   
+ }
+
+.result-nutrient-wrapper .progress-bar .progress.progress-0 span {
+    right: auto;
+    left: -45px;
+}
+
+.result-help-wrapper image-slider {
+    border-radius: 35px;
+    /* padding: 62px 60px; */
+   padding: 30px 60px;
+}
+.result-help-wrapper .help-slider .card h2 {
+    font-size: 24px;
+    line-height: 24px;
+    margin-bottom: 25px;
+    font-family: akzidenz-grotesk, ui-sans-serif !important;
+    text-transform: capitalize;
+}
+
+.result-help-wrapper .help-slider .card .card-item p {
+    margin: 0;
+}
+
+.result-help-wrapper .aspect-square {
+    aspect-ratio: 0;
+}
+
+.result-help-wrapper image-slider button.left-btn {
+    left: -40px !important;
+    background: transparent;
+}
+.result-help-wrapper image-slider button.right-btn {
+   right: -40px !important;
+   background: transparent;
+}
+
+.result-help-wrapper .help-slider .card p {
+    font-size: 16px;
+    line-height: 24px;
+    color: #000;
+    margin-bottom: 34px;
+    margin-top: 0 !important;
+}
+
+.result-help-wrapper .help-slider .card .card-item {
+    font-size: 16px;
+    line-height: 24px;
+    color: #000;
+    margin-bottom: 25px;
+    text-align: left;
+    position: relative;
+    /* padding-left: 37px; */
+    width: 100%;
+}
+
+.result-help-wrapper .help-slider .card {
+    /* justify-content: center;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0;
+    flex-direction: column; */
+}
+
+/* .result-help-wrapper .help-slider .card .card-item:before {
+    content:'';
+    background:url(https://cdn.shopify.com/s/files/1/0358/4501/3642/files/icon.svg?v=1741674130);
+    position:absolute;
+    left:0;
+    top:0;
+    width:24px;
+    height:21px;
+   
+    background-size: 20px;
+    background-repeat: no-repeat;
+    background-position: center;
+} */
+
+.result-help-wrapper .help-slider .card .card-item .heading {
+  font-weight:500;
+  margin-bottom: 2px;
+}
+.result-help-wrapper .help-slider .button {
+    color: #1D1D1B;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: -0.35px;
+    background: #fff;
+    min-width: 109px;
+    min-height: 33px;
+    display: inline-block;
+    padding: 5px 6px;
+    border: 1px solid #E5E7EB;
+    border-radius: 2px;
+}
+ .result-help-wrapper .help-slider ul {
+     margin-left: 14px;
+    
+ }
+ .result-help-wrapper .help-slider ul li {
+     margin-left: 0px;
+       padding-left: 30px;
+   position:relative;
+   list-style:none;
+ }
+
+.result-help-wrapper .help-slider .card .card-item ul li:before {
+    content:'';
+    background:url(https://cdn.shopify.com/s/files/1/0358/4501/3642/files/icon.svg?v=1741674130);
+    position:absolute;
+    left:0;
+    top:0;
+    width:24px;
+    height:21px;
+    background-size: 20px;
+    background-repeat: no-repeat;
+    background-position: center;
+} 
+
+.result-recommendations-wrapper product-card {
+    text-align: left;
+}
+
+.result-help-wrapper .Page_gut_page_image_text_Inner {
+    background: #F5F5F5;
+    width: 100%;
+    border-radius: 50px;
+    border: 2px solid #FFFFFF;
+    min-height: 578px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.result-help-wrapper .Page_gut_page_image_text_Inner_flex {
+    padding: 50px 80px;
+}
+.result-help-wrapper .swiper-slide-active:nth-of-type(odd) {
+    background: #eaf8f9;
+}
+
+.result-help-wrapper .swiper-slide-active:nth-of-type(even) {
+    background: #e5edf8;
+}
+/* .result-help-wrapper {
+  overflow: hidden;
+}
+.result-help-wrapper .swiper-container {
+  overflow: visible;
+} */
+
+@media only screen and (max-width:639px) {
+  .result-heading-wrapper {
+     padding-left: 25px;
+     padding-right: 25px;
+  }
+  .result-summary-wrapper {
+    padding: 10px 10px 24px;
+    width: calc(100% - 50px);
+  }
+  .result-summary-wrapper .place-items-center {
+     margin: 6px;
+  }
+  .result-recommendations-wrapper {
+    padding-left: 25px;
+    padding-right: 25px;
+  }
+  .result-recommendations-blog-wrapper .sub-title {
+    margin-top: 13px;
+    padding: 0 25px;
+    text-align: left;
+    width: 87%;
+   }
+  .result-recommendations-blog-wrapper h2 {
+    text-align: left;
+    padding: 0 25px;
+  }
+  .result-recommendations-blog-wrapper .content-slider-inner {
+    margin-bottom: 16px !important;
+  }
+  .result-nutrient-wrapper .tabify-header {
+    flex-wrap: wrap;
+    justify-content:center;
+    row-gap:10px;
+    column-gap: 6px;
+  }
+  .result-nutrient-wrapper {
+     width: calc(100% - 50px);
+  }
+  .result-nutrient-wrapper .progress-bar {
+    max-width: 86%;
+ }
+  .result-help-wrapper image-slider button.right-btn {
+    right: -20px !important;
+     padding: 0;
+  }
+  .result-help-wrapper image-slider button.left-btn {
+    left: -20px !important;
+    padding: 0;
+  }
+  .result-help-wrapper image-slider {
+    padding: 12px;
+    margin:0 25px;
+  }
+  .result-help-wrapper .help-slider .card h2 {
+    margin-bottom: 16px;
+  }
+  .result-help-wrapper .help-slider .card p {
+    margin-bottom: 16px;
+  }
+  .result-help-wrapper .help-slider .card .card-item {
+    margin-bottom: 12px;
+    padding-left: 0px;
+  }
+  .result-help-wrapper .Page_gut_page_image_text_Inner_flex {
+    padding: 20px;
+  }
+  .result-help-wrapper {
+   padding: 0 25px 40px;
+    overflow: hidden;
+  }
+  .result-help-wrapper .swiper-container {
+    overflow: visible;
+  }
+  
+  .result-help-wrapper .help-slider ul {
+    margin-left: 6px;
+  }
+}
+
+@media only screen and (max-width:580px) {
+  .result-help-wrapper .Page_gut_page_image_text_Inner {
+    min-height: 881px;
+  }
+}
+@media only screen and (min-width:640px) and (max-width:1023px) {
+   .result-heading-wrapper {
+     padding-left: 24px;
+     padding-right: 24px;
+  }
+  .result-summary-wrapper {
+    width: calc(100% - 48px);
+  }
+  
+  .result-recommendations-wrapper {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+  .result-recommendations-blog-wrapper .sub-title {
+    padding: 0 24px;
+   }
+  .result-recommendations-blog-wrapper h2 {
+    padding: 0 24px;
+  }
+  .result-nutrient-wrapper {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+  .result-nutrient-wrapper .progress-bar {
+    max-width: 85%;
+  }
+  .result-nutrient-wrapper .tabify-header {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+   .result-help-wrapper image-slider button.right-btn {
+    right: -20px !important;
+     padding: 0;
+  }
+  .result-help-wrapper image-slider button.left-btn {
+    left: -20px !important;
+    padding: 0;
+  }
+  .result-help-wrapper image-slider {
+    padding: 20px 20px;
+    margin: 0 24px;
+  }
+  .result-help-wrapper .help-slider .card h2 {
+    margin-bottom: 20px;
+  }
+  .result-help-wrapper .help-slider .card p {
+    margin-bottom: 20px;
+  }
+  .result-help-wrapper .help-slider .card .card-item {
+    margin-bottom: 20px;
+  }
+
+  .result-help-wrapper .Page_gut_page_image_text_Inner_flex {
+      padding: 24px 45px;
+  }
+  .result-help-wrapper {
+   padding-left:24px;
+   padding-right:24px;
+    overflow: hidden;
+  }
+  .result-help-wrapper .swiper-container {
+    overflow: visible;
+  }
+  .result-help-wrapper .hb-swiper-slider-next-btn {
+    right: 6px;
+  }
+
+  .result-help-wrapper .hb-swiper-slider-prev-btn {
+    left: 6px;
+  }
+ 
+}
+@media only screen and (min-width:1024px) and (max-width:1216px) {
+   .result-heading-wrapper {
+     padding-left: 32px;
+     padding-right: 32px;
+  }
+  .result-summary-wrapper {
+    width: calc(100% - 64px);
+  }
+  
+  .result-recommendations-wrapper {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+  .result-recommendations-blog-wrapper .sub-title {
+    padding: 0 32px;
+   }
+  .result-recommendations-blog-wrapper h2 {
+    padding: 0 32px;
+  }
+   .result-nutrient-wrapper {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+  .result-nutrient-wrapper .progress-bar {
+    max-width: 85%;
+  }
+  .result-help-wrapper image-slider {
+    padding: 30px 40px;
+    margin: 0 32px;
+  }
+  .result-help-wrapper image-slider button.left-btn {
+    left: -20px !important;
+    padding: 0;
+  }
+  .result-help-wrapper image-slider button.right-btn {
+    right: -20px !important;
+    padding: 0;
+  }
+  .result-help-wrapper {
+    padding-left:32px;
+   padding-right:32px;
+    overflow: hidden;
+  }
+  .result-help-wrapper .swiper-container {
+    overflow: visible;
+  }
+  .result-help-wrapper .Page_gut_page_image_text_Inner_flex {
+    padding: 30px 50px;
+  }
+   .result-help-wrapper .hb-swiper-slider-next-btn {
+    right: 6px;
+  }
+  .result-help-wrapper .hb-swiper-slider-prev-btn {
+    left: 6px;
+  }
+}
+@media only screen and (min-width:1217px) and (max-width:1439px) {
+ .result-help-wrapper {
+    padding-left:50px;
+   padding-right:50px;
+    overflow: hidden;
+  }
+  .result-help-wrapper .swiper-container {
+    overflow: visible;
+  }
+}

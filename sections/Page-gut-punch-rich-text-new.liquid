@@ -1,0 +1,109 @@
+{{ 'Page-gut-punch-rich-text-new.css' | asset_url | stylesheet_tag }}
+<style>
+  .rich-text-{{ section.id }} .Page_gut_page_rich_text_inner_heading_new h2 span {
+    color: {{ section.settings.highlighted_word_color }} !important;
+  }
+</style>
+{% if section.settings.description != blank or section.settings.heading != blank %}
+  <div
+    style="
+      --desktop-padding-top: {{ section.settings.desktop_padding_top | append: 'px' }};
+      --desktop-padding-bottom: {{ section.settings.desktop_padding_bottom | append: 'px' }};
+      --mobile-padding-top: {{ section.settings.mobile_padding_top | append: 'px' }};
+      --mobile-padding-bottom: {{ section.settings.mobile_padding_bottom | append: 'px' }};
+      --background: {{ section.settings.background }}
+    "
+    class="rich-text-{{ section.id }} Page_gut_page_rich_text_new {{ section.settings.class-name }} pb-[var(--mobile-padding-bottom)] pt-[var(--mobile-padding-top)] md:pb-[var(--desktop-padding-bottom)] md:pt-[var(--desktop-padding-top)]">
+    <div class="Page_gut_page_rich_text_inner_new super-script-available">
+      <div class="page-width">
+        <div class="Page_gut_page_rich_text_inner_details_new">
+          {% if section.settings.heading != blank %}
+            <div class="Page_gut_page_rich_text_inner_heading_new">
+              <h2>{{ section.settings.heading }}</h2>
+            </div>
+          {% endif %} 
+  
+          {% if section.settings.description != blank %}
+            <div class="Page_gut_page_rich_text_inner_description_new">
+              {{ section.settings.description }}
+            </div>
+          {% endif %}  
+        </div>
+      </div>
+    </div>
+  </div>
+{% endif %} 
+
+{% schema %}
+  {
+    "name": "Gut Punch Rich Text",
+    "settings": [
+      {
+        "type": "text",
+        "id": "class-name",
+        "label": "Class Name"
+      },
+      {
+        "type": "html",
+        "id": "heading",
+        "label": "Heading"
+      },
+      {
+        "type": "color",
+        "id": "highlighted_word_color",
+        "label": "Highlighted Word Color",
+        "default": "#008d9d"
+      },
+      {
+        "type": "richtext",
+        "id": "description",
+        "label": "Description"
+      },
+      {
+      "type": "range",
+      "id": "desktop_padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "label": "Desktop padding top",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "desktop_padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "label": "Desktop padding bottom",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "label": "Mobile padding top",
+      "default": 32
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "label": "Mobile padding bottom",
+      "default": 32
+    },
+    ],
+    "presets": [
+      {
+        "name": "Gut Punch Rich Text"
+      }
+    ]
+  }
+{% endschema %}

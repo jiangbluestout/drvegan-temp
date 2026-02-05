@@ -1,0 +1,263 @@
+{%- liquid
+  assign rounded_corners = settings.rounded_corners
+  assign image = section.settings.image
+  assign title = section.settings.title | replace: '®', '<sup>&reg;</sup>'
+  assign button = section.settings.button | replace: '®', '<sup>&reg;</sup>'
+  assign description = section.settings.description | replace: '®', '<sup>&reg;</sup>'
+  assign link = section.settings.link
+  assign text = section.settings.text | default: '#000000'
+  assign background = section.settings.background | default: '#ffffff'
+  assign background_brightness = background | color_brightness
+  assign accent = section.settings.accent | default: '#ffffff'
+  assign accent_brightness = accent | color_brightness
+  assign order = section.settings.order
+-%}
+
+{%- capture image -%}
+    <div class="overflow-clip max-lg:order-first {% if order == 'image-first' %}lg:me-8 xl:me-12{% else %}lg:ms-8 xl:ms-12{% endif %}">
+      {{ image | image_url: width: 640 | image_tag: class: 'w-full object-cover object-center aspect-square' }}
+    </div>
+  {%- endcapture -%}
+{% capture content %}
+  <div class="flex flex-col justify-center space-y-4 max-lg:pt-4 {% if order == 'image-first' %}lg:ms-8 xl:ms-12{% else %}lg:me-8 xl:me-12{% endif %}">
+    <h2 class="text-balance">{{ title }}</h2>
+    <div class="content space-y-4 *:has-[a]:decoration-[var(--accent-color)]">{{- description -}}</div>
+    {% if button and link %}
+    {{ button | link_to: link, class: 'bg-[var(--accent-color)] text-white inline-flex md:max-w-[50%] justify-center border border-transparent px-4 py-2 text-sm font-medium rounded-sm shadow-sm focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[var(--accent-color)]' }}
+    {% endif %}
+  </div>
+{% endcapture %}
+
+<div
+  style="
+    --desktop-padding-top: {{ section.settings.desktop_padding_top | append: 'px' }};
+    --desktop-padding-bottom: {{ section.settings.desktop_padding_bottom | append: 'px' }};
+    --mobile-padding-top: {{ section.settings.mobile_padding_top | append: 'px' }};
+    --mobile-padding-bottom: {{ section.settings.mobile_padding_bottom | append: 'px' }};
+    --desktop-padding-left: {{ section.settings.desktop_padding_left | append: 'px' }};
+    --desktop-padding-right: {{ section.settings.desktop_padding_right | append: 'px' }};
+    --mobile-padding-left: {{ section.settings.mobile_padding_left | append: 'px' }};
+    --mobile-padding-right: {{ section.settings.mobile_padding_right | append: 'px' }};
+    --desktop-margin-top: {{ section.settings.desktop_margin_top | append: 'px' }};
+    --desktop-margin-bottom: {{ section.settings.desktop_margin_bottom | append: 'px' }};
+    --mobile-margin-top: {{ section.settings.mobile_margin_top | append: 'px' }};
+    --mobile-margin-bottom: {{ section.settings.mobile_margin_bottom | append: 'px' }};
+    --text-color: {{ text }};
+    --background-color: {{ background }};
+    --accent-color: {{ accent }};
+  "
+  class="mx-auto max-w-6xl pb-[var(--mobile-padding-bottom)] pt-[var(--mobile-padding-top)] text-[var(--text-color)] max-xl:px-6 max-sm:px-4 md:pb-[var(--desktop-padding-bottom)] md:pt-[var(--desktop-padding-top)] mt-[var(--mobile-margin-top)] mb-[var(--mobile-margin-bottom)] md:mt-[var(--desktop-margin-top)] md:mb-[var(--desktop-margin-bottom)] pl-[var(--mobile-padding-left)] pr-[var(--mobile-padding-right)] lg:pl-[var(--desktop-padding-left)] lg:pr-[var(--desktop-padding-right)] 2xl:max-w-7xl"
+>
+  <div class="grid bg-[var(--background-color)] lg:grid-cols-2 ">
+    {%- if order == 'image-first' -%}
+      {{ image }}
+      {{ content }}
+    {%- else -%}
+      {{ content }}
+      {{ image }}
+    {%- endif -%}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Image with text",
+  "tag": "section",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Layout"
+    },
+    {
+      "type": "select",
+      "id": "order",
+      "label": "Order",
+      "options": [
+        {
+          "value": "image-first",
+          "label": "Image first"
+        },
+        {
+          "value": "text-first",
+          "label": "Text first"
+        }
+      ],
+      "default": "image-first",
+      "info": "Define the order of content on desktop."
+    },
+    {
+      "type": "header",
+      "content": "Content"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Image"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "title",
+      "label": "Title"
+    },
+    {
+      "type": "richtext",
+      "id": "description",
+      "label": "Description"
+    },
+    {
+      "type": "text",
+      "id": "button",
+      "label": "Button"
+    },
+    {
+      "type": "url",
+      "id": "link",
+      "label": "Link"
+    },
+    {
+      "type": "header",
+      "content": "Styling"
+    },
+    {
+      "type": "range",
+      "id": "desktop_padding_top",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Desktop padding top inner",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "desktop_padding_bottom",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Desktop padding bottom inner",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_top",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Mobile padding top inner",
+      "default": 32
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_bottom",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Mobile padding bottom inner",
+      "default": 32
+    },
+    {
+      "type": "range",
+      "id": "desktop_padding_left",
+      "min": 0,
+      "max": 248,
+      "step": 8,
+      "unit": "px",
+      "label": "Desktop padding left inner",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "desktop_padding_right",
+      "min": 0,
+      "max": 248,
+      "step": 8,
+      "unit": "px",
+      "label": "Desktop padding right inner",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_left",
+      "min": 0,
+      "max": 248,
+      "step": 8,
+      "unit": "px",
+      "label": "Mobile padding left inner",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_right",
+      "min": 0,
+      "max": 248,
+      "step": 8,
+      "unit": "px",
+      "label": "Mobile padding right inner",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "desktop_margin_top",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Desktop margin top outer",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "desktop_margin_bottom",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Desktop margin bottom outer",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "mobile_margin_top",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Mobile margin top outer",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "mobile_margin_bottom",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Mobile margin bottom outer",
+      "default": 0
+    },
+    {
+      "type": "color",
+      "id": "text",
+      "label": "Text"
+    },
+    {
+      "type": "color",
+      "id": "background",
+      "label": "Background"
+    },
+    {
+      "type": "color",
+      "id": "accent",
+      "label": "Accent"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Image with text"
+    }
+  ]
+}
+{% endschema %}

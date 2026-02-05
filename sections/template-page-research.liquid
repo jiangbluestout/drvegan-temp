@@ -1,0 +1,217 @@
+<div class="py-12 w-full mx-auto">
+  <h1 class="px-4 h1 text-center {% if page.content %}mb-6{% endif %}">
+    {{ page.title | replace: '&reg;', '<sup>&reg;</sup>' | replace: '®', '<sup>&reg;</sup>' }}
+  </h1>
+  {% if page.content %}
+    <div class="max-w-6xl 2xl:max-w-7xl  px-4 md:px-6 lg:px-8 mx-auto bg-white py-6 sm:py-8 lg:py-12 content text-center">
+      {{ page.content }}
+    </div>
+  {% endif %}
+  <div class="overflow-hidden sticky top-[89px] bg-white z-20">
+    <div class="relative w-screen inset-x-1/2 -translate-x-1/2 overflow-scroll scrollbar-hidden">
+      <div class="border-b border-gray-200">
+        <div class="-mb-px flex space-x-4 xl:space-x-8 w-full overflow-x-auto scrollbar-hidden pr-4 sm:pr-0">
+          <div class="ml-remainder py-4 px-1 text-sm font-medium text-teal whitespace-nowrap">
+            Scroll<span> →</span>
+          </div>
+          {% for block in section.blocks %}
+            {% assign product = block.settings.product %}
+            <a
+              href="#{{ product.handle }}"
+              class="ml-remainder border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300 whitespace-nowrap py-4 px-1 border-b-2 font-medium text-sm target:text-teal target:border-teal hover:target:border-teal hover:target:text-teal"
+            >
+              {{ product.title | replace: '&reg;', '<sup>&reg;</sup>' | replace: '®', '<sup>&reg;</sup>' }}
+            </a>
+          {% endfor %}
+          <div class="pr-remainder order-last w-0"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="max-w-6xl 2xl:max-w-7xl  sm:px-4 md:px-6 lg:px-8 mx-auto bg-white py-6 sm:py-8 lg:py-12">
+    {% for block in section.blocks %}
+      {% assign product = block.settings.product %}
+      {%- if block.settings.image -%}
+        {%- capture image -%}
+          <div class="order-first sm:order-none">
+            <div class="overflow-hidden">
+              {{ block.settings.image | image_url: width: 600, format: 'pjpg', crop: 'center' | image_tag: srcset: nil, alt: block.settings.image.alt, loading: 'lazy', class: 'w-full h-full object-cover object-center aspect-square md:aspect-[3/4] lg:aspect-square' }}
+            </div>
+          </div>
+        {%- endcapture -%}
+      {%- else -%}
+        {%- capture image -%}
+          <div class="order-first sm:order-none px-4 sm:px-0">
+            <div class="overflow-hidden">
+              {{ 'image' | placeholder_svg_tag: 'w-full h-full object-cover object-center aspect-square md:aspect-[3/4] lg:aspect-square' }}
+            </div>
+          </div>
+        {%- endcapture -%}
+      {%- endif -%}
+      {%- capture content -%}
+        {% liquid
+          case block.settings.accent_color
+            when 'teal'
+              assign outline_span_start = '<span class="isolate after:-inset-x-2 after:-inset-y-0.5 after:absolute after:-z-10 relative after:bg-teal text-white">'
+              assign button_style = 'bg-white border-gray-300 text-gray-700 hover:bg-gray-50 focus:ring-teal'
+              assign a_style = 'underline decoration-2 decoration-teal underline-offset-2'
+            when 'orange'
+              assign outline_span_start = '<span class="isolate after:-inset-x-2 after:-inset-y-0.5 after:absolute after:-z-10 relative after:bg-orange text-white">'
+              assign button_style = 'bg-white border-gray-300 text-gray-700 hover:bg-gray-50 focus:ring-orange'
+              assign a_style = 'underline decoration-2 decoration-orange underline-offset-2'
+            when 'green'
+              assign outline_span_start = '<span class="isolate after:-inset-x-2 after:-inset-y-0.5 after:absolute after:-z-10 relative after:bg-green text-white">'
+              assign button_style = 'bg-white border-gray-300 text-gray-700 hover:bg-gray-50 focus:ring-green'
+              assign a_style = 'underline decoration-2 decoration-green underline-offset-2'
+            when 'red'
+              assign outline_span_start = '<span class="isolate after:-inset-x-2 after:-inset-y-0.5 after:absolute after:-z-10 relative after:bg-red text-white">'
+              assign button_style = 'bg-white border-gray-300 text-gray-700 hover:bg-gray-50 focus:ring-red'
+              assign a_style = 'underline decoration-2 decoration-red underline-offset-2'
+          endcase
+          assign outline_span_end = '</span>'
+          assign anchor = '<a class="' | append: a_style | append: '" '
+        %}
+        <div class="self-center px-4 sm:px-0">
+        {% if block.settings.title contains '@' %}
+          <h1 class="h1 mb-4 md:mb-6 whitespace-normal lg:whitespace-pre-line">{{ block.settings.title | strip_html | newline_to_br | replace_first: '@', outline_span_start | replace_first: '@', outline_span_end | replace: '&reg;', '<sup>&reg;</sup>' | replace: '®', '<sup>&reg;</sup>' }}</h1>
+        {% else %}
+          <h1 class="h1 mb-4 md:mb-6 whitespace-normal lg:whitespace-pre-line">{{ block.settings.title | replace: '&reg;', '<sup>&reg;</sup>' | replace: '®', '<sup>&reg;</sup>' }}</h1>
+        {% endif %}
+          <div class="mb-6 md:mb-8 font-light whitespace-normal lg:whitespace-pre-line space-y-4">
+            {{ block.settings.description | replace: '<a ', anchor | replace: '®', '<sup>&reg;</sup>' }}
+          </div>
+          
+          <div class="mt-10 flex gap-4">
+            {% if block.settings.button_1_text and block.settings.button_1_link %}
+              <a href="{{ block.settings.button_1_link }}" class="inline-flex justify-center py-2 px-4 border shadow-sm text-sm font-medium focus:outline-none focus:ring-2 focus:ring-offset-2 {{ button_style }}">
+                {{ block.settings.button_1_text }}
+              </a>
+            {% endif %}
+            {% if block.settings.button_2_text and block.settings.button_2_link %}
+              <a href="{{ block.settings.button_2_link }}" class="inline-flex justify-center py-2 px-4 border shadow-sm text-sm font-medium focus:outline-none focus:ring-2 focus:ring-offset-2 {{ button_style }}">
+                {{ block.settings.button_2_text }}
+              </a>
+            {% endif %}
+          </div>
+        </div>
+      {%- endcapture -%}
+      <div id="{{ product.handle }}">
+        <div class="h-[143px] -mt-[143px]"></div>
+        <div class="grid md:grid-cols-2 gap-8 lg:gap-12 my-6">
+          {%- if block.settings.order == 'image-first' -%}
+            {{ image }}
+            {{ content }}
+          {%- else -%}
+            {{ content }}
+            {{ image }}
+          {%- endif -%}
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Reviews page template",
+  "settings": [
+    {
+      "type": "richtext",
+      "id": "heading_text",
+      "label": "Heading text"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "image-with-text",
+      "name": "Image with text",
+      "settings": [
+        {
+          "type": "product",
+          "id": "product",
+          "label": "Product"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "textarea",
+          "id": "title",
+          "label": "Title",
+          "default": "Section title",
+          "info": "Use @text@ syntax to highlight the accent text."
+        },
+        {
+          "type": "select",
+          "id": "accent_color",
+          "label": "Accent colour",
+          "options": [
+            {
+              "value": "teal",
+              "label": "Teal"
+            },
+            {
+              "value": "orange",
+              "label": "Orange"
+            },
+            {
+              "value": "green",
+              "label": "Green"
+            },
+            {
+              "value": "red",
+              "label": "Red"
+            }
+          ],
+          "default": "teal"
+        },
+        {
+          "type": "richtext",
+          "id": "description",
+          "label": "Description",
+          "default": "<p>Section description</p>"
+        },
+        {
+          "type": "text",
+          "id": "button_1_text",
+          "label": "Button 1 text"
+        },
+        {
+          "type": "url",
+          "id": "button_1_link",
+          "label": "Button 1 link"
+        },
+        {
+          "type": "text",
+          "id": "button_2_text",
+          "label": "Button 2 text"
+        },
+        {
+          "type": "url",
+          "id": "button_2_link",
+          "label": "Button 2 link"
+        },
+        {
+          "type": "select",
+          "id": "order",
+          "label": "Order",
+          "options": [
+            {
+              "value": "image-first",
+              "label": "Image first"
+            },
+            {
+              "value": "text-first",
+              "label": "Text first"
+            }
+          ],
+          "default": "image-first",
+          "info": "Defines the order of content on large screens."
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

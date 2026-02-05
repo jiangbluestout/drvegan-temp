@@ -1,0 +1,132 @@
+{
+  "sections": {
+    "template": {
+      "type": "template-page",
+      "settings": {}
+    },
+    "rich_text_eANzzK": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "title": "Subscriptions",
+        "content": ""
+      }
+    },
+    "rich_text_FnYJiY": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "title": "Wellness tailored to your needs.",
+        "content": "<p>When you subscribe to any DR.VEGAN® supplement, you're in complete control.<\/p>"
+      }
+    },
+    "incentives_EJ3gLD": {
+      "type": "incentives",
+      "blocks": {
+        "block_htiQbb": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/cancel_anytime.png",
+            "title": "Cancel at any time",
+            "content": "With no fee, all online in your\naccount. No ties, no contracts."
+          }
+        },
+        "block_ejpqAf": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/change_delivery.png",
+            "title": "Change the delivery frequency",
+            "content": "Select a frequency that suits you, between 28-90 days."
+          }
+        },
+        "block_B3TzMw": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/pause_subscription.png",
+            "title": "Delay or pause at any time",
+            "content": "If you need to, we understand you may\nwant a break."
+          }
+        }
+      },
+      "block_order": [
+        "block_htiQbb",
+        "block_ejpqAf",
+        "block_B3TzMw"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "Managing your subscriptions",
+        "content": ""
+      }
+    },
+    "rich_text_Tt33VB": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "title": "What our customers say...",
+        "content": "<p>\"Super easy to manage subscription, good price and flawless deliveries.\"<strong> <\/strong>- Elodie<\/p><p>\"Excellent products and I never run out with my monthly subscription.\" - Ali<\/p><p>\"I was a bit nervous about joining the monthly subscription but rest assured, it is very clear and easy to cancel at any time.\" - Maria<\/p>"
+      }
+    },
+    "rich_text_hkYLwR": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "title": "Save 15% on every order",
+        "content": "<p>We want to deliver our naturally sourced and plant-based supplements to you as efficiently as possible.  When you subscribe it helps our team plan and saves costs, which we pass on to you, so we give you 15% off every order when you subscribe.  <\/p>"
+      }
+    },
+    "rich_text_KAWhfz": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "title": "Changing address",
+        "content": "<p>If you have a house move coming up, be sure to amend your delivery address in your subscription account as well as your DR.VEGAN® customer account to ensure you don't miss an order. You can access your subscription account <a href=\"https:\/\/drvegan.com\/account\/login\">here<\/a>.<\/p>"
+      }
+    },
+    "rich_text_z4QrCA": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "title": "Your account",
+        "content": "<p>After your first order on Subscribe & Save, you'll receive an email inviting you to create an account.  This enables you to change the frequency of your delivery from the default 30 days to any frequency you wish, between every 28 - 90 days.<\/p><p>Simply click on the link in your email, create a password using the email you ordered with, and you're in complete control.<\/p><p>Once you create your account, you can edit, swap, delay, reschedule, pause and cancel your subscriptions at any time.  You can also edit your address details, view all your upcoming and past orders and reactivate any cancelled or paused subscriptions.  It's your account, you're in control. <\/p>"
+      }
+    },
+    "rich_text_eeUf8M": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "title": "Rescheduling Orders & Cancelling Subscriptions",
+        "content": "<p>Before each order, you'll receive an email at least 3 days before it is due to be packed and dispatched. If you wish to reschedule your order, pause or cancel your subscription, just go into your account and update your order. <strong>If you are changing the delivery date or cancelling your subscription, you need to update your subscription at least 24 hours before the dispatch date. <\/strong><\/p><p>Once your recurring order has been dispatched and you receive an email confirming it has been shipped, it will be too late to change the order. If you forget to amend your order and need to return it, that's no problem, you can just return it to us at the address below with a completed returns form which you can download and print <a href=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0358\/4501\/3642\/files\/DV_returns_label.pdf?v=1590347871\" target=\"_blank\" title=\"Returns form\">here<\/a>: <\/p><p>DR.VEGAN Ltd<br\/>Green Snow<br\/>Unit 15-17<br\/>Mortimers Industrial Estate<br\/>Romsey Road<br\/>Ower, Romsey<br\/>SO51 6AF<\/p><p>We'll refund you as soon as we receive your returned items. <\/p><p>You can cancel your subscription at any time. It's important to cancel your subscription <em>at least<\/em> 24 hours before delivery is due. If you cancel your subscription within 24 hours of the date your order is due to be dispatched, it will still be delivered. To receive a refund and return your item, just email us at <strong>team@drvegan.com<\/strong> and we will refund you for your item and provide details of how to return it. <\/p>"
+      }
+    },
+    "rich_text_gBFHje": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "title": "Managing your subscriptions",
+        "content": "<h3>Changing address<\/h3><p>If you have a house move coming up, be sure to amend your delivery address in your subscription account as well as your DR.VEGAN® customer account to ensure you don't miss an order. You can access your subscription account <a href=\"https:\/\/drvegan.com\/account\/login\">here<\/a>.<\/p><h3>Your account<\/h3><p>After your first order on Subscribe & Save, you'll receive an email inviting you to create an account.  This enables you to change the frequency of your delivery from the default 30 days to any frequency you wish, between every 28 - 90 days.<\/p><p>Simply click on the link in your email, create a password using the email you ordered with, and you're in complete control.<\/p><p>Once you create your account, you can edit, swap, delay, reschedule, pause and cancel your subscriptions at any time.  You can also edit your address details, view all your upcoming and past orders and reactivate any cancelled or paused subscriptions.  It's your account, you're in control. <\/p><h3>Rescheduling Orders & Cancelling Subscriptions<\/h3><p>Before each order, you'll receive an email at least 3 days before it is due to be packed and dispatched. If you wish to reschedule your order, pause or cancel your subscription, just go into your account and update your order. <strong>If you are changing the delivery date or cancelling your subscription, you need to update your subscription at least 24 hours before the dispatch date. <\/strong><\/p><p>Once your recurring order has been dispatched and you receive an email confirming it has been shipped, it will be too late to change the order. If you forget to amend your order and need to return it, that's no problem, you can just return it to us at the address below with a completed returns form which you can download and print <a href=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0358\/4501\/3642\/files\/DV_returns_label.pdf?v=1590347871\" target=\"_blank\" title=\"Returns form\">here<\/a>: <\/p><p>DR.VEGAN Ltd<br\/>Green Snow<br\/>Unit 15-17<br\/>Mortimers Industrial Estate<br\/>Romsey Road<br\/>Ower, Romsey<br\/>SO51 6AF<\/p><p>We'll refund you as soon as we receive your returned items. <\/p><p>You can cancel your subscription at any time. It's important to cancel your subscription <em>at least<\/em> 24 hours before delivery is due. If you cancel your subscription within 24 hours of the date your order is due to be dispatched, it will still be delivered. To receive a refund and return your item, just email us at <strong>team@drvegan.com<\/strong> and we will refund you for your item and provide details of how to return it. <\/p>"
+      }
+    },
+    "rich_text_khjLnt": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "title": "Support",
+        "content": "<p>Our service is rated 'Excellent' by our customers and we're passionate about keeping it that way. If you have a question at any time, about any of your supplements or subscriptions, or would like to ask our nutritionists a question, just email us at <a href=\"mailto:team@drvegan.com\"><strong>team@drvegan.com<\/strong><\/a> and we'll be on hand to support. <\/p>"
+      }
+    }
+  },
+  "order": [
+    "template",
+    "rich_text_eANzzK",
+    "rich_text_FnYJiY",
+    "incentives_EJ3gLD",
+    "rich_text_Tt33VB",
+    "rich_text_hkYLwR",
+    "rich_text_KAWhfz",
+    "rich_text_z4QrCA",
+    "rich_text_eeUf8M",
+    "rich_text_gBFHje",
+    "rich_text_khjLnt"
+  ]
+}

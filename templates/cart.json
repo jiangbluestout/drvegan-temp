@@ -1,0 +1,64 @@
+{
+  "sections": {
+    "17506871625a57dbad": {
+      "type": "apps",
+      "blocks": {
+        "progressify_multi_bar_upsells_block_dhNehD": {
+          "type": "shopify:\/\/apps\/progressify-multi-bar-upsells\/blocks\/block\/82c18c6a-85d2-42a6-aa30-f91433549659",
+          "disabled": true,
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "progressify_multi_bar_upsells_block_dhNehD"
+      ],
+      "settings": {}
+    },
+    "17029799690cd3c158": {
+      "type": "apps",
+      "blocks": {
+        "revhope_countdown_timer_bar_app_block_t3jP6j": {
+          "type": "shopify:\/\/apps\/revhope-countdown-timer-bar\/blocks\/app-block\/ebb004f1-bc37-4e90-8960-e02292092449",
+          "disabled": true,
+          "settings": {
+            "blockId": "c5f9ca54-0411-47cf-8a62-c55c6b099312"
+          }
+        }
+      },
+      "block_order": [
+        "revhope_countdown_timer_bar_app_block_t3jP6j"
+      ],
+      "settings": {}
+    },
+    "17254321558a1e2c38": {
+      "type": "apps",
+      "settings": {}
+    },
+    "template": {
+      "type": "template-cart",
+      "settings": {
+        "product_list": [
+          "gut-works",
+          "stay-calm",
+          "hair-saviour",
+          "vegan-omega-3",
+          "gut-health-bundle",
+          "advanced-perimenopause-bundle",
+          "advanced-menopause-bundle",
+          "daily-multi-vitamin",
+          "skin-saviour",
+          "brain-fuel",
+          "curcumin-turmeric",
+          "magnesium-citrate"
+        ],
+        "continue_shopping_url": "shopify:\/\/collections\/all"
+      }
+    }
+  },
+  "order": [
+    "17506871625a57dbad",
+    "17029799690cd3c158",
+    "17254321558a1e2c38",
+    "template"
+  ]
+}

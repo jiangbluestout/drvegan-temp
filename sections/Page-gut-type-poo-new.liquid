@@ -1,0 +1,468 @@
+
+<div class="Page_gut_type_poo_new id-{{ section.id }}">
+  <div class="Page_gut_type_poo_inner_new">
+    <div class="page-width">
+      <div class="Page_gut_type_poo_heading_inner_new">
+        {% if section.settings.description != blank or section.settings.heading != blank %}
+          <div
+            style="
+              --desktop-padding-top: {{ section.settings.desktop_padding_top | append: 'px' }};
+              --desktop-padding-bottom: {{ section.settings.desktop_padding_bottom | append: 'px' }};
+              --mobile-padding-top: {{ section.settings.mobile_padding_top | append: 'px' }};
+              --mobile-padding-bottom: {{ section.settings.mobile_padding_bottom | append: 'px' }};
+              --background: {{ section.settings.background }}
+            "
+            class="Page_gut_page_rich_text_new {{ section.settings.class-name }} pb-[var(--mobile-padding-bottom)] pt-[var(--mobile-padding-top)] md:pb-[var(--desktop-padding-bottom)] md:pt-[var(--desktop-padding-top)]">
+            <div class="Page_gut_page_rich_text_inner_new">
+              <div class="page-width">
+                <div class="Page_gut_page_rich_text_inner_details_new">
+                  {% if section.settings.heading != blank %}
+                    <div class="Page_gut_page_rich_text_inner_heading_new">
+                      <h2>{{ section.settings.heading }}</h2>
+                    </div>
+                  {% endif %} 
+          
+                  {% if section.settings.description != blank %}
+                    <div class="Page_gut_page_rich_text_inner_description_new">
+                      {{ section.settings.description }}
+                    </div>
+                  {% endif %}  
+                </div>
+              </div>
+            </div>
+          </div>
+        {% endif %} 
+      </div>
+
+
+      <div class="Page_gut_type_poo_inner_slider">
+           <div class="swiper-wrapper">
+              {%- for i in (1..5) -%}
+                {% for block in section.blocks %}
+                  <div class="Page_gut_type_poo_inner_slider_details swiper-slide">
+                    <div class="Page_gut_type_poo_inner_slider_details_image">
+                      <img src="{{ block.settings.image | img_url: 'master' }}">
+                    </div>
+                    <div class="Page_gut_type_poo_inner_slider_details_type">
+                      <p>{{ block.settings.type }}</p>
+                    </div>
+                    <div class="Page_gut_type_poo_inner_slider_details_title">
+                      <p>{{ block.settings.title }}</p>
+                    </div>
+                  </div>
+                {% endfor %}
+              {%- endfor -%}
+           </div>
+           <div class="swiper-pagination-wrap">
+            <div class="arrow swiper-arrow-prev">
+              <svg xmlns="http://www.w3.org/2000/svg" width="7" height="14" viewBox="0 0 7 14" fill="none">
+                <path d="M6.3 14C6.09 14 5.95 13.9222 5.81 13.7667L0.21 7.54444C0.0700001 7.38889 0 7.15556 0 7C0 6.76667 0.0700001 6.61111 0.21 6.45556L5.81 0.233333C6.09 -0.0777778 6.51 -0.0777778 6.79 0.233333C7.07 0.544444 7.07 1.01111 6.79 1.32222L1.68 7L6.79 12.6778C7.07 12.9889 7.07 13.4556 6.79 13.7667C6.65 13.9222 6.51 14 6.3 14Z" fill="#008D9D"/>
+              </svg>
+            </div>
+            <div class="arrow swiper-arrow-next">
+              <svg xmlns="http://www.w3.org/2000/svg" width="7" height="14" viewBox="0 0 7 14" fill="none">
+                <path d="M0.700001 14C0.910001 14 1.05 13.9222 1.19 13.7667L6.79 7.54444C6.93 7.38889 7 7.15556 7 7C7 6.76667 6.93 6.61111 6.79 6.45556L1.19 0.233333C0.91 -0.0777778 0.49 -0.0777778 0.21 0.233333C-0.0699997 0.544444 -0.0699997 1.01111 0.21 1.32222L5.32 7L0.21 12.6778C-0.0699997 12.9889 -0.0699997 13.4556 0.21 13.7667C0.35 13.9222 0.490001 14 0.700001 14Z" fill="#008D9D"/>
+              </svg>
+            </div>
+           </div>
+      </div>
+
+      <div class="Page_gut_type_poo_inner_bottom_details">
+        {%- for i in (1..5) -%}
+          {%- for block in section.blocks -%}
+            <div class="Page_gut_type_poo_inner_bottom_text" js-bottom-text>
+              <h2>{{ block.settings.bottom-text }}</h2>
+            </div>
+          {%- endfor -%}
+        {%- endfor -%}
+        <div class="Page_gut_type_poo_inner_bottom_button">
+          <a class="product-card-button" href="{{ section.settings.url }}">{{ section.settings.button-title }}</a>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</div>
+
+{% schema %}
+  {
+    "name": "Gut Punch Type Poo",
+    "settings": [
+      {
+        "type": "text",
+        "id": "class-name",
+        "label": "Class Name"
+      },
+      {
+        "type": "html",
+        "id": "heading",
+        "label": "Heading"
+      },
+      {
+        "type": "richtext",
+        "id": "description",
+        "label": "Description"
+      },
+      {
+      "type": "range",
+      "id": "desktop_padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "label": "Desktop padding top",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "desktop_padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "label": "Desktop padding bottom",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "label": "Mobile padding top",
+      "default": 32
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "label": "Mobile padding bottom",
+      "default": 32
+    },
+    {
+        "type": "text",
+        "id": "button-title",
+        "label": "Button Title"
+    },
+    {
+        "type": "url",
+        "id": "url",
+        "label": "Button URL"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Button Background color",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Button Text color",
+      "default": "#374151"
+    }
+    ],
+    "blocks": [
+    {
+      "name": "Add Type",
+      "type": "Add-Type",
+      "settings": [
+        {
+        "type": "image_picker",
+        "id": "image",
+        "label": "Image"
+      },
+      {
+        "type": "text",
+        "id": "type",
+        "label": "Type"
+      },
+      {
+        "type": "text",
+        "id": "title",
+        "label": "Title"
+      },
+      {
+        "type": "text",
+        "id": "bottom-text",
+        "label": "Bottom Text"
+      }
+      ]
+    }
+  ],
+    "presets": [
+      {
+        "name": "Gut Punch Type Poo"
+      }
+    ]
+  }
+{% endschema %}
+
+<style>
+  .id-{{ section.id }} .product-card-button {
+    background-color: {{ section.settings.background_color}} !important;
+    color: {{ section.settings.text_color}} !important;
+  }
+.Page_gut_type_poo_new {
+    padding: 0px 30px;
+}  
+
+.Page_gut_type_poo_inner_slider_details_image img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.Page_gut_type_poo_inner_slider_details_image {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    padding-bottom: 100px;
+    max-width: 100px;
+    margin-bottom: 30px;
+}  
+.Page_gut_type_poo_inner_slider_details_type {
+    background: #F9FAFC;
+    padding: 8px 30px 6px;
+    text-align: center;
+    border-radius: 2px;
+}
+.Page_gut_type_poo_inner_slider_details_type p {
+    color: #173F71;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: -0.35px;
+}
+.Page_gut_type_poo_inner_slider_details {
+    text-align: center;
+    display: flex !important;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+} 
+.Page_gut_type_poo_inner_slider_details_title p {
+    margin-top: 12px;
+    color: #173F71;
+    font-size: 24px;
+    font-weight: 500 !Important;
+    line-height: 25px;
+    letter-spacing: -0.35px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    -webkit-box-orient: vertical;
+}  
+.Page_gut_type_poo_new .slick-arrow{
+  display: none!important;
+} 
+.Page_gut_type_poo_new .slick-center .Page_gut_type_poo_inner_slider_details_image {
+    padding-bottom: 100px;
+    max-width: 250px;
+}
+.Page_gut_type_poo_new .slick-center .Page_gut_type_poo_inner_slider_details_title p{  
+    color: #008D9D;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 30px; /* 125% */
+    letter-spacing: -0.35px;  
+}
+.Page_gut_type_poo_new .slick-center .Page_gut_type_poo_inner_slider_details {
+    max-width: 266px;
+    margin: 0px 27px;
+}  
+.Page_gut_type_poo_new .Page_gut_type_poo_inner_new {
+       max-width: 1280px;
+    margin: 0 auto;
+}  
+.Page_gut_type_poo_inner_bottom_details {
+    text-align: center;
+    margin: 46px 0px 25px;
+    padding: 0px 25px;
+}  
+.Page_gut_type_poo_inner_bottom_text h2 {
+  color: #000000;
+  line-height: 24px;
+  font-size:16px;
+  text-transform: initial;
+  font-weight: 400 !important;
+}
+.Page_gut_type_poo_inner_bottom_button {
+    max-width: 109px;
+    margin: 22px auto 0px;
+}  
+.Page_gut_type_poo_inner_bottom_button .product-card-button {
+    justify-content: center;
+} 
+
+.Page_gut_type_poo_inner_slider_details:not(.swiper-slide-active) {
+  opacity: 0.5;
+}
+.Page_gut_type_poo_inner_slider {
+  overflow: hidden;
+} 
+.Page_gut_type_poo_inner_slider .swiper-slide-active .Page_gut_type_poo_inner_slider_details_title p {
+  color: #008D9D;
+  font-weight: 700;
+  letter-spacing: -0.35px;
+}
+.Page_gut_type_poo_inner_slider .swiper-slide-active .Page_gut_type_poo_inner_slider_details_type {
+  background: #008D9D;
+}
+.Page_gut_type_poo_inner_slider .swiper-slide-active .Page_gut_type_poo_inner_slider_details_type p {
+  color: #fff;
+}
+.Page_gut_type_poo_inner_bottom_text {
+  display: none;
+}
+.Page_gut_type_poo_inner_bottom_text.active {
+  display: block;
+}
+
+.Page_gut_type_poo_inner_slider {
+  position: relative;
+}
+.Page_gut_type_poo_inner_slider .arrow {
+  width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 50%;
+    transform: translateY( -50%);
+    cursor: pointer;
+    background-color: transparent;
+    box-shadow: unset;
+    border-radius: 50%;
+    z-index: 2;
+}
+.Page_gut_type_poo_inner_slider .arrow svg path {
+  fill: #000;
+}
+.Page_gut_type_poo_inner_slider .swiper-arrow-prev {
+  left: 30px;
+}
+.Page_gut_type_poo_inner_slider .swiper-arrow-next {
+  right: 30px;
+}
+
+@media screen and (min-width: 768px) {
+  .Page_gut_type_poo_inner_new {
+    border-radius: 50px;
+  }  
+}
+@media screen and (max-width: 767px) {
+ .Page_gut_type_poo_inner_slider .swiper-arrow-next {
+    right: 0;
+}
+  .Page_gut_type_poo_inner_slider .arrow {
+    width: 40px;
+    height: 40px;
+}
+  .Page_gut_type_poo_inner_slider .swiper-arrow-prev {
+    left: 0;
+}
+  .Page_gut_type_poo_new {
+    padding: 0px 10px;
+  }
+  .Page_gut_type_poo_inner_slider_details_title p {
+    margin-top: 8px;
+    font-size: 14px;
+    line-height: 1.4;
+    letter-spacing: -0.35px;
+  }
+  .Page_gut_type_poo_inner_slider_details_image {
+    margin-bottom: 15px;
+  }
+  .Page_gut_type_poo_inner_slider_details_type {
+    padding: 3px 14px 2px;
+  }
+  .Page_gut_type_poo_inner_slider_details_type p {
+    font-size: 12px;
+  }
+  .Page_gut_type_poo_inner_slider_details_image {
+    padding-bottom: 70px;
+    max-width: 90px;
+    margin-bottom: 15px
+  }  
+  .Page_gut_type_poo_inner_bottom_text h2 {
+    font-size: 16px;
+  }
+  .Page_gut_type_poo_inner_bottom_details {
+    margin: 42px 0px 25px;
+  }  
+}
+</style>
+
+ <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/3.4.1/css/swiper.min.css"/>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.0.0/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/3.4.1/js/swiper.min.js"></script> 
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const bottomTexts = document.querySelectorAll('[js-bottom-text]');
+  
+    function updateActiveText(activeIndex) {
+      if (!bottomTexts || bottomTexts.length === 0) {
+        console.error('No elements found with [js-bottom-text].');
+        return;
+      }
+  
+      bottomTexts.forEach((text, index) => {
+        text.classList.toggle('active', index === activeIndex);
+      });
+    }
+  
+    const swiper = new Swiper('.Page_gut_type_poo_inner_slider', {
+      loop: true,
+      navigation: {
+        nextEl: '.swiper-arrow-next',
+        prevEl: '.swiper-arrow-prev',
+      },
+      centeredSlides: true,
+      spaceBetween: 32,
+      slidesPerView: 5,
+      pagination: {
+        clickable: true,
+      },
+      breakpoints: {
+        1920: {
+          slidesPerView: 5,
+          spaceBetween: 32,
+        },
+        1028: {
+          slidesPerView: 5,
+          spaceBetween: 32,
+        },
+        990: {
+          slidesPerView: 4,
+          spaceBetween: 20,
+        },
+        0: {
+          slidesPerView: 3,
+          spaceBetween: 20,
+        },
+      },
+      on: {
+        slideChange: function () {
+          console.log(this.realIndex, 'realIndex');
+          updateActiveText(this.realIndex);
+        },
+      },
+    });
+  
+    updateActiveText(swiper.realIndex);
+  });
+  
+  
+  
+  
+</script>

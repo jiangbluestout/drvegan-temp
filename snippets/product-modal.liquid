@@ -1,0 +1,31 @@
+{% comment %} Cart Drawer {% endcomment %}
+<transition
+  enter-active-class="transition-opacity ease-linear duration-300"
+  enter-from-class="opacity-0"
+  enter-to-class="opacity-100"
+  leave-active-class="transition-opacity ease-linear duration-300"
+  leave-from-class="opacity-100"
+  leave-to-class="opacity-0"
+>
+  <div v-cloak v-show="modal_visible" class="fixed inset-0 overflow-hidden z-40 !mt-0" role="dialog" aria-modal="true">
+    <div class="absolute inset-0 grid place-items-center overflow-hidden">
+      <div @click="setModalVisible" class="fixed inset-0 bg-black bg-opacity-25" aria-hidden="true"></div>
+      <transition
+        enter-active-class="transition transform ease-out duration-200"
+        enter-from-class="opacity-0"
+        enter-to-class="opacity-100"
+        leave-active-class="transition transform ease-in duration-150"
+        leave-from-class="opacity-100"
+        leave-to-class="opacity-0"
+      >
+        <div
+          v-show="modal_visible"
+          class="relative top-0 z-10 h-[100dvh] lg:max-h-[60dvh] w-[100vw] lg:max-w-[60vw] flex flex-col bg-white shadow-xl overflow-y-scroll"
+        >
+          {% render 'product-details', nutrition: nutrition, description: description, ingredients: ingredients %}
+        </div>
+      </transition>
+    </div>
+  </div>
+</transition>
+{% comment %} End Cart Drawer {% endcomment %}

@@ -1,0 +1,53 @@
+{% comment %} Start Search {% endcomment %}
+<transition
+  enter-active-class="ease-out duration-300"
+  enter-from-class="opacity-0"
+  enter-to-class="opacity-100"
+  leave-active-class="ease-in duration-200"
+  leave-from-class="opacity-100"
+  leave-to-class="opacity-0"
+>
+  <div
+    v-show="isSearchOpen"
+    class="fixed inset-0 z-50 overflow-y-auto p-4 sm:p-6 md:p-20"
+    role="dialog"
+    aria-modal="true"
+  >
+    <div
+      @click="setIsSearchOpen"
+      class="fixed inset-0 bg-gray-500 bg-opacity-25 transition-opacity"
+      aria-hidden="true"
+    ></div>
+    <transition
+      enter-active-class="ease-out duration-300"
+      enter-from-class="opacity-0 scale-95"
+      enter-to-class="opacity-100 scale-100"
+      leave-active-class="ease-in duration-200"
+      leave-from-class="opacity-100 scale-100"
+      leave-to-class="opacity-0 scale-95"
+    >
+      <div
+        v-show="isSearchOpen"
+        class="
+          max-xs:max-w-[98vw] max-sm:max-w-[94vw] max-h-[80dvh] md:max-w-2xl xl:max-w-3xl w-full
+          bg-white fixed z-50 inset-x-0 transition-all duration-300 mx-auto max-w-xl transform divide-y
+           divide-gray-100 overflow-hidden shadow-2xl ring-1 ring-black/5 flex flex-col
+        "
+      >
+        <div class="relative">
+          {% render 'icon-search', classes: 'pointer-events-none absolute top-3.5 left-3.5 size-5 text-gray-400' %}
+
+          <input
+            ref="searchInput"
+            @input="handleInput($event)"
+            type="text"
+            class="h-12 w-full border-0 bg-transparent pl-11 pr-4 text-black placeholder-gray-400 focus:ring-0"
+            placeholder="Search..."
+          >
+        </div>
+        <div ref="results" data-ref="results-header" hidden class="overflow-y-scroll p-4 flex-1 scrollbar-hidden"></div>
+      </div>
+    </transition>
+  </div>
+</transition>
+{% comment %} End Search {% endcomment %}

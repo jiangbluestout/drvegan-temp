@@ -1,0 +1,617 @@
+{
+  "sections": {
+    "17435038197a8a7743": {
+      "type": "apps",
+      "disabled": true,
+      "settings": {}
+    },
+    "1724860951425732fb": {
+      "type": "apps",
+      "settings": {}
+    },
+    "template": {
+      "type": "template-product",
+      "blocks": {
+        "title_PDK4mi": {
+          "type": "title",
+          "settings": {
+            "show_dosage": true
+          }
+        },
+        "prescription_hg6CDr": {
+          "type": "prescription",
+          "settings": {}
+        },
+        "rating": {
+          "type": "rating",
+          "disabled": true,
+          "settings": {}
+        },
+        "custom_html_n3LmzC": {
+          "type": "custom-html",
+          "settings": {
+            "html": "<!-- TrustBox widget - Product Mini MultiSource -->\n<div class=\"trustpilot-widget\" data-locale=\"en-GB\" data-template-id=\"577258fb31f02306e4e3aaf9\" data-businessunit-id=\"5eac057295915b000184274f\" data-style-height=\"24px\" data-style-width=\"100%\" data-sku=\"Hair-Saviour-024\" data-no-reviews=\"hide\" data-scroll-to-list=\"true\" data-style-alignment=\"left\">\n  <a href=\"https:\/\/uk.trustpilot.com\/review\/drvegan.com\" target=\"_blank\" rel=\"noopener\">Trustpilot<\/a>\n<\/div>\n<!-- End TrustBox widget -->"
+          }
+        },
+        "custom_html_LgANzK": {
+          "type": "custom-html",
+          "settings": {
+            "html": "\"Absolutely love this product, I'm a hairdresser and I'm obsessed.\" - Kat"
+          }
+        },
+        "benefits_ex6eBL": {
+          "type": "benefits",
+          "settings": {}
+        },
+        "description_iEbFzB": {
+          "type": "description",
+          "settings": {}
+        },
+        "highlights_wefrfn": {
+          "type": "highlights",
+          "settings": {}
+        },
+        "custom_html_WUWzyU": {
+          "type": "custom-html",
+          "disabled": true,
+          "settings": {
+            "html": "<meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <style>\n        \/* Reset default margin and padding for body and html *\/\n        body, html {\n            margin: 0;\n            padding: 0;\n            width: 100%; \/* Make sure the body takes up full width *\/\n            height: 100%; \/* Ensure the body covers the full height *\/\n        }\n\n        \/* Container to ensure the content doesn't overflow *\/\n        .container {\n            width: 100%; \/* Full width *\/\n            max-width: 600px; \/* Limit the width to 600px or adjust as needed *\/\n            margin: 0 auto; \/* Center the content horizontally *\/\n            padding: 0; \/* Remove any padding in the container *\/\n            box-sizing: border-box; \/* Ensure padding is included in the width *\/\n        }\n\n        .responsive-text {\n            font-size: inherit;  \/* Inherits font size from body *\/\n            padding: 20px;\n            text-align: center;\n            background-color: #75a68a;  \/* Color block background *\/\n            color: #ffffff;  \/* Text color *\/\n            border-radius: 10px;\n            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);  \/* Optional shadow for styling *\/\n            font-family: inherit;  \/* Inherits the font from the parent page *\/\n            margin: 0;  \/* Remove margin *\/\n        }\n\n        \/* Adjust font size for smaller screens *\/\n        @media (max-width: 768px) {\n            .responsive-text {\n                font-size: 1em; \/* 1em corresponds to the body font size *\/\n            }\n        }\n\n        @media (max-width: 480px) {\n            .responsive-text {\n                font-size: 0.9em; \/* Slightly smaller for small screens *\/\n            }\n        }\n    <\/style>\n    <title>Responsive Text Block<\/title>\n\n\n\n    <!-- Container to keep the block contained -->\n    <div class=\"container\">\n        <div class=\"responsive-text\">\n            Enjoy 25% OFF your first two months with code SAVIOUR25!\n        <\/div>\n    <\/div>"
+          }
+        },
+        "custom_html_FqFEn3": {
+          "type": "custom-html",
+          "disabled": true,
+          "settings": {
+            "html": "<meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <style>\n        body {\n            font-size: 16px;  \/* Adjust according to your body text size *\/\n            font-family: Arial, sans-serif; \/* Adjust to match your body font *\/\n        }\n\n        .responsive-text {\n            font-size: inherit;  \/* Inherits font size from body *\/\n            padding: 20px;\n            text-align: center;\n            background-color: #75a68a;  \/* Color block background *\/\n            color: #ffffff;  \/* Text color *\/\n            border-radius: 10px;\n            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);  \/* Optional shadow for styling *\/\n            font-family: inherit;  \/* Inherits the font from the parent page *\/\n        }\n\n        \/* Adjust font size for smaller screens *\/\n        @media (max-width: 768px) {\n            .responsive-text {\n                font-size: 1em; \/* 1em corresponds to the body font size *\/\n            }\n        }\n\n        @media (max-width: 480px) {\n            .responsive-text {\n                font-size: 0.9em; \/* Slightly smaller for small screens *\/\n            }\n        }\n    <\/style>\n    <title>Responsive Text Block<\/title>\n\n\n\n    <div class=\"responsive-text\">\n        Enjoy 25% OFF your first two months with code SAVIOUR25!\n    <\/div>"
+          }
+        },
+        "product_form_EQgwGz": {
+          "type": "product-form",
+          "settings": {
+            "bundles_button_text": "I'm in a bundle! Upgrade now to start saving"
+          }
+        },
+        "subscription_benefits_ixCnXB": {
+          "type": "subscription-benefits",
+          "disabled": true,
+          "settings": {
+            "heading": "Benefits of subscribing",
+            "image_1": "shopify:\/\/shop_images\/change_delivery.png",
+            "title_1": "Change the delivery frequency",
+            "image_2": "shopify:\/\/shop_images\/pause_subscription.png",
+            "title_2": "Delay or pause at any time",
+            "image_3": "shopify:\/\/shop_images\/cancel_anytime.png",
+            "title_3": "Cancel at any time"
+          }
+        },
+        "custom_html_aYNtCR": {
+          "type": "custom-html",
+          "disabled": true,
+          "settings": {
+            "html": "✅ Free UK Delivery • ✅ Hairdresser approved"
+          }
+        },
+        "tabs_twxJmB": {
+          "type": "tabs",
+          "settings": {}
+        },
+        "modal_WbQqbT": {
+          "type": "modal",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "title_PDK4mi",
+        "prescription_hg6CDr",
+        "rating",
+        "custom_html_n3LmzC",
+        "custom_html_LgANzK",
+        "benefits_ex6eBL",
+        "description_iEbFzB",
+        "highlights_wefrfn",
+        "custom_html_WUWzyU",
+        "custom_html_FqFEn3",
+        "product_form_EQgwGz",
+        "subscription_benefits_ixCnXB",
+        "custom_html_aYNtCR",
+        "tabs_twxJmB",
+        "modal_WbQqbT"
+      ],
+      "settings": {
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 16
+      }
+    },
+    "index_nutrient_amount_new_BzVa6F": {
+      "type": "Index-nutrient-amount-new",
+      "settings": {
+        "bg-color": "#f9fafb"
+      }
+    },
+    "product-features": {
+      "type": "product-features",
+      "settings": {
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 16,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background_color": "#ffffff"
+      }
+    },
+    "custom_html_VmRNq3": {
+      "type": "custom-html",
+      "settings": {
+        "custom_html": "<script type=\"text\/javascript\" src=\"https:\/\/testimonial.to\/js\/iframeResizer.min.js\"><\/script>\n\n<div style=\"display: flex; justify-content: center; align-items: center; height: 500px; width: 100%; margin: 0 auto;\">\n  <div style=\"padding-left: 20px; padding-right: 20px; width: 80%; max-width: 1280px;\">\n    <iframe id=\"testimonialto-carousel-dr-vegan-tag-hair-saviour-light\" class=\"testimonial-carousel\" src=\"https:\/\/embed-v2.testimonial.to\/carousel\/all\/dr-vegan?theme=light&amp;autoplay=off&amp;showmore=off&amp;one-row=on&amp;same-height=off&amp;tag=hair%20saviour&amp;arrowColor=9BA9B4&amp;column-scale=2.5\" frameborder=\"0\" scrolling=\"no\" width=\"100%\" height=\"500px\">\n    <\/iframe>\n  <\/div>\n<\/div>\n\n<script type=\"text\/javascript\">\n  iFrameResize({log: false, checkOrigin: false}, '#testimonialto-carousel-dr-vegan-tag-hair-saviour-light');\n<\/script>",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 16,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 16,
+        "background": "#ffffff"
+      }
+    },
+    "reviews": {
+      "type": "product-reviews",
+      "disabled": true,
+      "settings": {
+        "title": "Read customer reviews",
+        "button": "Read all reviews",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 16,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 16,
+        "background": "#ffffff"
+      }
+    },
+    "custom_html_mx9jNd": {
+      "type": "custom-html",
+      "disabled": true,
+      "settings": {
+        "custom_html": "<style>\n  .svg-wrapper {\n    display: flex;\n    justify-content: center; \n    align-items: center; \n    height: 100%; \n  }\n\n  .svg-container {\n    width: 200px; \n    height: auto; \n  }\n\n  @media (max-width: 768px) { \n    .svg-container {\n      width: 250px; \n    }\n  }\n\n  @media (min-width: 769px) { \n    .svg-container {\n      width: 300px; \n    }\n  }\n<\/style>\n\n<div class=\"svg-wrapper\">\n  <a href=\"https:\/\/uk.trustpilot.com\/review\/drvegan.com\" target=\"_blank\" rel=\"noopener noreferrer\">\n    <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0358\/4501\/3642\/files\/tp.svg?v=1734465238\" class=\"svg-container\" alt=\"Trustpilot Review\">\n  <\/a>\n<\/div>",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 16,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 16,
+        "background": "#ffffff"
+      }
+    },
+    "experts_recommendations_wqeytK": {
+      "type": "experts-recommendations",
+      "blocks": {
+        "recommendation_3WeGar": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/hair_saviour_before___after_square.jpg",
+            "comment": "I’ve only been taking it for 5 weeks and I can see a difference already! My hair is in much better condition, my nails have grown, my eyebrows have grown as have my eyelashes. I am so impressed.",
+            "name": "Lisa",
+            "position": ""
+          }
+        },
+        "recommendation_dBGpjm": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/hair_saviour_before___after_square_ruby.jpg",
+            "comment": "\"I have a noticeable amount of hair growth & my hair feels the healthiest it has been in ages!\"",
+            "name": "Ruby",
+            "position": ""
+          }
+        },
+        "recommendation_dL4mwE": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/rebecca_hair_saviour_before___after_square.jpg",
+            "comment": "I have taken Hair Saviour for a month now and my hair is already feeling smoother, sleeker, less frizzy and I can go much longer between washes without it getting greasy. With autoimmune illnesses and related meds, my hair is usually fine, brittle and falling out - genuinely feel this isn't the case anymore. Can't praise it enough!",
+            "name": "Rebecca",
+            "position": ""
+          }
+        },
+        "recommendation_A7mnWT": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/hair_saviour_before___after_square_soph.jpg",
+            "comment": "\"Absolutely love this product. After bleaching my hair for a couple of years and loosing my thickness as well as my natural curls, I tried everything. Nothing worked until I found hair saviour. In 4 weeks I have seen the biggest difference and am over the moon with my results\"",
+            "name": "Sophia",
+            "position": ""
+          }
+        }
+      },
+      "block_order": [
+        "recommendation_3WeGar",
+        "recommendation_dBGpjm",
+        "recommendation_dL4mwE",
+        "recommendation_A7mnWT"
+      ],
+      "settings": {
+        "title": "Real results",
+        "text_alignment": "text-center",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 16,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "research": {
+      "type": "product-research",
+      "settings": {
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32
+      }
+    },
+    "advantages": {
+      "type": "product-advantages",
+      "settings": {
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32
+      }
+    },
+    "media_logos_edQC4Y": {
+      "type": "media-logos",
+      "blocks": {
+        "logo_ezHQWX": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/vogue_media_logos.png",
+            "content": "\"Hair Saviour® is a game changer for the look of thicker, stronger and shinier hair and a must-add to your hair care routine.\""
+          }
+        },
+        "logo_kQhcaN": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/that_s_life_media_logos.png",
+            "content": "“We've been taking their Hair Saviour for five weeks now, and have already noticed our locks looking fuller and glossier!”"
+          }
+        },
+        "logo_AFtMBJ": {
+          "type": "logo",
+          "disabled": true,
+          "settings": {
+            "image": "shopify:\/\/shop_images\/vegan_choice_awards_media_logos.png",
+            "content": "If you're hesitant about trying this supplement or any other product from DR.VEGAN, I can assure you they are worth every penny!"
+          }
+        }
+      },
+      "block_order": [
+        "logo_ezHQWX",
+        "logo_kQhcaN",
+        "logo_AFtMBJ"
+      ],
+      "settings": {
+        "title": "",
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 48,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 40,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 40,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 40,
+        "background_color": "#f9fafb"
+      }
+    },
+    "faq": {
+      "type": "product-faq",
+      "blocks": {
+        "faq_8iJNmj": {
+          "type": "faq",
+          "repeater": "{{ product.metafields.product_metafields.faq.value }}",
+          "settings": {
+            "question": "{{ block.repeater.question.value }}",
+            "answer": "{{ block.repeater.answer | metafield_tag }}"
+          }
+        }
+      },
+      "block_order": [
+        "faq_8iJNmj"
+      ],
+      "settings": {
+        "title": "Questions? We have answers:"
+      }
+    },
+    "ingredients-slider": {
+      "type": "content-slider",
+      "blocks": {
+        "slide_rHGGLJ": {
+          "type": "slide",
+          "repeater": "{{ product.metafields.product_metafields.ingredients_slider.value }}",
+          "settings": {
+            "image": "{{ block.repeater.image.value }}",
+            "title": "{{ block.repeater.title.value }}",
+            "description": "{{ block.repeater.description | metafield_tag }}",
+            "url": "{{ block.repeater.url.value }}"
+          }
+        }
+      },
+      "block_order": [
+        "slide_rHGGLJ"
+      ],
+      "settings": {
+        "title": "Effective ingredients",
+        "text_alignment": "text-center",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "background": "#ffffff"
+      }
+    },
+    "timeline": {
+      "type": "product-timeline",
+      "settings": {
+        "title": "What to look forward to",
+        "padding_top": 48,
+        "padding_bottom": 48
+      }
+    },
+    "incentives_NB6T6t": {
+      "type": "incentives",
+      "blocks": {
+        "block_bg4ajc": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/cancel_anytime.png",
+            "title": "Cancel at any time",
+            "content": "With no fee, all online in your account. No ties, no contracts."
+          }
+        },
+        "block_PqcEGK": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/change_delivery.png",
+            "title": "Change the delivery frequency",
+            "content": "Select a frequency that suits you, between 28-90 days."
+          }
+        },
+        "block_XWVKVq": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/pause_subscription.png",
+            "title": "Delay or pause at any time",
+            "content": "If you need to, we understand you may want a break."
+          }
+        }
+      },
+      "block_order": [
+        "block_bg4ajc",
+        "block_PqcEGK",
+        "block_XWVKVq"
+      ],
+      "settings": {
+        "title": "Subscribe and save 15%",
+        "content": "When you subscribe to any DR.VEGAN® supplement, you're in complete control.",
+        "button": "Learn more",
+        "link": "https:\/\/drvegan.com\/pages\/dr-vegan-subscriptions",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_margin_top": 16,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "product-upsells": {
+      "type": "product-upsells",
+      "settings": {
+        "title": "Frequently paired with...",
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16
+      }
+    },
+    "call-to-action-AshwSs": {
+      "type": "product-call-to-action",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/page_blocks_diet_profile_new_aug_24.jpg",
+        "image_mobile": "shopify:\/\/shop_images\/page_blocks_mobile_aug_24.jpg",
+        "title": "<br>NOT SURE WHAT YOUR DIET IS MISSING?",
+        "description": "Discover the nutrients your body needs and what it may be missing with our free Diet Profile.",
+        "button": "Create your free Diet Profile",
+        "link": "shopify:\/\/pages\/virtual-nutritionist",
+        "text_alignment": "left",
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 16,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "text_color": "#ffffff",
+        "button_color": "#ffffff",
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "text_color_mobile": "#ffffff",
+        "button_color_mobile": "#ffffff"
+      }
+    },
+    "call-to-action-8iJNmj": {
+      "type": "product-call-to-action",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/page_blocks_sustainability_new_aug_24.jpg",
+        "image_mobile": "shopify:\/\/shop_images\/page_blocks_mobile_sustainablity_aug_24.jpg",
+        "title": "PLANET POSITIVE",
+        "description": "<strong>\"Sustainable packaging too which is important as most places use too much plastic!\"<\/strong><p> - Jakob, DR.VEGAN® customer.<\/p><p>\n<br>It's easy to make the right choice and help protect our planet. Our customers have already helped save over 20 tonnes of plastic waste.<\/p>",
+        "button": "",
+        "link": "",
+        "text_alignment": "right",
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 16,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "text_color": "#ffffff",
+        "button_color": "#ffffff",
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "text_color_mobile": "#ffffff",
+        "button_color_mobile": "#ffffff"
+      }
+    },
+    "articles-slider": {
+      "type": "content-slider",
+      "blocks": {
+        "slide_fHnFTD": {
+          "type": "slide",
+          "repeater": "{{ product.metafields.product_metafields.articles_slider.value }}",
+          "settings": {
+            "image": "{{ block.repeater.image.value }}",
+            "title": "{{ block.repeater.title.value }}",
+            "description": "{{ block.repeater.description | metafield_tag }}",
+            "url": "{{ block.repeater.url.value }}"
+          }
+        }
+      },
+      "block_order": [
+        "slide_fHnFTD"
+      ],
+      "settings": {
+        "title": "Hear from our expert nutritionists",
+        "text_alignment": "text-center",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "background": "#ffffff"
+      }
+    },
+    "logo-clouds": {
+      "type": "logo-clouds",
+      "disabled": true,
+      "settings": {
+        "title": "As seen in..."
+      }
+    },
+    "case_studies_9GQjBg": {
+      "type": "case-studies",
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32
+      }
+    },
+    "rich_text_fbeEpC": {
+      "type": "rich-text",
+      "settings": {
+        "title": "Read customer reviews",
+        "content": "",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "custom_html_6RViGQ": {
+      "type": "custom-html",
+      "settings": {
+        "custom_html": "<style>\n  .trustpilot-container {\n    padding-left: 70px;\n    padding-right: 70px;\n    margin: 0 auto;\n    max-width: 1280px;\n  }\n\n  @media (max-width: 430px) {\n    .trustpilot-container {\n      padding-left: 40px;\n      padding-right: 40px;\n    }\n\n<\/style>\n\n<div class=\"trustpilot-container\">\n<!-- TrustBox widget - Product Reviews MultiSource SEO -->\n<div class=\"trustpilot-widget\" data-locale=\"en-GB\" data-template-id=\"5763bccae0a06d08e809ecbb\" data-businessunit-id=\"5eac057295915b000184274f\" data-style-height=\"700px\" data-style-width=\"100%\" data-sku=\"Hair-Saviour-024\" data-name=\"Hair Saviour®\" data-review-languages=\"en\" data-no-reviews=\"hide\" data-fullwidth=\"true\">\n  <a href=\"https:\/\/uk.trustpilot.com\/review\/drvegan.com\" target=\"_blank\" rel=\"noopener\">Trustpilot<\/a>\n<\/div>\n<!-- End TrustBox widget -->\n<\/div>",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 16,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 16,
+        "background": "#ffffff"
+      }
+    }
+  },
+  "order": [
+    "17435038197a8a7743",
+    "1724860951425732fb",
+    "template",
+    "index_nutrient_amount_new_BzVa6F",
+    "product-features",
+    "custom_html_VmRNq3",
+    "reviews",
+    "custom_html_mx9jNd",
+    "experts_recommendations_wqeytK",
+    "research",
+    "advantages",
+    "media_logos_edQC4Y",
+    "faq",
+    "ingredients-slider",
+    "timeline",
+    "incentives_NB6T6t",
+    "product-upsells",
+    "call-to-action-AshwSs",
+    "call-to-action-8iJNmj",
+    "articles-slider",
+    "logo-clouds",
+    "case_studies_9GQjBg",
+    "rich_text_fbeEpC",
+    "custom_html_6RViGQ"
+  ]
+}

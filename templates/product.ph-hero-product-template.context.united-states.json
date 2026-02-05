@@ -1,0 +1,12 @@
+{
+  "parent": "product.ph-hero-product-template.json",
+  "context": {
+    "market": "united-states"
+  },
+  "sections": {
+    "template": {
+      "settings": {},
+      "blocks": {}
+    }
+  }
+}

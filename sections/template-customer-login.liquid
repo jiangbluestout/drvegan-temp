@@ -1,0 +1,220 @@
+<div class="flex flex-col justify-start py-6 2xl:py-12 sm:px-6 lg:px-8">
+  {% comment %}
+    {%- for currency in shop.enabled_currencies -%}
+      <p>{{ currency.iso_code }} ({{ currency.symbol }})</p>
+    {%- endfor -%}
+  {% endcomment %}
+  <div id="account-recover" class="data-[active]:block hidden">
+    <div class="sm:mx-auto sm:w-full sm:max-w-md px-4">
+      <h2 class="mt-6 text-center h2 text-gray-900">Recover your password</h2>
+      <p class="mt-2 text-center text-gray-600">
+        {{ 'customer.login.page_subheading_html' | t: url: routes.account_register_url }}
+      </p>
+    </div>
+
+    <div class="mt-8 sm:mx-auto sm:w-full sm:max-w-md ">
+      <div class="py-8 px-4 sm:px-10 bg-white">
+        {% form 'recover_customer_password', data-shopify-captcha: "true" %}
+          {% if form.errors %}
+            <div class="rounded-md bg-red/10 p-4">
+              <div class="flex">
+                <div class="flex-shrink-0">
+                  {% render 'icon-x-circle', classes: 'size-5 text-red/40' %}
+                </div>
+                <div class="ml-3">
+                  <h3 class="text-sm font-medium text-red">
+                    There were {{ form.errors.size }} errors with your submission
+                  </h3>
+                  <div class="mt-2 text-sm text-red/70">
+                    <ul role="list" class="list-disc space-y-1">
+                      {% for field in form.errors %}
+                        <li>{{ form.errors.messages[field] }}</li>
+                      {% endfor %}
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          {% endif %}
+          {% if form.posted_successfully? %}
+            <div class="relative bg-white px-4 pt-5 pb-4 text-left overflow-hidden col-span-full transform transition-all sm:my-8 sm:p-6">
+              <div>
+                <div class="mx-auto flex items-center justify-center h-12 w-12 rounded-full bg-green/10">
+                  {% render 'icon-check', classes: 'size-5 text-green' %}
+                </div>
+                <div class="mt-3 text-center sm:mt-5">
+                  <h4 class="h4 text-gray-900">We have sent you an email with a link to reset your password!</h4>
+                </div>
+              </div>
+            </div>
+          {% else %}
+            <div class="{% if form.errors %}mt-6{% endif %} mb-6">
+              <label for="email" class="block text-sm font-medium text-gray-700">Email address</label>
+              <input
+                name="email"
+                type="email"
+                autocomplete="email"
+                autocorrect="off"
+                autocapitalize="off"
+                required
+                class="mt-1 appearance-none block w-full px-3 py-2 border border-gray-300 shadow-sm rounded-sm placeholder-gray-400 focus:outline-none focus:ring-teal focus:border-teal sm:text-sm"
+              >
+            </div>
+
+            <button
+              type="submit"
+              class="w-full flex justify-center py-2 px-4 border border-transparent shadow-sm rounded-sm text-sm font-medium text-white bg-teal hover:bg-opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-teal"
+            >
+              Reset Password
+            </button>
+          {% endif %}
+        {% endform %}
+        <div class="mt-4 text-center">
+          <button type="button" class="text-sm font-medium text-teal hover:text-teal/95">
+            Back to login<span aria-hidden="true"> →</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="account-login" class="data-[active]:hidden block">
+    <div class="sm:mx-auto sm:w-full sm:max-w-md px-4">
+      <h2 class="mt-6 text-center h2 text-gray-900">{{ 'customer.login.page_heading' | t }}</h2>
+      <p class="mt-2 text-center text-gray-600">
+        {{ 'customer.login.page_subheading_html' | t: url: routes.account_register_url }}
+      </p>
+    </div>
+
+    <div class="sm:mx-auto sm:w-full sm:max-w-md">
+      <div class="bg-white px-4 rounded-sm sm:px-10">
+        {% form 'recover_customer_password', data-shopify-captcha: "true" %}
+          {% if form.posted_successfully? %}
+              <div class="relative bg-white px-4 pb-4 text-left overflow-hidden col-span-full transform transition-all sm:my-8">
+              <div>
+                <div class="mx-auto flex items-center justify-center h-12 w-12 rounded-full bg-green/10">
+                  {% render 'icon-check', classes: 'size-5 text-green' %}
+                </div>
+                <div class="mt-3 text-center sm:mt-5">
+                  <h4 class="h4 text-gray-900"> {{ 'customer.login.error_message' | t }}</h4>
+                </div>
+              </div>
+            </div>
+          {% endif %}
+        {% endform %}
+        {% form 'customer_login', data-shopify-captcha: "true", return_to: routes.account_url %}
+          {% if form.errors %}
+            <div class="rounded-md bg-red/10 p-4">
+              <div class="flex">
+                <div class="flex-shrink-0">
+                  {% render 'icon-x-circle', classes: 'size-5 text-red/40' %}
+                </div>
+                <div class="ml-3">
+                  <h3 class="text-sm font-medium text-red">
+                    There were {{ form.errors.size }} errors with your submission
+                  </h3>
+                  <div class="mt-2 text-sm text-red/70">
+                    <ul role="list" class="list-disc space-y-1">
+                      {% for field in form.errors %}
+                        <li>{{ form.errors.messages[field] }}</li>
+                      {% endfor %}
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          {% endif %}
+          <div
+            {% if form.errors %}
+              class="mt-6"
+            {% endif %}
+          >
+            <label for="email" class="block text-sm font-medium text-gray-700">Email address</label>
+            <input
+              name="customer[email]"
+              type="email"
+              autocomplete="email"
+              autocorrect="off"
+              autocapitalize="off"
+              required
+              class="mt-1 appearance-none block w-full px-3 py-2 border border-gray-300 shadow-sm rounded-sm placeholder-gray-400 focus:outline-none focus:ring-teal focus:border-teal sm:text-sm"
+            >
+          </div>
+
+          <div class="mt-6">
+            <label for="password" class="block text-sm font-medium text-gray-700">Password</label>
+            <input
+              name="customer[password]"
+              type="password"
+              autocomplete="current-password"
+              required
+              class="mt-1 appearance-none block w-full px-3 py-2 border border-gray-300 shadow-sm rounded-sm placeholder-gray-400 focus:outline-none focus:ring-teal focus:border-teal sm:text-sm"
+            >
+          </div>
+
+          <div class="flex justify-end mt-6">
+            <button
+              type="button"
+              tabindex="-1"
+              class="mb-6 text-sm font-medium text-teal"
+            >
+              {{ 'customer.login.forgot_password' | t }}
+            </button>
+          </div>
+          <button
+            type="submit"
+            class="w-full flex justify-center py-2 px-4 border border-transparent shadow-sm rounded-sm text-sm font-medium text-white bg-teal hover:bg-opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-teal"
+          >
+            {{ 'general.form_buttons.sign_in' | t }}
+          </button>
+        {% endform %}
+
+        <div class="mt-6">
+          <div class="relative">
+            <div class="absolute inset-0 flex items-center">
+              <div class="w-full h-px border-t border-gray-300">&nbsp;</div>
+            </div>
+            <div class="relative flex justify-center text-sm">
+              <span class="px-2 bg-white text-gray-500"> or </span>
+            </div>
+          </div>
+
+          <div class="mt-6">
+            <div class="relative group flex items-center gap-3">
+              <div class="flex-shrink-0">
+                <span class="inline-flex items-center justify-center h-14 w-14 bg-orange rounded-sm">
+                  {% render 'icon-subscription' %}
+                </span>
+              </div>
+              <div class="min-w-0 flex-1">
+                <div class="text-sm font-medium text-gray-900">
+                  <a href="/tools/recurring/get-subscription-access">
+                    <span class="absolute inset-0" aria-hidden="true"></span>
+                    {{ 'customer.login.subscription_management_heading' | t }}
+                  </a>
+                </div>
+                <p class="text-sm text-gray-500 font-light">
+                  {{ 'customer.login.subscription_management_description' | t }}
+                </p>
+              </div>
+              <div class="flex-shrink-0 self-center">
+                <svg
+                  class="h-5 w-5 text-gray-400 group-hover:text-gray-500"
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd" />
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <small class="block text-gray-500 text-xs text-center py-4">
+    {{- 'shopify.online_store.spam_detection.disclaimer_html' | t -}}
+  </small>
+</div>

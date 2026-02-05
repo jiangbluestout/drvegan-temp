@@ -1,0 +1,100 @@
+{
+  "shopify": {
+    "checkout": {
+      "payment": {
+        "vipps_label": "VIPS",
+        "kcp_creditcard_label": "Tarjeta de crédito KCP"
+      }
+    }
+  },
+  "general": {
+    "404": {
+      "title": "Extraviado",
+      "subtext_html": "La página que buscabas no existe"
+    },
+    "form_buttons": {
+      "sign_in": "Iniciar sesión",
+      "sign_up": "Inscribirse",
+      "newsletter": "Iniciar sesión",
+      "cancel": "Cancelar",
+      "create_address": "Crear dirección",
+      "delete_address": "Eliminar dirección",
+      "edit": "Editar",
+      "delete": "Borrar",
+      "back_to_account_html": "Volver a la cuenta"
+    },
+    "header": {
+      "sign_in": "Iniciar sesión",
+      "logout": "Finalizar la sesión",
+      "create_account": "Crear una cuenta",
+      "account": "Cuenta",
+      "search_placeholder": "Buscar..."
+    },
+    "footer": {
+      "brand_statement": "Creemos en mejorarnos a nosotros mismos y al planeta. Nuestra misión es aportar claridad, simplicidad y ética a su nutrición y suplementos.",
+      "newsletter_heading": "Suscríbete a nuestro boletín",
+      "newsletter_description": "Las últimas noticias, artículos y recursos, enviados a su bandeja de entrada.",
+      "section_heading": "Referencia de amigos",
+      "section_description_html": "Recomiende a un amigo. Obtenga un 30 % de descuento en su próximo pedido y regale a su amigo un 30 % de descuento en su primer pedido. Aplica únicamente a pedidos de \"Compra única\". <a href=\"&lt;span%20class='notranslate'&gt;{{%20url%20}}&lt;\/span&gt;\" class=\"font-bold text-white whitespace-nowrap\">Cree una cuenta ahora <span>→<\/span><\/a>",
+      "company": "© 2024, {{ shop }} , Número de empresa 12476870"
+    }
+  },
+  "products": {
+    "product_card": {
+      "quick_view": "Vista rápida"
+    }
+  },
+  "cart": {
+    "drawer": {
+      "heading": "Cesta",
+      "empty": "¡Aún no hay productos en el carrito!",
+      "shipping_and_taxes": "Los gastos de envío e impuestos se calculan al finalizar la compra.",
+      "basket_route": "Ir a la cesta",
+      "checkout_route": "Verificar"
+    },
+    "message": {
+      "title": "Lata de pastillas gratis",
+      "description": "Si es la primera vez que se suscribe, recibirá su pastillero recargable gratis en su primer pedido."
+    }
+  },
+  "customer": {
+    "account": {
+      "addresses_route": "Administrar direcciones",
+      "diet_profile_heading": "Perfil de dieta",
+      "diet_profile_create": "Vea los resultados de su perfil de dieta más reciente.",
+      "diet_profile_update": "Descubre los nutrientes que aporta tu dieta y lo que necesita tu cuerpo.",
+      "diet_profile_create_button": "Crear perfil de dieta",
+      "diet_profile_update_button": "Actualizar perfil de dieta",
+      "diet_profile_view_button": "Ver perfil de dieta",
+      "subscriptions_heading": "Suscripciones",
+      "subscriptions": "Acceda a su portal de clientes para editar y administrar sus suscripciones.",
+      "subscriptions_button": "Administrar suscripciones",
+      "friends_referral_heading": "Referencia de amigos",
+      "friends_referral": "Recomiende a un amigo. Obtenga un 30 % de descuento en su próximo pedido y regale a su amigo un 30 % de descuento en su primer pedido. Válido solo para pedidos de \"Compra única\".",
+      "friends_referral_button": "Recomendar a un amigo",
+      "no_orders_heading": "No hay pedidos todavía",
+      "no_orders": "Comience revisando nuestra gama de nutrientes."
+    },
+    "login": {
+      "page_heading": "Inicia sesión en tu cuenta",
+      "page_subheading_html": "O <a href=\"&lt;span%20class='notranslate'&gt;{{%20url%20}}&lt;\/span&gt;\" class=\"font-medium text-teal\">crea una cuenta ahora<\/a>",
+      "forgot_password": "¿Olvidaste tu contraseña?",
+      "form_button": "Iniciar sesión",
+      "subscription_management_heading": "Gestión de suscripciones",
+      "subscription_management_description": "¿Tiene problemas para administrar su suscripción?"
+    },
+    "register": {
+      "page_heading": "Regístrate para recibir tus suplementos personalizados",
+      "page_subheading_html": "Si ya tienes una cuenta <a href=\"&lt;span%20class='notranslate'&gt;{{%20url%20}}&lt;\/span&gt;\" class=\"font-medium text-teal\">inicia sesión aquí<\/a> "
+    },
+    "addresses": {
+      "default_address": "Dirección predeterminada",
+      "set_as_default_address": "Establecer como dirección predeterminada",
+      "create_address_button": "Crear una nueva dirección",
+      "create_address_form_heading": "Crear dirección",
+      "create_address_form_description": "Utilice una dirección permanente donde pueda recibir correo.",
+      "delete_address_popup_heading": "Eliminar dirección",
+      "delete_address_popup_description": "¿Está seguro de que desea eliminar esta dirección? Los datos de su dirección se eliminarán de nuestros servidores de forma permanente. Esta acción no se puede deshacer."
+    }
+  }
+}

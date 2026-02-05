@@ -1,0 +1,65 @@
+{{ 'Page-gut-punch-top-banner-new.css' | asset_url | stylesheet_tag }}
+
+{% if section.settings.desktop-image != blank or section.settings.mobile-image != blank %}
+  <div class="Page_gut_page_top_banner_new">
+    <div class="Page_gut_page_top_banner_inner_new">
+      {% if section.settings.desktop-image != blank or section.settings.desktop_video != blank %}
+        <div class="Page_gut_page_top_banner_desktop_image_new">
+          {%- if section.settings.desktop_video != blank -%}
+            {{ section.settings.desktop_video | video_tag: controls: false , autoplay: true, playsinline: true ,loop: true ,image_size: '1100x' }}
+          {%- else -%}
+            {% if section.settings.desktop-image != blank %}
+              <img class="Page_gut_page_top_banner_desktop_image" src="{{ section.settings.desktop-image | img_url: 'master' }}">
+            {% endif %}
+          {%- endif -%}
+        </div>
+      {%- endif -%}
+      
+      {% if section.settings.mobile-image != blank or section.settings.mobile_video != blank %}
+      <div class="Page_gut_page_top_banner_mobile_image_new">
+        {%- if section.settings.mobile_video != blank -%}
+          {{ section.settings.mobile_video | video_tag: controls: false , autoplay: true, playsinline: true ,loop: true,image_size: '500x' }}
+        {%- else -%}
+          {% if section.settings.mobile-image != blank %}
+            <img class="Page_gut_page_top_banner_mobile_image" src="{{ section.settings.mobile-image | img_url: 'master' }}">
+          {% endif %}
+        {%- endif -%}
+      </div>
+      {% endif %}
+    </div>
+  </div>
+{% endif %}
+
+
+{% schema %}
+  {
+    "name": "Gut Punch Top Banner",
+    "settings": [
+      {
+        "type": "image_picker",
+        "id": "desktop-image",
+        "label": "Desktop Image"
+      },
+      {
+        "type": "video",
+        "id": "desktop_video",
+        "label": "Desktop Video"
+      },
+      {
+        "type": "image_picker",
+        "id": "mobile-image",
+        "label": "Mobile Image"
+      },
+      {
+        "type": "video",
+        "id": "mobile_video",
+        "label": "Mobile video"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Gut Punch Top Banner"
+      }
+    ]
+  }
+{% endschema %}

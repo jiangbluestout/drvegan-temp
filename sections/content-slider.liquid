@@ -1,0 +1,216 @@
+{% liquid
+  assign text_alignment = section.settings.text_alignment
+  assign title = section.settings.title | replace: '®', '<sup>®</sup>'
+  assign background_brightness = section.settings.background | color_brightness
+  assign blocks_count = section.blocks.size
+  case blocks_count
+    when 1
+      assign data_track_action_classes = '!hidden'
+    when 2
+      assign data_track_action_classes = 'sm:!hidden'
+    when 3
+      assign data_track_action_classes = 'lg:!hidden'
+    when 4
+      assign data_track_action_classes = 'xl:!hidden'
+  endcase
+%}
+{% if blocks_count > 0 %}
+  <div id="{{ section.settings.custom_ID }}"
+    style="
+      --desktop-padding-top: {{ section.settings.desktop_padding_top | append: 'px' }};
+      --desktop-padding-bottom: {{ section.settings.desktop_padding_bottom | append: 'px' }};
+      --mobile-padding-top: {{ section.settings.mobile_padding_top | append: 'px' }};
+      --mobile-padding-bottom: {{ section.settings.mobile_padding_bottom | append: 'px' }};
+      --background-color: {{ section.settings.background }};
+    "
+    class="group bg-[var(--background-color)] pb-[var(--mobile-padding-bottom)] pt-[var(--mobile-padding-top)] lg:pb-[var(--desktop-padding-bottom)] lg:pt-[var(--desktop-padding-top)]"
+  >
+    <content-slider class="mx-auto block max-w-6xl space-y-6 2xl:max-w-7xl {% if background_brightness > 186 %}text-black{% else %}text-white{% endif %}">
+      <div class="relative">
+        <h2 class="max-lg:px-6 max-lg:!pe-24 max-md:px-4 md:text-center">{{ title }}</h2>
+        <div class="{{ data_track_action_classes }} absolute right-0 top-1/2 mx-auto flex w-fit -translate-y-1/2 items-center gap-1.5 max-xl:right-4 xl:gap-4">
+          <button
+            aria-label="Previous slide"
+            data-track-action="prev"
+            class="p-2 opacity-100 transition-all focus-visible:outline-none disabled:opacity-50"
+          >
+            {% render 'icon-chevron-left', classes: 'size-6 pointer-events-none text-gray-700' %}
+          </button>
+          <button
+            aria-label="Next slide"
+            data-track-action="next"
+            class="p-2 opacity-100 transition-all focus-visible:outline-none disabled:opacity-50"
+          >
+            {% render 'icon-chevron-right', classes: 'size-6 pointer-events-none text-gray-700' %}
+          </button>
+        </div>
+      </div>
+      {% assign block_size = section.blocks.size %}
+      <div
+        data-track
+        class="scrollbar-hidden mx-auto grid max-w-6xl snap-x snap-mandatory auto-cols-[minmax(calc(100%_-_1rem),_1fr)] grid-flow-col gap-4 overflow-x-scroll max-xl:scroll-ps-6 max-xl:px-6 max-md:scroll-ps-4 max-md:px-4 sm:auto-cols-[minmax(calc((100%_-_1rem)/2),_1fr)] lg:max-xl:auto-cols-[minmax(calc((100%_-_2rem)/3),_1fr)] xl:auto-cols-[minmax(calc((100%_-_3rem)/4),_1fr)] 2xl:max-w-7xl {% if block_size < 4 %} ing_pdp_wrap {% endif %}"
+      >
+        
+        {% for block in section.blocks %}
+          {% liquid
+            assign item = block.settings
+            assign title = item.title | replace: '®', '<sup>®</sup>'
+            assign description = item.description | replace: '®', '<sup>®</sup>'
+            assign link = item.url
+            if forloop.first and forloop.length == 1
+              assign slide_margin_classes = 'sm:mx-auto'
+            elsif forloop.first and forloop.length > 1
+              assign slide_margin_classes = 'md:ml-auto'
+            elsif forloop.last
+              assign slide_margin_classes = 'md:mr-auto'
+            else
+              assign slide_margin_classes = 'md:mx-auto'
+            endif
+          %}
+          
+          <div class="flex snap-start flex-col sm:min-w-[17.25rem] sm:max-w-[26rem] {{ slide_margin_classes }}  {% if block_size < 4 %} custom__product__ing {% endif %}">
+            {% if link %}<a href="{{ link }}">{% endif %}
+            {{
+              item.image
+              | image_url: width: 1024
+              | image_tag: class: 'aspect-square object-center object-cover w-full'
+            }}
+            {% if link %}</a>{% endif %}
+            <div class="flex-1 space-y-3 p-4 {{ text_alignment }}">
+              {% if link %}
+                {{ title | link_to: link, class: 'h4' }}
+              {% else %}
+                <h4 class="">{{ title }}</h4>
+              {% endif %}
+              <div class="content">{{ description }}</div>
+            </div>
+          </div>
+        {% endfor %}
+      </div>
+    </content-slider>
+  </div>
+{% endif %}
+
+{% schema %}
+{
+  "name": "Content slider",
+  "tag": "section",
+  "class":"customer-logout-state",
+  "settings": [
+    {
+      "type": "text",
+      "id": "custom_ID",
+      "label": "Add Custom ID"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title"
+    },
+    {
+      "type": "header",
+      "content": "Styling"
+    },
+    {
+      "type": "select",
+      "id": "text_alignment",
+      "label": "Text alignment",
+      "options": [
+        {
+          "value": "text-left",
+          "label": "Left"
+        },
+        {
+          "value": "text-center",
+          "label": "Center"
+        },
+        {
+          "value": "text-right",
+          "label": "Right"
+        }
+      ],
+      "default": "text-center"
+    },
+    {
+      "type": "range",
+      "id": "desktop_padding_top",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Desktop padding top",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "desktop_padding_bottom",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Desktop padding bottom",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_top",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Mobile padding top",
+      "default": 32
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_bottom",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Mobile padding bottom",
+      "default": 32
+    },
+    {
+      "type": "color",
+      "id": "background",
+      "label": "Background",
+      "default": "#ffffff"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "slide",
+      "name": "Slide",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title"
+        },
+        {
+          "type": "richtext",
+          "id": "description",
+          "label": "Description"
+        },
+        {
+          "type": "url",
+          "id": "url",
+          "label": "Link"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Content slider",
+      "settings": {}
+    }
+  ]
+}
+{% endschema %}

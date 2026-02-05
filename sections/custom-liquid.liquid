@@ -1,0 +1,82 @@
+<div
+  style="
+    --desktop-padding-top: {{ section.settings.desktop_padding_top | append: 'px' }};
+    --desktop-padding-bottom: {{ section.settings.desktop_padding_bottom | append: 'px' }};
+    --mobile-padding-top: {{ section.settings.mobile_padding_top | append: 'px' }};
+    --mobile-padding-bottom: {{ section.settings.mobile_padding_bottom | append: 'px' }};
+    --background-color: {{ section.settings.background }};
+  "
+  class="bg-[var(--background-color)] pb-[var(--mobile-padding-bottom)] pt-[var(--mobile-padding-top)] lg:pb-[var(--desktop-padding-bottom)] lg:pt-[var(--desktop-padding-top)]"
+>
+  {{ section.settings.custom_liquid }}
+</div>
+
+{% schema %}
+{
+  "name": "Custom Liquid",
+  "tag": "section",
+  "settings": [
+    {
+      "type": "liquid",
+      "id": "custom_liquid",
+      "label": "Custom Liquid"
+    },
+    {
+      "type": "header",
+      "content": "Styling"
+    },
+    {
+      "type": "range",
+      "id": "desktop_padding_top",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Desktop padding top",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "desktop_padding_bottom",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Desktop padding bottom",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_top",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Mobile padding top",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_bottom",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Mobile padding bottom",
+      "default": 0
+    },
+    {
+      "type": "color",
+      "id": "background",
+      "label": "Background",
+      "default": "#ffffff"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Custom Liquid",
+      "settings": {}
+    }
+  ]
+}
+{% endschema %}

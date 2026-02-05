@@ -1,0 +1,12 @@
+{
+  "parent": "product.meno-w-disclaimer.json",
+  "context": {
+    "market": "united-states"
+  },
+  "sections": {
+    "template": {
+      "settings": {},
+      "blocks": {}
+    }
+  }
+}

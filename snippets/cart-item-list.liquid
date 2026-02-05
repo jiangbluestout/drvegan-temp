@@ -1,0 +1,33 @@
+<div id="cart-item-list" class="space-y-4">
+  {% unless cart.empty? and title or description %}
+    <div class="px-4 py-2.5 bg-teal/10 text-teal rounded-sm">
+      {%- if title != blank -%}
+        <p class="font-medium">{{ title | replace: '®', '<sup>®</sup>' }}</p>
+      {%- endif -%}
+      {%- if description != blank -%}
+        <p class="font-normal">{{ description | replace: '®', '<sup>®</sup>' }}</p>
+      {%- endif -%}
+    </div>
+  {% endunless %}
+  <div class="divide-y divide-gray-200">
+    {% if cart != empty %}
+      {%- for item in cart.items -%}
+        {% render 'cart-item', item: item %}
+      {%- endfor -%}
+    {% else %}
+      <div class="flex flex-col items-center justify-center border-2 border-dashed py-6 rounded-sm">
+        {% render 'icon-shopping-bag', classes: 'size-12 text-gray-500' %}
+        <p class="col-[1] row-[1] mt-2 mb-2 text-center">{{ 'cart.drawer.empty_cart' | t | replace: '[br]', '<br>' }}
+        </p>
+        <a href="{{ 'cart.drawer.view_now_link' | t }}" class="view-now-link product-card-button group">Try now</a>
+      </div>
+    {% endif %}
+  </div>
+</div>
+<style>
+.view-now-link {
+    width:25%;
+    display: block;
+    text-align: center;
+}
+</style>

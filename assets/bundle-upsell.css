@@ -1,0 +1,145 @@
+  .bundle-upsell-wrapper { width: 100%; }
+      .bundle-upsell-heading{
+        font-weight: 800;
+        letter-spacing: .02em;
+        text-transform: uppercase;
+        margin: 0 0 14px 0;
+        font-size: 16px;
+      }
+      .bundle-upsell-carousel{
+        display: flex;
+        gap: 14px;
+        overflow:hidden;
+        overflow-x: auto;
+        padding-bottom: 6px;
+        width: 100%;
+        max-width:650px;
+      }
+      .bundle-upsell-carousel::-webkit-scrollbar{ height: 6px; }
+
+      .bundle-upsell-card{
+        min-width: 340px;
+      }
+
+      .bundle-upsell-card-inner{
+        border: 1px solid #C9C8C8;
+        border-radius: 18px;
+        padding: 16px;
+        display: grid;
+        grid-template-columns: 110px 1fr;
+        gap: 14px;
+        background: #fff;
+        height: 100%;
+      }
+
+      .bundle-upsell-image{
+        display:block;
+        width:110px;
+        height:auto;
+        border-radius: 10px;
+        object-fit: cover;
+      }
+
+      .bundle-upsell-title{
+        font-size: 16px;
+        line-height: 1.15;
+        font-weight: 600;
+        
+      }
+
+      .bundle-upsell-prices{
+        display:flex;
+        align-items: baseline;
+        gap: 10px;
+        margin: 6px 0;
+      }
+
+      .bundle-upsell-price-now{
+        font-weight: 600;
+        color: #000;
+        font-size: 16px;
+      }
+
+      .bundle-upsell-price-was{
+        font-weight: 400;
+        color: #8B8B8B;
+        font-size: 16px;
+        text-decoration: line-through;
+      }
+
+      .bundle-upsell-wp{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .bundle-upsell-save{
+        font-weight: 600;
+        color: #173f72;
+        font-size: 16px;
+      }
+
+      .bundle-upsell-add-btn{
+        background: #E5EEFA;
+        color: #173f72;
+        font-weight: 600;
+        border: 0;
+        border-radius: 999px;
+        padding: 5px 15px;
+        cursor: pointer;
+        white-space: nowrap;
+      }
+      .bundle-upsell-add-btn:hover{ filter: brightness(0.98); }
+
+      .bundle-linked-price{
+        margin-top: 10px;
+        font-size: 14px;
+        color: #333;
+      }
+      .bundle-upsell-add-btn {
+        position: relative;
+      }
+      .bundle-upsell-add-btn[data-loading="true"]{
+        pointer-events: none;
+        padding: 5px 25px;
+      }
+      .bundle-upsell-add-btn[data-loading="true"] {
+        color: transparent;
+      }
+      .group\/submit[data-loading] .bundle-upsell-btn-text {
+        display: none;
+      }
+      .bundle-upsell-cta {
+          margin-left: auto;
+      }
+      .bundle-upsell-prescription {
+          font-size: 16px;
+      }
+@media (max-width: 991px){
+      .bundle-upsell-carousel{
+            max-width: 720px;
+      }
+    }
+@media (max-width: 767px){
+       .bundle-upsell-image {
+            width: 80px;
+        }
+        .bundle-upsell-card-inner {
+            grid-template-columns: 90px 1fr;
+            gap: 10px;
+        }
+      .bundle-upsell-carousel{
+            max-width: 100%;
+            padding-right:16px;
+      }
+      .bundle-upsell-wrapper {
+          width: calc(100% + 16px);
+      }
+      .bundle-upsell-card {
+      min-width: 310px;
+      }
+      .product-template-wapper{
+        display:flex;
+        flex-direction: column;
+      }
+    }

@@ -1,0 +1,106 @@
+{% liquid
+  assign cart_upsell_metaobject = shop.metaobjects.cart_upsell.values | first
+  assign cart_upsell_products = cart_upsell_metaobject.product.value
+  assign cart_products = cart.items | map: 'product_id'
+%}
+{% if cart_upsell_products and cart_products.size != cart_upsell_products.count %}
+  <div id="cart-upsells" class="border-b">
+    {% if cart != empty %}
+      <h3 class="py-2 text-center">You might also like...</h3>
+    {% else %}
+      <h3 class="py-2 text-center">Our customers' favourites...</h3>
+    {% endif %}
+    <cart-upsells class="block relative max-h-[283px] overflow-scroll scrollbar-hidden">
+      {%- for product in cart_upsell_products -%}
+        {% liquid
+          assign stars = product.metafields.product_metafields.rating
+          assign testimonials = product.metafields.product_metafields.testimonials.value
+        %}
+        {% unless product.metafields.custom.hidden_from_store %}
+          {% unless cart_products contains product.id %}
+            <product-card-upsell class="flex items-start gap-2.5 py-3">
+              <a href="{{ product.url }}" class="relative" tabindex="-1">
+                {{
+                  product.featured_image
+                  | image_url: width: 150
+                  | image_tag: alt: product.title, class: 'size-14 object-contain', loading: 'lazy'
+                }}
+              </a>
+              <div class="flex flex-col">
+                <a href="{{ product.url | within: collection }}" tabindex="-1">
+                  <h4 class="text-balance no-underline">
+                    {{ product.title | replace: '®', '<sup>®</sup>' }}
+                  </h4>
+                </a>
+                
+
+                <div class="flex items-stretch gap-1.5 pt-1.5">
+                  {% render 'rating', stars: stars, classes: 'size-3 text-teal' %}
+                  <span class="text-sm leading-none">
+                    {% comment %} {{-
+                      product.metafields.product_metafields.testimonials.value.count
+                      | default: 0
+                      | prepend: '('
+                      | append: ')'
+                    -}} {% endcomment %}
+                     {{-
+                      product.metafields.product_metafields.reviews_count
+                      | default: 0
+                      | prepend: '('
+                      | append: ')'
+                    -}}
+                  </span>
+                </div>
+                <div class="flex items-stretch gap-1.5 pt-1.5">
+                  <span>{{product.price | money }}</span>
+                </div>
+              </div>
+
+              <div class="ml-auto flex flex-col items-end gap-1.5">
+                {% form 'product', product %}
+                  <input
+                    class="hidden"
+                    type="text"
+                    name="id"
+                    value="{{ product.selected_or_first_available_variant.id }}"
+                  >
+                  <input class="hidden" type="text" name="quantity" value="1">
+                  <input
+                    class="hidden"
+                    type="text"
+                    name="sections"
+                    value="cart-item-count,cart-subtotal,cart-item-list,cart-upsells"
+                  >
+                  <button class="product-card-button group ml-auto">
+                    {% render 'icon-shopping-bag', classes: 'shrink-0 size-5 text-gray-700 group-enabled:block hidden' %}
+                    <span class="text-sm font-medium group-enabled:block hidden pr-1">Add</span>
+                    <svg
+                      class="group-disabled:block hidden animate-spin size-5 text-teal"
+                      xmlns="http://www.w3.org/2000/svg"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                    >
+                      <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                    </svg>
+                    <span class="group-disabled:block hidden text-sm font-medium pr-1">Adding...</span>
+                  </button>
+                {% endform %}
+              </div>
+            </product-card-upsell>
+            {%- unless forloop.last -%}
+              <hr class="bg-gray-200">
+            {%- endunless -%}
+          {% endunless %}
+        {% endunless %}
+      {%- endfor -%}
+      <button
+        data-visible
+        data-action="scroll-for-more"
+        class="data-[visible]:opacity-100 opacity-0 transition-all absolute bottom-4 inset-x-0 mx-auto w-max px-4 py-2 bg-gray-700  rounded-full flex items-center gap-1.5"
+      >
+        <span class="text-white font-base text-sm">Scroll for more</span>
+        {% render 'icon-arrow-down', classes: 'size-4 text-white' %}
+      </button>
+    </cart-upsells>
+  </div>
+{% endif %}

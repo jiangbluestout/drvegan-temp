@@ -1,0 +1,76 @@
+<div class="w-screen inset-x-1/2 -mx-[50vw] bg-gray-50 mt-4 sm:py-8 relative">
+  <div class="max-w-lg mx-auto text-center py-16 px-4 sm:py-20 sm:px-6 lg:px-8">
+    <div class="absolute inset-0">
+      {%- if section.settings.image -%}
+        {{
+          section.settings.image
+          | image_url: width: 1920, format: 'pjpg', crop: 'center'
+          | image_tag:
+            srcset: null,
+            alt: section.settings.image.alt,
+            loading: 'lazy',
+            class: 'h-full w-full object-cover'
+        }}
+      {%- else -%}
+        {{ 'lifestyle-2' | placeholder_svg_tag: 'h-full w-full object-cover' }}
+      {%- endif -%}
+      <div class="absolute inset-0 bg-black/20 mix-blend-multiply"></div>
+    </div>
+    <div class="relative inset-y-1/2">
+      <h2 class="h2 text-white whitespace-pre-line">{{ section.settings.title }}</h2>
+      <p class="mt-4 leading-6 text-white whitespace-pre-line">{{ section.settings.description }}</p>
+      {% if section.settings.button_text and section.settings.button_link %}
+        <div class="mt-10">
+          <a
+            href="{{ section.settings.button_link }}"
+            class="uppercase inline-flex justify-center py-2 px-4 border border-transparent shadow-sm text-sm font-medium text-white bg-teal hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-teal"
+          >
+            {{ section.settings.button_text }}
+          </a>
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Call to action",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Image"
+    },
+    {
+      "type": "textarea",
+      "id": "title",
+      "label": "Title",
+      "default": "Section title"
+    },
+    {
+      "type": "textarea",
+      "id": "description",
+      "label": "Description",
+      "default": "Section description"
+    },
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "Button text",
+      "default": "Shop now"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button link",
+      "default": "/collections/all"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Call to action"
+    }
+  ]
+}
+{% endschema %}

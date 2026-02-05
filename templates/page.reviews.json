@@ -1,0 +1,241 @@
+{
+  "sections": {
+    "template": {
+      "type": "template-page-reviews",
+      "blocks": {
+        "c1cc6638-684f-40b2-8974-2482770d17af": {
+          "type": "image-with-text",
+          "settings": {
+            "product": "menofriend",
+            "image": "shopify:\/\/shop_images\/Juliet_-_MenoFriend.jpg",
+            "title": "@Juliet@  MenoFriend<sup>®<\/sup> customer",
+            "accent_color": "teal",
+            "description": "<p>\"I had brain fog, fatigue and restless sleep, MenoFriend® got rid of them all! <\/p><p><br\/>Menofriend® got rid of them all within a few days .... I've been taking it for over a year now and have recommended it to lots of my friends who are all taking it too!\"<br\/><\/p>",
+            "button_1_text": "SHOP NOW",
+            "button_1_link": "shopify:\/\/products\/menofriend",
+            "button_2_text": "READ MORE REVIEWS",
+            "button_2_link": "shopify:\/\/pages\/menofriend®-reviews",
+            "order": "image-first"
+          }
+        },
+        "c5ceb86c-36e1-4906-94a9-e9dd6d10b23f": {
+          "type": "image-with-text",
+          "settings": {
+            "product": "vegan-omega-3",
+            "image": "shopify:\/\/shop_images\/George_Gregan_Review.jpg",
+            "title": "@George Gregan@ Vegan Omega 3 customer",
+            "accent_color": "green",
+            "description": "<p>\"DR.VEGAN's Omega 3 is great for my brain health as well as keeping my joints nice and healthy.\"<\/p>",
+            "button_1_text": "DISCOVER VEGAN OMEGA 3",
+            "button_1_link": "shopify:\/\/products\/vegan-omega-3",
+            "button_2_text": "WHY TAKE OMEGA 3?",
+            "button_2_link": "shopify:\/\/pages\/how-our-omega-3-works-1",
+            "order": "text-first"
+          }
+        },
+        "8960a419-8204-429a-87d3-62c59be8c0e4": {
+          "type": "image-with-text",
+          "settings": {
+            "product": "debloat-detox",
+            "image": "shopify:\/\/shop_images\/linda_d_d-1.jpg",
+            "title": "@Linda@ Debloat & Detox Customer",
+            "accent_color": "red",
+            "description": "<p>“For me, this is a great product from a brand that cares about our wellness and our planet. <\/p><p>Debloat & Detox is packed with amino acids and clinically studied botanicals including Milk Thistle, Fennel, Artichoke and Dandelion helping your body to eliminate bloating and digestive comfort as well as purifying your liver.”<\/p>",
+            "button_1_text": "SHOP NOW",
+            "button_1_link": "shopify:\/\/products\/debloat-detox",
+            "button_2_text": "WHY DEBLOAT & DETOX IS SO GOOD",
+            "button_2_link": "shopify:\/\/pages\/how-debloat-and-detox-works",
+            "order": "image-first"
+          }
+        },
+        "29d16d6f-2709-4f7e-be73-a0592c4ecf13": {
+          "type": "image-with-text",
+          "settings": {
+            "product": "vegan-nights-relax-sleep",
+            "image": "shopify:\/\/shop_images\/mark_vegan_nights.jpg",
+            "title": "@Mark@ Vegan Nights<sup>®<\/sup> Customer",
+            "accent_color": "orange",
+            "description": "<p>\"So I’ve suffered with sleep anxiety and insomnia for as long as I can remember, mostly anxiety around falling asleep and then not being able to sleep. I’ve tried everything from herbal teas and counselling and even prescription sleeping tablets. None of which ever worked as a long term solution. Since taking Vegan Nights, not only do I sleep really soundly (also with great dreams) I no longer have any anxiety around going to bed or sleep. I never thought this was going to be possible for me.\"<\/p>",
+            "button_1_text": "SHOP NOW",
+            "button_1_link": "shopify:\/\/products\/vegan-nights-relax-sleep",
+            "button_2_text": "HOW IT WORKS",
+            "button_2_link": "shopify:\/\/pages\/why-vegan-nights®-is-so-good-1",
+            "order": "text-first"
+          }
+        },
+        "b45e76fe-b7da-449f-b0db-49575a45929e": {
+          "type": "image-with-text",
+          "settings": {
+            "product": "skin-saviour",
+            "image": "shopify:\/\/shop_images\/Korinna_Howie.jpg",
+            "title": "@Korinna@ Skin Saviour<sup>®<\/sup> Customer",
+            "accent_color": "green",
+            "description": "<p>\"There is one thing I have changed in my routine and it's got to be that, that has improved my elephant skin and helped it look less crater-like, it's DR.VEGAN® Skin Saviour®.\"<\/p>",
+            "button_1_text": "SHOP NOW",
+            "button_1_link": "shopify:\/\/products\/skin-saviour",
+            "button_2_text": "HOW SKIN SAVIOUR® WORKS",
+            "button_2_link": "shopify:\/\/pages\/why-skin-saviour-is-so-good",
+            "order": "image-first"
+          }
+        },
+        "2e1f01f7-9f4d-492b-b185-9ba883d63ed6": {
+          "type": "image-with-text",
+          "settings": {
+            "product": "pms-hero",
+            "image": "shopify:\/\/shop_images\/Sophie_PMS_Hero.jpg",
+            "title": "@Sophie@ PMS Hero<sup>®<\/sup> Customer",
+            "accent_color": "teal",
+            "description": "<p>“The Holy Grail. I've been taking PMS hero for 2 months now and I feel on top of the world, I have never felt so good. <\/p><p>I have suffered with horrendous periods and pms for years now... I have been to the doctors numerous times for it and been on countless medications and nothing ever worked. However the past 2 periods I have had 0 pms symptoms and my period has been so light and painless. <\/p><p>I have had no low moods or mood swings in between and I feel so healthy and clean inside, I feel so powerful, like I am on top of the world. Thank you so much DR.VEGAN, I am so glad I found you because you have changed my life for the better.\"<\/p>",
+            "button_1_text": "SHOP NOW",
+            "button_1_link": "shopify:\/\/products\/pms-hero",
+            "button_2_text": "NUTRITION ADVICE FOR PMS",
+            "button_2_link": "shopify:\/\/blogs\/articles\/nutrition-for-pms-symptoms",
+            "order": "text-first"
+          }
+        },
+        "46f56fe6-7b55-44b2-938c-41b62d743a2b": {
+          "type": "image-with-text",
+          "settings": {
+            "product": "vitamin-b12",
+            "image": "shopify:\/\/shop_images\/Grace_Jones_B12_and_Iron.jpg",
+            "title": "@Grace@ Vitamin B12 Customer",
+            "accent_color": "red",
+            "description": "<p>“B12 capsules from DR.VEGAN® have really been helping me feel more alive throughout my working week. <\/p><p>It is key to check the label when investing in supplements and you certainly don’t have to follow a vegan diet to choose vegan supplements, which are clean, ethical and sustainable.”<\/p>",
+            "button_1_text": "SHOP NOW",
+            "button_1_link": "shopify:\/\/products\/vitamin-b12",
+            "button_2_text": "WHY OUR B12 IS SO GOOD",
+            "button_2_link": "shopify:\/\/pages\/why-our-vitamin-b12-is-so-good-1",
+            "order": "image-first"
+          }
+        },
+        "cf407d0d-1c97-4bb4-a26a-ff2fe9bb5f85": {
+          "type": "image-with-text",
+          "settings": {
+            "product": "ashwagandha-ksm-66",
+            "image": "shopify:\/\/shop_images\/Sisi_Ashwagandha.jpg",
+            "title": "@Sisi@ Ashwagandha \nKSM-66<sup>®<\/sup> Customer",
+            "accent_color": "orange",
+            "description": "<p>“It's great for supporting my mental wellbeing. This one is in a more bioavailable form which means they're more easily absorbed by your body, and more effective, this is really important for me.<\/p><p>It's part of my morning routine as I take it with breakfast!”<\/p>",
+            "button_1_text": "SHOP NOW",
+            "button_1_link": "shopify:\/\/products\/ashwagandha-ksm-66",
+            "button_2_text": "LEARN MORE",
+            "button_2_link": "shopify:\/\/pages\/how-our-ashwagandha-ksm-66®-works-1",
+            "order": "text-first"
+          }
+        },
+        "e16d505b-a546-4aa2-8663-b4ffc8e5639c": {
+          "type": "image-with-text",
+          "settings": {
+            "product": "stay-calm",
+            "image": "shopify:\/\/shop_images\/lynda_allison_Registered_Nutritional_therapist_MFNTP_stay_calm_and_vegan_nights.jpg",
+            "title": "@Lynda@ Stay Calm™ Customer",
+            "accent_color": "teal",
+            "description": "<p>“I have to say since starting on Stay Calm, I do feel more relaxed and certainly calmer when life stresses come my way. It is almost like they take the edge off! I am delighted with the supplement.”<\/p><p>- Lynda Allison, Registered Nutritional Therapist, MFNTP<\/p>",
+            "button_1_text": "SHOP NOW",
+            "button_1_link": "shopify:\/\/products\/stay-calm",
+            "button_2_text": "HOW STAY CALM™ HELPS",
+            "button_2_link": "shopify:\/\/pages\/why-stay-calm-is-so-good",
+            "order": "image-first"
+          }
+        },
+        "830091bc-0d8f-4f1c-9af1-3a1925266c0a": {
+          "type": "image-with-text",
+          "settings": {
+            "product": "ultraenergy",
+            "image": "shopify:\/\/shop_images\/Alex_Gray_Uber_Energy_and_C_T.jpg",
+            "title": "@Alex@  UltraEnergy Customer",
+            "accent_color": "green",
+            "description": "<p>\"It's hard finding a good quality supplement, because a lot of brands don't have very high levels of the active ingredients. DR.VEGAN® honestly have an incredible range and I'm so happy to suggest them as a credible company for people looking into supplements for their health.\" <\/p>",
+            "button_1_text": "SHOP NOW",
+            "button_1_link": "shopify:\/\/products\/uber-energy",
+            "button_2_text": "HOW IT WORKS",
+            "button_2_link": "shopify:\/\/pages\/why-ultra-energy-is-so-good",
+            "order": "text-first"
+          }
+        },
+        "91f2ed8c-9100-4650-9054-194fc5e4f07d": {
+          "type": "image-with-text",
+          "settings": {
+            "product": "gut-works",
+            "image": "shopify:\/\/shop_images\/Clodagh_Debloat_Detox.jpg",
+            "title": "@Clódagh@ Gut Works<sup>®<\/sup> Customer",
+            "accent_color": "red",
+            "description": "<p>“They not only help my gut but also my skin, hair and nails. Win-win!”<\/p>",
+            "button_1_text": "SHOP NOW",
+            "button_1_link": "shopify:\/\/products\/gut-works",
+            "button_2_text": "GUT WORKS® RESEARCH",
+            "button_2_link": "shopify:\/\/blogs\/articles\/latest-gut-health-research-ibs-causes-and-symptoms",
+            "order": "image-first"
+          }
+        },
+        "737a471a-734f-4883-9046-0af10abda1d5": {
+          "type": "image-with-text",
+          "settings": {
+            "product": "screen-eyes",
+            "image": "shopify:\/\/shop_images\/Cristina_Screen_Eyes_Gut_Works.jpg",
+            "title": "@Cristina@ Screen Eyes™ Customer",
+            "accent_color": "orange",
+            "description": "<p>“My perfect choice is: Screen Eyes, Gut Works and Gentle Iron & Vitamin C. <\/p><p>I love the fact that they are sustainable, with plant-based ingredients, plastic free & compostable packaging!”<\/p>",
+            "button_1_text": "SHOP NOW",
+            "button_1_link": "shopify:\/\/products\/screen-eyes",
+            "button_2_text": "LEARN MORE",
+            "button_2_link": "shopify:\/\/pages\/why-screen-eyes™-is-so-good-1",
+            "order": "text-first"
+          }
+        },
+        "07b158a0-f0fe-4847-8ba7-4beb3aa1719e": {
+          "type": "image-with-text",
+          "settings": {
+            "product": "magnesium-citrate",
+            "image": "shopify:\/\/shop_images\/caroline_magnesium.jpg",
+            "title": "@Caroline@ Magnesium Customer",
+            "accent_color": "orange",
+            "description": "<p>“I take Magnesium which aids my recovery, helping muscles to relax post-workout. This is important to me as a fitness instructor. <\/p><p>They are highly absorbable, with zero nasty additives or animal ingredients, so they’re more effective.”<\/p>",
+            "button_1_text": "SHOP NOW",
+            "button_1_link": "shopify:\/\/products\/magnesium-citrate",
+            "button_2_text": "WHY OUR MAGNESIUM IS SO GOOD",
+            "button_2_link": "shopify:\/\/pages\/why-our-magnesium-citrate-is-so-good",
+            "order": "image-first"
+          }
+        },
+        "e9ae399c-3715-4e1d-a6f3-7651a620a05b": {
+          "type": "image-with-text",
+          "settings": {
+            "product": "choline",
+            "image": "shopify:\/\/shop_images\/Jo_Choline.jpg",
+            "title": "@Jo@ Choline Customer",
+            "accent_color": "teal",
+            "description": "<p>\"DR.VEGAN® use 100% clean ingredients. They contain no bulking ingredients often found in tablets, such as talcum powder!\"<\/p>",
+            "button_1_text": "SHOP NOW",
+            "button_1_link": "shopify:\/\/products\/choline",
+            "button_2_text": "LEARN MORE",
+            "button_2_link": "shopify:\/\/pages\/how-our-choline-works-1",
+            "order": "text-first"
+          }
+        }
+      },
+      "block_order": [
+        "c1cc6638-684f-40b2-8974-2482770d17af",
+        "c5ceb86c-36e1-4906-94a9-e9dd6d10b23f",
+        "8960a419-8204-429a-87d3-62c59be8c0e4",
+        "29d16d6f-2709-4f7e-be73-a0592c4ecf13",
+        "b45e76fe-b7da-449f-b0db-49575a45929e",
+        "2e1f01f7-9f4d-492b-b185-9ba883d63ed6",
+        "46f56fe6-7b55-44b2-938c-41b62d743a2b",
+        "cf407d0d-1c97-4bb4-a26a-ff2fe9bb5f85",
+        "e16d505b-a546-4aa2-8663-b4ffc8e5639c",
+        "830091bc-0d8f-4f1c-9af1-3a1925266c0a",
+        "91f2ed8c-9100-4650-9054-194fc5e4f07d",
+        "737a471a-734f-4883-9046-0af10abda1d5",
+        "07b158a0-f0fe-4847-8ba7-4beb3aa1719e",
+        "e9ae399c-3715-4e1d-a6f3-7651a620a05b"
+      ],
+      "settings": {
+        "heading_text": "<p>DR.VEGAN® provides effective, clean and ethical nutrition to all, no matter your diet type. We are rated Excellent with over <a href=\"https:\/\/uk.trustpilot.com\/review\/drvegan.com\" target=\"_blank\" title=\"https:\/\/uk.trustpilot.com\/review\/drvegan.com\">4,000 reviews on Trustpilot.<\/a><\/p><p>Explore below to read honest reviews about our range...<\/p>"
+      }
+    }
+  },
+  "order": [
+    "template"
+  ]
+}

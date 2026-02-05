@@ -1,0 +1,122 @@
+{{- 'product-comparison-table.css' | asset_url | stylesheet_tag -}}
+{%- if page.metafields.custom.product_compare_table_column_item_selections.value != blank -%}
+  {%- assign product_compare_table_column_item_selections = page.metafields.custom.product_compare_table_column_item_selections.value -%}
+  {%- if product_compare_table_column_item_selections.main_common_section_all_page.value == false -%}
+    {%- include 'product-comparison-table' -%}
+  {%- endif -%}
+{%- elsif product.metafields.custom.product_compare_table_column_item_selections.value != blank -%}
+  {%- assign product_compare_table_column_item_selections = product.metafields.custom.product_compare_table_column_item_selections.value -%}
+  {%- if product_compare_table_column_item_selections.main_common_section_all_page.value == false -%}
+    {%- include 'product-comparison-table' -%}
+  {%- endif -%}
+{%- elsif collection.metafields.custom.product_compare_table_column_item_selections.value != blank -%}
+  {%- assign product_compare_table_column_item_selections = collection.metafields.custom.product_compare_table_column_item_selections.value -%}
+  {%- if product_compare_table_column_item_selections.main_common_section_all_page.value == false -%}
+    {%- include 'product-comparison-table' -%}
+  {%- endif -%}
+{%- else -%}
+  {%- assign product_compare_table_column_item_selections = shop.metaobjects.product_compare_table_column_item_selections -%}
+  {%- paginate shop.metaobjects.product_compare_table_column_item_selections.values by 1000 -%}
+    {%- for product_compare_table_column_item_selections in product_compare_table_column_item_selections.values -%}
+      {%- if product_compare_table_column_item_selections.main_common_section_all_page.value == true -%}
+        {%- include 'product-comparison-table' -%}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endpaginate -%}  
+{%- endif -%}
+
+{% comment %} <style>
+  .Common_medium_title_new.Product_object_table_list_sides_innertitle_new * {
+    font-size: {{ section.settings.font_size_desktop }}px !important;
+  }
+  @media (min-width:768px) and (max-width:991px){
+  .Common_medium_title_new.Product_object_table_list_sides_innertitle_new * {
+    font-size: {{ section.settings.font_size_mobile }}px !important;
+  }
+  }
+</style> {% endcomment %}
+
+{% schema %}
+  {
+    "name": "Product comparison table",
+    "class": "Product_comparison_table",
+    "settings": [
+      {
+        "type": "color",
+        "id": "main_background_color",
+        "label": "Add Main Background Color",
+        "default": "#F2EBE4"
+      },
+      {
+      "type": "range",
+      "id": "font_size_desktop",
+      "label": "Font size desktop",
+      "min": 10,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 34
+    },
+    {
+      "type": "range",
+      "id": "font_size_mobile",
+      "label": "Font size mobile",
+      "min": 10,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 34
+    },
+      {
+        "type": "select",
+        "id": "main_heading_size",
+        "label": "Select Main Heading Size",
+        "default": "h2",
+        "options": [
+          {
+            "label": "H1",
+            "value": "h1"
+          },
+          {
+            "label": "H2",
+            "value": "h2"
+          },
+          {
+            "label": "H3",
+            "value": "h3"
+          },
+          {
+            "label": "H4",
+            "value": "h4"
+          },
+          {
+            "label": "H5",
+            "value": "h5"
+          },
+          {
+            "label": "H6",
+            "value": "h6"
+          },
+          {
+            "label": "P",
+            "value": "p"
+          },
+          {
+            "label": "Span",
+            "value": "span"
+          }
+        ]
+      },
+      { "type": "header", "content": "Spacing" },
+      { "type": "range", "id": "mar_top", "label": "Margin top", "min": 0, "max": 120, "step": 2, "default": 0 },
+      { "type": "range", "id": "mar_bottom", "label": "Margin bottom", "min": 0, "max": 120, "step": 2, "default": 0 },
+      { "type": "range", "id": "pad_top", "label": "Padding top", "min": 0, "max": 120, "step": 2, "default": 0 },
+      { "type": "range", "id": "pad_bottom", "label": "Padding bottom", "min": 0, "max": 120, "step": 2, "default": 0 }
+    ],
+    "presets": [
+      {
+        "name": "Product comparison table"
+      }
+    ]
+  }
+{% endschema %}

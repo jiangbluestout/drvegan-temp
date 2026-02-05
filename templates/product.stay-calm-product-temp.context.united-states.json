@@ -1,0 +1,12 @@
+{
+  "parent": "product.stay-calm-product-temp.json",
+  "context": {
+    "market": "united-states"
+  },
+  "sections": {
+    "template": {
+      "settings": {},
+      "blocks": {}
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "parent": "index.json",
+  "context": {
+    "market": "united-states"
+  },
+  "sections": {
+    "media_logos_ArqD7": {
+      "type": "media-logos",
+      "disabled": false,
+      "settings": {
+        "header-4f34663701516e1570d727672fad24fe": null,
+        "title": "Available on",
+        "header-4b580558dd774b8bdbfb1d87fb6a6df9": null,
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 48,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "background_color": "#f9fafb"
+      },
+      "blocks": {
+        "logo_tJyxA": {
+          "type": "logo",
+          "disabled": false,
+          "settings": {
+            "image": "shopify:\/\/shop_images\/amazon_logo_3.png",
+            "content": ""
+          }
+        }
+      },
+      "block_order": [
+        "logo_tJyxA"
+      ]
+    },
+    "rich_text_6Nazi": {
+      "type": "rich-text",
+      "disabled": false,
+      "settings": {
+        "title": "",
+        "content": "<p>*These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure or prevent any disease.<\/p>",
+        "header-8424790a8e0f08656294655616652b3b": null,
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "background": "#ffffff"
+      },
+      "blocks": {},
+      "block_order": []
+    },
+    "hero_slider_h7xVnH": {
+      "disabled": false,
+      "settings": {},
+      "blocks": {
+        "slide_xAPMR": {
+          "type": "slide",
+          "disabled": false,
+          "settings": {
+            "header-ebc592d0ed48166831885a5aac6551c7": null,
+            "image": "shopify:\/\/shop_images\/homepage_banner_desktop_sustainability_new_size.jpg",
+            "mobile_image": "shopify:\/\/shop_images\/homepage_banner_mobile_sustainability_e4e8466b-62ce-4a02-97a7-b64f582fbad3.jpg",
+            "header-15cc3a436af0c3091e3b878e32a7d33e": null,
+            "title": "We care about the planet",
+            "description": "“Dr Vegan's product is pure and the packaging is not plastic, but 100% biodegradable - so it's not all just talk.” - Tessa",
+            "button": "Shop now",
+            "link": "shopify:\/\/collections\/all",
+            "header-ec3c4d4356477ce4b3e6c7030067b190": null,
+            "header-24c26667996742577888fb44883fe352": null,
+            "slide_color": "#ffffff",
+            "header-c5c9d340dcd077538e198259b0e47c98": null,
+            "button_color": "#ffffff",
+            "button_background": "#31aa2e"
+          }
+        }
+      },
+      "block_order": [
+        "slide_xAPMR"
+      ]
+    },
+    "incentives_Uw7bdJ": {
+      "disabled": false,
+      "settings": {},
+      "blocks": {},
+      "block_order": [
+        "block_mcitXF",
+        "block_hp6xka",
+        "block_cMGMLc"
+      ]
+    }
+  },
+  "order": [
+    "hero_slider_h7xVnH",
+    "media_logos_c9UDXU",
+    "media_logos_Ra8LpA",
+    "experts_recommendations_VxgnaY",
+    "incentives_Uw7bdJ",
+    "image_with_text_qdX7Bm",
+    "media_logos_ArqD7",
+    "rich_text_6Nazi"
+  ]
+}

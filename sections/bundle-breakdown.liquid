@@ -1,0 +1,261 @@
+{% comment %}
+  Bundle Breakdown Section
+  - Reads products from product metafield: custom.bundle_products (list of product references)
+  - Optional plus icon: custom.bundle_show_plus (boolean)
+  - One-liner: custom.card_oneliner (single line)
+  - Benefits: custom.benefits (list of metaobjects benefit_item with icon + label)
+{% endcomment %}
+
+{% liquid
+  assign bundle_products = product.metafields.custom.bundle_products.value
+  assign show_plus = section.settings.show_plus_fallback
+  assign heading_text = section.settings.heading
+  assign subheading_text = section.settings.subheading
+  assign third_heading = section.settings.third_heading
+
+%}
+
+<section class="bb-wrap" style="--bb-max: {{ section.settings.max_width }}px; 
+    margin-top: {{ section.settings.mar_top }}px;
+    margin-bottom: {{ section.settings.mar_bottom }}px;
+    padding-top: {{ section.settings.pad_top }}px;
+    padding-bottom: {{ section.settings.pad_bottom }}px;">
+  <div class="bb-inner">
+    {% if heading_text != blank %}
+      <div class=bb-heading>{{ heading_text }}</div>
+    {% endif %}
+    {% if subheading_text != blank %}
+    <div class="bb-subheading">
+      {{ subheading_text }}
+    </div>
+    {% endif %}
+    {% if third_heading != blank %}
+    <div class="bb-third-heading">
+      {{ third_heading }}
+    </div>
+    {% endif %}
+
+    {% if bundle_products != blank %}
+      {% assign count = bundle_products | size %}
+      {% if count > 3 %}
+        {% assign count = 3 %}
+      {% endif %}
+
+      <div class="bb-grid bb-grid--{{ count }}">
+        {% for p in bundle_products limit: 3 %}
+          <article class="bb-card">
+            <a class="bb-imglink" href="{{ p.url }}" aria-label="{{ p.title | escape }}">
+              {% if p.featured_image %}
+                {{ p.featured_image | image_url: width: 700 | image_tag: class: 'bb-img', loading: 'lazy', alt: p.title }}
+              {% else %}
+                <div class="bb-img bb-img--placeholder"></div>
+              {% endif %}
+            </a>
+
+            <div class="bb-body">
+              <h3 class="bb-title">
+                <a href="{{ p.url }}">{{ p.title }}</a>
+              </h3>
+
+            {%- liquid
+                assign stars = p.metafields.product_metafields.rating
+                assign reviews_count = p.metafields.product_metafields.reviews_count | default: 0
+            -%}
+           {% assign rc = reviews_count | times: 1 %}
+
+            {% if rc > 0 %}
+              <div class="bb-rating">
+                {%- render 'rating', stars: stars, classes: 'size-4 text-teal' -%}
+                <span class="pt-px text-sm leading-none">
+                  ({{ rc }})
+                </span>
+              </div>
+            {% endif %}
+
+            <div class="bb-product-des">
+            <a
+                href="{{ p.url }}"
+                class="h-full text-balance pr-3 pt-3 text-gray-700 !no-underline max-[376px]:text-sm"
+            >
+                {{-
+                p.metafields.product_metafields.product_card_one_liner
+                | default: p.description
+                | strip_html
+                | truncatewords: 20, '...'
+                | replace: '®', '<sup>®</sup>'
+                -}}
+            </a>
+            </div>
+
+              {% assign oneliner = p.metafields.custom.card_oneliner.value %}
+              {% if oneliner != blank %}
+                <p class="bb-oneliner">{{ oneliner }}</p>
+              {% endif %}
+               {% assign benefits = p.metafields.product_metafields.benefits.value %}
+               <div data-benefits class="flex flex-wrap justify-center">
+                {% for benefit in benefits %}
+                {% assign benefit_handle = benefit | handleize %}
+                {% assign benefit_url = '/collections/' | append: benefit_handle %}
+                {% assign snippet = 'icon-' | append: benefit_handle %}
+                <div class="flex items-center gap-1 rounded-full bg-gray-200 px-2 py-1 pr-3 bg-transparent">
+                    {% include snippet, classes: 'size-6 shrink-0 text-black' %}
+                    <span class="text-sm">{{ benefit }}</span>
+                </div>
+                {% endfor %}
+            </div>
+              
+            </div>
+          </article>
+
+          {% if show_plus and forloop.index < count %}
+            <div class="bb-plus" aria-hidden="true">
+              <svg viewBox="0 0 24 24" class="bb-plus-ico" focusable="false">
+                <path d="M11 5h2v14h-2zM5 11h14v2H5z"></path>
+              </svg>
+            </div>
+          {% endif %}
+        {% endfor %}
+      </div>
+    {% endif %}
+  </div>
+</section>
+
+<style>
+  .bb-wrap{padding: 0 20px;margin: 20px 0;}
+  .bb-inner{max-width: var(--bb-max); margin: 0 auto; text-align:center;}
+  .bb-heading{font-weight: 800; letter-spacing: -0.02em; margin: 0 0 8px;}
+  .bb-subheading{margin: 0 auto 28px; max-width: 860px; font-weight: 700; font-size: clamp(16px,2vw,22px);}
+  .bb-grid{display:grid; align-items:start; justify-content:center; gap: clamp(18px,3vw,34px);}
+  .bb-grid--2{grid-template-columns: minmax(240px, 340px) auto minmax(240px, 340px);}
+  .bb-grid--3{grid-template-columns: minmax(220px, 320px) auto minmax(220px, 320px) auto minmax(220px, 320px);}
+
+  .bb-card{ text-align:left;}
+  .bb-imglink{display:block;}
+  .bb-img{width: 100%; height:auto; display:block; object-fit:contain;}
+  .bb-img--placeholder{background:#f2f2f2; aspect-ratio: 1 / 1;}
+  .bb-body{padding-top: 16px; text-align: center;}
+  .bb-title{margin: 0px; font-weight: 800; font-size: 22px; line-height: 1.15;}
+  .bb-title a{text-decoration:none; color: inherit;}
+  .bb-oneliner{margin: 10px 0 0; font-size: 16px; line-height: 1.5; max-width: 320px;}
+  .bb-plus{display:flex; align-items:center; justify-content:center;}
+  .bb-plus-ico{width: 44px; height: 44px; fill: #9b9b9b;}
+
+  .bb-rating{display:flex; align-items:center; justify-content: center; gap: 8px; margin: 4px 0 0;}
+  .bb-stars{display:inline-flex; gap: 2px;}
+  .bb-star{width: 18px; height: 18px; fill:#9aa; }
+  .bb-rating-count{font-size: 14px; color:#555; text-decoration:none;}
+
+  .bb-benefits{display:flex; gap: 18px; flex-wrap:wrap; margin: 18px 0 0; padding:0; list-style:none;}
+  .bb-benefit{display:flex; align-items:center; gap:10px;}
+  .bb-benefit-ico{width: 28px; height: 28px; object-fit:contain; display:block;}
+  .bb-benefit-ico--empty{display:inline-block; width:28px; height:28px; background:#eee; border-radius:50%;}
+  .bb-benefit-txt{font-size: 16px; font-weight: 600;}
+  .bb-wrap{ --bb-img-h: 320px;}
+  .bb-imglink{ height: var(--bb-img-h);display: flex;align-items: center;justify-content: center;}
+  .bb-img{height: 100%;width: 100%;object-fit: contain;}
+  .bb-plus{align-self: start;padding-top: calc(var(--bb-img-h) / 2 - 22px);}
+  .bb-body [data-benefits] > div{ border: 1px solid #E5E7EB; border-radius: 999px; padding: 8px 14px;}
+  .bb-body .flex.flex-wrap.justify-center { gap: 5px; }
+
+.bb-inner .bb-heading *{
+    font-size: {{ section.settings.font_size_desktop }}px;
+    margin-bottom: 15px;
+}
+.bb-inner .bb-subheading *{
+font-size: 26px;
+}
+.bb-product-des {
+    padding: 10px 0 20px;
+}
+
+  @media (max-width: 980px){
+    .bb-inner .bb-heading *{
+        font-size:{{ section.settings.font_size_mobile }}px;
+    }
+  .bb-grid--2,.bb-grid--3{
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .bb-plus{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    {% comment %} margin: 4px 0 4px; {% endcomment %}
+    padding: 0;
+  }
+  .bb-plus-ico{
+    width: 40px;
+    height: 40px;
+    fill:#a8a8a8;
+  }
+
+  .bb-inner{ text-align:center; }
+  .bb-card{ text-align:center; }
+
+  .bb-title{ justify-content:center; }
+  .bb-rating{ justify-content:center; }
+
+  .bb-product-des a{
+    display:block;
+    margin: 0 auto;
+    padding-right: 0 !important;
+    padding-top: 0;
+  }
+  [data-benefits]{
+    justify-content:center;
+  }
+
+  .bb-img{
+    margin: 0 auto;
+    max-width: 280px;
+  }
+}
+
+</style>
+
+{% schema %}
+{
+  "name": "Bundle breakdown",
+  "settings": [
+    {
+      "type": "richtext",
+      "id": "heading",
+      "label": "Heading"
+    },
+    {
+      "type": "richtext",
+      "id": "subheading",
+      "label": "Sub heading"
+    },
+    { "type": "richtext", "id": "third_heading", "label": "Third heading" },
+    { "type": "range", "id": "font_size_desktop", "label": "Font size desktop", "min": 10, "max": 100, "step": 1, "unit": "px", "default": 40 },
+    { "type": "range", "id": "font_size_mobile", "label": "Font size mobile", "min": 10, "max": 100, "step": 1, "unit": "px", "default": 35 },
+    {
+      "type": "checkbox",
+      "id": "show_plus_fallback",
+      "label": "Fallback: show plus icons",
+      "default": true
+    },
+    {
+      "type": "range",
+      "id": "max_width",
+      "label": "Content max width",
+      "min": 900,
+      "max": 1400,
+      "step": 50,
+      "default": 1200
+    },
+    { "type": "header", "content": "Spacing" },
+    { "type": "range", "id": "mar_top", "label": "Margin top", "min": 0, "max": 120, "step": 2, "default": 0 },
+    { "type": "range", "id": "mar_bottom", "label": "Margin bottom", "min": 0, "max": 120, "step": 2, "default": 0 },
+    { "type": "range", "id": "pad_top", "label": "Padding top", "min": 0, "max": 120, "step": 2, "default": 0 },
+    { "type": "range", "id": "pad_bottom", "label": "Padding bottom", "min": 0, "max": 120, "step": 2, "default": 0 }
+  ],
+  "presets": [
+    {
+      "name": "Bundle breakdown"
+    }
+  ]
+}
+{% endschema %}

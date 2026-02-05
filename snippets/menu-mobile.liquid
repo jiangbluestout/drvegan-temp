@@ -1,0 +1,256 @@
+<details id="mobile-menu-container" class="group/mobile-menu hidden font-medium max-lg:order-1 max-lg:flex">
+  <summary class="relative flex h-full w-10 cursor-pointer items-center p-2 after:!content-none">
+    <span class="block py-2 group-open/mobile-menu:hidden">
+      {% render 'icon-menu', classes: 'size-6 text-gray-700 hover:text-black cursor-pointer mx-auto' %}
+    </span>
+    <span class="fixed right-3 top-12 z-40 hidden h-12 w-12 items-center justify-center rounded-full bg-teal text-white group-open/mobile-menu:flex">
+      {% render 'icon-x', classes: 'size-6 text-white' %}
+    </span>
+  </summary>
+  <nav class="fixed inset-y-0 left-0 z-20 flex h-[100dvh] w-[100dvw] flex-col bg-navy px-6 py-12 text-white">
+    <div class="h-12">
+      <a href="{{ routes.root_url }}">
+        {% render 'logo-main', fill: 'white' %}
+      </a>
+    </div>
+    <div class="relative mt-8 flex flex-1 flex-col gap-1 mobile_menu_main_bg">
+      {%- assign product_blocks = section.blocks | where: 'type', 'product' -%}
+      {%- assign bundle_blocks = section.blocks | where: 'type', 'bundle' -%}
+
+      {%- assign mobile_menu = false -%}
+      {%- for block in section.blocks -%}
+        {%- if block.type == 'mobile_menu' -%}
+          {%- assign mobile_menu = true -%}
+        {%- endif -%}
+      {%- endfor -%}
+
+      {% for block in section.blocks %}
+        {% if block.type == 'mobile_menu' %}
+          {% assign mobile_menu = linklists[block.settings.mobile_menu_list] %}
+          {% if mobile_menu != blank %}
+            <script>
+              document.addEventListener('DOMContentLoaded', function () {
+                document.querySelectorAll('.toggle-submenu').forEach((button) => {
+                  button.addEventListener('click', function () {
+                    let submenu = this.closest('.menu-item').querySelector('.submenu');
+                    submenu.classList.toggle('hidden');
+                    this.textContent = submenu.classList.contains('hidden') ? '+' : '−';
+                  });
+                });
+              });
+            </script>
+
+            <ul class="mobile-menu">
+              {% for link in mobile_menu.links %}
+                {% assign menu_item_title = link.title | strip %}
+
+                {%- assign has_product = false -%}
+                {%- assign has_bundle = false -%}
+
+                {%- for p in product_blocks -%}
+                  {%- if p.settings.menu_name == menu_item_title -%}
+                    {%- assign has_product = true -%}
+                  {%- endif -%}
+                {%- endfor -%}
+
+                {%- for b in bundle_blocks -%}
+                  {%- if b.settings.menu_name == menu_item_title -%}
+                    {%- assign has_bundle = true -%}
+                  {%- endif -%}
+                {%- endfor -%}
+
+                <li class="menu-item">
+                  <a href="{{ link.url }}">{{ link.title }}</a>
+                  {% if block.settings.select_menu_item == menu_item_title %}
+                    {% if block.settings.menu_top_button_1 != blank %}
+                      <a class="mobile_menu_top_button" href="{{ block.settings.menu_top_button_1_url }}">
+                        {{- block.settings.menu_top_button_1 }}
+                        {% render 'icon-arrow-long-right', classes: 'w-6 h-6 text-white' -%}
+                      </a>
+                    {% endif %}
+                    {% if block.settings.menu_top_button_2 != blank %}
+                      <a class="mobile_menu_top_button" href="{{ block.settings.menu_top_button_2_url }}">
+                        {{- block.settings.menu_top_button_2 }}
+                        {% render 'icon-arrow-long-right', classes: 'w-6 h-6 text-white' -%}
+                      </a>
+                    {% endif %}
+                  {% endif %}
+                  {% if has_product or has_bundle %}
+                    <div class="py-10">
+                      <div class="flex gap-4 megamenu_tabs">
+                        <button class="menu-tab active" data-tab="category-{{ forloop.index }}">By Category</button>
+                        {% if has_product %}
+                          <button class="menu-tab" data-tab="product-{{ forloop.index }}">By Product</button>
+                        {% endif %}
+                        {% if has_bundle %}
+                          <button class="menu-tab" data-tab="bundle-{{ forloop.index }}">By Bundles</button>
+                        {% endif %}
+                      </div>
+                      <div class="tab-content">
+                        <div class="tab-panel active" data-tab="category-{{ forloop.index }}">
+                          {% if link.links != blank %}
+                            <ul class="submenu">
+                              {% for child in link.links %}
+                                <li class="menu-item">
+                                  <div class="menu-title">
+                                    <a href="{{ child.url }}">{{ child.title }}</a>
+                                    {% if child.links != blank %}
+                                      <button class="toggle-submenu">+</button>
+                                    {% endif %}
+                                  </div>
+
+                                  {% if child.links != blank %}
+                                    <ul class="submenu hidden">
+                                      {% for grandchild in child.links %}
+                                        <li>
+                                          <a href="{{ grandchild.url }}">{{ grandchild.title }}</a>
+                                        </li>
+                                      {% endfor %}
+                                    </ul>
+                                  {% endif %}
+                                </li>
+                              {% endfor %}
+                            </ul>
+                          {% endif %}
+                        </div>
+                        {% if has_product %}
+                          <div class="tab-panel hidden" data-tab="product-{{ forloop.index }}">
+                            <div class="menu_product_part_bg">
+                              <div class="grid w-full auto-cols-fr grid-flow-col gap-8 py-4 menu_product_part">
+                                {% for block in section.blocks %}
+                                  {% if block.type == 'product' %}
+                                    {% assign collection = collections[block.settings.collection_product] %}
+                                    {% if collection != blank %}
+                                      {% for product in collection.products limit: 50 %}
+                                        <div class="col-span-3 grid grid-cols-4 gap-4">
+                                          <div class="text-center">
+                                            <a href="{{ product.url }}">
+                                              <p class="text-sm">{{ product.title | replace: '®', '<sup>&reg;</sup>' }}</p>
+                                            </a>
+                                          </div>
+                                        </div>
+                                      {% endfor %}
+                                    {% endif %}
+                                    </div>
+                                  {% endif %}
+                                {% endfor %}
+                              </div>
+                            </div>
+                        {% endif %}
+                        {% if has_bundle %}
+                          <div class="tab-panel hidden" data-tab="bundle-{{ forloop.index }}">
+                            <div class="menu_product_part_bg">
+                              <div class="grid w-full auto-cols-fr grid-flow-col gap-8 py-4 menu_product_part">
+                                {% for block in section.blocks %}
+                                  {% if block.type == 'bundle' %}
+                                    {% assign collection = collections[block.settings.collection] %}
+                                    {% if collection != blank %}
+                                      {% for product in collection.products limit: 50 %}
+                                        <div class="col-span-3 grid grid-cols-4 gap-4">
+                                          <div class="text-center">
+                                            <a href="{{ product.url }}">
+                                              <p class="text-sm">{{ product.title | replace: '®', '<sup>&reg;</sup>' }}</p>
+                                            </a>
+                                          </div>
+                                        </div>
+                                      {% endfor %}
+                                    {% endif %}
+                                    </div>
+                                  {% endif %}
+                                {% endfor %}
+                              </div>
+                            </div>
+                        {% endif %}
+                      </div>
+                    </div>
+                  {% else %}
+                    {% if link.links != blank %}
+                      <ul class="submenu">
+                        {% for child in link.links %}
+                          <li class="menu-item">
+                            <div class="menu-title">
+                              <a href="{{ child.url }}">{{ child.title }}</a>
+                              {% if child.links != blank %}
+                                <button class="toggle-submenu">+</button>
+                              {% endif %}
+                            </div>
+
+                            {% if child.links != blank %}
+                              <ul class="submenu hidden">
+                                {% for grandchild in child.links %}
+                                  <li>
+                                    <a href="{{ grandchild.url }}">{{ grandchild.title }}</a>
+                                  </li>
+                                {% endfor %}
+                              </ul>
+                            {% endif %}
+                          </li>
+                        {% endfor %}
+                      </ul>
+                    {% endif %}
+                  {% endif %}
+                </li>
+              {% endfor %}
+            </ul>
+          {% endif %}
+        {% endif %}
+      {% endfor %}
+
+      {% if mobile_menu == false %}
+        {%- for link in section.settings.menu.links -%}
+          {%- if link.links != blank -%}
+            <details class="group">
+              <summary class="cursor-pointer after:!content-none">
+                <p class="flex items-center justify-between py-2 opacity-100 group-open:opacity-0">
+                  <span>{{ link.title }}</span>
+                  {% render 'icon-arrow-long-right', classes: 'w-6 h-6 text-white' %}
+                </p>
+                <p class="fixed top-32 hidden w-[calc(100dvw_-_48px)] items-center gap-1.5 bg-navy py-2 group-open:flex">
+                  {% render 'icon-arrow-long-left', classes: 'w-6 h-6 text-white' %}
+                  <span>Back to {{ link.title }}</span>
+                </p>
+              </summary>
+              <div class="fixed left-0 top-40 mt-3 flex h-full w-[100dvw] flex-col gap-1 bg-navy px-6">
+                {%- for child_link in link.links -%}
+                  {%- if child_link.links != blank -%}
+                    <details class="group/sublink">
+                      <summary class="cursor-pointer after:!content-none">
+                        <p class="flex items-center justify-between py-2 opacity-100 group-open/sublink:opacity-0">
+                          <span>{{ child_link.title }}</span>
+                          {% render 'icon-arrow-long-right', classes: 'w-6 h-6 text-white' %}
+                        </p>
+                        <p class="fixed top-32 hidden w-[calc(100dvw_-_48px)] items-center gap-1.5 bg-navy py-2 group-open/sublink:flex">
+                          {% render 'icon-arrow-long-left', classes: 'w-6 h-6 text-white' %}
+                          <span>Back to {{ child_link.title -}}</span>
+                        </p>
+                      </summary>
+                      <div class="fixed left-0 top-40 mt-3 flex h-full w-[100dvw] flex-col gap-1 bg-navy px-6">
+                        {%- for grandchild_link in child_link.links -%}
+                          {{ grandchild_link.title | link_to: grandchild_link.url, class: 'py-2' }}
+                        {%- endfor -%}
+                      </div>
+                    </details>
+                  {%- else -%}
+                    {{ child_link.title | link_to: child_link.url, class: 'py-2' }}
+                  {%- endif -%}
+                {%- endfor -%}
+              </div>
+            </details>
+          {%- else -%}
+            {{ link.title | link_to: link.url, class: 'py-2' }}
+          {%- endif -%}
+        {%- endfor -%}
+      {% endif %}
+    </div>
+    <div class="flex flex-col gap-1 mobile_menu_bottom_links">
+      {%- if customer -%}
+        {{ 'general.header.account' | t | link_to: routes.account_url, class: 'py-2' }}
+        {{ 'general.header.logout' | t | link_to: routes.account_logout_url, class: 'py-2' }}
+      {%- else -%}
+        {{ 'general.header.sign_in' | t | link_to: routes.account_url, class: 'py-2' }}
+        {{ 'general.header.create_account' | t | link_to: routes.account_register_url, class: 'py-2' }}
+      {%- endif -%}
+    </div>
+  </nav>
+</details>
+{% comment %} End Mobile Menu {% endcomment %}

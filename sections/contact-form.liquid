@@ -1,0 +1,299 @@
+{% liquid
+  assign highlights_title = section.settings.heading | replace: '®', '<sup>&reg;</sup>'
+  assign highlights_content = section.settings.content | replace: '®', '<sup>&reg;</sup>'
+  assign form_title = section.settings.form_heading | replace: '®', '<sup>&reg;</sup>'
+  assign form_subheading = section.settings.form_subheading | replace: '®', '<sup>&reg;</sup>'
+%}
+
+<div class="bg-gray-100">
+  <div class="mx-auto max-w-6xl  px-4 py-4 sm:px-6 lg:px-8 lg:py-24 2xl:max-w-7xl">
+    <div class="relative bg-white shadow-xl">
+      <h2 class="sr-only">Contact us</h2>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3">
+        <div class="relative overflow-hidden bg-navy px-6 py-10 text-white sm:px-10 xl:p-12">
+          <div class="pointer-events-none absolute inset-0 sm:hidden" aria-hidden="true">
+            <svg
+              class="absolute inset-0 h-full w-full"
+              width="343"
+              height="388"
+              viewBox="0 0 343 388"
+              fill="none"
+              preserveAspectRatio="xMidYMid slice"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path d="M-99 461.107L608.107-246l707.103 707.107-707.103 707.103L-99 461.107z" fill="url(#linear1)" fill-opacity=".1" />
+              <defs>
+                <linearGradient id="linear1" x1="254.553" y1="107.554" x2="961.66" y2="814.66" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#fff"></stop>
+                  <stop offset="1" stop-color="#fff" stop-opacity="0"></stop>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div
+            class="pointer-events-none absolute bottom-0 right-0 top-0 hidden w-1/2 sm:block lg:hidden"
+            aria-hidden="true"
+          >
+            <svg
+              class="absolute inset-0 h-full w-full"
+              width="359"
+              height="339"
+              viewBox="0 0 359 339"
+              fill="none"
+              preserveAspectRatio="xMidYMid slice"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path d="M-161 382.107L546.107-325l707.103 707.107-707.103 707.103L-161 382.107z" fill="url(#linear2)" fill-opacity=".1" />
+              <defs>
+                <linearGradient id="linear2" x1="192.553" y1="28.553" x2="899.66" y2="735.66" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#fff"></stop>
+                  <stop offset="1" stop-color="#fff" stop-opacity="0"></stop>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="pointer-events-none absolute bottom-0 right-0 top-0 hidden w-1/2 lg:block" aria-hidden="true">
+            <svg
+              class="absolute inset-0 h-full w-full"
+              width="160"
+              height="678"
+              viewBox="0 0 160 678"
+              fill="none"
+              preserveAspectRatio="xMidYMid slice"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path d="M-161 679.107L546.107-28l707.103 707.107-707.103 707.103L-161 679.107z" fill="url(#linear3)" fill-opacity=".1" />
+              <defs>
+                <linearGradient id="linear3" x1="192.553" y1="325.553" x2="899.66" y2="1032.66" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#fff"></stop>
+                  <stop offset="1" stop-color="#fff" stop-opacity="0"></stop>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="space-y-2">
+            <h3 class="h3 text-white">
+              {{ highlights_title }}
+            </h3>
+            <div class="content space-y-4">
+              {{ highlights_content | newline_to_br }}
+            </div>
+          </div>
+          <dl class="mt-8 space-y-6">
+            <dt><span class="sr-only">Email</span></dt>
+            <dd class="text-indigo-50 flex text-base">
+              <!-- Heroicon name: outline/mail -->
+              <svg
+                class="text-indigo-200 h-6 w-6 flex-shrink-0"
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="2"
+                stroke="currentColor"
+                aria-hidden="true"
+              >
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+              </svg>
+              <span class="ml-3">team@drvegan.com</span>
+            </dd>
+          </dl>
+          <div class="mt-6 flex space-x-6">
+            <a
+              href="https://www.facebook.com/groups/drvegan"
+              rel="noopener noreferrer"
+              target="_blank"
+              class="text-white hover:text-white/90"
+            >
+              <span class="sr-only">Facebook</span>
+              <svg fill="currentColor" viewBox="0 0 24 24" class="h-6 w-6" aria-hidden="true">
+                <path
+                  fill-rule="evenodd"
+                  d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"
+                  clip-rule="evenodd">
+                </path>
+              </svg>
+            </a>
+            <a
+              href="https://www.instagram.com/drveganco/"
+              rel="noopener noreferrer"
+              target="_blank"
+              class="text-white hover:text-white/90"
+            >
+              <span class="sr-only">Instagram</span>
+              <svg fill="currentColor" viewBox="0 0 24 24" class="h-6 w-6" aria-hidden="true">
+                <path
+                  fill-rule="evenodd"
+                  d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 015.45 2.525c.636-.247 1.363-.416 2.427-.465C8.901 2.013 9.256 2 11.685 2h.63zm-.081 1.802h-.468c-2.456 0-2.784.011-3.807.058-.975.045-1.504.207-1.857.344-.467.182-.8.398-1.15.748-.35.35-.566.683-.748 1.15-.137.353-.3.882-.344 1.857-.047 1.023-.058 1.351-.058 3.807v.468c0 2.456.011 2.784.058 3.807.045.975.207 1.504.344 1.857.182.466.399.8.748 1.15.35.35.683.566 1.15.748.353.137.882.3 1.857.344 1.054.048 1.37.058 4.041.058h.08c2.597 0 2.917-.01 3.96-.058.976-.045 1.505-.207 1.858-.344.466-.182.8-.398 1.15-.748.35-.35.566-.683.748-1.15.137-.353.3-.882.344-1.857.048-1.055.058-1.37.058-4.041v-.08c0-2.597-.01-2.917-.058-3.96-.045-.976-.207-1.505-.344-1.858a3.097 3.097 0 00-.748-1.15 3.098 3.098 0 00-1.15-.748c-.353-.137-.882-.3-1.857-.344-1.023-.047-1.351-.058-3.807-.058zM12 6.865a5.135 5.135 0 110 10.27 5.135 5.135 0 010-10.27zm0 1.802a3.333 3.333 0 100 6.666 3.333 3.333 0 000-6.666zm5.338-3.205a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z"
+                  clip-rule="evenodd">
+                </path>
+              </svg>
+            </a>
+            <a
+              href="https://www.pinterest.com/drveganco"
+              rel="noopener noreferrer"
+              target="_blank"
+              class="text-white hover:text-white/90"
+            >
+              <span class="sr-only">Pinterest</span>
+              <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24" class="h-6 w-6">
+                <path d="M17.0194 3.34118C15.4874 2.447 13.8141 2 12 2C10.1856 2 8.51239 2.447 6.98035 3.34118C5.44831 4.23539 4.23518 5.44851 3.34118 6.98035C2.447 8.51257 2 10.1858 2 12C2 14.0226 2.55098 15.8585 3.65357 17.5076C4.75594 19.1572 6.20114 20.3766 7.98952 21.1664C7.95464 20.2376 8.01111 19.4695 8.15881 18.8619L9.4478 13.4192C9.23076 12.9939 9.12232 12.4645 9.12232 11.8307C9.12232 11.0929 9.30894 10.4764 9.68218 9.98183C10.0552 9.48686 10.5111 9.23936 11.0494 9.23936C11.4832 9.23936 11.8176 9.38243 12.052 9.66923C12.2864 9.95558 12.4037 10.3159 12.4037 10.7499C12.4037 11.0191 12.3536 11.3469 12.254 11.733C12.1541 12.1193 12.0239 12.5663 11.8635 13.0742C11.7028 13.5819 11.5879 13.9876 11.5183 14.2916C11.3966 14.821 11.4966 15.2745 11.8178 15.6522C12.1388 16.0299 12.5643 16.2185 13.0939 16.2185C14.0228 16.2185 14.7845 15.7022 15.3792 14.6692C15.9737 13.6362 16.271 12.3818 16.271 10.906C16.271 9.76896 15.9044 8.8443 15.1708 8.13253C14.4373 7.42093 13.4149 7.06482 12.1044 7.06482C10.6372 7.06482 9.45012 7.53593 8.54323 8.47745C7.63614 9.41942 7.18258 10.5459 7.18258 11.8562C7.18258 12.6375 7.40408 13.2931 7.84662 13.8226C7.99415 13.9962 8.04191 14.1827 7.9899 14.3822C7.97236 14.4344 7.93772 14.5646 7.88571 14.7727C7.83374 14.9809 7.79886 15.1158 7.78153 15.1764C7.71198 15.4543 7.54715 15.5412 7.28656 15.4368C6.61809 15.1591 6.11021 14.6774 5.76318 13.9916C5.41595 13.306 5.24242 12.5118 5.24242 11.6089C5.24242 11.0273 5.33562 10.4456 5.52224 9.86403C5.70886 9.28242 5.99946 8.72046 6.3947 8.1777C6.78948 7.63559 7.2627 7.15564 7.81409 6.73906C8.36528 6.32228 9.03589 5.98838 9.82588 5.73621C10.6157 5.4847 11.4666 5.35876 12.378 5.35876C13.6106 5.35876 14.7175 5.63223 15.6983 6.17897C16.6791 6.72594 17.4279 7.43353 17.9445 8.3015C18.4608 9.1695 18.7192 10.0981 18.7192 11.0881C18.7192 12.3902 18.4934 13.5621 18.0422 14.6038C17.5907 15.6456 16.9527 16.4636 16.128 17.0582C15.3031 17.6527 14.3655 17.95 13.3154 17.95C12.7858 17.95 12.291 17.8264 11.8309 17.5789C11.3706 17.3314 11.0538 17.0385 10.8803 16.6999C10.4897 18.2362 10.2553 19.1524 10.1771 19.4472C10.0121 20.0637 9.67351 20.7753 9.16142 21.5826C10.0903 21.8604 11.0364 21.9992 12 21.9992C13.8142 21.9992 15.4874 21.5522 17.0194 20.6582C18.5515 19.764 19.7646 18.5509 20.6588 17.0186C21.5528 15.4866 22 13.8136 22 11.9991C22 10.1847 21.5528 8.51177 20.6588 6.97952C19.7648 5.44851 18.5515 4.23539 17.0194 3.34118Z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Contact form -->
+        <div class="px-6 py-10 sm:px-10 lg:col-span-2 xl:p-12">
+          <h3 class="h3 font-medium text-gray-900">{{ form_title }}</h3>
+          <p class="mt-2">
+            {{ form_subheading }}
+          </p>
+          {% form 'contact', class: 'mt-6 grid grid-cols-1 gap-y-6 sm:grid-cols-2 sm:gap-x-8' %}
+            {%- if form.posted_successfully? -%}
+              <div class="relative col-span-full transform overflow-hidden bg-white px-4 pb-4 pt-5 text-left transition-all sm:my-8 sm:p-6">
+                <div>
+                  <div class="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-green/10">
+                    <!-- Heroicon name: outline/check -->
+                    <svg
+                      class="h-6 w-6 text-green"
+                      xmlns="http://www.w3.org/2000/svg"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke-width="2"
+                      stroke="currentColor"
+                      aria-hidden="true"
+                    >
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                    </svg>
+                  </div>
+                  <div class="mt-3 text-center sm:mt-5">
+                    <h4 class="h4 text-gray-900">Email has been sent!</h4>
+                  </div>
+                </div>
+              </div>
+            {% else %}
+              <div>
+                <label for="first-name" class="block text-sm font-medium text-gray-900">First name</label>
+                <div class="mt-1">
+                  <input
+                    type="text"
+                    id="first-name"
+                    name="contact[first_name]"
+                    required
+                    autocomplete="given-name"
+                    autocapitalize
+                    value="{% if form.first_name %}{{ form.first_name }}{% elsif customer %}{{ customer.first_name }}{% endif %}"
+                    class="block w-full border-gray-300 px-4 py-3 text-gray-900 shadow-sm focus:border-teal focus:ring-teal"
+                  >
+                </div>
+              </div>
+              <div>
+                <label for="last-name" class="block text-sm font-medium text-gray-900">Last name</label>
+                <div class="mt-1">
+                  <input
+                    type="text"
+                    id="last-name"
+                    name="contact[last_name]"
+                    required
+                    autocomplete="family-name"
+                    autocapitalize
+                    value="{% if form.last_name %}{{ form.last_name }}{% elsif customer %}{{ customer.last_name }}{% endif %}"
+                    class="block w-full border-gray-300 px-4 py-3 text-gray-900 shadow-sm focus:border-teal focus:ring-teal"
+                  >
+                </div>
+              </div>
+              <div>
+                <label for="email" class="block text-sm font-medium text-gray-900">Email</label>
+                <div class="mt-1">
+                  <input
+                    type="email"
+                    id="email"
+                    name="contact[email]"
+                    required
+                    autocomplete="email"
+                    value="{% if form.email %}{{ form.email }}{% elsif customer %}{{ customer.email }}{% endif %}"
+                    class="block w-full border-gray-300 px-4 py-3 text-gray-900 shadow-sm focus:border-teal focus:ring-teal"
+                  >
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between">
+                  <label for="phone" class="block text-sm font-medium text-gray-900">Phone</label>
+                  <span id="phone-optional" class="text-sm text-gray-500">Optional</span>
+                </div>
+                <div class="mt-1">
+                  <input
+                    type="number"
+                    id="phone"
+                    name="contact[phone]"
+                    autocomplete="tel"
+                    value="{% if form.phone %}{{ form.phone }}{% elsif customer %}{{ customer.phone }}{% endif %}"
+                    class="block w-full border-gray-300 px-4 py-3 text-gray-900 shadow-sm focus:border-teal focus:ring-teal"
+                    aria-describedby="phone-optional"
+                  >
+                </div>
+              </div>
+              <div class="sm:col-span-2">
+                <div class="flex justify-between">
+                  <label for="message" class="block text-sm font-medium text-gray-900">Message</label>
+                  <span id="message-max" class="text-sm text-gray-500">Max. 500 characters</span>
+                </div>
+                <div class="mt-1">
+                  <textarea
+                    id="message"
+                    name="contact[body]"
+                    required
+                    rows="4"
+                    maxlength="500"
+                    class="block w-full border border-gray-300 px-4 py-3 text-gray-900 shadow-sm focus:border-teal focus:ring-teal"
+                  >
+                </textarea>
+                </div>
+              </div>
+              <div class="sm:col-span-1 sm:col-start-2 sm:flex sm:justify-end">
+                {% render 'button', type: 'submit', style: 'primary', label: 'Submit' %}
+              </div>
+            {% endif %}
+          {% endform %}
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Contact form",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Highlights"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading"
+    },
+    {
+      "type": "richtext",
+      "id": "content",
+      "label": "Content"
+    },
+    {
+      "type": "header",
+      "content": "Form"
+    },
+    {
+      "type": "text",
+      "id": "form_heading",
+      "label": "Heading"
+    },
+    {
+      "type": "richtext",
+      "id": "form_subheading",
+      "label": "Subheading"
+    }
+  ]
+}
+{% endschema %}

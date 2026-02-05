@@ -1,0 +1,63 @@
+.Page_gut_page_rich_text_inner_description_new p {
+    text-align: center;
+    line-height: 24px;
+    margin-bottom:16px;
+}
+.Page_gut_page_rich_text_inner_description_new p:last-child {
+    margin-bottom:0;
+}
+.Page_gut_page_rich_text_new .Page_gut_page_rich_text_new .page-width {
+    padding: 0px 25px;
+} 
+.rich-text-only-description .Page_gut_page_rich_text_inner_description_new {
+    max-width: 1239px;
+    width: 100%; 
+    margin: auto;
+}
+.rich-text-only-description .Page_gut_page_rich_text_inner_description_new a {
+  text-decoration:underline;
+}
+.Page_gut_page_rich_text_inner_new .Page_gut_page_rich_text_inner_details_new {
+  max-width:1280px;
+  margin:0 auto;
+}
+.rich-text-with-heading .Page_gut_page_rich_text_inner_description_new {
+    max-width: 718px;
+    margin: auto;
+    width: 100%;
+}
+.rich-text-with-heading .Page_gut_page_rich_text_inner_description_new a {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+.rich-text-with-heading .Page_gut_page_rich_text_inner_heading_new h2 {
+    text-align: center;
+    font-size: 48px;
+    font-family: 'Berthold Akzidenz-Grotesk';
+    line-height: 40px;
+}  
+   
+.rich-text-with-heading .Page_gut_page_rich_text_inner_heading_new {
+    margin-bottom: 24px;
+}  
+
+@media (min-width: 750px){
+  .rich-text-with-heading .Page_gut_page_rich_text_inner_heading_new h2 br{
+    display: none;
+  }
+}
+
+@media (max-width: 749px){
+  .Page_gut_page_rich_text_inner_description_new p {
+    margin-bottom:14px;
+  }
+.rich-text-with-heading .Page_gut_page_rich_text_inner_heading_new h2 {
+    text-align: center;
+    font-size: 26px;
+    line-height: 32px;
+}  
+
+.rich-text-with-heading .Page_gut_page_rich_text_inner_heading_new {
+    margin-bottom: 12px;
+}
+}  

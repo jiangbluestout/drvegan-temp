@@ -1,0 +1,258 @@
+
+
+
+{%- if customer and customer.tags contains 'dietprofile' -%}
+
+
+      {%- assign blog_handle = section.settings.blog -%}
+      {%- assign limit = section.settings.limit -%}
+  
+      {%- assign tag_array = '' | split: ',' -%}
+
+      {%- if customer.metafields.customer_fields.data.gender == 'Female' -%}
+          {%- assign female_suffer = customer.metafields.customer_fields.data.do_you_any_of_the_followin_1 -%}
+
+         {%- if female_suffer != 'none' -%}
+            {%- assign tag_name = female_suffer | split: ',' -%}
+            {%- assign tag_array = tag_array | concat: tag_name -%}
+         {%- endif -%}
+        
+      {%- elsif customer.metafields.customer_fields.data.gender == 'Male' -%}
+         {%- assign male_suffer = customer.metafields.customer_fields.data.do_you_suffer_with_any_of_ -%}
+         {%- for item in male_suffer -%}
+           {%- if item != 'No' -%}
+               {%- if item == 'notsure' -%}
+                  {%- assign tag_name = 'erectile' | split: ',' -%}
+                  {%- assign tag_array = tag_array | concat: tag_name -%}
+                  {%- assign tag_name = 'prostate' | split: ',' -%}
+                  {%- assign tag_array = tag_array | concat: tag_name -%}
+                  {%- assign tag_name = 'abnormal' | split: ',' -%}
+                  {%- assign tag_array = tag_array | concat: tag_name -%}
+               {%- else -%}  
+                   {%- assign tag_name = item | split: ',' -%}
+                   {%- assign tag_array = tag_array | concat: tag_name -%}
+               {%- endif -%}
+           {%- endif -%}
+        {%- endfor -%}
+      {%- endif -%}
+
+
+  {% capture issue_map %}
+        Anxiety:Anxiety,
+        Bloating or digestion problems:Digestion Problem,
+        Eye strain or AMD:Eyes strain,
+        Focus and concentration:Concentration,
+        Hair Loss or hair thinning:Hair Loss,
+        High blood sugar:Blood Sugar,
+        High cholesterol or heart problems:Heart Problems,
+        IBS (Irritable Bowel Syndrome):IBS,
+        Liver pain or fatty liver:Liver Pain,
+        Losing weight:Losing Weight,
+        Muscle or joint aches:Muscle,
+        Memory loss:Memory Loss,
+        Mood swings:Mood Swings,
+        Poor skin or skin conditions:Poor Skin,
+        Regularly suffer coughs and colds:Regularly Suffer,
+        Frequent UTIs:Frequent UTIs
+{% endcapture %}
+{% assign issue_map_array = issue_map | split: ',' %}
+  
+{%- liquid
+   
+ assign data_diet = customer.metafields.customer_fields.data.diet
+ if data_diet == 'Vegetarian' or data_diet == 'Vegan' or data_diet == 'Speciality' 
+   assign tag_name = data_diet | downcase | split: ',' 
+   assign tag_array = tag_array | concat: tag_name 
+ endif
+   
+   assign tag_name = 'fats' | downcase | split: ',' 
+   assign tag_array = tag_array | concat: tag_name 
+   
+   assign data_energy = customer.metafields.customer_fields.data.energy | downcase
+   if data_energy != "i'm full of energy"
+     assign tag_name = 'lack energy' | downcase | split: ',' 
+     assign tag_array = tag_array | concat: tag_name 
+   endif
+
+
+   
+   
+   assign data_issues = customer.metafields.customer_fields.data.issues
+   for issue in data_issues 
+    assign issue_value = issue | downcase | strip
+     if issue_value != 'none'
+
+     for map_entry in issue_map_array
+        assign key_value = map_entry | split: ':'
+        assign key = key_value[0] | downcase | strip
+        assign value = key_value[1] | downcase | strip
+        if issue_value == key
+            assign tag_name = value | downcase | split: ',' 
+            assign tag_array = tag_array | concat: tag_name 
+        endif
+     endfor
+  
+     endif
+   endfor
+ 
+   
+-%}
+
+ 
+
+  
+  {%- if tag_array.size > 0 -%}
+      <div id="{{ section.settings.custom_ID }}" class="result-recommendations-blog-wrapper max-w-6xl mx-auto text-center pb-20 pt-10 2xl:max-w-7xl">
+        {%- if section.settings.heading != blank -%}
+          <h2>
+            {{ section.settings.heading }}
+          </h2>
+        {%- endif -%}
+        {%- if section.settings.sub_heading != blank -%}
+          <p class="sub-title">{{ section.settings.sub_heading }}</p>
+        {%- endif -%}
+      
+       
+      <content-slider class="mx-auto block max-w-6xl space-y-6 2xl:max-w-7xl text-black">
+            <div data-track class="content-slider-inner scrollbar-hidden mx-auto grid max-w-6xl snap-x snap-mandatory auto-cols-[minmax(calc(100%_-_1rem),_1fr)] grid-flow-col gap-4 overflow-x-scroll max-xl:scroll-ps-6 max-xl:px-6 max-md:scroll-ps-4 max-md:px-4 sm:auto-cols-[minmax(calc((100%_-_1rem)/2),_1fr)] lg:max-xl:auto-cols-[minmax(calc((100%_-_2rem)/3),_1fr)] xl:auto-cols-[minmax(calc((100%_-_3rem)/4),_1fr)] 2xl:max-w-7xl">
+      
+             {%- assign temp = 0 -%}
+             {%- paginate blogs[blog_handle].articles by 1000 -%}
+                {%- for article in blogs[blog_handle].articles -%}
+                  
+                    {%- assign flag = false -%}
+                  
+                    {%- for title in tag_array -%} 
+
+                      {% comment %}
+                        {%- for tag in article.tags -%} 
+                          {%- assign tag_handle = tag | downcase -%}
+                          {%- if tag_handle == title -%}
+                            {%- assign flag = true -%}
+                            {%- break -%}
+                          {%- endif -%}
+                        {%- endfor -%} 
+                      {% endcomment %}
+
+                      {%- for tag in article.metafields.custom.result_page_tags.value -%}
+                        {%- assign tag_handle = tag | downcase -%}
+                          {%- if tag_handle == title -%}
+                            {%- assign flag = true -%}
+                            {%- break -%}
+                        {%- endif -%}
+                      {%- endfor -%}
+                      
+                    {%- endfor -%}  
+                  
+                    
+                  
+                    {%- if flag and temp <= limit -%}
+                       <div class="flex snap-start flex-col sm:min-w-[17.25rem] sm:max-w-[26rem]">
+                         {% render 'article-card', article: article, index: forloop.index %}
+                       </div>
+                       {%- assign temp = temp | plus: 1 -%}
+                    {%- endif -%}
+                {%- endfor -%}
+             {%- endpaginate -%}
+           
+            
+          </div>
+
+        
+          <div class="slider-arrow absolute right-0 top-1/2 mx-auto flex w-fit -translate-y-1/2 items-center gap-1.5 max-xl:right-4 xl:gap-4">
+              <button aria-label="Previous product" data-track-action="prev" class="p-2 opacity-100 transition-all focus-visible:outline-none disabled:opacity-50">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" width="24" height="24" class="size-6 pointer-events-none text-gray-700">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5 8.25 12l7.5-7.5"></path>
+      </svg>
+      
+              </button>
+              <button aria-label="Next product" data-track-action="next" class="p-2 opacity-100 transition-all focus-visible:outline-none disabled:opacity-50">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" width="24" height="24" class="size-6 pointer-events-none text-gray-700">
+        <path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5"></path>
+      </svg>
+      
+              </button>
+            </div>
+
+        
+        {%- if section.settings.button_link != blank -%}<a href="{{ section.settings.button_link }}" class="btn-discover">{{ section.settings.button_text }}</a>{%- endif -%}
+      </content-slider>
+      
+      </div>
+      
+      <script>
+        document.querySelectorAll('.result-recommendations-blog-wrapper').forEach((item)=> {
+          let length = item.querySelectorAll('content-slider [data-track] div');
+          if(length.length == 0) {
+             item.style.display = 'none';
+          }
+        });
+      </script>  
+  {%- endif -%}
+{%- endif -%}
+
+
+<script>
+  
+  {%- unless customer and customer.tags contains 'dietprofile' -%}
+     setTimeout(()=> { 
+          let allSections = document.querySelectorAll('.customer-logout-state');
+          allSections.forEach((item)=> {
+            item.style.display = 'none';
+          });
+      }, 40);
+  {%- endunless -%}
+
+</script>
+
+{% schema %}
+  {
+    "name": "Result Articles",
+    "settings": [
+      {
+        "type": "text",
+        "id": "custom_ID",
+        "label": "Add Custom ID"
+      },
+      {
+        "type":"text",
+        "id": "heading",
+         "label": "Heading"
+      },
+      {
+        "type":"text",
+        "id": "sub_heading",
+         "label": "Sub Heading"
+      },
+      {
+        "type":"blog",
+        "id": "blog",
+        "label": "Blog"
+      },
+      {
+        "type":"range",
+        "id": "limit",
+        "label": "Limit",
+        "min": 4,
+        "max": 50,
+        "step": 1,
+        "default": 12,
+      },
+       {
+        "type":"text",
+        "id": "button_text",
+        "label": "Button text"
+      },
+      {
+        "type":"url",
+        "id": "button_link",
+        "label": "Button link"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Result Articles"
+      }
+    ]
+  }
+{% endschema %}

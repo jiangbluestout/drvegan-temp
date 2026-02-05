@@ -1,0 +1,32 @@
+<div class="py-6 lg:py-12 bg-gray-50">
+  <h2 class="text-lg lg:text-xl text-center">{{ section.settings.title }}</h2>
+  <div class="max-w-6xl 2xl:max-w-7xl  mx-auto px-4 lg:px-6 lg:px-8 mt-6 max-lg:flex max-lg:overflow-scroll max-lg:snap-x max-lg:snap-mandatory scrollbar-hidden grid grid-cols-3 gap-8 lg:gap-12 xl:grid-cols-6 place-items-center">
+    {% liquid
+      render 'logo-vogue', classes: 'shrink-0 max-lg:w-32 max-lg:snap-center max-h-12 lg:h-8 w-5/6 lg:w-3/4'
+      render 'logo-whole-foods-market', classes: 'shrink-0 max-lg:w-32 max-lg:snap-center max-h-12 lg:h-8 w-5/6 lg:w-3/4'
+      render 'logo-superdrug', classes: 'shrink-0 max-lg:w-32 max-lg:snap-center max-h-12 lg:h-8 w-5/6 lg:w-3/4'
+      render 'logo-womens-health', classes: 'shrink-0 max-lg:w-32 max-lg:snap-center max-h-12 lg:h-8 w-5/6 lg:w-3/4'
+      render 'logo-plantbased', classes: 'shrink-0 max-lg:w-32 max-lg:snap-center max-h-12 lg:h-8 w-5/6 lg:w-3/4'
+      render 'logo-vegan-food-living', classes: 'shrink-0 max-lg:w-32 max-lg:snap-center max-h-12 lg:h-8 w-5/6 lg:w-3/4'
+    %}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Logo clouds",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "Section title"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Logo clouds"
+    }
+  ]
+}
+{% endschema %}

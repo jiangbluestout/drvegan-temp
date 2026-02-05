@@ -1,0 +1,160 @@
+{% liquid
+  assign title = page.title | replace: '®', '<sup>&reg;</sup>'
+  assign heading_text = section.settings.heading_text | replace: '®', '<sup>&reg;</sup>'
+%}
+<div class="py-12 w-full mx-auto">
+  <h1 class="px-4 text-center">{{ title }}</h1>
+  <div class="content max-w-6xl 2xl:max-w-7xl  mx-auto max-sm:px-4 max-xl:px-6 bg-white py-6 sm:py-8 lg:py-12 text-center">
+    {{ heading_text }}
+  </div>
+  <div id="anchors" class="overflow-hidden sticky top-[var(--header-group-height)] bg-white z-20">
+    <div class="max-w-6xl 2xl:max-w-7xl  mx-auto overflow-scroll scrollbar-hidden">
+      <div class="border-b border-gray-200">
+        <div class="flex lg:flex-wrap gap-3 w-full max-lg:overflow-x-scroll scrollbar-hidden py-3 max-sm:px-4 max-xl:px-6 snap-x snap-mandatory max-xl:scroll-ps-4">
+          {% for block in section.blocks %}
+            {% liquid
+              assign anchor = block.settings.title | handleize | prepend: '#'
+              assign title = block.settings.title | replace: '®', '<sup>&reg;</sup>'
+            %}
+            {{
+              title
+              | link_to: anchor,
+                class: 'hover:no-underline font-medium text-sm whitespace-nowrap py-1.5 px-3 rounded-full border snap-start'
+            }}
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="max-w-6xl 2xl:max-w-7xl  max-sm:px-4 max-xl:px-6 mx-auto bg-white py-6">
+    {% for block in section.blocks %}
+      {% liquid
+        assign mod = forloop.index | modulo: 2
+        assign image = block.settings.image
+        assign title = block.settings.title
+        assign description = block.settings.description | replace: '®', '<sup>&reg;</sup>'
+        assign button = block.settings.button | replace: '®', '<sup>&reg;</sup>'
+        assign link = block.settings.link
+        assign accent = block.settings.accent
+      %}
+      {%- if image != blank -%}
+        {%- capture media -%}
+          <div class="order-first lg:order-none">
+            <div class="overflow-hidden">
+              {{ image | image_url: width: 640 | image_tag: alt: block.settings.image.alt, class: 'size-full object-cover object-center aspect-square' }}
+            </div>
+          </div>
+        {%- endcapture -%}
+      {%- endif -%}
+      {%- capture content -%}
+        <div class="self-center space-y-6" style="--accent-color: {{ accent }};">
+          <h2 class="h1">{{ title | replace: '®', '<sup>&reg;</sup>' }}</h2>
+          <div class="content space-y-4 *:has-[a]:decoration-[var(--accent-color)]">
+            {{ description | remove: '<div class="metafield-rich_text_field">' | remove_last: '</div>' }}
+          </div>
+          
+          {% if button and link %}
+            {{ button | link_to: link, class: 'button-primary sm:!w-1/2 !bg-[var(--accent-color)]' }}
+          {% endif %}
+        </div>
+      {%- endcapture -%}
+      <div
+        style="--accent-color: {{ accent }};"
+        id="{{ title | handleize }}"
+        class="scroll-mt-[calc(var(--header-group-height)+var(--anchors-height))] grid lg:grid-cols-2 gap-8 lg:gap-12 py-4"
+      >
+        {%- if mod == 0 -%}
+          {{ content }}
+          {{ media }}
+        {%- else -%}
+          {{ media }}
+          {{ content }}
+        {%- endif -%}
+      </div>
+    {% endfor %}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Health goals template",
+  "settings": [
+    {
+      "type": "richtext",
+      "id": "heading_text",
+      "label": "Heading text"
+    },
+    {
+      "type": "header",
+      "content": "Styling"
+    },
+    {
+      "type": "range",
+      "id": "desktop_space_between",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Desktop space between",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "mobile_space_between",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Mobile space between",
+      "default": 32
+    }
+  ],
+  "blocks": [
+    {
+      "type": "image-with-text",
+      "name": "Image with text",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "Title"
+        },
+        {
+          "type": "richtext",
+          "id": "description",
+          "label": "Description",
+          "default": "<p>Section description</p>"
+        },
+        {
+          "type": "text",
+          "id": "button",
+          "label": "Button",
+          "default": "Shop now"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Link",
+          "default": "/collections/all"
+        },
+        {
+          "type": "header",
+          "content": "Styling"
+        },
+        {
+          "type": "color",
+          "id": "accent",
+          "label": "Accent",
+          "default": "#008d9d"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

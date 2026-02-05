@@ -1,0 +1,32 @@
+{%- layout none -%}
+{% paginate collections.reviews.products by 5 %}
+  {% for product in collections.reviews.products %}
+    {% assign testimonials = product.metafields.product_metafields.testimonials.value %}
+    {% paginate testimonials by 50 %}
+      {% assign pages = paginate.pages %}
+    {% endpaginate %}
+    <product-reviews-slider>
+      <li data-handle="{{ product.handle }}" data-pages="{{ pages }}" class="relative">
+        <h2 class="text-2xl -tracking-wide font-bold text-gray-900">
+          {{ product.title | replace: '®', '<sup>&reg;</sup>' }}
+        </h2>
+        <button data-show-modal class="text-sm text-teal">
+          {{- testimonials.count | default: 0 | prepend: 'Read all ' | append: ' reviews' }}
+        </button>
+        <div class="grid lg:grid-cols-4 gap-4 mt-4">
+          {% for testimonial in testimonials limit: 4 %}
+            <blockquote class="min-w-[292px]">
+              {% render 'icon-blockquote', classes: 'flex-shrink-0 text-gray-300 h-4 w-4' %}
+              <div class="mt-4">
+                <p class="text-sm text-gray-600">{{ testimonial.description }}</p>
+                <cite class="mt-4 block font-bold not-italic text-sm text-gray-900">
+                  {{- testimonial.author -}}
+                </cite>
+              </div>
+            </blockquote>
+          {% endfor %}
+        </div>
+      </li>
+    </product-reviews-slider>
+  {% endfor %}
+{% endpaginate %}

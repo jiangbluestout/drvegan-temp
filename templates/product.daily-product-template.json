@@ -1,0 +1,608 @@
+{
+  "sections": {
+    "17365099670045da38": {
+      "type": "apps",
+      "settings": {}
+    },
+    "template": {
+      "type": "template-product",
+      "blocks": {
+        "title_PDK4mi": {
+          "type": "title",
+          "settings": {
+            "show_dosage": true
+          }
+        },
+        "prescription_hg6CDr": {
+          "type": "prescription",
+          "settings": {}
+        },
+        "custom_liquid_GUFjnm": {
+          "type": "custom-liquid",
+          "disabled": true,
+          "settings": {
+            "liquid": "<style>\n  .custom-award-badges-container {\n    position: absolute;\n    top: 0;\n    right: 0;\n    z-index: 1;\n    display: flex;\n    flex-direction: column;\n    align-items: center;\n    pointer-events: none;\n  }\n\n  .badge-one {\n    width: 130px;\n    margin-bottom: 5px;\n  }\n\n  .badge-two {\n    width: 120px;\n  }\n\n  @media (max-width: 768px) {\n    .custom-award-badges-container {\n      top: 10px;\n      right: 10px;\n    }\n  }\n<\/style>\n\n<script>\n  document.addEventListener('DOMContentLoaded', function () {\n    \/\/ Get the main image container (adjust selector as needed for your theme)\n    const slider = document.querySelector('.product--image--sldier');\n\n    if (!slider) {\n      console.warn('Slider not found');\n      return;\n    }\n\n    \/\/ Get only the FIRST image inside the slider\n    const mainImage = slider.querySelector('img');\n\n    if (!mainImage) {\n      console.warn('Main image not found');\n      return;\n    }\n\n    \/\/ Make sure parent is positioned (in case it's needed)\n    const parent = mainImage.parentElement;\n    parent.style.position = 'relative';\n\n    \/\/ Create badge container\n    const container = document.createElement('div');\n    container.className = 'custom-award-badges-container';\n\n    container.innerHTML = `\n      <img class=\"badge-one\"\n           src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0358\/4501\/3642\/files\/2025_Supps_Finalist_logo.png?v=1752674950\"\n           alt=\"Award logo\"\n           loading=\"eager\">\n      <img class=\"badge-two\"\n           src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0358\/4501\/3642\/files\/recbrand_w_icon-blank-1.png?v=1754295033\"\n           alt=\"Award logo\"\n           loading=\"eager\">\n    `;\n\n    \/\/ Append to the container that holds just the main image\n    parent.appendChild(container);\n  });\n<\/script>"
+          }
+        },
+        "custom_liquid_HLqt6h": {
+          "type": "custom-liquid",
+          "settings": {
+            "liquid": "<style>\n  .custom-award-badges-container {\n    position: absolute;\n    top: 0;\n    right: 0;\n    z-index: 1;\n    display: flex;\n    flex-direction: column;\n    align-items: center;\n    pointer-events: none;\n  }\n\n  .badge-one {\n    width: 130px;\n  }\n\n  @media (max-width: 768px) {\n    .custom-award-badges-container {\n      top: 10px;\n      right: 10px;\n    }\n  }\n<\/style>\n\n<script>\n  document.addEventListener('DOMContentLoaded', function () {\n    const slider = document.querySelector('.product--image--sldier');\n\n    if (!slider) {\n      console.warn('Slider not found');\n      return;\n    }\n\n    const mainImage = slider.querySelector('img');\n\n    if (!mainImage) {\n      console.warn('Main image not found');\n      return;\n    }\n\n    const parent = mainImage.parentElement;\n    parent.style.position = 'relative';\n\n    const container = document.createElement('div');\n    container.className = 'custom-award-badges-container';\n\n    container.innerHTML = `\n      <img class=\"badge-one\"\n           src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0358\/4501\/3642\/files\/3stars.png?v=1759227964\"\n           alt=\"Award logo\"\n           loading=\"eager\">\n    `;\n\n    parent.appendChild(container);\n  });\n<\/script>"
+          }
+        },
+        "rating": {
+          "type": "rating",
+          "settings": {}
+        },
+        "custom_html_rnGdXN": {
+          "type": "custom-html",
+          "disabled": true,
+          "settings": {
+            "html": "<!-- TrustBox widget - Product Mini MultiSource -->\n<div class=\"trustpilot-widget\" data-locale=\"en-GB\" data-template-id=\"577258fb31f02306e4e3aaf9\" data-businessunit-id=\"5eac057295915b000184274f\" data-style-height=\"24px\" data-style-width=\"100%\" data-sku=\"DailyMulti-001\" data-star-color=\"#00b67a\" data-no-reviews=\"hide\" data-scroll-to-list=\"true\" data-style-alignment=\"left\">\n  <a href=\"https:\/\/uk.trustpilot.com\/review\/drvegan.com\" target=\"_blank\" rel=\"noopener\">Trustpilot<\/a>\n<\/div>\n<!-- End TrustBox widget -->"
+          }
+        },
+        "benefits_ex6eBL": {
+          "type": "benefits",
+          "settings": {}
+        },
+        "description_iEbFzB": {
+          "type": "description",
+          "settings": {}
+        },
+        "highlights_wefrfn": {
+          "type": "highlights",
+          "settings": {}
+        },
+        "product_form_EQgwGz": {
+          "type": "product-form",
+          "settings": {
+            "bundles_button_text": "Bundle & Save"
+          }
+        },
+        "subscription_benefits_MkfaRg": {
+          "type": "subscription-benefits",
+          "settings": {
+            "heading": "",
+            "image_1": "shopify:\/\/shop_images\/the_drv_diff-01.png",
+            "title_1": "Scientifically studied ingredients",
+            "image_2": "shopify:\/\/shop_images\/money_back.png",
+            "title_2": "Money-back guarantee",
+            "image_3": "shopify:\/\/shop_images\/shipping.png",
+            "title_3": "Free UK delivery",
+            "image_4": "shopify:\/\/shop_images\/loved_by_customers.png",
+            "title_4": "Loved by over 150,000 customers"
+          }
+        },
+        "bundle_upsell_d7WYtF": {
+          "type": "bundle-upsell",
+          "settings": {
+            "heading": "UPGRADE TO A BUNDLE & SAVE 10%",
+            "bundle_products": []
+          }
+        },
+        "tabs_twxJmB": {
+          "type": "tabs",
+          "settings": {}
+        },
+        "modal_WbQqbT": {
+          "type": "modal",
+          "settings": {}
+        },
+        "custom_html_8twtxH": {
+          "type": "custom-html",
+          "disabled": true,
+          "settings": {
+            "html": "<div class=\"quiz-promo-block\">\n  <div class=\"quiz-promo-inner\">\n    <h3>Not sure where to begin?<\/h3>\n    <p><i><strong>Let our Virtual Nutritionist help.<\/strong><\/i><\/p>\n    <a href=\"https:\/\/drvegan.com\/pages\/cf\" class=\"quiz-button\">Try now<\/a>\n  <\/div>\n<\/div>\n\n<style>\n  .quiz-promo-block {\n    max-width: 1080px;\n    margin: px auto;\n    padding: 0;\n  }\n\n  .quiz-promo-inner {\n    background-color: #EAF8F9;\n    border-radius: 8px;\n    padding: 16px 12px;\n    text-align: center;\n  }\n\n  .quiz-promo-inner h3 {\n    font-size: 16px;\n    margin-bottom: 4px;\n    font-weight: 600;\n    color: #008d9d;\n  }\n\n  .quiz-promo-inner p {\n    font-size: 14px;\n    color: #008d9d;\n    margin-bottom: 16px;\n  }\n\n  .quiz-button {\n    display: inline-block;\n    background-color: #008d9d;\n    color: #fff;\n    padding: 10px 20px;\n    border-radius: 3px;\n    text-decoration: none;\n    font-weight: 600;\n    font-size: 13px;\n    transition: background-color 0.3s ease;\n  }\n\n  .quiz-button:hover {\n    background-color: #006b7d;\n  }\n<\/style>"
+          }
+        },
+        "product_expert_block_gh9nTz": {
+          "type": "product_expert_block",
+          "settings": {
+            "expert_block": ""
+          }
+        }
+      },
+      "block_order": [
+        "title_PDK4mi",
+        "prescription_hg6CDr",
+        "custom_liquid_GUFjnm",
+        "custom_liquid_HLqt6h",
+        "rating",
+        "custom_html_rnGdXN",
+        "benefits_ex6eBL",
+        "description_iEbFzB",
+        "highlights_wefrfn",
+        "product_form_EQgwGz",
+        "subscription_benefits_MkfaRg",
+        "bundle_upsell_d7WYtF",
+        "tabs_twxJmB",
+        "modal_WbQqbT",
+        "custom_html_8twtxH",
+        "product_expert_block_gh9nTz"
+      ],
+      "settings": {
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 16
+      }
+    },
+    "product_reviews_v2_VrcaNd": {
+      "type": "product-reviews-v2",
+      "name": "Product Reviews V2",
+      "settings": {
+        "use_metafield": true,
+        "enable_quotes": true,
+        "title": "The proof is in the praise",
+        "font_size_desktop": 40,
+        "font_size_mobile": 35,
+        "sub_heading": "Trusted and recommended by customers",
+        "third_heading": "",
+        "button": "",
+        "desktop_padding_top": 48,
+        "desktop_padding_bottom": 24,
+        "mobile_padding_top": 48,
+        "mobile_padding_bottom": 48,
+        "background": "#ffffff"
+      }
+    },
+    "new_research_block_1_jbTKj3": {
+      "type": "new-research-block-1",
+      "name": "New research block 1",
+      "settings": {
+        "research_metaobject": "{{ product.metafields.custom.new_research_block_1.value }}",
+        "heading": "",
+        "subheading": "",
+        "disclaimer": "",
+        "bg_type": "gradient",
+        "bg_color": "#1f3156",
+        "bg_gradient": "linear-gradient(180deg,#243A66 0%,#152545 100%)",
+        "section_radius": 16,
+        "card_bg": "rgba(255,255,255,0.08)",
+        "card_radius": 22,
+        "heading_size_desktop": 40,
+        "heading_size_mobile": 35,
+        "subheading_size_desktop": 28,
+        "subheading_size_mobile": 20,
+        "text_color": "#ffffff",
+        "muted_text_color": "#dde6ff",
+        "grid_gap": 28,
+        "card_padding": 32,
+        "stat_size_desktop": 72,
+        "stat_size_mobile": 56,
+        "mar_top": 50,
+        "mar_bottom": 50,
+        "pad_top": 50,
+        "pad_bottom": 50
+      }
+    },
+    "index_nutrient_amount_new_cRVMnf": {
+      "type": "Index-nutrient-amount-new",
+      "settings": {
+        "bg-color": "#f9fafb"
+      }
+    },
+    "product_comparison_table_nCYhPN": {
+      "type": "product-comparison-table",
+      "name": "Product comparison table",
+      "settings": {
+        "main_background_color": "#fafafa",
+        "font_size_desktop": 40,
+        "font_size_mobile": 35,
+        "main_heading_size": "h2",
+        "mar_top": 0,
+        "mar_bottom": 0,
+        "pad_top": 38,
+        "pad_bottom": 50
+      }
+    },
+    "product-features": {
+      "type": "product-features",
+      "disabled": true,
+      "settings": {
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 16,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background_color": "#ffffff"
+      }
+    },
+    "experts_recommendations_v2_8zmPat": {
+      "type": "experts-recommendations-v2",
+      "blocks": {
+        "slide_aAeXjB": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/nutritionist_judith.jpg",
+            "comment": "A well-constructed, plant-based multivitamin using bioavailable nutrients at meaningful levels. An excellent choice for daily nutritional support, particularly for those seeking a real quality all-in-one. It provides a comprehensive range of vitamins and minerals in easily absorbed forms. These active forms support effective absorption and utilisation, making it a reliable option for clients needing broad-spectrum nutritional coverage. It targets key areas of health, including energy, immunity, bone and muscle strength, and cognitive performance.",
+            "name": "Judith Davis Roach",
+            "position": "Nutritional Therapist"
+          }
+        }
+      },
+      "block_order": [
+        "slide_aAeXjB"
+      ],
+      "disabled": true,
+      "name": "Experts recommendations V2",
+      "settings": {
+        "title": "Endorsed by practitioners",
+        "sub_heading": "",
+        "third_heading": "",
+        "font_size_desktop": 40,
+        "font_size_mobile": 35,
+        "text_alignment": "text-center",
+        "enable_border": true,
+        "enable_shadow": true,
+        "enable_quotes": true,
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "research": {
+      "type": "product-research",
+      "disabled": true,
+      "settings": {
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_padding_left": 32,
+        "desktop_padding_right": 32,
+        "mobile_padding_left": 32,
+        "mobile_padding_right": 32
+      }
+    },
+    "benefits_block_new_2_k8xePt": {
+      "type": "benefits-block-new-2",
+      "name": "Benefits block new 2",
+      "settings": {
+        "benefits_metaobject": "{{ product.metafields.custom.benefits_block_new_2.value }}",
+        "heading": "<p>Discover our well-rounded benefits<\/p>",
+        "subheading": "",
+        "font_size_desktop": 40,
+        "font_size_mobile": 35,
+        "intro_text": "Multi award-winning multivitamin recommended by nutritionists.",
+        "mar_top": 0,
+        "mar_bottom": 0,
+        "pad_top": 50,
+        "pad_bottom": 50
+      }
+    },
+    "advantages": {
+      "type": "product-advantages",
+      "disabled": true,
+      "settings": {
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32
+      }
+    },
+    "practitioner_quote_block_N9yKGe": {
+      "type": "practitioner-quote-block",
+      "name": "Practitioner Quote Block",
+      "settings": {
+        "practitioner_metaobject": "{{ product.metafields.custom.practitioner_quote_block.value }}"
+      }
+    },
+    "media_logos_7jdkb9": {
+      "type": "media-logos",
+      "blocks": {
+        "logo_3VxaWF": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/mail_online_media_logos.png",
+            "content": "\"If there was a supplement we would recommend trying first, it’s the powerful Multivitamins.\""
+          }
+        },
+        "logo_DUfAJH": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/the_standard_media_logos_81d8b3e9-8cc0-40b9-8bcb-4b5ed8c694af.png",
+            "content": "\"A great all-rounder that offers 24 essential nutrients in one handy daily dose.\""
+          }
+        },
+        "logo_KCtYqa": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/closer_media_logos.png",
+            "content": "\"The perfect way to fill in nutrient gaps and boost your overall health.\""
+          }
+        },
+        "logo_JYyLhb": {
+          "type": "logo",
+          "disabled": true,
+          "settings": {
+            "image": "shopify:\/\/shop_images\/the_independent_media_logos.png",
+            "content": "\"Best for an entirely free-from daily multivitamin.\""
+          }
+        },
+        "logo_WgzGdA": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Women_s_fitness.png",
+            "content": "\"I was impressed with DR.VEGAN’s easy-to-take capsules. They provide a well-balanced mix of essentials and zero unnecessary fillers.\""
+          }
+        }
+      },
+      "block_order": [
+        "logo_3VxaWF",
+        "logo_DUfAJH",
+        "logo_KCtYqa",
+        "logo_JYyLhb",
+        "logo_WgzGdA"
+      ],
+      "settings": {
+        "title": "",
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 48,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 40,
+        "desktop_margin_top": 72,
+        "desktop_margin_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "mobile_margin_top": 72,
+        "mobile_margin_bottom": 0,
+        "background_color": "#f9fafb"
+      }
+    },
+    "product_timeline_v2_QLnYRT": {
+      "type": "product-timeline-v2",
+      "name": "Product Timeline V2",
+      "settings": {
+        "title": "Consistency is key",
+        "sub_heading": "",
+        "third_heading": "",
+        "padding_top": 48,
+        "padding_bottom": 24
+      }
+    },
+    "content_slider_v2_JM9AiV": {
+      "type": "content-slider-v2",
+      "blocks": {
+        "slide_7gmtk7": {
+          "type": "slide",
+          "repeater": "{{ product.metafields.product_metafields.ingredients_slider.value }}",
+          "settings": {
+            "image": "{{ block.repeater.image.value }}",
+            "title": "{{ block.repeater.title.value }}",
+            "description": "{{ block.repeater.description | metafield_tag }}",
+            "url": "{{ block.repeater.url.value }}"
+          }
+        }
+      },
+      "block_order": [
+        "slide_7gmtk7"
+      ],
+      "name": "Content slider v2",
+      "settings": {
+        "custom_ID": "",
+        "title": "Bioavailable ingredients that work harder for you",
+        "font_size_desktop": 40,
+        "font_size_mobile": 35,
+        "sub_heading": "",
+        "third_heading": "",
+        "text_alignment": "text-center",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "product-upsells": {
+      "type": "product-upsells",
+      "settings": {
+        "title": "Frequently paired with...",
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16
+      }
+    },
+    "faq": {
+      "type": "product-faq",
+      "blocks": {
+        "faq_8iJNmj": {
+          "type": "faq",
+          "repeater": "{{ product.metafields.product_metafields.faq.value }}",
+          "settings": {
+            "question": "{{ block.repeater.question.value }}",
+            "answer": "{{ block.repeater.answer | metafield_tag }}"
+          }
+        }
+      },
+      "block_order": [
+        "faq_8iJNmj"
+      ],
+      "settings": {
+        "title": "Questions? We have answers:"
+      }
+    },
+    "product_cta_v2_j99H7m": {
+      "type": "product-cta-v2",
+      "disabled": true,
+      "name": "Product CTA v2",
+      "settings": {
+        "cta_metaobject_list": [],
+        "text_alignment": "right",
+        "font_size_desktop": 45,
+        "font_size_mobile": 24,
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 16,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "text_color": "#ffffff",
+        "button_color": "rgba(0,0,0,0)",
+        "text_vertical_alignment_mobile": "bottom",
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "text_color_mobile": "#ffffff",
+        "button_color_mobile": "rgba(0,0,0,0)"
+      }
+    },
+    "clean_zero_nasties_Ng9tr8": {
+      "type": "clean-zero-nasties",
+      "name": "Clean \/ Zero Nasties",
+      "settings": {
+        "cz_metaobject": "{{ product.metafields.custom.clean_block.value }}",
+        "heading": "",
+        "subheading": "",
+        "font_size_desktop": 40,
+        "font_size_mobile": 35,
+        "mar_top": 0,
+        "mar_bottom": 0,
+        "pad_top": 50,
+        "pad_bottom": 50
+      }
+    },
+    "founder_quote_block_B3MKU4": {
+      "type": "founder-quote-block",
+      "name": "Founder Quote Block",
+      "settings": {
+        "founder_metaobject": "{{ product.metafields.custom.founder_quote_block.value }}"
+      }
+    },
+    "article_content_slider_crfRAC": {
+      "type": "article-content-slider",
+      "blocks": {
+        "slide_BtVH36": {
+          "type": "slide",
+          "repeater": "{{ product.metafields.product_metafields.articles_slider.value }}",
+          "settings": {
+            "image": "{{ block.repeater.image.value }}",
+            "title": "{{ block.repeater.title.value }}",
+            "description": "{{ block.repeater.description | metafield_tag }}",
+            "url": "{{ block.repeater.url.value }}"
+          }
+        }
+      },
+      "block_order": [
+        "slide_BtVH36"
+      ],
+      "name": "Article Content slider",
+      "settings": {
+        "custom_ID": "",
+        "title": "<h2>Expert nutrition,<br\/>simplified<\/h2>",
+        "sub_heading": "",
+        "third_heading": "",
+        "text_alignment": "text-center",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "background": "#ffffff"
+      }
+    },
+    "results_proof_slider_XdMDNh": {
+      "type": "results-proof-slider",
+      "disabled": true,
+      "name": "Results proof slider",
+      "settings": {
+        "results_metaobject_list": "{{ product.metafields.custom.results_proof_before_after.value }}",
+        "heading": "<h2>Don’t just take our word for it.<\/h2>",
+        "subheading": "<h2><em>The proof is in the results<\/em><\/h2>",
+        "third_heading": "",
+        "show_arrows": true,
+        "mar_top": 0,
+        "mar_bottom": 0,
+        "pad_top": 0,
+        "pad_bottom": 0
+      }
+    },
+    "rich_text_qHBKxM": {
+      "type": "rich-text",
+      "settings": {
+        "title": "Read customer reviews",
+        "content": "",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "custom_html_YcczkA": {
+      "type": "custom-html",
+      "settings": {
+        "custom_html": "<div class=\"reviews-container\">\n  <div id=\"ReviewsWidget\"><\/div>\n<\/div>\n\n<script src=\"https:\/\/widget.reviews.io\/polaris\/build.js\"><\/script>\n<div id=\"ReviewsWidget\"><\/div>\n<script>\nnew ReviewsWidget('#ReviewsWidget', {\n\/\/Your REVIEWS.io Store ID and widget type:\nstore: 'www.drvegan.com',\nwidget: 'polaris',\n\n\/\/Content settings (store_review,product_review,third_party_review,questions). Choose what to display in this widget:\noptions: {\n    types: 'product_review',\n    enable_sentiment_analysis: true,\n    lang: 'en',\n    \/\/Possible layout options: bordered, large and reverse.\n    layout: '',\n    \/\/How many reviews & questions to show per page?\n    per_page: 5,\n    store_review:{\n      hide_if_no_results: false,\n    },\n    third_party_review:{\n      hide_if_no_results: false,\n    },\n    \/\/Product specific settings. Provide product SKU for which reviews should be displayed:\n    product_review:{\n        \/\/Display product reviews - include multiple product SKUs seperated by Semi-Colons (Main Indentifer in your product catalog )\n        sku: 'DailyMulti-001;Daily-Multi-Vitamin-3-month;Daily-Multi-Vitamin-2-month',\n        hide_if_no_results: false,\n    },\n    \/\/Questions settings:\n    questions:{\n        hide_if_no_results: false,\n        enable_ask_question: true,\n        enable_ask_question_button_style: false, \/\/Show \"be the first to ask a question\" text as a button\n        show_dates: true,\n        \/\/Display group questions by providing a grouping variable, new questions will be assigned to this group.\n        grouping:'[Group questions by providing a grouping variable here or a specific product SKU]'\n    },\n    \/\/Header settings:\n    header:{\n        enable_summary: true, \/\/Show overall rating & review count\n        enable_ratings: true,\n        enable_attributes: true,\n        enable_image_gallery: true, \/\/Show photo & video gallery\n        enable_percent_recommended: false, \/\/Show what percentage of reviewers recommend it\n        enable_write_review: true, \/\/Show \"Write Review\" button\n        enable_ask_question: false, \/\/Show \"Ask Question\" button\n        enable_sub_header: true, \/\/Show subheader\n        rating_decimal_places: 1,\n        use_write_review_button:  false, \/\/Show \"be the first to leave a review\" text as a button\n        enable_if_no_results:  false, \/\/Show header when there are no results\n    },\n\n    \/\/AI summary settings\n    sentiment:{\n        badge_text: 'Our Customers Say'\n    },\n\n    \/\/Filtering settings:\n    filtering:{\n        enable: true, \/\/Show filtering options\n        enable_text_search: true, \/\/Show search field\n        enable_sorting: true, \/\/Show sorting options (most recent, most popular)\n        enable_product_filter: false, \/\/Show product options filter\n        enable_media_filter: true, \/\/Show reviews with images\/video\/media options\n        enable_overall_rating_filter: true, \/\/Show overall rating breakdown filter\n        enable_language_filter: false, \/\/ Filter by review language\n        enable_language_filter_language_change: false, \/\/ Update widget language based on language selected\n        enable_ratings_filters: true, \/\/Show product attributes filter\n        enable_attributes_filters: true, \/\/Show author attributes filter\n        enable_expanded_filters: false, \/\/Show filters as a section instead of dropdown\n    },\n\n    \/\/Review settings:\n    reviews:{\n        enable_avatar: false, \/\/Show author avatar\n        enable_reviewer_name:  true, \/\/Show author name\n        enable_reviewer_address:  false, \/\/Show author location\n        reviewer_address_format: 'city, country', \/\/Author location display format\n        enable_verified_badge: true, \/\/Show \"Verified Customer\" badge\n        enable_subscriber_badge: true, \/\/Show \"Verified Subscriber\" badge\n        review_content_filter: 'undefined', \/\/Filter content\n        enable_reviewer_recommends: true, \/\/Show \"I recommend it\" badge\n        enable_attributes: false, \/\/Show author attributes\n        enable_product_name: false, \/\/Show display product name\n        enable_review_title: undefined, \/\/Show review title\n        enable_replies: false, \/\/Show review replies\n        enable_images: true, \/\/Show display review photos\n        enable_ratings: true, \/\/Show product attributes (additional ratings)\n        enable_share: false, \/\/Show share buttons\n        enable_helpful_vote: true, \/\/Show \"was this helpful?\" section\n        enable_helpful_display: true, \/\/Show how many times times review upvoted\n        enable_report: false, \/\/Show report button\n        enable_date: true, \/\/Show when review was published\n        enable_third_party_source: true, \/\/Show third party source\n        enable_duplicate_reviews: undefined, \/\/Show multiple reviews from the same user\n\n    },\n},\n\/\/Translation settings\ntranslations: {\n    'Verified Customer': 'Verified Customer'\n},\n\/\/Style settings:\nstyles: {\n    \/\/Base font size is a reference size for all text elements. When base value gets changed, all TextHeading and TexBody elements get proportionally adjusted.\n    '--base-font-size': '16px',\n\n    \/\/Button styles (shared between buttons):\n    '--common-button-font-family': 'inherit',\n    '--common-button-font-size':'16px',\n    '--common-button-font-weight':'500',\n    '--common-button-letter-spacing':'0',\n    '--common-button-text-transform':'none',\n    '--common-button-vertical-padding':'10px',\n    '--common-button-horizontal-padding':'20px',\n    '--common-button-border-width':'2px',\n    '--common-button-border-radius':'6px',\n\n    \/\/Primary button styles:\n    '--primary-button-bg-color': '#173f72',\n    '--primary-button-border-color': '#173f72',\n    '--primary-button-text-color': '#ffffff',\n\n    \/\/Secondary button styles:\n    '--secondary-button-bg-color': 'transparent',\n    '--secondary-button-border-color': '#0E1311',\n    '--secondary-button-text-color': '#0E1311',\n\n    \/\/Star styles:\n    '--common-star-color': '#173f72',\n    '--common-star-disabled-color': 'rgba(0,0,0,0.25)',\n    '--medium-star-size': '22px',\n    '--small-star-size': '19px',\n\n    \/\/Heading styles:\n    '--heading-text-color': '#0E1311',\n    '--heading-text-font-weight': '600',\n    '--heading-text-font-family': 'inherit',\n    '--heading-text-line-height': '1.4',\n    '--heading-text-letter-spacing': '0',\n    '--heading-text-transform': 'none',\n\n    \/\/Body text styles:\n    '--body-text-color': '#0E1311',\n    '--body-text-font-weight': '400',\n    '--body-text-font-family': 'inherit',\n    '--body-text-line-height': '1.4',\n    '--body-text-letter-spacing': '0',\n    '--body-text-transform': 'none',\n\n    \/\/Input field styles:\n    '--inputfield-text-font-family': 'inherit',\n    '--input-text-font-size': '14px',\n    '--inputfield-text-font-weight': '400',\n    '--inputfield-text-color': '#0E1311',\n    '--inputfield-border-color': 'rgba(0,0,0,0.2)',\n    '--inputfield-background-color': 'transparent',\n    '--inputfield-border-width': '1px',\n    '--inputfield-border-radius': '6px',\n\n    '--common-border-color': 'rgba(0,0,0,0.15)',\n    '--common-border-width': '1px',\n    '--common-sidebar-width': '190px',\n\n    \/\/Filters panel styles:\n    '--filters-panel-bg-color': 'transparent',\n    '--filters-panel-font-size': '16px',\n    '--filters-panel-text-color': '16px',\n    '--filters-panel-horizontal-padding': '0',\n    '--filters-panel-vertical-padding': '0',\n\n    \/\/Slider indicator (for attributes) styles:\n    '--slider-indicator-bg-color': 'rgba(0,0,0,0.1)',\n    '--slider-indicator-button-color': '#0E1311',\n    '--slider-indicator-width': '190px',\n\n    \/\/Badge styles:\n    '--badge-icon-color': '#173F72',\n    '--badge-icon-font-size': 'inherit',\n    '--badge-text-color': '#0E1311',\n    '--badge-text-font-size': 'inherit',\n    '--badge-text-letter-spacing': 'inherit',\n    '--badge-text-transform': 'inherit',\n\n    \/\/Author styles:\n    '--author-font-size': 'inherit',\n    '--author-text-transform': 'none',\n\n    \/\/Author avatar styles:\n    '--avatar-thumbnail-size': '60px',\n    '--avatar-thumbnail-border-radius': '6px',\n    '--avatar-thumbnail-text-color': '#0E1311',\n    '--avatar-thumbnail-bg-color': 'rgba(0,0,0,0.1)',\n\n    \/\/Product photo or review photo styles:\n    '--photo-video-thumbnail-size': '80px',\n    '--photo-video-thumbnail-border-radius': '6px',\n\n    \/\/Media (photo & video) slider styles:\n    '--mediaslider-scroll-button-icon-color': '#0E1311',\n    '--mediaslider-scroll-button-bg-color': 'rgba(255, 255, 255, 0.85)',\n    '--mediaslider-overlay-text-color': '#ffffff',\n    '--mediaslider-overlay-bg-color': 'rgba(0, 0, 0, 0.8))',\n    '--mediaslider-item-size': '110px',\n\n    \/\/Pagination & tabs styles (normal):\n    '--pagination-tab-text-color': '#838383',\n    '--pagination-tab-text-transform': 'none',\n    '--pagination-tab-text-letter-spacing': '0',\n    '--pagination-tab-text-font-size': '16px',\n    '--pagination-tab-text-font-weight': '600',\n\n    \/\/Pagination & tabs styles (active):\n    '--pagination-tab-active-text-color': '#173f72',\n    '--pagination-tab-active-text-font-weight': '600',\n    '--pagination-tab-active-border-color': '#173f72',\n    '--pagination-tab-border-width': '3px',\n\n    \/\/AI summary styles\n    '--sentiment-base-font-size': '15px',\n    '--sentiment-panel-bg-color': 'transparent',\n    '--sentiment-panel-border-size': '1px',\n    '--sentiment-panel-border-color': 'rgba(0, 0, 0, 0.1)',\n    '--sentiment-panel-border-radius': '0px',\n    '--sentiment-panel-shadow-size': '0px',\n    '--sentiment-panel-shadow-color': 'rgba(0, 0, 0, 0.1)',\n    '--sentiment-heading-text-color': '#0E1311',\n    '--sentiment-heading-text-font-weight': '600',\n    '--sentiment-heading-text-font-family': 'inherit',\n    '--sentiment-heading-text-line-height': '1.4',\n    '--sentiment-heading-text-letter-spacing': '0',\n    '--sentiment-heading-text-transform': 'none',\n    '--sentiment-body-text-color': '#0E1311',\n    '--sentiment-body-text-font-weight': '400',\n    '--sentiment-body-text-font-family': 'inherit',\n    '--sentiment-body-text-line-height': '1.4',\n    '--sentiment-body-text-letter-spacing': '0',\n    '--sentiment-body-text-transform': 'none',\n    '--sentiment-panel-vertical-padding': '25px',\n    '--sentiment-panel-horizontal-padding': '20px',\n    '--sentiment-header-text-color': 'inherit',\n    '--sentiment-header-text-font-size': '12px',\n    '--sentiment-header-text-font-weight': 'inherit',\n    '--sentiment-header-bg-color': 'rgba(0, 0, 0, 0.04)',\n    '--sentiment-header-border-radius': '50px',\n    '--sentiment-header-shadow-size': '0px',\n    '--sentiment-header-shadow-color': 'rgba(0, 0, 0, 0.1)',\n    '--sentiment-header-vertical-padding': '7px',\n    '--sentiment-header-horizontal-padding': '10px',\n    '--sentiment-pagination-tab-text-font-size': '13px',\n    '--sentiment-pagination-tab-text-font-weight': '600',\n    '--sentiment-pagination-tab-text-color': '#0E1311',\n    '--sentiment-pagination-tab-text-transform': 'none',\n    '--sentiment-pagination-tab-text-letter-spacing': '0',\n    '--sentiment-pagination-tab-active-text-color': '#0E1311',\n    '--sentiment-pagination-tab-active-text-font-weight': '600',\n    '--sentiment-pagination-tab-active-border-color': '#0E1311',\n    '--sentiment-pagination-tab-border-width': '3px',\n},\n});\n<\/script>\n\n<style>\n\/* Desktop *\/\n.reviews-container {\n  max-width: 1280px;   \/* limit to 1280px on desktop *\/\n  margin: 0 auto;      \/* center horizontally *\/\n  padding: 0 40px;     \/* side padding on desktop *\/\n  box-sizing: border-box;\n}\n\n\/* Mobile *\/\n@media (max-width: 768px) {\n  .reviews-container {\n    padding: 0 16px;   \/* smaller side padding *\/\n  }\n}\n<\/style>",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 16,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 16,
+        "background": "#ffffff"
+      }
+    }
+  },
+  "order": [
+    "17365099670045da38",
+    "template",
+    "product_reviews_v2_VrcaNd",
+    "new_research_block_1_jbTKj3",
+    "index_nutrient_amount_new_cRVMnf",
+    "product_comparison_table_nCYhPN",
+    "product-features",
+    "experts_recommendations_v2_8zmPat",
+    "research",
+    "benefits_block_new_2_k8xePt",
+    "advantages",
+    "practitioner_quote_block_N9yKGe",
+    "media_logos_7jdkb9",
+    "product_timeline_v2_QLnYRT",
+    "content_slider_v2_JM9AiV",
+    "product-upsells",
+    "faq",
+    "product_cta_v2_j99H7m",
+    "clean_zero_nasties_Ng9tr8",
+    "founder_quote_block_B3MKU4",
+    "article_content_slider_crfRAC",
+    "results_proof_slider_XdMDNh",
+    "rich_text_qHBKxM",
+    "custom_html_YcczkA"
+  ]
+}

@@ -1,0 +1,53 @@
+<section class="relative w-screen overflow-hidden inset-x-1/2 -mx-[50vw] space-y-6">
+  <h2 class="h2 text-gray-900 max-w-6xl 2xl:max-w-7xl  mx-auto px-4 sm:px-6 lg:px-8 lg:text-center">
+    {{ block.settings.title }}
+  </h2>
+
+  <div class="mt-8 grid grid-flow-col gap-8 relative snap-x snap-mandatory overflow-x-auto scrollbar-hidden pr-remainder">
+    {% # theme-check-disable LiquidTag %}
+    {% for i in (0..testimonials_authors.size) %}
+      {% assign even = i | modulo: 2 %}
+      {% if even == 0 %}
+        {% assign index = forloop.index | minus: 1 %}
+        {% continue %}
+      {% endif %}
+      <div class="space-y-8 snap-center {% if i == 1 %}ml-remainder{% endif %}">
+        <blockquote class="sm:flex lg:block {% unless testimonials_authors.size < 5 %}w-[292px]{% endunless %}">
+          <svg
+            width="24"
+            height="18"
+            viewBox="0 0 24 18"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+            class="flex-shrink-0 text-gray-300"
+          >
+            <path d="M0 18h8.7v-5.555c-.024-3.906 1.113-6.841 2.892-9.68L6.452 0C3.188 2.644-.026 7.86 0 12.469V18zm12.408 0h8.7v-5.555C21.083 8.539 22.22 5.604 24 2.765L18.859 0c-3.263 2.644-6.476 7.86-6.451 12.469V18z" fill="currentColor" />
+          </svg>
+          <div class="mt-8 sm:mt-0 sm:ml-6 lg:mt-10 lg:ml-0">
+            <p class="text-gray-600">{% cycle testimonials_descriptions[index] %}</p>
+            <cite class="mt-4 block font-bold not-italic text-gray-900">{% cycle testimonials_authors[index] %}</cite>
+          </div>
+        </blockquote>
+        {% unless forloop.last %}
+          <blockquote class="sm:flex lg:block {% unless testimonials_authors.size < 5 %}w-[292px]{% endunless %}">
+            <svg
+              width="24"
+              height="18"
+              viewBox="0 0 24 18"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+              class="flex-shrink-0 text-gray-300"
+            >
+              <path d="M0 18h8.7v-5.555c-.024-3.906 1.113-6.841 2.892-9.68L6.452 0C3.188 2.644-.026 7.86 0 12.469V18zm12.408 0h8.7v-5.555C21.083 8.539 22.22 5.604 24 2.765L18.859 0c-3.263 2.644-6.476 7.86-6.451 12.469V18z" fill="currentColor" />
+            </svg>
+            <div class="mt-8 sm:mt-0 sm:ml-6 lg:mt-10 lg:ml-0">
+              <p class="text-gray-600">{% cycle testimonials_descriptions[i] %}</p>
+              <cite class="mt-4 block font-bold not-italic text-gray-900">{% cycle testimonials_authors[i] %}</cite>
+            </div>
+          </blockquote>
+        {% endunless %}
+      </div>
+    {% endfor %}
+    {% # theme-check-enable LiquidTag %}
+  </div>
+</section>

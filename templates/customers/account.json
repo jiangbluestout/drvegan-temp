@@ -1,0 +1,25 @@
+{
+  "sections": {
+    "template": {
+      "type": "template-customer-account",
+      "settings": {}
+    },
+    "8f9603f04b6897e0f0df49fff3b76770b7e3a5e888a12691379ae9d5ce83b20eb93aaf372a98c7025276840d95228cfbcebb76f2094043f92f0dc8d22b93c6f8": {
+      "type": "apps",
+      "blocks": {
+        "53eccc8d-9b32-4f7d-a1ee-9fe9b912b67f": {
+          "type": "shopify:\/\/apps\/influence-io-loyalty-rewards\/blocks\/fullpage-widget\/7f1703c2-e0cb-4bd4-bb47-6548c1722f52",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "53eccc8d-9b32-4f7d-a1ee-9fe9b912b67f"
+      ],
+      "settings": {}
+    }
+  },
+  "order": [
+    "template",
+    "8f9603f04b6897e0f0df49fff3b76770b7e3a5e888a12691379ae9d5ce83b20eb93aaf372a98c7025276840d95228cfbcebb76f2094043f92f0dc8d22b93c6f8"
+  ]
+}

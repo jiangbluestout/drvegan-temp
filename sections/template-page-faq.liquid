@@ -1,0 +1,34 @@
+<div class="py-4 lg:py-12 w-full mx-auto">
+  <h1 class="h1 lg:text-center">{{ page.title | replace: '&reg;', '<sup>&reg;</sup>' | replace: '®', '<sup>&reg;</sup>' }}</h1>
+  <div class="overflow-hidden sticky top-[89px] bg-white z-20">
+    <div class="relative overflow-auto">
+      <div class="border-b border-gray-200">
+        <div class="-mb-px flex space-x-4 xl:space-x-8 w-full overflow-x-auto scrollbar-hidden pr-4 sm:pr-0">
+          {% for block in section.blocks %}
+            <a href="#{{ block.settings.title | handleize }}" class="border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300 whitespace-nowrap py-4 px-1 border-b-2 font-medium text-sm">{{ block.settings.title }}</a>
+          {% endfor %}
+          </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "FAQ page template",
+  "class": "template-section",
+  "blocks": [
+    {
+      "type": "anchor",
+      "name": "Anchor",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "FAQ title"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

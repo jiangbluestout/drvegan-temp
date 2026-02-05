@@ -1,0 +1,309 @@
+.hb_benefits {
+    padding: 0 0 120px;
+}
+.hb_benefits svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+.hb_benefits .stairic {
+    margin-left: 6px;
+}
+.hb_benefits .page-width {
+    max-width: 1440px;
+    padding: 0 30px;
+    width: 100%;
+    margin: 0 auto;
+}
+.hb_benefits__wrapper {
+    border-radius: 50px;
+    padding: 48px 70px 33px;
+}
+.hb_benefits__header {
+    max-width: 718px;
+    margin: 0 auto 82px;
+}
+.hb_benefits__title {
+    font-size: 48px;
+    line-height: 1;
+    text-align: center;
+    font-family: Berthold Akzidenz-Grotesk;
+    margin: 0 0 24px;
+    letter-spacing: 0px;
+    color: #000000;
+}
+
+.hb_benefits__description {
+    font-size: 16px;
+    font-weight: 400 !important;
+    line-height: 1.5;
+    text-align: center;
+    color: #1D1D1B;
+    letter-spacing: 0px;
+}
+.hb_benefits__description p {
+    margin: 0 0 12px;
+}
+.hb_benefits__description p:last-child {
+    margin: 0;
+}
+.hb_benefits__table {
+    display: flex;
+}
+.hb_benefits__table--alpha {
+    max-width: 23.4678%;
+    flex: 23.4678%;
+    min-width: fit-content;
+    margin: 63.46px 0 0;
+    position: relative;
+}
+.hb_benefits__table--beta {
+    flex: 1;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+.hb_benefits__table--alpha-mob-text {
+    font-size: 10px;
+    font-weight: 400;
+    line-height: 1;
+    text-align: left;
+    color: #000;
+    letter-spacing: 0px;
+      position: absolute;
+    bottom: 0;
+    left: 0;
+}
+.hb_benefits__table-box {
+    padding: 20px 20px 18px;
+    min-height: 56px;
+    max-height: 56px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.hb_benefits__table-box:after {
+    content: "";
+    position: absolute;
+    bottom: 0px;
+    left: 0px;
+    height: 1px;
+    border-bottom: .25px dashed #000000;
+    width: 100%;
+    overflow: hidden;
+}
+.hb_benefits__block--tick-parent.hb_benefits__table-box:after {
+    width: calc(100%  + 10px);
+}
+.hb_benefits__table--beta .swiper-wrapper > .hb_benefits__table-slide:last-child .hb_benefits__block--tick-parent.hb_benefits__table-box:after {
+    width: 100%;
+}
+.hb_benefits .hb_benefits__table-box:last-child:after {
+    display: none;
+}
+.hb_benefits .hb_benefits__table-box:last-child {
+    min-height: 63px;
+    max-height: 63px;
+    padding: 20px 20px 26px;
+}
+.hb_benefits__table--alpha__label {
+    font-size: 16px;
+    font-weight: 500 !important;
+    line-height: 1.1;
+    letter-spacing: 0px;
+    text-align: left;
+    justify-content: left;
+    color: #000000;
+}
+.hb_benefits__tick--icon {
+    width: 21.6px;
+    height: 15px;
+}
+.hb_benefits__tick--icon-cross {
+    width: 21.6px;
+    height: 15px;
+}
+.hb_benefits__beta_label_tick--parent {
+    background-color: #F9FAFC;
+    border-radius: 10px;
+    margin: 0 0 17px;
+}
+.hb_benefits__tabel--pagination-btn-wrap {
+    display: none;
+}
+.hb_benefits__block_btn {
+    border: 1px solid #E5E7EB;
+    border-radius: 2px;
+    display: block;
+    width: 100%;
+    padding: 7px 10px 5px;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.429; 
+    letter-spacing: -.3499999940395355px;
+    text-align: center;
+    text-transform: capitalize;
+    color: #374151;
+}
+.hb_benefits__block--label {
+    padding: 25px 10px 18px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 500 !important;
+    line-height: 1.286;
+    letter-spacing: 0px;
+    height: 63.46px;
+    overflow: hidden;
+}
+.hb_benefits__table-slide {
+    flex: 1;
+    min-width: 124px;
+}
+.hb_benefits .swiper-wrapper {
+    gap: 10px;
+    display: flex;
+    align-items: flex-end;
+}
+.hb_benefits .hb_benefits__table--beta {
+  padding-bottom:22px;
+  position:relative;
+}
+.hb_benefits .swiper-pagination {
+    position: unset;
+    width: fit-content !important;
+    height: 8px;
+    margin: 0 -6px;
+    display: flex;
+}
+.hb_benefits .swiper-pagination-bullet.swiper-pagination-bullet-active {
+    background: #008D9D;
+}
+.hb_benefits .swiper-pagination-bullet {
+    background: transparent;
+    border: 1px solid #008D9D;
+    opacity: 1;
+    margin: 0 6px !important;
+}
+@media screen and (max-width:1289px) {
+    .hb_benefits__wrapper {
+        padding: 48px 30px 33px;
+    }
+}
+@media screen and (max-width:992px) {
+    .hb_benefits__table--alpha-mob-text {
+        display: block;
+    }
+    .hb_benefits .page-width {
+        padding: 0 25px;
+    }
+    .hb_benefits__table--beta { 
+        overflow: hidden;
+    }
+    .hb_benefits .swiper-wrapper {
+        gap: 0px;
+    }
+    .hb_benefits__table-slide {
+        flex: none;
+        min-width: unset;
+    }
+    .hb_benefits__tabel--pagination-btn-wrap {
+        display: flex; 
+        margin: 34px auto 0;
+        max-width: 206px;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .hb_benefits__swiper--btn {
+        height: 14px;
+        width: 8px;
+    }
+    .hb_benefits__wrapper {
+        box-shadow: unset;
+        border-radius: 0;
+        border: 0px;
+        padding: 0px;
+    }
+    .hb_benefits__table--alpha__label {
+        font-size: 14px;
+        line-height: 1.286;
+        padding: 12px 20px 11px 14px !important;
+    }
+    .hb_benefits__table-box {
+        padding: 10px 15px 11px;
+        min-height: 36px;
+        max-height: 36px;
+    }
+    .hb_benefits__table--alpha {
+        max-width: 62.74%;
+        flex: 62.74%;
+        margin: 58px 0 0;
+    }
+    .hb_benefits {
+        padding: 0 0 36px;
+        overflow: hidden;
+    }
+    .hb_benefits__table {
+        margin-right: -25px;
+    }
+    .hb_benefits__tick--icon, .hb_benefits__tick--icon-cross {
+        width: 20px;
+        height: 14px;
+    }
+    .hb_benefits__title {
+        font-size: 26px;
+        margin: 0 0 12px;
+        line-height: 1.231;
+    }
+    .hb_benefits__description {
+        line-height: 1.375;
+    }
+    .hb_benefits__header {
+        max-width: 100%;
+        margin: 0 auto 37px;
+    }
+    .hb_benefits__beta_label_tick--parent {
+        border-radius: 0;
+        margin: 0 0 5px;
+    }
+    .hb_benefits__block_btn {
+        padding: 7px 10px 7px;
+        line-height: 1;
+        font-size: 14px;
+    }
+    .hb_benefits__block--label {
+        padding: 21px 8px 19px;
+        font-size: 14px;
+        height: 58px;
+    }
+    .hb_benefits .hb_benefits__table-box:last-child {
+        min-height: 37px;
+        max-height: 37px;
+        padding: 10px 15px 9px;
+    }
+    .hb_benefits__block--tick-parent.hb_benefits__table-box:after {
+        width: calc(100%  + 8px);
+    }
+    .hb_benefits__table-box:first-child:before {
+        content: "";
+        position: absolute;  
+        top: 0;
+        left: 0;
+        height: 1px;
+        border-top: .25px dashed #000000;
+        width: 100%;
+        overflow: hidden;
+    }
+    .hb_benefits__block--tick-parent.hb_benefits__table-box:nth-child(2):before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        height: 1px;
+        border-top: .25px dashed #000000;
+        overflow: hidden;
+        width: calc(100%  + 8px);
+    }
+    .hb_benefits .hb_benefits__table--beta {
+      padding-bottom: 28px;
+    }
+}

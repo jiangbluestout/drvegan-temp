@@ -1,0 +1,1707 @@
+{
+  "sections": {
+    "template": {
+      "type": "template-page",
+      "disabled": true,
+      "settings": {
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "background": "#ffffff"
+      }
+    },
+    "page_gut_punch_top_banner_new_TGkHMg": {
+      "type": "Page-gut-punch-top-banner-new",
+      "settings": {
+        "desktop-image": "shopify:\/\/shop_images\/Screenshot_2024-12-21_at_12.30.59_PM_1.png",
+        "desktop_video": "shopify:\/\/files\/videos\/DRV_GUT PUNCH_1920x1080.mp4",
+        "mobile-image": "shopify:\/\/shop_images\/Screenshot_2024-12-21_at_12.30.59_PM_2.png",
+        "mobile_video": "shopify:\/\/files\/videos\/DRV_GUT PUNCH_1080x1920.mp4"
+      }
+    },
+    "page_gut_punch_rich_text_new_QpcDA6": {
+      "type": "Page-gut-punch-rich-text-new",
+      "settings": {
+        "class-name": "rich-text-with-heading",
+        "heading": "It’s time for <span>change<\/span>",
+        "highlighted_word_color": "#173f72",
+        "description": "<p>Modern diets are packed with ultra-processed, high fat, sugar and salt foods, contributing to record levels of obesity, diabetes, cardiovascular disease, gastrointestinal conditions, poor sleep, chronic stress, and more. <\/p><p>Our gut is the control centre for our physical and mental health, our daily wellbeing and our weight, yet education on how to create and support a healthy gut is shockingly poor. In fact, it’s completely absent from our education and healthcare systems, and we want to change that.<\/p><p>The first step to achieving better health is by achieving better gut health, and you can do this through simple, actionable changes, including understanding your poo!<\/p><p><em>*Based on 32,000 responses to the DR.VEGAN® Diet Profile. <\/em><\/p>",
+        "desktop_padding_top": 38,
+        "desktop_padding_bottom": 20,
+        "mobile_padding_top": 20,
+        "mobile_padding_bottom": 0
+      }
+    },
+    "page_gut_punch_rich_text_new_ndgUg7": {
+      "type": "Page-gut-punch-rich-text-new",
+      "settings": {
+        "class-name": "rich-text-with-heading",
+        "heading": "The<br> <span>powerhouse<\/span> behind your health",
+        "highlighted_word_color": "#173f72",
+        "description": "<p>Your gut is responsible for the digestion and absorption of nutrients which are the building blocks for almost everything in your body, from your energy, immune health, your stools and your sleep, to your concentration, skin health and much more! <\/p>",
+        "desktop_padding_top": 100,
+        "desktop_padding_bottom": 40,
+        "mobile_padding_top": 60,
+        "mobile_padding_bottom": 30
+      }
+    },
+    "page_gut_punch_gif_tooltip_new_MM7McX": {
+      "type": "Page-gut-punch-gif-tooltip-new",
+      "blocks": {
+        "left_content_VU4DKF": {
+          "type": "left_content",
+          "settings": {
+            "heading": "Digestion",
+            "description": "<p>Everything your body does requires nutrients including, but not limited to, building and repairing cells, making energy & hormones, your brain function, blood function and muscle function. Proper digestion and absorption of nutrients is a core factor in our health and survival.<\/p>",
+            "background_color": "#e4e4e4",
+            "text_color": "#000000"
+          }
+        },
+        "left_content_c3KUx7": {
+          "type": "left_content",
+          "settings": {
+            "heading": "Vaginal health",
+            "description": "<p>Poor gut health can lead to inflammation and an overgrowth of harmful bacteria, which can then travel to the vaginal area and disrupt the delicate balance of the vaginal microbiome. <\/p>",
+            "background_color": "#e4e4e4",
+            "text_color": "#000000"
+          }
+        },
+        "left_content_AiJhJM": {
+          "type": "left_content",
+          "settings": {
+            "heading": "Heart health",
+            "description": "<p>An imbalance in gut bacteria means more metabolites are produced, which can raise cholesterol levels or harm our blood vessels.<\/p>",
+            "background_color": "#e4e4e4",
+            "text_color": "#000000"
+          }
+        },
+        "right_content_i88m4D": {
+          "type": "right_content",
+          "settings": {
+            "heading": "Skin health",
+            "description": "<p><strong>31% <\/strong>of people from our skin health survey reported poor gut health impacting their skin health. Digestive problems in the gut can break down the protective antimicrobial barrier and impair its function, which can make our skin vulnerable to inflammation.<\/p>",
+            "background_color": "#e4e4e4",
+            "text_color": "#000000"
+          }
+        },
+        "right_content_xBGnCg": {
+          "type": "right_content",
+          "settings": {
+            "heading": "Immunity",
+            "description": "<p>Our digestive system has a big influence on our immune system. Around 70-80% of your immune system originates from your gut, so if you want to stay well, making gut health a priority is essential.<\/p>",
+            "background_color": "#e4e4e4",
+            "text_color": "#000000"
+          }
+        },
+        "right_content_GMdJ9E": {
+          "type": "right_content",
+          "settings": {
+            "heading": "Mood",
+            "description": "<p>A healthy gut microbiome helps increase the production and communication of our happy hormone called 'serotonin.' 95% of serotonin is produced from the gut and sent back up to the brain, calming our mood. <strong>50% <\/strong>of people from our gut survey felt more stressed and suffered from poor sleep as a result of poor gut health.<\/p>",
+            "background_color": "#e4e4e4",
+            "text_color": "#000000"
+          }
+        },
+        "left_content_aLKjmw": {
+          "type": "left_content",
+          "settings": {
+            "heading": "Energy",
+            "description": "<p><strong>75% <\/strong>of our gut health survey respondents who had poor gut health indicted a lack of energy. Your gut helps absorb the nutrients from the foods you eat to fuel your energy and brain.<\/p>",
+            "background_color": "#e4e4e4",
+            "text_color": "#000000"
+          }
+        },
+        "right_content_AanEzL": {
+          "type": "right_content",
+          "settings": {
+            "heading": "Weight",
+            "description": "<p><strong>Two-thirds <\/strong>of our gut health survey respondents struggled with their weight. Different types of bacteria living in the gut can have different impacts on health. Example, the Mediterranean Diet seems to have beneficial impacts to the gut microbiome promoting a healthy life and could be a useful tool against obesity. Dietary strategies targeting the gut microbiota have been shown to be successful in decreasing obesity and metabolic disorders via different molecular mechanisms.<\/p>",
+            "background_color": "#e4e4e4",
+            "text_color": "#000000"
+          }
+        }
+      },
+      "block_order": [
+        "left_content_VU4DKF",
+        "left_content_c3KUx7",
+        "left_content_AiJhJM",
+        "right_content_i88m4D",
+        "right_content_xBGnCg",
+        "right_content_GMdJ9E",
+        "left_content_aLKjmw",
+        "right_content_AanEzL"
+      ],
+      "settings": {
+        "gif": "shopify:\/\/shop_images\/134d0ef10bfb6b787d0b70ce4a9b8d5b.png",
+        "video": "shopify:\/\/files\/videos\/3d-animation-of-small-intestine-gastrointestinal-t-2024-07-31-01-12-41-utc 540 x650 (1).mp4"
+      }
+    },
+    "page_gut_punch_rich_text_new_rmaHjT": {
+      "type": "Page-gut-punch-rich-text-new",
+      "settings": {
+        "class-name": "rich-text-with-heading",
+        "heading": "Watch our interview with <span>Evie Whitehead<\/span>",
+        "highlighted_word_color": "#173f72",
+        "description": "<p>Evie Whitehead is a registered nutritional therapist with 10 years of experience in gut health, currently a practising nutritionist working with lots of clients across the UK. She's a self confessed gut geek. She's a gut health podcast speaker, and she's the founder of the Healthy Eating Program: Eat Better, Feel Better.<br\/><br\/>Watch now to find out how you can support your gut and your overall health with simple and easy nutrition ideas, as well as understanding how your gut can influence just about everything!<\/p><p>You can find Evie at:<\/p><p><a href=\"http:\/\/evienutrition.co.uk\" target=\"_blank\" title=\"http:\/\/evienutrition.co.uk\">Website <\/a><\/p><p><a href=\"https:\/\/www.facebook.com\/evienutrition\/\" target=\"_blank\" title=\"https:\/\/www.facebook.com\/evienutrition\/\">Facebook<\/a> <\/p><p><a href=\"https:\/\/www.instagram.com\/evienutrition\/\" title=\"https:\/\/www.instagram.com\/evienutrition\/\">Instagram<\/a> <\/p>",
+        "desktop_padding_top": 70,
+        "desktop_padding_bottom": 40,
+        "mobile_padding_top": 30,
+        "mobile_padding_bottom": 30
+      }
+    },
+    "page_gut_punch_click_video_8FFQ4D": {
+      "type": "Page-gut-punch-click-video",
+      "blocks": {
+        "video_block_xLPQt6": {
+          "type": "video_block",
+          "settings": {
+            "video_url": "https:\/\/www.youtube.com\/embed\/ggCnBd-1How?si=uxDPKQQNuHtpXgAy",
+            "enable_video_looping": false,
+            "description": ""
+          }
+        },
+        "video_block_7UemUb": {
+          "type": "video_block",
+          "disabled": true,
+          "settings": {
+            "video_url": "https:\/\/www.youtube.com\/embed\/DSJlGqz3JyA?si=5bW-aV6GlOpMvkI",
+            "enable_video_looping": false,
+            "description": ""
+          }
+        }
+      },
+      "block_order": [
+        "video_block_xLPQt6",
+        "video_block_7UemUb"
+      ],
+      "settings": {}
+    },
+    "page_gut_punch_unhealthy_new_VnLmCi": {
+      "type": "Page-gut-punch-unhealthy-new",
+      "blocks": {
+        "add_card_jcJxFq": {
+          "type": "Add-Card",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Frame_1073715681.svg",
+            "title": "Skin Conditions",
+            "description": "<p>Healthy bowel movements sweep toxins out of the body, if natural detoxification doesn't occur, toxins will be reabsorbed through the gut, and the body has to push them out through the skin, causing redness and acne.  <\/p>"
+          }
+        },
+        "add_card_gegWhG": {
+          "type": "Add-Card",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Frame_1073715677-2.svg",
+            "title": "Poor Concentration",
+            "description": "<p>The main chemicals needed for concentration are acetylcholine, dopamine and noradrenaline, and they're produced in the gut by probiotics. Disruptions to probiotic numbers will decrease these chemicals and in turn your ability to concentrate and focus.<\/p>"
+          }
+        },
+        "add_card_PFGYap": {
+          "type": "Add-Card",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Frame_1073715677.svg",
+            "title": "Gas & Bloating",
+            "description": "<p>Gas and bloating can occur for a few reasons. Low stomach acid and enzyme production can inhibit the breakdown of foods, fibres, sugar, fats or protein, and allows bacterial fermentation which creates gas and bloating. <\/p>"
+          }
+        },
+        "add_card_VhLiXF": {
+          "type": "Add-Card",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Frame_1073715680.svg",
+            "title": "Constipation",
+            "description": "<p>Constipation is an obvious sign of an unhealthy digestive system. Constipation can be caused by a lack of probiotics which provide most of the weight of faecal matter. <\/p>"
+          }
+        },
+        "add_card_afEhaW": {
+          "type": "Add-Card",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Frame_1073715677-1.svg",
+            "title": "Diarrhoea",
+            "description": "<p>Diarrhoea occurs when the gut is irritated due to parasites, detrimental bacteria, poorly digested foods or food sensitivities.<\/p>"
+          }
+        },
+        "add_card_6Jh3kg": {
+          "type": "Add-Card",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Frame_1073715682.svg",
+            "title": "Insomnia",
+            "description": "<p>Insomnia is a common problem and affects life quality. Research shows you're more likely to suffer poor sleep or insomnia if you suffer poor digestion or IBS.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "add_card_jcJxFq",
+        "add_card_gegWhG",
+        "add_card_PFGYap",
+        "add_card_VhLiXF",
+        "add_card_afEhaW",
+        "add_card_6Jh3kg"
+      ],
+      "settings": {
+        "class-name": "rich-text-with-heading",
+        "heading": "6 Signs of an<br> <span>unhealthy gut<\/span>",
+        "highlighted_word_color": "#173f72",
+        "description": "<p>When your gut is out of balance it will be sure to let you know. In our <a href=\"https:\/\/drvegan.com\/blogs\/articles\/latest-gut-health-research-ibs-causes-and-symptoms\" title=\"https:\/\/drvegan.com\/blogs\/articles\/latest-gut-health-research-ibs-causes-and-symptoms\">gut survey<\/a>, <strong>44%<\/strong> of people said their gut health restricts how they go about their daily life, a <strong>third<\/strong> of people avoid social contact and going out as a result of their gut health, while <strong>30%<\/strong> of people experience mild depression.<\/p><p>Here are the top signs to look out for that may indicate your gut is in need of some love.<\/p>",
+        "btn_text": "Learn more",
+        "btn_link": "https:\/\/drvegan.com\/blogs\/articles\/signs-of-bad-gut-health",
+        "background_color": "#ffffff",
+        "text_color": "#374151",
+        "desktop_padding_top": 60,
+        "desktop_padding_bottom": 60,
+        "mobile_padding_top": 60,
+        "mobile_padding_bottom": 60
+      }
+    },
+    "page_gut_punch_food_impact_new_ka9PJA": {
+      "type": "Page-gut-punch-food-impact-new",
+      "blocks": {
+        "add_food_r7JtAf": {
+          "type": "Add-Food",
+          "settings": {
+            "food-image": "shopify:\/\/shop_images\/Kombucha.png",
+            "image-size": "213",
+            "image-size-mobile": "111",
+            "food-title": "KOmbucha"
+          }
+        },
+        "add_food_E9RAAM": {
+          "type": "Add-Food",
+          "settings": {
+            "food-image": "shopify:\/\/shop_images\/SAUERKRaut.png",
+            "image-size": "127",
+            "image-size-mobile": "66",
+            "food-title": "SAUERKRaut"
+          }
+        },
+        "add_food_HNUWWg": {
+          "type": "Add-Food",
+          "settings": {
+            "food-image": "shopify:\/\/shop_images\/sourdough_bread.png",
+            "image-size": "356",
+            "image-size-mobile": "186",
+            "food-title": "sourdough bread"
+          }
+        },
+        "add_food_yDEpnL": {
+          "type": "Add-Food",
+          "settings": {
+            "food-image": "shopify:\/\/shop_images\/Alcohol.png",
+            "image-size": "253",
+            "image-size-mobile": "130",
+            "food-title": "ALcohol"
+          }
+        },
+        "add_food_ynEUyj": {
+          "type": "Add-Food",
+          "settings": {
+            "food-image": "shopify:\/\/shop_images\/Gluten.png",
+            "image-size": "234",
+            "image-size-mobile": "122",
+            "food-title": "Gluten"
+          }
+        },
+        "add_food_iggDhE": {
+          "type": "Add-Food",
+          "settings": {
+            "food-image": "shopify:\/\/shop_images\/Coffee.png",
+            "image-size": "203",
+            "image-size-mobile": "102",
+            "food-title": "Coffee"
+          }
+        }
+      },
+      "block_order": [
+        "add_food_r7JtAf",
+        "add_food_E9RAAM",
+        "add_food_HNUWWg",
+        "add_food_yDEpnL",
+        "add_food_ynEUyj",
+        "add_food_iggDhE"
+      ],
+      "disabled": true,
+      "settings": {
+        "class-name": "rich-text-with-heading",
+        "heading": "How <span>food<\/span> impacts<br> <span>gut health<\/span>",
+        "highlighted_word_color": "#008d9d",
+        "description": "<p>Award-winning, plant-based supplements. The practitioners choice. Highly absorbable. Rated 'Excellent' by over 100,000 customers. Browse the complete range of vegan supplements and vitamins.<\/p>",
+        "desktop_padding_top": 100,
+        "desktop_padding_bottom": 60,
+        "mobile_padding_top": 50,
+        "mobile_padding_bottom": 32
+      }
+    },
+    "impact_two_parts_L7Qr4D": {
+      "type": "impact-two-parts",
+      "blocks": {
+        "add_food_EVecN7": {
+          "type": "Add-Food",
+          "settings": {
+            "food-image": "shopify:\/\/shop_images\/fibre.png",
+            "food-title": "High-fibre foods",
+            "category": "gut-nourishers",
+            "overlay_content": "<p>Eating a diverse, high-fibre diet that consists of a variety of fruits, vegetables, whole grains and seeds, can promote the development of good bacteria in the gut. <\/p>"
+          }
+        },
+        "add_food_cCF9pY": {
+          "type": "Add-Food",
+          "settings": {
+            "food-image": "shopify:\/\/shop_images\/homemade-sauerkraut-with-black-pepper-and-salt-in-2023-11-27-05-17-16-utc_1.png",
+            "food-title": "Fermented foods",
+            "category": "gut-nourishers",
+            "overlay_content": "<p>Eating fermented foods such as yoghurt, kimchi and sauerkraut, are good examples of foods that contain probiotics that contribute to gut health.<\/p>"
+          }
+        },
+        "add_food_iMtdep": {
+          "type": "Add-Food",
+          "settings": {
+            "food-image": "shopify:\/\/shop_images\/onion.png",
+            "food-title": "Onion",
+            "category": "gut-nourishers",
+            "overlay_content": "<p>Rich in inulin, onions provide potent prebiotic benefits. Inulin has been associated with promoting the growth of bifidobacteria, a group of beneficial bacteria in the gut.<\/p>"
+          }
+        },
+        "add_food_rmLbwi": {
+          "type": "Add-Food",
+          "settings": {
+            "food-image": "shopify:\/\/shop_images\/red_meat.png",
+            "food-title": "Red and processed meat intake",
+            "category": "gut-troublers",
+            "overlay_content": "<p>Regular consumption of red meat is associated with increased production of harmful gut metabolites like trimethylamine N-oxide (TMAO) and inflammation, which can contribute to colorectal cancer.<\/p>"
+          }
+        },
+        "add_food_T8JUcF": {
+          "type": "Add-Food",
+          "settings": {
+            "food-image": "shopify:\/\/shop_images\/sugar.png",
+            "food-title": "High sugar diet",
+            "category": "gut-troublers",
+            "overlay_content": "<p>A high-sugar diet feeds pathogenic bacteria and fungi in the gut. These pathogenic organisms go on to produce gas and bloating.<\/p>"
+          }
+        },
+        "add_food_DqRnLE": {
+          "type": "Add-Food",
+          "settings": {
+            "food-image": "shopify:\/\/shop_images\/drink.png",
+            "food-title": "Excessive alcohol",
+            "category": "gut-troublers",
+            "overlay_content": "<p>Excessive alcohol intake disrupts the gut microbiome by decreasing beneficial bacteria and promoting pathogenic strains. It can damage the intestinal lining (leaky gut), allowing toxins to enter the bloodstream, and lead to inflammation, liver damage, and gut disorders like gastritis.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "add_food_EVecN7",
+        "add_food_cCF9pY",
+        "add_food_iMtdep",
+        "add_food_rmLbwi",
+        "add_food_T8JUcF",
+        "add_food_DqRnLE"
+      ],
+      "settings": {
+        "heading": "How <span>food<\/span> impacts<span> gut health<\/span>",
+        "highlighted_word_color": "#173f72",
+        "description": "<p>Discover factors impacting gut health in the UK diet and foods that can help support it.<\/p><p><strong>59%<\/strong> of people from our survey into gut health stated <a href=\"https:\/\/drvegan.com\/blogs\/articles\/latest-gut-health-research-ibs-causes-and-symptoms\" title=\"https:\/\/drvegan.com\/blogs\/articles\/latest-gut-health-research-ibs-causes-and-symptoms\">bread and refined carbs trigger gut health issues<\/a>.<\/p>",
+        "gut_nourishers_title": "Gut Nourishers",
+        "gut_troublers_title": "Gut Troublers",
+        "btn_text": "Learn More",
+        "btn_link": "https:\/\/drvegan.com\/blogs\/articles\/how-to-look-after-your-gut-through-your-diet",
+        "background_color": "#ffffff",
+        "text_color": "#374151",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 50,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 40
+      }
+    },
+    "page_gut_punch_food_impact_two_parts_new_XTkGYh": {
+      "type": "Page-gut-punch-food-impact-two-parts-new",
+      "blocks": {
+        "left_icons_3baG3g": {
+          "type": "left-icons",
+          "settings": {
+            "food-image-left": "shopify:\/\/shop_images\/fibre.png",
+            "image-size-left": "215",
+            "image-size-mobile-left": "111",
+            "food-title-left": "High-fibre foods",
+            "food-desc-left": "<p>Eating a diverse, high-fibre diet that consists of a variety of fruits, vegetables, whole grains and seeds, can promote the development of good bacteria in the gut. <\/p>",
+            "left": 87,
+            "top": 15
+          }
+        },
+        "left_icons_aK9m8t": {
+          "type": "left-icons",
+          "settings": {
+            "food-image-left": "shopify:\/\/shop_images\/fermented.png",
+            "image-size-left": "215",
+            "image-size-mobile-left": "111",
+            "food-title-left": "Fermented Foods",
+            "food-desc-left": "<p>Eating fermented foods such as yoghurt, kimchi and sauerkraut, are good examples of foods that contain probiotics that contribute to gut health.<\/p>",
+            "left": 40,
+            "top": 2
+          }
+        },
+        "left_icons_M9pkGM": {
+          "type": "left-icons",
+          "settings": {
+            "food-image-left": "shopify:\/\/shop_images\/onion.png",
+            "image-size-left": "215",
+            "image-size-mobile-left": "111",
+            "food-title-left": "Onion",
+            "food-desc-left": "<p>Rich in inulin, onions provide potent prebiotic benefits. Inulin has been associated with promoting the growth of bifidobacteria, a group of beneficial bacteria in the gut.<\/p>",
+            "left": 43,
+            "top": 5
+          }
+        },
+        "right_icons_BLaKaD": {
+          "type": "right-icons",
+          "settings": {
+            "food-image-right": "shopify:\/\/shop_images\/red_meat.png",
+            "image-size-right": "215",
+            "image-size-mobile-right": "111",
+            "food-title-right": "High red and processed meat intake",
+            "food-desc-right": "Regular consumption of red meat is associated with increased production of harmful gut metabolites like trimethylamine N-oxide (TMAO) and inflammation, which can contribute to colorectal cancer.",
+            "right": 46,
+            "top": 15
+          }
+        },
+        "right_icons_HLq6b8": {
+          "type": "right-icons",
+          "settings": {
+            "food-image-right": "shopify:\/\/shop_images\/sugar.png",
+            "image-size-right": "215",
+            "image-size-mobile-right": "111",
+            "food-title-right": "High sugar diet",
+            "food-desc-right": "A high-sugar diet feeds pathogenic bacteria and fungi in the gut. These pathogenic organisms go on to produce gas and bloating.",
+            "right": 100,
+            "top": 4
+          }
+        },
+        "right_icons_YY4VPx": {
+          "type": "right-icons",
+          "settings": {
+            "food-image-right": "shopify:\/\/shop_images\/drink.png",
+            "image-size-right": "215",
+            "image-size-mobile-right": "111",
+            "food-title-right": "Excessive alcohol",
+            "food-desc-right": "Excessive alcohol intake disrupts the gut microbiome by decreasing beneficial bacteria and promoting pathogenic strains. It can damage the intestinal lining (leaky gut), allowing toxins to enter the bloodstream, and lead to inflammation, liver damage, and gut disorders like gastritis.",
+            "right": 54,
+            "top": 15
+          }
+        }
+      },
+      "block_order": [
+        "left_icons_3baG3g",
+        "left_icons_aK9m8t",
+        "left_icons_M9pkGM",
+        "right_icons_BLaKaD",
+        "right_icons_HLq6b8",
+        "right_icons_YY4VPx"
+      ],
+      "disabled": true,
+      "settings": {
+        "background_color": "#f9fafc",
+        "class-name": "rich-text-with-heading",
+        "heading": "How <span>food<\/span> impacts<br> <span>gut health<\/span>",
+        "highlighted_word_color": "#173f72",
+        "description": "<p>Discover factors impacting gut health in the UK diet and foos that can help support it.<\/p><p><strong>59%<\/strong> of people from our survey into gut health stated bread and refined carbs trigger gut health issues.<\/p>",
+        "desktop_padding_top": 100,
+        "desktop_padding_bottom": 60,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 28,
+        "left-heading": "Gut Nourishers",
+        "right-heading": "Gut Troublers",
+        "title": "Learn More",
+        "url": "https:\/\/drvegan.com\/blogs\/articles\/how-to-look-after-your-gut-through-your-diet",
+        "additional_text": "*Click on the images to learn more"
+      }
+    },
+    "page_gut_punch_rich_text_new_69WN8r": {
+      "type": "Page-gut-punch-rich-text-new",
+      "settings": {
+        "class-name": "rich-text-with-heading",
+        "heading": "<span>Gut health<\/span> explained",
+        "highlighted_word_color": "#173f72",
+        "description": "<p>A troubled gut, poor digestion and IBS are very common problems. Our own <a href=\"https:\/\/drvegan.com\/blogs\/articles\/latest-gut-health-research-ibs-causes-and-symptoms\" title=\"https:\/\/drvegan.com\/blogs\/articles\/latest-gut-health-research-ibs-causes-and-symptoms\">customer survey<\/a> shows that more than <strong>4 in 10<\/strong> people regularly suffer digestion issues, and <strong>1 in 4<\/strong> people suffer symptoms of IBS (Irritable Bowel Syndrome).* Poor gut health can not only be uncomfortable and debilitating, it is also likely to cause other physical and mental symptoms that may affect your day-to-day life.<\/p>",
+        "desktop_padding_top": 70,
+        "desktop_padding_bottom": 60,
+        "mobile_padding_top": 20,
+        "mobile_padding_bottom": 32
+      }
+    },
+    "page_gut_punch_three_video_new_VNF3Cr": {
+      "type": "Page-gut-punch-three-video-new",
+      "blocks": {
+        "add_video_WyGmBp": {
+          "type": "Add-Video",
+          "settings": {
+            "video": "shopify:\/\/files\/videos\/FARTING 1_1080x1920 (1).mp4",
+            "youtube_url": "",
+            "thumb-image": "shopify:\/\/shop_images\/1e9a876b034ec2d655ee03bf5eefeecf.png"
+          }
+        },
+        "add_video_AT93Nq": {
+          "type": "Add-Video",
+          "settings": {
+            "video": "shopify:\/\/files\/videos\/FARTING 2_1080x1920 (1).mp4",
+            "youtube_url": "",
+            "thumb-image": "shopify:\/\/shop_images\/ee23035b7cf79ea39d808ef861861907.png"
+          }
+        },
+        "add_video_Hdrw4a": {
+          "type": "Add-Video",
+          "settings": {
+            "video": "shopify:\/\/files\/videos\/DETOX_1080x1920 (1) (2).mp4",
+            "youtube_url": "",
+            "thumb-image": "shopify:\/\/shop_images\/d98b6c322399fe195baf22c23999cd8a.png"
+          }
+        },
+        "add_video_cJbfeG": {
+          "type": "Add-Video",
+          "disabled": true,
+          "settings": {
+            "video": "shopify:\/\/files\/videos\/lets-talk-farts.mp4",
+            "youtube_url": "",
+            "thumb-image": "shopify:\/\/shop_images\/ee23035b7cf79ea39d808ef861861907.png"
+          }
+        }
+      },
+      "block_order": [
+        "add_video_WyGmBp",
+        "add_video_AT93Nq",
+        "add_video_Hdrw4a",
+        "add_video_cJbfeG"
+      ],
+      "settings": {}
+    },
+    "page_gut_type_poo_new_cUNhJP": {
+      "type": "Page-gut-type-poo-new",
+      "blocks": {
+        "add_type_K7BcVC": {
+          "type": "Add-Type",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Group_1073715652_6e3ad899-23c2-482c-ade8-620959394e53.png",
+            "type": "TYPE 1",
+            "title": "Separate hard lumps, like nuts",
+            "bottom-text": "This means you are constipated and need more fibre, water and probiotics."
+          }
+        },
+        "add_type_yABdL9": {
+          "type": "Add-Type",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Group.png",
+            "type": "TYPE 2",
+            "title": "Lumpy & sausage like",
+            "bottom-text": "This means that you should look again at adding more water, fibre and probiotics to your diet"
+          }
+        },
+        "add_type_HPcigF": {
+          "type": "Add-Type",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Frame_1073715653.png",
+            "type": "TYPE 3",
+            "title": "Sausage-like with cracks",
+            "bottom-text": "This is an improvement on #2, however a small tweak in the amount of water you consume wouldn't do any harm."
+          }
+        },
+        "add_type_kgzJkF": {
+          "type": "Add-Type",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Frame_1073715665.png",
+            "type": "TYPE 4",
+            "title": "Smooth like a sausage or snake",
+            "bottom-text": "Congratulations, you have the perfect poo!"
+          }
+        },
+        "add_type_bnQfxT": {
+          "type": "Add-Type",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Group-1.png",
+            "type": "TYPE 5",
+            "title": "Soft blobs with clear cut edges",
+            "bottom-text": "This is another example of a great poo!"
+          }
+        },
+        "add_type_6LCMRE": {
+          "type": "Add-Type",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Group-2.png",
+            "type": "TYPE 6",
+            "title": "Mushy consistency with ragged edges",
+            "bottom-text": "This is mild diarrhoea, and you need to address the level of probiotics in your gut."
+          }
+        },
+        "add_type_iWcCdd": {
+          "type": "Add-Type",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Isolation_Mode_1.png",
+            "type": "TYPE 7",
+            "title": "Liquid consistency with no solid pieces",
+            "bottom-text": "This is diarrhoea and if this does not resolve itself within a few days, you should get this checked by your GP."
+          }
+        }
+      },
+      "block_order": [
+        "add_type_K7BcVC",
+        "add_type_yABdL9",
+        "add_type_HPcigF",
+        "add_type_kgzJkF",
+        "add_type_bnQfxT",
+        "add_type_6LCMRE",
+        "add_type_iWcCdd"
+      ],
+      "settings": {
+        "class-name": "rich-text-with-heading",
+        "heading": "<span>Types of poo<\/span> &amp; what it means about your health",
+        "description": "<p>Because poo is not something widely discussed, many people are left wondering if their poo is normal and they're unaware of the signs of ill health that it can point to. There are many variations of poo, and each one indicates an area of health that is either in or out of balance in our gut.<\/p>",
+        "desktop_padding_top": 42,
+        "desktop_padding_bottom": 44,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 50,
+        "button-title": "Learn More",
+        "url": "https:\/\/drvegan.com\/blogs\/articles\/what-does-your-poo-say-about-your-health",
+        "background_color": "#ffffff",
+        "text_color": "#374151"
+      }
+    },
+    "hb_text_with_image_pAEMPG": {
+      "type": "hb-text-with-image",
+      "blocks": {
+        "article_cXePBQ": {
+          "type": "article",
+          "settings": {
+            "choose_article": "articles\/bloating-how-to-beat-it"
+          }
+        },
+        "article_NExfYm": {
+          "type": "article",
+          "settings": {
+            "choose_article": "articles\/most-common-gi-conditions-explained"
+          }
+        },
+        "article_Xk6meW": {
+          "type": "article",
+          "settings": {
+            "choose_article": "articles\/8-most-common-questions-about-probiotics"
+          }
+        },
+        "article_BLa6d3": {
+          "type": "article",
+          "settings": {
+            "choose_article": "articles\/why-your-gut-is-your-second-brain"
+          }
+        },
+        "article_7ka6T8": {
+          "type": "article",
+          "settings": {
+            "choose_article": "articles\/what-do-your-farts-say-about-your-health"
+          }
+        },
+        "article_tqr8Md": {
+          "type": "article",
+          "settings": {
+            "choose_article": "articles\/what-are-probiotics"
+          }
+        },
+        "article_mKr6Mt": {
+          "type": "article",
+          "settings": {
+            "choose_article": "articles\/why-prebiotics-are-important"
+          }
+        },
+        "article_XLgBGm": {
+          "type": "article",
+          "settings": {
+            "choose_article": "articles\/are-womens-gut-microbiome-different-to-men"
+          }
+        },
+        "article_d4ga8g": {
+          "type": "article",
+          "settings": {
+            "choose_article": "articles\/should-you-be-taking-probiotics-after-antibiotics"
+          }
+        },
+        "article_VgeJWk": {
+          "type": "article",
+          "settings": {
+            "choose_article": "articles\/ibs-explained"
+          }
+        },
+        "article_hCHrGw": {
+          "type": "article",
+          "settings": {
+            "choose_article": "articles\/what-is-inflammatory-bowel-disease-ibd"
+          }
+        },
+        "article_PdLBB9": {
+          "type": "article",
+          "settings": {
+            "choose_article": "articles\/best-probiotics-for-ibs"
+          }
+        },
+        "article_6MDByk": {
+          "type": "article",
+          "settings": {
+            "choose_article": "articles\/how-to-naturally-improve-digestion"
+          }
+        },
+        "article_6Jped6": {
+          "type": "article",
+          "settings": {
+            "choose_article": "articles\/how-to-look-after-your-gut-through-your-diet"
+          }
+        },
+        "article_7jDpLE": {
+          "type": "article",
+          "settings": {
+            "choose_article": "articles\/gut-health-and-erectile-dysfunction"
+          }
+        },
+        "article_qCJ3mN": {
+          "type": "article",
+          "settings": {
+            "choose_article": "articles\/diverticulitis-diet-and-treatments-for-relief"
+          }
+        },
+        "article_TX7knT": {
+          "type": "article",
+          "settings": {
+            "choose_article": "articles\/the-impact-of-your-gut-on-your-heart"
+          }
+        },
+        "article_Jr8dkr": {
+          "type": "article",
+          "settings": {
+            "choose_article": "articles\/what-is-the-estrobolome"
+          }
+        },
+        "article_NgyDFy": {
+          "type": "article",
+          "settings": {
+            "choose_article": "articles\/how-gut-health-changes-during-menopause"
+          }
+        },
+        "article_AF3rdG": {
+          "type": "article",
+          "settings": {
+            "choose_article": "articles\/what-is-the-gut-hormone-connection"
+          }
+        },
+        "article_ckTXtg": {
+          "type": "article",
+          "settings": {
+            "choose_article": "articles\/how-your-gut-and-vagina-are-linked"
+          }
+        },
+        "article_y7DGWq": {
+          "type": "article",
+          "settings": {
+            "choose_article": "articles\/prioritising-gut-health-during-the-festive-season"
+          }
+        },
+        "article_Brxpai": {
+          "type": "article",
+          "settings": {
+            "choose_article": "articles\/gord-and-acid-reflux"
+          }
+        },
+        "article_QnrVY4": {
+          "type": "article",
+          "settings": {
+            "choose_article": "articles\/how-to-get-rid-of-constipation"
+          }
+        },
+        "article_JBWhab": {
+          "type": "article",
+          "settings": {
+            "choose_article": "articles\/difference-between-soluble-insoluble-fibre"
+          }
+        },
+        "article_NCPYJF": {
+          "type": "article",
+          "settings": {
+            "choose_article": "articles\/the-essential-role-of-fibre-in-your-diet"
+          }
+        },
+        "article_fEBbyV": {
+          "type": "article",
+          "settings": {
+            "choose_article": "articles\/how-gut-health-affects-the-skin"
+          }
+        },
+        "article_CgCcg3": {
+          "type": "article",
+          "settings": {
+            "choose_article": "articles\/signs-of-gluten-intolerance"
+          }
+        },
+        "article_D6KC8d": {
+          "type": "article",
+          "settings": {
+            "choose_article": "articles\/what-does-your-poo-say-about-your-health"
+          }
+        },
+        "article_wzpAPR": {
+          "type": "article",
+          "settings": {
+            "choose_article": "articles\/improving-gut-health-through-your-diet"
+          }
+        },
+        "article_qP8DiJ": {
+          "type": "article",
+          "settings": {
+            "choose_article": "articles\/signs-of-bad-gut-health"
+          }
+        },
+        "article_aiyUVk": {
+          "type": "article",
+          "settings": {
+            "choose_article": "articles\/10-practical-tips-to-reduce-bloating"
+          }
+        },
+        "article_FtF8WU": {
+          "type": "article",
+          "settings": {
+            "choose_article": "articles\/7-best-foods-to-help-you-debloat"
+          }
+        },
+        "article_cQHdyM": {
+          "type": "article",
+          "settings": {
+            "choose_article": "articles\/unusual-signs-of-ibs"
+          }
+        },
+        "article_Yre3AD": {
+          "type": "article",
+          "settings": {
+            "choose_article": "articles\/adhd-and-gut-health-how-are-they-linked"
+          }
+        },
+        "article_GmYEAf": {
+          "type": "article",
+          "settings": {
+            "choose_article": "articles\/acid-reflux-and-menopause-whats-the-connection"
+          }
+        },
+        "article_CbGeqR": {
+          "type": "article",
+          "settings": {
+            "choose_article": "articles\/how-to-manage-stress-to-prevent-an-ibs-flare-up"
+          }
+        },
+        "article_AV7Ftr": {
+          "type": "article",
+          "settings": {
+            "choose_article": "articles\/the-foods-that-help-and-harm-acid-reflux"
+          }
+        },
+        "article_yBFDke": {
+          "type": "article",
+          "settings": {
+            "choose_article": "articles\/what-is-acid-reflux-and-how-to-avoid-it"
+          }
+        },
+        "article_QfcQjD": {
+          "type": "article",
+          "settings": {
+            "choose_article": "articles\/5-signs-that-you-may-have-sibo"
+          }
+        },
+        "article_KqcrL4": {
+          "type": "article",
+          "settings": {
+            "choose_article": "articles\/sibo-treatments"
+          }
+        }
+      },
+      "block_order": [
+        "article_cXePBQ",
+        "article_NExfYm",
+        "article_Xk6meW",
+        "article_BLa6d3",
+        "article_7ka6T8",
+        "article_tqr8Md",
+        "article_mKr6Mt",
+        "article_XLgBGm",
+        "article_d4ga8g",
+        "article_VgeJWk",
+        "article_hCHrGw",
+        "article_PdLBB9",
+        "article_6MDByk",
+        "article_6Jped6",
+        "article_7jDpLE",
+        "article_qCJ3mN",
+        "article_TX7knT",
+        "article_Jr8dkr",
+        "article_NgyDFy",
+        "article_AF3rdG",
+        "article_ckTXtg",
+        "article_y7DGWq",
+        "article_Brxpai",
+        "article_QnrVY4",
+        "article_JBWhab",
+        "article_NCPYJF",
+        "article_fEBbyV",
+        "article_CgCcg3",
+        "article_D6KC8d",
+        "article_wzpAPR",
+        "article_qP8DiJ",
+        "article_aiyUVk",
+        "article_FtF8WU",
+        "article_cQHdyM",
+        "article_Yre3AD",
+        "article_GmYEAf",
+        "article_CbGeqR",
+        "article_AV7Ftr",
+        "article_yBFDke",
+        "article_QfcQjD",
+        "article_KqcrL4"
+      ],
+      "settings": {
+        "article": "articles\/latest-gut-health-research-ibs-causes-and-symptoms",
+        "padding_top_desktop": 120,
+        "padding_bottom_desktop": 56,
+        "padding_top_mobile": 35,
+        "padding_bottom_mobile": 60
+      }
+    },
+    "page_gut_punch_rich_text_new_We3JMB": {
+      "type": "Page-gut-punch-rich-text-new",
+      "settings": {
+        "class-name": "rich-text-with-heading",
+        "heading": "<span>Fix<\/span> your gut health",
+        "highlighted_word_color": "#173f72",
+        "description": "<p>Discover our range of supplements to support your gut health.<\/p>",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 32
+      }
+    },
+    "page_gut_punch_large_banner_text_new_CkqBYf": {
+      "type": "Page-gut-punch-large-banner-text-new",
+      "blocks": {
+        "block_eDj7tr": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/GutWorks.png",
+            "heading": "Meet Gut Works®",
+            "description": "<p>Gut Works® is the award-winning supplement for complete gut-health, providing the most effective support for a healthy gut microbiome. Gut Works® includes 6 scientifically studied probiotic strains and prebiotics, with 50bn CFU. <\/p><p><strong>88% of customers felt a difference within 4 weeks.*<\/strong><\/p>",
+            "title": "Shop Now",
+            "url": "https:\/\/drvegan.com\/products\/gut-works",
+            "background_color": "#173f72",
+            "text_color": "#ffffff"
+          }
+        },
+        "block_Kxb4gK": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/DEBLOAT_UK0000.png",
+            "heading": "Meet Debloat & Detox",
+            "description": "<p>Debloat & Detox is a unique formula of botanicals and amino-acids for digestive related bloating, helping naturally remove toxins from your liver and body. Including Milk Thistle, Artichoke, Burdock, and L-Glutamine.<\/p><p><strong>80% of Debloat & Detox customers surveyed said they felt the difference when taking Debloat & Detox daily.* <\/strong><\/p>",
+            "title": "Shop Now",
+            "url": "https:\/\/drvegan.com\/products\/debloat-detox",
+            "background_color": "#173f72",
+            "text_color": "#ffffff"
+          }
+        },
+        "block_TcceYC": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/FibreComplex.png",
+            "heading": "Meet Fibre Complex",
+            "description": "<p>Fibre Complex is a high fibre formula, developed by practitioners, providing both soluble and insoluble fibre. Fibre Complex helps fill those dietary gaps to support daily rhythm and a flourishing gut microbiome.<\/p>",
+            "title": "Shop Now",
+            "url": "https:\/\/drvegan.com\/products\/fibre-complex",
+            "background_color": "#173f72",
+            "text_color": "#ffffff"
+          }
+        },
+        "block_DnydGb": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Gastro_Aid.png",
+            "heading": "Meet GastroAid",
+            "description": "<p>GastroAid is an advanced formula of betaine, digestive enzymes, and botanicals to support the efficient breakdown of food and maintain balance and comfort in the digestive system.<\/p>",
+            "title": "Shop Now",
+            "url": "shopify:\/\/products\/gastroaid",
+            "background_color": "#173f72",
+            "text_color": "#ffffff"
+          }
+        },
+        "block_qTidmE": {
+          "type": "block",
+          "disabled": true,
+          "settings": {
+            "image": "shopify:\/\/shop_images\/d1cf12c501dcbddc36990e4b3327d7af.png",
+            "heading": "Meet Gut Works",
+            "description": "<p>Gut Works is the award-winning supplement for complete gut-health, providing the most effective support for a healthy gut microbiome. Gut Works includes 6 scientifically studied probiotic strains and prebiotics, with 50bn CFU.<\/p>",
+            "title": "Shop Now",
+            "url": "shopify:\/\/collections\/all",
+            "background_color": "#ffffff",
+            "text_color": "#374151"
+          }
+        },
+        "block_byKatM": {
+          "type": "block",
+          "disabled": true,
+          "settings": {
+            "image": "shopify:\/\/shop_images\/711d13609492189114d3f4ac6fef97b5_1fd29a71-beff-4769-b888-6c3138dc602e.png",
+            "heading": "Meet Gut Works 2",
+            "description": "<p>Gut Works is the award-winning supplement for complete gut-health, providing the most effective support for a healthy gut microbiome. <\/p>",
+            "title": "Shop Now",
+            "url": "shopify:\/\/collections\/all",
+            "background_color": "#ffffff",
+            "text_color": "#374151"
+          }
+        }
+      },
+      "block_order": [
+        "block_eDj7tr",
+        "block_Kxb4gK",
+        "block_TcceYC",
+        "block_DnydGb",
+        "block_qTidmE",
+        "block_byKatM"
+      ],
+      "settings": {}
+    },
+    "page_gut_punch_rich_text_new_Xrjthk": {
+      "type": "Page-gut-punch-rich-text-new",
+      "settings": {
+        "class-name": "rich-text-with-heading",
+        "heading": "Meet our <span>targeted probiotics<\/span>",
+        "highlighted_word_color": "#173f72",
+        "description": "<p>Our range of probiotic supplements are formulated by expert nutritionists.<\/p>",
+        "desktop_padding_top": 68,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 60,
+        "mobile_padding_bottom": 32
+      }
+    },
+    "page_gut_punch_image_text_new_Vk3wWK": {
+      "type": "Page-gut-punch-image-text-new",
+      "blocks": {
+        "add_tag_giRyQL": {
+          "type": "Add-Tag",
+          "settings": {
+            "bg_color": "#fff8de",
+            "tag_bg_color": "#FFE47C99",
+            "tag_text_color": "#000",
+            "image": "shopify:\/\/shop_images\/GutWorks.png",
+            "heading": "Gut Works® for complete gut health",
+            "sub-heading": "50bn CFU  |  6 scientifically studied strains",
+            "description": "<p>Gut Works® is the award-winning supplement for optimal gut health, providing the most effective support for a healthy gut microbiome. Gut Works® includes 6 scientifically studied probiotic strains and prebiotics, with 50bn CFU.<\/p>",
+            "tag_1": "<p>Lactobacillus <\/p><p>Acidophilus<\/p>",
+            "tag_2": "<p>Lactobacillus <\/p><p>Rhamnosus<\/p>",
+            "tag_3": "<p>Lactobacillus <\/p><p>Casei<\/p>",
+            "tag_4": "<p>Lactobacillus <\/p><p>Plantarum<\/p>",
+            "tag_5": "<p>Bifidobacterium <\/p><p>Lactis<\/p>",
+            "tag_6": "<p>Streptococcus <\/p><p>Thermophilus<\/p>",
+            "tag_7": "",
+            "tag_8": "",
+            "tag_9": "",
+            "tag_10": "",
+            "title": "Shop Now",
+            "url": "shopify:\/\/products\/gut-works",
+            "background_color": "#f2c100",
+            "text_color": "#ffffff"
+          }
+        },
+        "add_tag_QQj7Tx": {
+          "type": "Add-Tag",
+          "settings": {
+            "bg_color": "#edd9e4",
+            "tag_bg_color": "#edb8d5",
+            "tag_text_color": "#000",
+            "image": "shopify:\/\/shop_images\/pHHero.png",
+            "heading": "pH Hero® for complete vaginal health",
+            "sub-heading": "20bn CFU  |  5 scientifically studied strains",
+            "description": "<p>pH Hero® is an acclaimed, advanced formula of scientifically studied live, friendly bacteria and botanicals for vaginal flora, helping protect against harmful bacteria, thrush, UTIs and dryness. Including 5 probiotic strains providing 20bn CFU, prebiotics, Cranberry and Sea Buckthorn, pH Hero® supports vaginal and gastrointestinal health. <\/p>",
+            "tag_1": "<p>Lactobacillus <\/p><p>Acidophillus<\/p>",
+            "tag_2": "<p>Lactobacillus <\/p><p>Crispatus<\/p>",
+            "tag_3": "<p>Lactobacillus <\/p><p>Rhamnosus<\/p>",
+            "tag_4": "<p>Lactobacillus <\/p><p>Reuteri<\/p>",
+            "tag_5": "<p>Lactobacillus<\/p><p>Plantarum<\/p>",
+            "tag_6": "",
+            "tag_7": "",
+            "tag_8": "",
+            "tag_9": "",
+            "tag_10": "",
+            "title": "Shop Now",
+            "url": "https:\/\/drvegan.com\/products\/ph-hero",
+            "background_color": "#d178aa",
+            "text_color": "#ffffff"
+          }
+        },
+        "add_tag_AyjVXf": {
+          "type": "Add-Tag",
+          "settings": {
+            "bg_color": "#f7d7da",
+            "tag_bg_color": "#f7bfc5",
+            "tag_text_color": "#000",
+            "image": "shopify:\/\/shop_images\/HeartPro.png",
+            "heading": "HeartPro® for heart health",
+            "sub-heading": "8bn CFU | Including a proprietary plant sterol complex (900mg)",
+            "description": "<p>HeartPro® is the advanced formula of plant sterols, probiotics, red yeast rice extract, chromium and essential nutrients for a healthy heart. HeartPro® manages your cholesterol and supports a healthy heart every day.<\/p>",
+            "tag_1": "<p>Lactobacillus <\/p><p>Plantarum<\/p>",
+            "tag_2": "",
+            "tag_3": "",
+            "tag_4": "",
+            "tag_5": "",
+            "tag_6": "",
+            "tag_7": "",
+            "tag_8": "",
+            "tag_9": "",
+            "tag_10": "",
+            "title": "Shop now",
+            "url": "https:\/\/drvegan.com\/products\/heartpro",
+            "background_color": "#bc3b4b",
+            "text_color": "#ffffff"
+          }
+        },
+        "add_tag_3Ydj3n": {
+          "type": "Add-Tag",
+          "settings": {
+            "bg_color": "#e1f8eb",
+            "tag_bg_color": "#bce9d0",
+            "tag_text_color": "#000",
+            "image": "shopify:\/\/shop_images\/SkinSaviour.png",
+            "heading": "Skin Saviour® to support healthy skin from within",
+            "sub-heading": "5bn CFU | 11 scientifically studied ingredients",
+            "description": "<p>Skin Saviour® is an award-winning formula for blemishes and to fuel your body's natural vegan collagen production for a clearer, glowing skin complexion and healthier ageing. Including probiotics, prebiotics, Hyaluronic acid and powerful antioxidants.<\/p>",
+            "tag_1": "<p>Lactobacillus <\/p><p>Acidophilus<\/p>",
+            "tag_2": "",
+            "tag_3": "",
+            "tag_4": "",
+            "tag_5": "",
+            "tag_6": "",
+            "tag_7": "",
+            "tag_8": "",
+            "tag_9": "",
+            "tag_10": "",
+            "title": "Shop now",
+            "url": "https:\/\/drvegan.com\/products\/skin-saviour",
+            "background_color": "#74b38e",
+            "text_color": "#ffffff"
+          }
+        },
+        "add_tag_q8wnBP": {
+          "type": "Add-Tag",
+          "settings": {
+            "bg_color": "#d0e4f0",
+            "tag_bg_color": "#b0d8f0",
+            "tag_text_color": "#000",
+            "image": "shopify:\/\/shop_images\/Men_sProMulti.png",
+            "heading": "Men's ProMulti to support the changing health needs of men",
+            "sub-heading": "All-in-one formula  | 32 ingredients",
+            "description": "<p>Men’s ProMulti is the uniquely comprehensive formula of active bacteria (‘probiotics’), prebiotics, botanicals, amino-acids, vitamins and minerals to support the changing health needs of men over the age of 45. It is specially formulated to support prostate health, testosterone health, daily vitality and wellbeing.<\/p>",
+            "tag_1": "<p>Lactobacillus <\/p><p>Acidophilus<\/p>",
+            "tag_2": "<p>Bifidobacterium <\/p><p>Bifidum<\/p>",
+            "tag_3": "",
+            "tag_4": "",
+            "tag_5": "",
+            "tag_6": "",
+            "tag_7": "",
+            "tag_8": "",
+            "tag_9": "",
+            "tag_10": "",
+            "title": "Shop Now",
+            "url": "https:\/\/drvegan.com\/products\/mens-promulti",
+            "background_color": "#6ab6e5",
+            "text_color": "#ffffff"
+          }
+        },
+        "add_tag_TCaGQT": {
+          "type": "Add-Tag",
+          "settings": {
+            "bg_color": "#f5e7ed",
+            "tag_bg_color": "#f5c4d9",
+            "tag_text_color": "#000",
+            "image": "shopify:\/\/shop_images\/Women_sProMulti.png",
+            "heading": "Women's ProMulti to support daily wellbeing",
+            "sub-heading": "All-in-one formula | 28 ingredients",
+            "description": "<p>Women’s ProMulti<strong> <\/strong>is a comprehensive blend of active bacteria (‘probiotics'),amino acids, vitamins and minerals to support women’s optimal wellbeing. It supports a healthy and active lifestyle, and includes clinically researched nutrients at optimal dosages, for macronutrient metabolism, energy support, healthy skin, hair and vision, bone and muscle heath, as well as cognitive function and mental performance.<\/p>",
+            "tag_1": "<p>Lactobacillus <\/p><p>Crispatus<\/p>",
+            "tag_2": "<p>Lactobacillus <\/p><p>Reuteri<\/p>",
+            "tag_3": "",
+            "tag_4": "",
+            "tag_5": "",
+            "tag_6": "",
+            "tag_7": "",
+            "tag_8": "",
+            "tag_9": "",
+            "tag_10": "",
+            "title": "Shop Now",
+            "url": "https:\/\/drvegan.com\/products\/womens-promulti",
+            "background_color": "#e99abf",
+            "text_color": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "add_tag_giRyQL",
+        "add_tag_QQj7Tx",
+        "add_tag_AyjVXf",
+        "add_tag_3Ydj3n",
+        "add_tag_q8wnBP",
+        "add_tag_TCaGQT"
+      ],
+      "settings": {}
+    },
+    "page_gut_puch_faq_RWpiGY": {
+      "type": "page-gut-puch-faq",
+      "blocks": {
+        "faq_item_MkjWKj": {
+          "type": "faq_item",
+          "settings": {
+            "question": "What are CFUS in probiotics?",
+            "answer": "CFU stands for 'colony-forming units', which refers to the number of live and active microorganisms that you can expect in a probiotic supplement. This is determined in the laboratory, and CFU tells us the viability and number of  microorganisms in the probiotic prior to exposure to the gastrointestinal tract. The active microorganisms tend to live and grow together as colonies, even though we sometimes refer to them as individual bacterial strains. CFU essentially refers to the beneficial bacteria that you can expect, as a total count per dose."
+          }
+        },
+        "faq_item_tark4w": {
+          "type": "faq_item",
+          "settings": {
+            "question": "Are all probiotics the same?",
+            "answer": "The number of CFUs is one important factor to consider when taking a probiotic, but it's not the only factor. Probiotics are expensive to manufacture, so a higher CFU can often be a good indication of quality or whether a probiotic is value for money or not, however, it doesn't necessarily mean it has better efficacy or outcomes. Likewise, a low CFU count may (or may not) be adequate for your particular health goal. Most probiotic supplements have a range between 1-20 billion CFUs of live bacteria per dose, while there are some that have 50 billion or more, and there are others with 100 billion and more"
+          }
+        },
+        "faq_item_6FmGRn": {
+          "type": "faq_item",
+          "settings": {
+            "question": "Is one strain better than multi-strain?",
+            "answer": "Combinations of probiotic strains have had robust research for a number of different purposes. The human body’s microbiome contains over 800 different bacterial species, so it is inherently diverse and naturally a multi-strain, multi-species environment. It is therefore generally believed that we need to help repopulate the microbiome with a combination of strains to complement our natural flora, rather than one specific strain."
+          }
+        },
+        "faq_item_7MXXAX": {
+          "type": "faq_item",
+          "settings": {
+            "question": "Are probiotics only for gut health issues?",
+            "answer": "The vast majority of clinical studies have shown that probiotics exert beneficial effects on gut health issues ranging from IBS, bloating and gas, to acid reflux and constipation. But we also know that by restoring the intestinal balance of harmful microbes with healthy bacteria, the beneficial effects experienced reach far beyond gut health. There are bi-directional relationships that exist between the gut and other organs that have been referred to as the gut-brain axis, the gut-skin axis or the gut-vagina axis, for instance. The gut also plays a vital role in regulating our hormones and many other health issues."
+          }
+        },
+        "faq_item_bc8wKB": {
+          "type": "faq_item",
+          "settings": {
+            "question": "Are prebiotics important?",
+            "answer": "The short answer to this question is YES. Prebiotics are plant fibres that are not digested by your body, which means they travel through your stomach to your digestive tract, where they feed and support the probiotics in your gut. When probiotics feed off prebiotics, they produce lactic acid and short-chain fatty acids that improve the digestion of foods and the overall health of your gut microbiome. Put simply, without prebiotics, probiotics are not nearly as effective."
+          }
+        },
+        "faq_item_4hkfYa": {
+          "type": "faq_item",
+          "settings": {
+            "question": "What are postbiotics?",
+            "answer": "Postbiotics are considered to be the compounds created by bacteria during the fermentation process. They are the beneficial end products of bacteria. Unlike prebiotics, postbiotics do not contain live microorganisms; however, they can still be effective in their own right. Postbiotics can contain nutrients like Vitamins B and K, as well as substances that slow down the growth of unhealthy bacteria."
+          }
+        },
+        "faq_item_kABABP": {
+          "type": "faq_item",
+          "settings": {
+            "question": "Does everyone need a probiotic?",
+            "answer": "Whether you need a probiotic or not is up to the individual, their circumstances, their health status and the health concerns they are seeking to improve. Generally, healthy people might just want to take a probiotic daily to keep their immune system in check, support their gut health when travelling and eating new cuisines or improve their skin condition."
+          }
+        }
+      },
+      "block_order": [
+        "faq_item_MkjWKj",
+        "faq_item_tark4w",
+        "faq_item_6FmGRn",
+        "faq_item_7MXXAX",
+        "faq_item_bc8wKB",
+        "faq_item_4hkfYa",
+        "faq_item_kABABP"
+      ],
+      "settings": {
+        "title": "Most common questions about <span>probiotics<\/span>",
+        "description": "<p>Probiotics are one of the fastest-growing supplement categories, and they're used by hundreds of millions of people across the world. The biggest driver of the growth in probiotics has been the new research and evidence released over the past 10 years. The key focuses of this research includes the role probiotics and prebiotics play in our overall wellbeing, from gut health to skin health, mental health, immunity and much more.<\/p>",
+        "highlighted_word_color": "#173f72",
+        "desktop-image": "shopify:\/\/shop_images\/FAQ_DESKTOP.jpg",
+        "mobile-image": "shopify:\/\/shop_images\/FAQ_DESKTOP.jpg",
+        "btn_text": "Learn more",
+        "btn_url": "https:\/\/drvegan.com\/blogs\/articles\/8-most-common-questions-about-probiotics",
+        "background_color": "#ffffff",
+        "text_color": "#374151"
+      }
+    },
+    "hb_benefits_QV3fjg": {
+      "type": "hb-benefits",
+      "blocks": {
+        "block_WaicFP": {
+          "type": "block",
+          "settings": {
+            "tick_header": "L. Acidophilus",
+            "row_1_tick": true,
+            "row_1_stairic": false,
+            "row_2_tick": true,
+            "row_2_stairic": false,
+            "row_3_tick": true,
+            "row_3_stairic": false,
+            "row_4_tick": false,
+            "row_4_stairic": false,
+            "row_5_tick": true,
+            "row_5_stairic": false,
+            "row_6_tick": true,
+            "row_6_stairic": false,
+            "row_7_tick": true,
+            "row_7_stairic": false,
+            "row_8_tick": false,
+            "row_8_stairic": false,
+            "row_9_tick": true,
+            "row_9_stairic": false,
+            "row_10_tick": false,
+            "row_10_stairic": false,
+            "row_11_tick": false,
+            "row_11_stairic": false,
+            "row_12_tick": false,
+            "row_12_stairic": false,
+            "row_13_tick": true,
+            "row_13_stairic": false,
+            "row_14_tick": false,
+            "row_14_stairic": false,
+            "row_15_tick": true,
+            "row_15_stairic": false,
+            "row_16_tick": true,
+            "row_16_stairic": false,
+            "btn_text": "Learn More",
+            "btn_url": "https:\/\/drvegan.com\/pages\/lactobacillus-acidophilus"
+          }
+        },
+        "block_NiPTPB": {
+          "type": "block",
+          "settings": {
+            "tick_header": "L. Rhamnosus",
+            "row_1_tick": true,
+            "row_1_stairic": false,
+            "row_2_tick": false,
+            "row_2_stairic": false,
+            "row_3_tick": true,
+            "row_3_stairic": false,
+            "row_4_tick": true,
+            "row_4_stairic": false,
+            "row_5_tick": false,
+            "row_5_stairic": false,
+            "row_6_tick": true,
+            "row_6_stairic": false,
+            "row_7_tick": true,
+            "row_7_stairic": false,
+            "row_8_tick": false,
+            "row_8_stairic": false,
+            "row_9_tick": false,
+            "row_9_stairic": false,
+            "row_10_tick": false,
+            "row_10_stairic": false,
+            "row_11_tick": true,
+            "row_11_stairic": false,
+            "row_12_tick": false,
+            "row_12_stairic": false,
+            "row_13_tick": true,
+            "row_13_stairic": false,
+            "row_14_tick": true,
+            "row_14_stairic": false,
+            "row_15_tick": true,
+            "row_15_stairic": false,
+            "row_16_tick": true,
+            "row_16_stairic": false,
+            "btn_text": "Learn More",
+            "btn_url": "https:\/\/drvegan.com\/pages\/lactobacillus-rhamnosus"
+          }
+        },
+        "block_DhYm6t": {
+          "type": "block",
+          "settings": {
+            "tick_header": "L.Casei",
+            "row_1_tick": false,
+            "row_1_stairic": false,
+            "row_2_tick": false,
+            "row_2_stairic": false,
+            "row_3_tick": true,
+            "row_3_stairic": false,
+            "row_4_tick": true,
+            "row_4_stairic": false,
+            "row_5_tick": true,
+            "row_5_stairic": false,
+            "row_6_tick": true,
+            "row_6_stairic": false,
+            "row_7_tick": true,
+            "row_7_stairic": false,
+            "row_8_tick": false,
+            "row_8_stairic": false,
+            "row_9_tick": true,
+            "row_9_stairic": true,
+            "row_10_tick": true,
+            "row_10_stairic": true,
+            "row_11_tick": true,
+            "row_11_stairic": true,
+            "row_12_tick": true,
+            "row_12_stairic": true,
+            "row_13_tick": false,
+            "row_13_stairic": false,
+            "row_14_tick": false,
+            "row_14_stairic": false,
+            "row_15_tick": true,
+            "row_15_stairic": false,
+            "row_16_tick": true,
+            "row_16_stairic": false,
+            "btn_text": "Learn More",
+            "btn_url": "https:\/\/drvegan.com\/pages\/lactobacillus-casei"
+          }
+        },
+        "block_NPQVFx": {
+          "type": "block",
+          "settings": {
+            "tick_header": "B.Lactis",
+            "row_1_tick": false,
+            "row_1_stairic": false,
+            "row_2_tick": false,
+            "row_2_stairic": false,
+            "row_3_tick": false,
+            "row_3_stairic": false,
+            "row_4_tick": false,
+            "row_4_stairic": false,
+            "row_5_tick": false,
+            "row_5_stairic": false,
+            "row_6_tick": true,
+            "row_6_stairic": false,
+            "row_7_tick": false,
+            "row_7_stairic": false,
+            "row_8_tick": false,
+            "row_8_stairic": false,
+            "row_9_tick": true,
+            "row_9_stairic": true,
+            "row_10_tick": false,
+            "row_10_stairic": false,
+            "row_11_tick": false,
+            "row_11_stairic": false,
+            "row_12_tick": false,
+            "row_12_stairic": false,
+            "row_13_tick": false,
+            "row_13_stairic": false,
+            "row_14_tick": true,
+            "row_14_stairic": false,
+            "row_15_tick": true,
+            "row_15_stairic": false,
+            "row_16_tick": true,
+            "row_16_stairic": false,
+            "btn_text": "Learn More",
+            "btn_url": "https:\/\/drvegan.com\/pages\/bifidobacterium-lactis"
+          }
+        },
+        "block_yKKVmL": {
+          "type": "block",
+          "settings": {
+            "tick_header": "S.Thermophilus",
+            "row_1_tick": false,
+            "row_1_stairic": false,
+            "row_2_tick": false,
+            "row_2_stairic": false,
+            "row_3_tick": true,
+            "row_3_stairic": false,
+            "row_4_tick": false,
+            "row_4_stairic": false,
+            "row_5_tick": false,
+            "row_5_stairic": false,
+            "row_6_tick": false,
+            "row_6_stairic": false,
+            "row_7_tick": false,
+            "row_7_stairic": false,
+            "row_8_tick": false,
+            "row_8_stairic": false,
+            "row_9_tick": true,
+            "row_9_stairic": true,
+            "row_10_tick": true,
+            "row_10_stairic": true,
+            "row_11_tick": true,
+            "row_11_stairic": true,
+            "row_12_tick": true,
+            "row_12_stairic": true,
+            "row_13_tick": false,
+            "row_13_stairic": false,
+            "row_14_tick": false,
+            "row_14_stairic": false,
+            "row_15_tick": false,
+            "row_15_stairic": false,
+            "row_16_tick": true,
+            "row_16_stairic": false,
+            "btn_text": "Learn More",
+            "btn_url": "https:\/\/drvegan.com\/pages\/streptococcus-thermophilus"
+          }
+        },
+        "block_TKtc4T": {
+          "type": "block",
+          "settings": {
+            "tick_header": "L.Plantarum",
+            "row_1_tick": false,
+            "row_1_stairic": false,
+            "row_2_tick": true,
+            "row_2_stairic": false,
+            "row_3_tick": true,
+            "row_3_stairic": false,
+            "row_4_tick": true,
+            "row_4_stairic": false,
+            "row_5_tick": false,
+            "row_5_stairic": false,
+            "row_6_tick": true,
+            "row_6_stairic": false,
+            "row_7_tick": false,
+            "row_7_stairic": false,
+            "row_8_tick": true,
+            "row_8_stairic": false,
+            "row_9_tick": false,
+            "row_9_stairic": false,
+            "row_10_tick": false,
+            "row_10_stairic": false,
+            "row_11_tick": true,
+            "row_11_stairic": false,
+            "row_12_tick": false,
+            "row_12_stairic": false,
+            "row_13_tick": false,
+            "row_13_stairic": false,
+            "row_14_tick": false,
+            "row_14_stairic": false,
+            "row_15_tick": true,
+            "row_15_stairic": false,
+            "row_16_tick": true,
+            "row_16_stairic": false,
+            "btn_text": "Learn More",
+            "btn_url": "https:\/\/drvegan.com\/pages\/lactobacillus-plantarum"
+          }
+        }
+      },
+      "block_order": [
+        "block_WaicFP",
+        "block_NiPTPB",
+        "block_DhYm6t",
+        "block_NPQVFx",
+        "block_yKKVmL",
+        "block_TKtc4T"
+      ],
+      "settings": {
+        "title": "The Benefits of <span>Probiotics<\/span>",
+        "highlighted_word_color": "#173f72",
+        "description": "<p>Many systems in the body rely on probiotics to function effectively. Probiotics help with the digestion of food by producing digestive enzymes, they support the function of the immune system, promote effective detoxification, they help to maintain healthy skin, and they create neurotransmitters when they travel to the brain. Having multiple probiotic strains is also a bonus as each strain provides a different action in the gut. It is estimated there are over 40,000 different strains of probiotics in the gut, so it makes sense to take a multi-strain formula.<\/p>",
+        "mob_text": "*Antiallery and immune modulating effects",
+        "row_1_label": "Antibiotic-Associated Diarrhoea",
+        "row_2_label": "Bacterial Vaginosis",
+        "row_3_label": "Clostridium Difficile Infection",
+        "row_4_label": "Constipation",
+        "row_5_label": "Diverticular Disease",
+        "row_6_label": "Irritable Bowel Syndrome",
+        "row_7_label": "Traveler’s Diarrhoea",
+        "row_8_label": "Dental Caries (Tooth Decay)",
+        "row_9_label": "Allergic Rhinitis (Hay Fever)",
+        "row_10_label": "Asthma",
+        "row_11_label": "Atopic Dermatitis",
+        "row_12_label": "Prevention of Allergies",
+        "row_13_label": "Acne",
+        "row_14_label": "Upper Respiratory Infections",
+        "row_15_label": "Urinary Tract Infections",
+        "row_16_label": "Lowers Cholesterol"
+      }
+    },
+    "rich_text_hVwCWm": {
+      "type": "rich-text",
+      "settings": {
+        "title": "",
+        "content": "<p><em><strong>Gut survey:<\/strong><\/em><em> Based on a UK survey conducted by DR.VEGAN®of 246 customers, nationally representative, during August & September 2022. All customer survey findings reflect our own efforts and have not been influenced or verified by any external organisations or third-party entities.<\/em><\/p><p><em><strong>Skin survey: <\/strong><\/em><em>Based on a UK survey conducted by DR.VEGAN® of 300 customers, nationally representative, during May 2023. All customer survey findings reflect our own efforts and have not been influenced or verified by any external organisations or third-party entities.<\/em><\/p>",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "quick_links_xaG7eG": {
+      "type": "quick-links",
+      "blocks": {
+        "link_iebpDr": {
+          "type": "link",
+          "settings": {
+            "title": "Looking for a 1:1 consultation?",
+            "description": "We recommend these experts in our practitioner directory",
+            "text_color": "#1d1d1b",
+            "button": "Practitioner Directory",
+            "link": "shopify:\/\/pages\/practitioner-directory",
+            "button_color": "#173f72",
+            "button_text_color": "#ffffff",
+            "background_type": "color",
+            "background": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "link_iebpDr"
+      ],
+      "name": "Quick links",
+      "settings": {
+        "shape": "rectangle",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 16,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 16,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 16
+      }
+    },
+    "faq_BzMWim": {
+      "type": "faq",
+      "blocks": {
+        "question_8f7Agq": {
+          "type": "question",
+          "settings": {
+            "title": "We recommend these gut health experts",
+            "answer": "<ul><li><strong>Dale Pinnock,<\/strong> The Medicinal Chef: <a href=\"https:\/\/www.dalepinnock.com\/\" target=\"_blank\" title=\"https:\/\/www.dalepinnock.com\/\">https:\/\/www.dalepinnock.com\/<\/a><\/li><li><strong>Evie Whitehead<\/strong>: <a href=\"https:\/\/www.evienutrition.co.uk\/\" target=\"_blank\" title=\"https:\/\/www.evienutrition.co.uk\/\">https:\/\/www.evienutrition.co.uk\/<\/a><\/li><li><strong>Mike Murphy<\/strong> from Saffron Wellness: <a href=\"https:\/\/www.saffronwellness.com\/\" target=\"_blank\" title=\"https:\/\/www.saffronwellness.com\/\">https:\/\/www.saffronwellness.com\/<\/a><\/li><li><strong>Mark Killick<\/strong>: <a href=\"https:\/\/www.mknutrition.co.uk\/\" target=\"_blank\" title=\"https:\/\/www.mknutrition.co.uk\/\">https:\/\/www.mknutrition.co.uk\/<\/a><\/li><li><strong>Martin Cohen<\/strong> from The IBS & Gut Health Clinic: <a href=\"https:\/\/ibsguthealthclinic.co.uk\/locations\/wilmslow\/\" target=\"_blank\" title=\"https:\/\/ibsguthealthclinic.co.uk\/locations\/wilmslow\/\">https:\/\/ibsguthealthclinic.co.uk\/locations\/wilmslow\/<\/a><\/li><li><strong>Hannah Richards<\/strong> from The Gut Clinic: <a href=\"https:\/\/www.thegutclinic.net\/about-me\" target=\"_blank\" title=\"https:\/\/www.thegutclinic.net\/about-me\">https:\/\/www.thegutclinic.net\/about-me<\/a><\/li><li><strong>Carmen Martinez-Vidal<\/strong> from Nutrition Diets: <a href=\"https:\/\/nutritiondiets.co.uk\/\" target=\"_blank\" title=\"https:\/\/nutritiondiets.co.uk\/\">https:\/\/nutritiondiets.co.uk\/<\/a><\/li><li><strong>Kelly Mulhall<\/strong> from The Natural Balance: <a href=\"https:\/\/www.thenaturalbalance.net\/\" target=\"_blank\" title=\"https:\/\/www.thenaturalbalance.net\/\">https:\/\/www.thenaturalbalance.net\/<\/a><\/li><li><strong>Sharon Kallos<\/strong> from Kallos Nutrition: <a href=\"https:\/\/www.kallosnutrition.com\/\" target=\"_blank\"><span style=\"text-decoration:underline\">https:\/\/www.kallosnutrition.com\/<\/span><\/a><\/li><li><strong>Julie Silver:<\/strong> <a href=\"https:\/\/www.juliesilver.co.uk\/\" target=\"_blank\" title=\"https:\/\/www.juliesilver.co.uk\/\">https:\/\/www.juliesilver.co.uk\/<\/a><\/li><li><strong>Olianna Gourlis Clinic of Nutritional & Functional Medicine:<\/strong> <a href=\"http:\/\/www.naturopathy-med.com\" target=\"_blank\" title=\"http:\/\/www.naturopathy-med.com\">http:\/\/www.naturopathy-med.com<\/a><\/li><li><strong>Deb Armstrong:<\/strong> <a href=\"http:\/\/dpptrainfit.com\/\" target=\"_blank\" title=\"http:\/\/dpptrainfit.com\/\">http:\/\/dpptrainfit.com\/<\/a><\/li><li><strong>Olivier Sanchez: <\/strong><a href=\"https:\/\/www.nutrunity.com\/\" target=\"_blank\" title=\"https:\/\/www.nutrunity.com\/\">https:\/\/www.nutrunity.com\/<\/a><\/li><li><strong>Judy Watson: <\/strong><a href=\"http:\/\/www.kenergetics.com\/\" target=\"_blank\" title=\"http:\/\/www.kenergetics.com\/\">http:\/\/www.kenergetics.com\/<\/a><\/li><li><strong>Kim Parker: <\/strong><a href=\"http:\/\/www.kimparkernutrition.com\/\" target=\"_blank\" title=\"http:\/\/www.kimparkernutrition.com\/\">http:\/\/www.kimparkernutrition.com\/<\/a><\/li><li><strong>Michael Rogan: <\/strong><a href=\"http:\/\/www.reclaimyourhealth.co.uk\/\" target=\"_blank\" title=\"http:\/\/www.reclaimyourhealth.co.uk\/\">http:\/\/www.reclaimyourhealth.co.uk\/<\/a><\/li><\/ul>"
+          }
+        }
+      },
+      "block_order": [
+        "question_8f7Agq"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "Looking for personalised advice?"
+      }
+    }
+  },
+  "order": [
+    "template",
+    "page_gut_punch_top_banner_new_TGkHMg",
+    "page_gut_punch_rich_text_new_QpcDA6",
+    "page_gut_punch_rich_text_new_ndgUg7",
+    "page_gut_punch_gif_tooltip_new_MM7McX",
+    "page_gut_punch_rich_text_new_rmaHjT",
+    "page_gut_punch_click_video_8FFQ4D",
+    "page_gut_punch_unhealthy_new_VnLmCi",
+    "page_gut_punch_food_impact_new_ka9PJA",
+    "impact_two_parts_L7Qr4D",
+    "page_gut_punch_food_impact_two_parts_new_XTkGYh",
+    "page_gut_punch_rich_text_new_69WN8r",
+    "page_gut_punch_three_video_new_VNF3Cr",
+    "page_gut_type_poo_new_cUNhJP",
+    "hb_text_with_image_pAEMPG",
+    "page_gut_punch_rich_text_new_We3JMB",
+    "page_gut_punch_large_banner_text_new_CkqBYf",
+    "page_gut_punch_rich_text_new_Xrjthk",
+    "page_gut_punch_image_text_new_Vk3wWK",
+    "page_gut_puch_faq_RWpiGY",
+    "hb_benefits_QV3fjg",
+    "quick_links_xaG7eG",
+    "rich_text_hVwCWm",
+    "faq_BzMWim"
+  ]
+}

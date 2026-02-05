@@ -1,0 +1,1392 @@
+{{ 'bundle-upsell.css' | asset_url | stylesheet_tag: preload: true }}
+{% liquid
+  assign dosage = product.metafields.product_metafields.dosage
+  assign prescription = product.metafields.product_metafields.prescription.value
+  assign benefits = product.metafields.product_metafields.benefits.value
+  assign benefits_new = product.metafields.custom.benefit_list.value 
+  assign tabs = product.metafields.product_metafields.tabs.value
+  assign highlights = product.metafields.product_metafields.highlights.value
+  assign nutrition = product.metafields.product_metafields.nutrition.value
+  assign description = product.metafields.product_metafields.description.value
+  assign ingredients = product.metafields.product_metafields.ingredients.value
+  assign rating = product.metafields.product_metafields.rating
+  assign reviews_count = product.metafields.product_metafields.reviews_count | default: '0'
+  assign shipping_info = product.metafields.custom.template_shipping_info
+%}
+<div
+  class="mx-auto grid max-w-6xl pb-[var(--mobile-padding-bottom)] pt-[var(--mobile-padding-top)] md:pb-[var(--desktop-padding-bottom)] md:pt-[var(--desktop-padding-top)] lg:grid-cols-2 2xl:max-w-7xl product-template-wapper"
+  style="
+      --desktop-padding-top: {{ section.settings.desktop_padding_top | append: 'px' }};
+    --desktop-padding-bottom: {{ section.settings.desktop_padding_bottom | append: 'px' }};
+      --mobile-padding-top: {{ section.settings.mobile_padding_top | append: 'px' }};
+      --mobile-padding-bottom: {{ section.settings.mobile_padding_bottom | append: 'px' }};
+  "
+>
+  <div class="flex flex-col gap-4 px-4 py-4 sm:hidden mobile-content-pdp">
+    {%- if rating -%}
+      <!-- Star Rating -->
+      <div data-show-rating-modal data-show-scroll-rv class="-mt-0.5 flex cursor-pointer items-center gap-1.5">
+        {%- render 'rating', stars: rating, classes: 'size-4 text-teal' -%}
+        <span class="pt-0.5 text-sm !leading-4"style="text-decoration-line: underline; 
+             text-decoration-color: var(--accent-color); 
+             text-decoration-thickness: 1px; 
+             text-underline-offset: 4px;">{{- reviews_count | prepend: '(' | append: ')' -}}</span>
+             {% if product.metafields.custom.review_rating_text != blank%}
+             <p class="ml-2 font-normal">{{ product.metafields.custom.review_rating_text }}</p>
+             {% endif %}
+      </div>
+    {%- endif -%}
+
+    <!-- Product Title -->
+    {% for block in section.blocks limit:1%}
+    <h2 data-title class="text-2xl text-gray-900 pt-2">
+      <span>{{ product.title | replace: '®', '<sup>®</sup>' }}</span>
+      {% if dosage and block.settings.show_dosage -%}
+        <span class="text-lg font-medium">{{ dosage }}</span>
+      {%- endif %}
+    </h2>
+    {% endfor %}
+
+    <!-- Prescription -->
+    {% if prescription %}
+      <p data-prescription>{{ prescription | replace: '®', '<sup>®</sup>' }}</p>
+    {% endif %}
+
+    {%- assign first_variant = product.variants.first -%}
+
+    {%- if product.variants.size > 0 and first_variant.selling_plan_allocations.size > 0 -%}
+      {%- assign alloc = first_variant.selling_plan_allocations.first -%}
+      {%- assign base_price = first_variant.price -%}
+      {%- assign disc_price = alloc.price -%}
+
+      {%- if first_variant.compare_at_price and first_variant.compare_at_price > disc_price -%}
+        {%- assign display_was = first_variant.compare_at_price -%}
+      {%- else -%}
+        {%- assign display_was = base_price -%}
+      {%- endif -%}
+
+      <!-- Display Sub-Prices (Row) -->
+      <div class="sub-prices flex flex-row items-center gap-2 mb-2">
+        <span class="sub-price--was line-through text-gray-500">{{ display_was | money }}</span>
+        <span class="sub-price--now text-red-600 font-semibold">{{ disc_price | money }}</span>
+      </div>
+
+    {%- else -%}
+      {%- assign base_price = product.price -%}
+      {%- assign compare_price = product.compare_at_price | default: base_price -%}
+
+      <!-- Display Product Price (Row) -->
+      <div class="sub-prices flex flex-row items-center gap-2 mb-2">
+        {%- if compare_price > base_price -%}
+          <span class="sub-price--was line-through text-gray-500">{{ compare_price | money }}</span>
+        {%- endif -%}
+        <span class="sub-price--now text-red-600 font-semibold">{{ base_price | money }}</span>
+      </div>
+    {%- endif -%}
+
+  </div>
+
+
+  {% if product.media.size > 1 %}
+    {% render 'image-slider' %}
+  {% else %}
+    <div class="relative aspect-square bg-gray-50">
+      {% if product.media.media_type == 'image' %}
+        {{
+          product.media
+          | image_url: width: 608
+          | image_tag: class: 'aspect-square object-contain', alt: product.title, preload: true
+        }}
+      {% endif %}
+    </div>
+  {% endif %}
+  <div class="pdp-wp-template">
+  <div class="flex flex-col gap-4 px-4 max-lg:py-4 sm:px-6 lg:px-8">
+    {% for block in section.blocks %}
+      {%- case block.type -%}
+        {%- when 'title' -%}
+          <h1 data-title class="text-2xl text-gray-900 desktop-content-pdp hidden sm:block">
+            <span>
+              {{ product.title | replace: '®', '<sup>®</sup>' }}
+            </span>
+            {% if dosage and block.settings.show_dosage -%}
+              <span class="text-lg font-medium">{{ dosage }}</span>
+            {%- endif %}
+          </h1>
+        {%- when 'custom-html' -%}
+          {{ block.settings.html }}
+        {%- when 'custom-liquid' -%}
+          {{ block.settings.liquid }}
+        {%- when 'benefits' -%}
+           {% if benefits_new != blank %}
+            <div data-benefits class="flex flex-wrap gap-2">
+              {% for benefit in benefits_new %}
+                {% assign benefit_title = benefit.title.value %}
+                {% assign benefit_icon = benefit.icon.value %}
+                {% assign benefit_link = benefit.link.value %}
+
+                <a href="{{ benefit_link | default: '#' }}"
+                  class="flex items-center gap-1 rounded-full bg-gray-200 px-2 py-1 pr-3">
+
+                  {% if benefit_icon != blank %}
+                    {{ benefit_icon
+                      | image_url: width: 48
+                      | image_tag:
+                        class: 'size-6 shrink-0 text-black',
+                        loading: 'lazy',
+                        alt: benefit_title
+                    }}
+                  {% endif %}
+
+                  <span class="text-sm">{{ benefit_title }}</span>
+                </a>
+              {% endfor %}
+            </div>
+            {% else %}
+            {% if benefits %}
+              {% comment %} <div data-benefits class="flex flex-wrap gap-2">
+                {% for benefit in benefits %}
+                  {% assign benefit_handle = benefit | handleize %}
+                  {% assign benefit_url = '/collections/' | append: benefit_handle %}
+                  {% assign snippet = 'icon-' | append: benefit_handle %}
+                  <a href="{{ benefit_url }}" class="flex items-center gap-1 rounded-full bg-gray-200 px-2 py-1 pr-3">
+                    {% include snippet, classes: 'size-6 shrink-0 text-black' %}
+                    <span class="text-sm">{{ benefit }}</span>
+                  </a>
+                {% endfor %}
+              </div> {% endcomment %}
+
+              <div data-benefits class="flex flex-wrap gap-2">
+                  {% for benefit in benefits %}
+                    {% assign snippet = 'icon-' | append: benefit | handleize %}
+                    <div class="flex items-center gap-1 rounded-full bg-gray-200 px-2 py-1 pr-3">
+                      {% include snippet, classes: 'size-6 shrink-0 text-black' %}
+                      <span class="text-sm">{{ benefit }}</span>
+                    </div>
+                  {% endfor %}
+                </div>
+            {% endif %}
+            {% endif %}
+
+        {%- when 'description' -%}
+          <div data-description class="content space-y-3">
+            {{ product.description | replace: '®', '<sup>®</sup>' }}
+          </div>
+        {%- when 'prescription' -%}
+          {% if prescription %}
+            <p class="hidden sm:block" data-prescription>{{ prescription | replace: '®', '<sup>®</sup>' }}</p>
+          {% endif %}
+        {%- when 'product-form' -%}
+          {% render 'product-form', product: product %}
+        {%- when 'highlights' -%}
+          {% if highlights %}
+            <div data-highlights class="space-y-1">
+              {% for highlight in highlights limit: 2 %}
+                <div class="flex items-start gap-2">
+                  {% render 'icon-bullet' -%}
+                  <span>{{- highlight }}</span>
+                </div>
+              {% endfor %}
+            </div>
+          {% endif %}
+
+          {% when 'bundle-upsell' %}
+            {% assign bundle_products = product.metafields.custom.product_list.value %}
+            {% assign heading = block.settings.heading %}
+            {% assign base_variant = product.selected_or_first_available_variant %}
+
+            {% if bundle_products != blank %}
+
+            <div class="bundle-upsell-wrapper mt-1" data-base-variant-id="{{ base_variant.id }}">
+              <h3 class="bundle-upsell-heading">
+                {{ heading | default: 'UPGRADE TO A BUNDLE & SAVE 10%' }}
+              </h3>
+              <div class="bundle-upsell-carousel" role="list">
+                {% for bundle in bundle_products limit: 3 %}
+                  {% assign prescription = bundle.metafields.product_metafields.prescription.value %}
+                  {% assign v = bundle.selected_or_first_available_variant %}
+                  {% assign bundle_alloc = v.selling_plan_allocations.first %}
+                  {% assign bundle_selling_plan_id = blank %}
+                  {% if bundle_alloc %}
+                    {% assign bundle_selling_plan_id = bundle_alloc.selling_plan.id %}
+                  {% endif %}
+                  {% assign sub_alloc = nil %}
+                  {% if bundle_selling_plan_id %}
+                    {% for a in v.selling_plan_allocations %}
+                      {% if a.selling_plan.id == bundle_selling_plan_id %}
+                        {% assign sub_alloc = a %}
+                        {% break %}
+                      {% endif %}
+                    {% endfor %}
+                  {% endif %}
+                  {% assign one_time_price = v.price %}
+                  {% assign sub_price = one_time_price %}
+                  {% if sub_alloc %}
+                    {% assign sub_price = sub_alloc.price %}
+                  {% endif %}
+                  {% assign save_amount = 0 %}
+                  {% if v.compare_at_price and v.compare_at_price > sub_price %}
+                    {% assign save_amount = v.compare_at_price | minus: sub_price %}
+                  {% endif %}
+
+                  <div class="bundle-upsell-card" role="listitem">
+                    <div class="bundle-upsell-card-inner">
+                      <div class="bundle-upsell-media">
+                        {% if bundle.featured_image %}
+                          <img
+                            class="bundle-upsell-image"
+                            src="{{ bundle.featured_image | image_url: width: 220 }}"
+                            alt="{{ bundle.title | escape }}"
+                            loading="lazy"
+                            width="110"
+                            height="110"
+                          >
+                        {% endif %}
+                      </div>
+
+                      <div class="bundle-upsell-content">
+                        <div class="bundle-upsell-title">{{ bundle.title }}</div>
+                        <div class="bundle-upsell-prescription">{{ prescription }}</div>
+                        <div class="bundle-upsell-prices">
+                          <span class="bundle-upsell-price-now">{{ sub_price | money }}</span>
+                          {% if v.compare_at_price and v.compare_at_price > sub_price %}
+                            <span class="bundle-upsell-price-was">{{ v.compare_at_price | money }}</span>
+                          {% endif %}
+                        </div>
+                        <div class="bundle-upsell-wp">
+                        {% if save_amount > 0 %}
+                          <div class="bundle-upsell-save">
+                            Save {{ save_amount | money }}
+                          </div>
+                        {% endif %}
+                        <div class="bundle-upsell-cta">
+                        <form
+                          method="post"
+                          action="/cart/add"
+                          class="bundle-upsell-form"
+                          data-default-selling-plan="{{ bundle_selling_plan_id }}"
+                        >
+                          <input type="hidden" name="id" value="{{ v.id }}">
+                          <input type="hidden" name="quantity" value="1">
+                          <input
+                            type="hidden"
+                            name="selling_plan"
+                            value="{{ bundle_selling_plan_id }}"
+                            class="bundle-selling-plan-input"
+                          >
+                          {% comment %} <button type="submit" class="sub-btn-pdp bundle-upsell-add-btn">
+                            Add
+                          </button> {% endcomment %}
+
+                          <button
+                        type="submit"
+                        class="sub-btn-pdp bundle-upsell-add-btn group/submit"
+                      >
+                        <!-- Loader -->
+                        <svg
+                          class="-ml-1 mr-2 hidden h-5 w-5 animate-spin text-white group-data-[loading]/submit:block"
+                          xmlns="http://www.w3.org/2000/svg"
+                          fill="none"
+                          viewBox="0 0 24 24"
+                          aria-hidden="true"
+                        >
+                          <circle
+                            class="opacity-25"
+                            cx="12"
+                            cy="12"
+                            r="10"
+                            stroke="currentColor"
+                            stroke-width="4"
+                          ></circle>
+                          <path
+                            class="opacity-75"
+                            fill="currentColor"
+                            d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"
+                          ></path>
+                        </svg>
+
+                        <!-- Button text -->
+                        <span class="bundle-upsell-btn-text">Add</span>
+                      </button>
+
+
+                        </form>
+                      </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                {% endfor %}
+              </div>
+            </div>
+            <script>
+            (function () {
+              function openCartDrawer() {
+                const cartDrawer = document.querySelector("cart-drawer");
+                if (cartDrawer && typeof cartDrawer.openDrawer === "function") {
+                  cartDrawer.openDrawer();
+                  return true;
+                }
+                const toggle = document.querySelector("#toggle-cart");
+                toggle?.click();
+                return !!toggle;
+              }
+
+              function waitForDrawerOpen(timeout = 2500) {
+                return new Promise((resolve) => {
+                  const cartDrawer = document.querySelector("cart-drawer");
+                  if (!cartDrawer) return resolve(false);
+
+                  // If already open
+                  if (cartDrawer.hasAttribute("open")) return resolve(true);
+
+                  const obs = new MutationObserver(() => {
+                    if (cartDrawer.hasAttribute("open")) {
+                      obs.disconnect();
+                      resolve(true);
+                    }
+                  });
+
+                  obs.observe(cartDrawer, { attributes: true, attributeFilter: ["open"] });
+
+                  setTimeout(() => {
+                    obs.disconnect();
+                    resolve(cartDrawer.hasAttribute("open"));
+                  }, timeout);
+                });
+              }
+
+              async function ajaxAddToCart(form) {
+                const formData = new FormData(form);
+                const res = await fetch("/cart/add.js", {
+                  method: "POST",
+                  body: formData,
+                  headers: { Accept: "application/json" },
+                });
+
+                if (!res.ok) {
+                  let msg = "Add to cart failed";
+                  try {
+                    const j = await res.json();
+                    msg = j?.description || j?.message || msg;
+                  } catch (e) {}
+                  throw new Error(msg);
+                }
+                return res.json();
+              }
+
+              async function refreshCartDrawer() {
+                const cartDrawer = document.querySelector("cart-drawer");
+                if (!cartDrawer) return;
+
+                const SECTION_ID = "cart-drawer";
+                const res = await fetch(`/?sections=${encodeURIComponent(SECTION_ID)}`, {
+                  headers: { Accept: "application/json" },
+                });
+                if (!res.ok) return;
+
+                const sections = await res.json();
+                const html = sections[SECTION_ID];
+                if (!html) return;
+
+                const doc = new DOMParser().parseFromString(html, "text/html");
+                const newDrawer = doc.querySelector("cart-drawer");
+
+                if (newDrawer) {
+                  cartDrawer.innerHTML = newDrawer.innerHTML;
+                  return;
+                }
+                const newInner = doc.body.firstElementChild;
+                if (newInner) cartDrawer.innerHTML = newInner.innerHTML;
+              }
+
+              document.addEventListener(
+                "submit",
+                async function (e) {
+                  const form = e.target;
+                  if (!(form instanceof HTMLFormElement)) return;
+
+                  const action = (form.getAttribute("action") || "").toLowerCase();
+                  const isCartAdd = action.includes("/cart/add") || form.querySelector('input[name="id"]');
+                  if (!isCartAdd) return;
+
+                  e.preventDefault();
+
+                  const btn = form.querySelector(".bundle-upsell-add-btn, .sub-btn-pdp, button[type='submit']");
+                  if (btn) btn.dataset.loading = "true";
+
+                  try {
+                    await ajaxAddToCart(form);
+                    await refreshCartDrawer();
+
+                    // open drawer
+                    openCartDrawer();
+
+                    // wait until drawer actually becomes open
+                    await waitForDrawerOpen(2500);
+
+                    document.dispatchEvent(new CustomEvent("cart:refresh"));
+                  } catch (err) {
+                    console.error(err);
+                  } finally {
+                    // remove only after open (or timeout)
+                    if (btn) delete btn.dataset.loading;
+                  }
+                },
+                true
+              );
+            })();
+            </script>
+
+            {% endif %}
+
+        {% when 'product_expert_block' %}
+          {% render 'product-expert-block' %}
+        {%- when 'tabs' -%}
+         
+            <dl class="content divide-y divide-gray-200 product-accordion">
+              {% if product.metafields.custom.how_to_take != blank and product.metafields.custom.how_to_take != blank %}
+                <div class="product-tabs divide-y divide-gray-200">
+                  {% if product.metafields.custom.why_so_good_content %}
+                    <details class="group cursor-pointer py-4" open>
+                      <summary class="relative list-none text-sm font-medium uppercase text-black after:absolute after:right-0 after:size-5 group-open:after:rotate-180 max-lg:pe-8 after:max-lg:top-0 after:lg:top-1/2 after:lg:-translate-y-1/2">
+                        {{ product.metafields.custom.why_so_good | replace: '?', '' | replace: '®', '<sup>&reg;</sup>' }}
+                      </summary>
+                      <div class="content mt-4 space-y-3 text-black">
+                        {{ product.metafields.custom.why_so_good_content | metafield_tag | replace: '®', '<sup>&reg;</sup>' }}
+                      </div>
+                    </details>
+                  {% endif %}
+                </div>
+               <div class="product-tabs divide-y divide-gray-200">
+                  {% if product.metafields.custom.how_to_take_content %}
+                    <details class="group cursor-pointer py-4">
+                      <summary class="relative list-none text-sm font-medium uppercase text-black after:absolute after:right-0 after:size-5 group-open:after:rotate-180 max-lg:pe-8 after:max-lg:top-0 after:lg:top-1/2 after:lg:-translate-y-1/2">
+                        {{ product.metafields.custom.how_to_take | replace: '?', '' | replace: '®', '<sup>&reg;</sup>' }}
+                      </summary>
+                      <div class="content mt-4 space-y-3 text-black">
+                        {{ product.metafields.custom.how_to_take_content | metafield_tag | replace: '®', '<sup>&reg;</sup>' }}
+                      </div>
+                    </details>
+                  {% endif %}
+
+                </div>
+              {% else %}
+              {% if tabs %}
+                  {% for tab in tabs %}
+                    <details class="group cursor-pointer py-4">
+                      <summary class="relative list-none text-sm font-medium uppercase text-black after:absolute after:right-0 after:size-5 group-open:after:rotate-180 max-lg:pe-8 after:max-lg:top-0 after:lg:top-1/2 after:lg:-translate-y-1/2">
+                        {{ tab.title | replace: '?', '' | replace: '®', '<sup>&reg;</sup>' }}
+                      </summary>
+                      <div class="content mt-4 space-y-3 text-black">
+                        {{ tab.content | replace: '®', '<sup>&reg;</sup>' }}
+                      </div>
+                    </details>
+                  {% endfor %}
+                {% endif %}
+              {% endif %}
+
+
+
+              {% if nutrition != blank %}
+                {% assign nutrition_text = nutrition | json %}
+                <details class="group cursor-pointer py-4">
+                  <summary class="relative list-none text-sm font-medium uppercase text-black after:absolute after:right-0 after:size-5 group-open:after:rotate-180 max-lg:pe-8 after:max-lg:top-0 after:lg:top-1/2 after:lg:-translate-y-1/2">
+                    NUTRITION INFORMATION
+                  </summary>
+                  <div class="content mt-4 space-y-3 text-black">
+                    {% for table in nutrition %}
+                      <table class="min-w-full divide-y divide-gray-300 nutrition-table">
+                        <thead>
+                          <tr class="grid grid-cols-4 gap-2 ">
+                            {% for column in table.columns %}
+                              <th
+                                class="
+                                  {% if forloop.first %}col-span-2{% else %}{% if table.columns.size == 2 %}col-span-2{% else %}col-span-1{% endif %}{% endif %}
+                                  py-2.5 sm:pl-4 sm:pr-3 font-medium md:pl-0 max-sm:text-sm uppercase text-left
+                                "
+                              >
+                                {{ column | replace: '®', '<sup>&reg;</sup>' }}
+                              </th>
+                            {% endfor %}
+                          </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200">
+                          {% for row in table.data %}
+                            <tr class="grid grid-cols-4 gap-2">
+                              {% for cell in row %}
+                                <td
+                                  class="
+                                    {% if forloop.first %}col-span-2 font-medium{% else %}{% if table.columns.size == 2 %}col-span-2{% else %}col-span-1{% endif %}{% endif %}
+                                    py-2.5 pr-2 sm:pl-4 sm:pr-3 md:pl-0 max-sm:text-sm
+                                  "
+                                >
+                                  {{ cell | replace: '®', '<sup>&reg;</sup>' }}
+                                </td>
+                              {% endfor %}
+                            </tr>
+                          {% endfor %}
+                        </tbody>
+                      </table>
+                      <ul class="list-none !ml-0 mb-6 text-sm nutrition-table-list">
+                        <li>* NRV - Nutrient Reference Value</li>
+                        <li>** No NRV Established</li>
+                        {% if nutrition_text contains '***' %}
+                          <li>*** At time of manufacture</li>
+                        {% endif %}
+                      </ul>
+                    {% endfor %}
+                  </div>
+                </details>
+              {% endif %}
+
+              {% comment %}
+              {% if description != blank %}
+    <details class="group cursor-pointer py-4">
+      <summary class="relative list-none text-sm font-medium uppercase text-black after:absolute after:right-0 after:size-5 group-open:after:rotate-180 max-lg:pe-8 after:max-lg:top-0 after:lg:top-1/2 after:lg:-translate-y-1/2">
+        DESCRIPTION
+      </summary>
+      <div class="content mt-4 space-y-3 text-black text-sm">
+        {{ description | replace: '®', '<sup>&reg;</sup>' | newline_to_br }}
+      </div>
+    </details>
+  {% endif %}
+    {% endcomment %}
+
+
+  {% if ingredients != blank %}
+    <details class="group cursor-pointer py-4">
+      <summary class="relative list-none text-sm font-medium uppercase text-black after:absolute after:right-0 after:size-5 group-open:after:rotate-180 max-lg:pe-8 after:max-lg:top-0 after:lg:top-1/2 after:lg:-translate-y-1/2">
+        INGREDIENTS 
+      </summary>
+      <div class="content mt-4 space-y-3 text-black ingredients-content">
+        {{ ingredients | replace: '®', '<sup>&reg;</sup>' | newline_to_br }}
+      </div>
+    </details>
+  {% endif %}
+
+            <details class="group cursor-pointer py-4">
+              <summary js-faqs-trigger class="relative list-none text-sm font-medium uppercase text-black after:absolute after:right-0 group-open:after:rotate-180 max-lg:pe-8 after:max-lg:top-0 after:lg:top-1/2 after:lg:-translate-y-1/2">
+               FAQ
+              </summary>
+            </details>
+
+            {% if shipping_info != blank %}
+            <details class="group cursor-pointer py-4">
+              <summary class="relative list-none text-sm font-medium uppercase text-black after:absolute after:right-0 after:size-5 group-open:after:rotate-180 max-lg:pe-8 after:max-lg:top-0 after:lg:top-1/2 after:lg:-translate-y-1/2">
+               Shipping info
+              </summary>
+              <div class="content mt-4 space-y-3 text-black ingredients-content" bis_skin_checked="1">
+                    {{ shipping_info | metafield_tag }}
+              </div>
+            </details>
+            {% endif %}
+
+            </dl>
+          
+        {%- when 'modal' -%}
+         
+          {% comment %}
+          {% if nutrition or ingredients or description %}
+            <div class="-mt-4">
+              <hr class="border-gray-200">
+              <button
+                data-product-modal
+                {% comment %} class="flex items-center whitespace-nowrap rounded-sm bg-teal/10 px-3 py-2 text-sm font-medium text-teal" {% endcomment %}
+                class="flex items-center py-4 text-left text-sm font-medium uppercase text-teal"
+              >
+                Nutrition, Ingredients & Description Information
+                {%- render 'icon-arrow-long-right', classes: 'size-5 pointer-events-none ml-1.5 shrink-0' %}
+              </button>
+            </div>
+            <product-modal class="scrollbar-hidden pointer-events-none fixed inset-x-0 top-2 z-50 mx-auto h-full max-h-[calc(100dvh_-_88px)] max-w-5xl overflow-scroll bg-white opacity-0 transition-all duration-300 data-[active]:pointer-events-auto data-[active]:opacity-100 max-sm:max-h-[calc(100dvh_-_0.5rem)] max-sm:rounded-t-2xl">
+              {% render 'product-details', nutrition: nutrition, description: description, ingredients: ingredients %}
+            </product-modal>
+            <script src="{{ 'product-modal.js' | asset_url }}" defer></script>
+          {% endif %}
+          {% endcomment %}
+
+        {%- when 'rating' -%}
+          {%- if rating -%}
+            <div data-show-rating-modal data-show-scroll-rv-des class="-mt-0.5 flex cursor-pointer items-center gap-1.5 desktop-content-pdp">
+              {%- render 'rating', stars: rating, classes: 'size-4 text-teal' -%}
+              <span class="pt-0.5 text-sm !leading-4" style="text-decoration-line: underline; 
+             text-decoration-color: var(--accent-color); 
+             text-decoration-thickness: 1px; 
+             text-underline-offset: 4px;">{{- reviews_count | prepend: '(' | append: ')' -}}</span>
+             {% if product.metafields.custom.review_rating_text != blank%}
+              <p class="ml-2 font-normal">{{ product.metafields.custom.review_rating_text }}</p>
+             {% endif %}
+            </div>
+            {% comment %} <div data-show-rating-modal class="-mt-0.5 flex cursor-pointer items-center gap-1.5 hidden sm:block desktop-content-pdp">
+              {%- render 'rating', stars: rating, classes: 'size-4 text-teal' -%}
+              <span class="pt-0.5 text-sm !leading-4">{{- reviews_count | prepend: '(' | append: ')' -}}</span>
+            </div> {% endcomment %}
+          {%- endif -%}
+        {%- when 'subscription-benefits' -%}
+          {% liquid
+            assign heading = block.settings.heading
+            assign image_1 = block.settings.image_1
+            assign title_1 = block.settings.title_1
+            assign image_2 = block.settings.image_2
+            assign title_2 = block.settings.title_2
+            assign image_3 = block.settings.image_3
+            assign title_3 = block.settings.title_3
+            assign image_4 = block.settings.image_4
+            assign title_4 = block.settings.title_4
+            assign has_subscription = product.selected_or_first_available_selling_plan_allocation.selling_plan.id
+          %}
+          {% if has_subscription %}
+            <div class="space-y-2 text-black">
+              <h4 class="text-center">{{ heading }}</h4>
+              <div class="grid grid-cols-4 gap-2">
+                {% if image_1 and title_1 %}
+                  <div class="flex flex-col items-center gap-2 p-2 text-center">
+                    {{ image_1 | image_url: width: 50, height: 50, format: 'webp' | image_tag: class: 'aspect-square size-10 object-contain' }}
+                    <div>
+                      <p class="text-xs font-normal lg:text-balance">{{ title_1 }}</p>
+                    </div>
+                  </div>
+                {% endif %}
+                {% if image_2 and title_2 %}
+                  <div class="flex flex-col items-center gap-2 p-2 text-center">
+                    {{ image_2 | image_url: width: 50, height: 50, format: 'webp' | image_tag: class: 'aspect-square size-10 object-contain' }}
+                    <div>
+                      <p class="text-xs font-normal lg:text-balance">{{ title_2 }}</p>
+                    </div>
+                  </div>
+                {% endif %}
+                {% if image_3 and title_3 %}
+                  <div class="flex flex-col items-center gap-2 p-2 text-center">
+                    {{ image_3 | image_url: width: 50, height: 50, format: 'webp' | image_tag: class: 'aspect-square size-10 object-contain' }}
+                    <div>
+                      <p class="text-xs font-normal lg:text-balance">{{ title_3 }}</p>
+                    </div>
+                  </div>
+                {% endif %}
+                {% if image_4 and title_4 %}
+                  <div class="flex flex-col items-center gap-2 p-2 text-center">
+                    {{ image_4 | image_url: width: 50, height: 50, format: 'webp' | image_tag: class: 'aspect-square size-10 object-contain' }}
+                    <div>
+                      <p class="text-xs font-normal lg:text-balance">{{ title_4 }}</p>
+                    </div>
+                  </div>
+                {% endif %}
+              </div>
+            </div>
+          {% endif %}
+      {%- endcase -%}
+    {% endfor %}
+  </div>
+  </div>
+</div>
+
+<div class="sticky-product" id="stickyProduct">
+  <span class="successfully-message">{{ product.title }} added to basket successfully</span>
+  <div class="sticky-cart-button">
+  <div class="product-form">
+      {% if product.available %}
+        <button type="submit" class="product-form__add-to-cart button">
+          <div class="loader-btn-wapper">
+          <svg class="loader hidden h-5 w-5 animate-spin text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+            <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+            <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+          </svg>
+          <span class="button-text">Add to basket</span>
+          </div>
+        </button>
+      {% else %}
+        <button type="button" class="product-form__add-to-cart button" disabled>Out of Stock</button>
+      {% endif %}
+  </div>
+  </div>
+</div>
+<style>
+  .successfully-message {
+    display: none;
+    padding: 10px 0;
+    text-align: left;
+    font-weight: inherit;
+  }
+  .sticky-product {
+    position: fixed;
+    bottom: 0px;
+    left: 0px;
+    right: 0px;
+    z-index: 100;
+    background-color: #fff;
+    padding: 1rem;
+    text-align: center;
+    display: none;
+    border-radius: 16px 16px 0 0;
+    flex-wrap: wrap;
+    border-top: solid 1px #d3dbe2;
+    border-left: solid 1px #d3dbe2;
+    border-right: solid 1px #d3dbe2;
+    border-bottom: none;
+}
+.product-image {
+  width: 60px;
+  height: 80px;
+  border-radius: 5px;
+  object-fit: cover;
+  margin-right: 10px;
+}
+.sticky-dt {
+  display: flex;
+  align-items: center;
+}
+.product-info {
+  text-align: left;
+}
+.product-title {
+  font-size: 1rem;
+  font-weight: bold;
+  margin: 0;
+}
+.product-subtitle {
+  font-size: 0.875rem;
+  color: #7a7a7a;
+  margin: 0;
+}
+.sticky-cart-button {
+    width: 100%;
+    font-size: .875rem;
+    line-height: 1.25rem;
+    background-color: rgb(0 141 157 / var(--tw-bg-opacity));
+    color:#fff;
+    padding: 14px 15px;
+    font-weight: 500;
+    border-radius: 2px;
+}
+.sticky-cart-button .product-form__add-to-cart.button {
+    text-transform: uppercase;
+}
+.add-to-cart-button {
+  background-color: rgb(0 141 157 / var(--tw-bg-opacity));
+  color:#fff;
+  font-size: 0.9rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+.add-to-cart-button .price {
+  color: #000;
+}
+.add-to-cart-button .original-price {
+  color: #7a7a7a;
+  text-decoration: line-through;
+  margin-left: 5px;
+}
+.sticky-wrapper {
+    padding-bottom: 10px;
+}
+.loader-btn-wapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+@media (max-width: 768px) {
+  .sticky-product {
+    display: none;
+  }
+}
+@media (min-width: 750px) {
+  .product--image--sldier-ga {
+    position: sticky;
+    top: 6rem;
+    z-index:0;
+  }
+}
+</style>
+<script>
+  
+function toggleStickyProductOnScroll() {
+  const stickyProduct = document.getElementById("stickyProduct");
+  if (window.innerWidth <= 768) {
+    let isStickyVisible = false;
+    const scrollThreshold = 300;
+
+    window.addEventListener("scroll", function () {
+      if (window.scrollY > scrollThreshold) {
+        if (!isStickyVisible) {
+          stickyProduct.style.display = "flex";
+          isStickyVisible = true;
+        }
+      } else {
+        if (isStickyVisible) {
+          stickyProduct.style.display = "none";
+          isStickyVisible = false;
+        }
+      }
+    });
+  }
+}
+
+document.addEventListener("DOMContentLoaded", function () {
+  toggleStickyProductOnScroll();
+});
+
+
+// tiggere event stickyProduct
+  
+document.addEventListener("DOMContentLoaded", function () {
+  const stickyCartButton = document.querySelector(".sticky-cart-button");
+  const addToCartButton = document.querySelector(".product-form__add-to-cart");
+  const targetButton = document.querySelector(".group\\/submit");
+
+  if (stickyCartButton && addToCartButton) {
+    stickyCartButton.addEventListener("click", function (event) {
+      event.preventDefault(); // Prevent unwanted behavior
+      targetButton.click();
+      if (!addToCartButton.disabled) {
+        addToCartButton.click(); // Trigger the button click
+      }
+    });
+
+    addToCartButton.addEventListener("click", function (event) {
+      event.preventDefault();
+      
+      if (!this.classList.contains("loading")) {
+        this.classList.add("loading");
+        const successMessage = document.querySelector(".successfully-message");
+
+        // Add loading attribute
+        this.setAttribute("data-loading", "true");
+
+        // Show loader and update text
+        const buttonText = this.querySelector(".button-text");
+        const loader = this.querySelector(".loader");
+
+        buttonText.textContent = "Adding...";
+        loader.classList.remove("hidden");
+        successMessage.style.display = "inline";
+
+        // Simulate delay (or replace with AJAX request)
+        setTimeout(() => {
+          this.classList.remove("loading");
+          this.removeAttribute("data-loading");
+
+          // Restore text and hide loader
+          buttonText.textContent = "Add to basket";
+          loader.classList.add("hidden");
+          successMessage.style.display = "none";
+
+          console.log("Product added to cart successfully.");
+        }, 2000);
+      }
+    });
+  } else {
+    console.error("Sticky cart button or add-to-cart button is missing.");
+  }
+
+  const cartDrawer = document.querySelector(".cart-drawer");
+  const stickyProduct = document.getElementById("stickyProduct");
+
+  function toggleStickyProduct() {
+    if (cartDrawer && stickyProduct) {
+      if (cartDrawer.hasAttribute("data-active")) {
+        stickyProduct.style.display = "none";
+      } else {
+        toggleStickyProductOnScroll();
+      }
+    }
+  }
+  toggleStickyProduct();
+  const observer = new MutationObserver(toggleStickyProduct);
+  if (cartDrawer) {
+    observer.observe(cartDrawer, { attributes: true });
+  }
+  
+});
+
+document.addEventListener("DOMContentLoaded", function () {
+  const stickyCartButton = document.querySelector(".sticky-cart-button");
+  const addToCartButton = document.querySelector(".product-form__add-to-cart");
+  const targetButton = document.querySelector(".group\\/submit");
+
+  if (stickyCartButton && addToCartButton) {
+    stickyCartButton.addEventListener("click", function (event) {
+      event.preventDefault(); // Prevent unwanted behavior
+      targetButton.click();
+      if (!addToCartButton.disabled) {
+        addToCartButton.click(); // Trigger the button click
+      }
+    });
+
+    addToCartButton.addEventListener("click", function (event) {
+      event.preventDefault();
+      
+      if (!this.classList.contains("loading")) {
+        this.classList.add("loading");
+        const successMessage = document.querySelector(".successfully-message");
+
+        // Add loading attribute
+        this.setAttribute("data-loading", "true");
+
+        // Show loader and update text
+        const buttonText = this.querySelector(".button-text");
+        const loader = this.querySelector(".loader");
+
+        buttonText.textContent = "Adding...";
+        loader.classList.remove("hidden");
+        successMessage.style.display = "inline";
+
+        // Simulate delay (or replace with AJAX request)
+        setTimeout(() => {
+          this.classList.remove("loading");
+          this.removeAttribute("data-loading");
+
+          // Restore text and hide loader
+          buttonText.textContent = "Add to basket";
+          loader.classList.add("hidden");
+          successMessage.style.display = "none";
+
+          console.log("Product added to cart successfully.");
+        }, 2000);
+      }
+    });
+  } else {
+    console.error("Sticky cart button or add-to-cart button is missing.");
+  }
+
+  const cartDrawer = document.querySelector(".cart-drawer");
+  const stickyProduct = document.getElementById("stickyProduct");
+
+  function toggleStickyProduct() {
+    if (cartDrawer && stickyProduct) {
+      if (cartDrawer.hasAttribute("data-active")) {
+        stickyProduct.style.display = "none";
+      } else {
+        toggleStickyProductOnScroll();
+      }
+    }
+  }
+  toggleStickyProduct();
+  const observer = new MutationObserver(toggleStickyProduct);
+  if (cartDrawer) {
+    observer.observe(cartDrawer, { attributes: true });
+  }
+  
+});
+
+// document.addEventListener("DOMContentLoaded", function () {
+//   const options = document.querySelectorAll(".multi-buy-options label");
+//   const quantitySpan = document.querySelector("span[data-quantity]");
+//   const hiddenInput = document.querySelector("input[name='quantity']");
+//   const decrementButton = document.querySelector("button[data-action='decrement']");
+//   const submitButton = document.querySelector("button[type='submit']");
+  
+//   let selectedValue = 1;
+//   let quantity = 1;
+//   options.forEach((label) => {
+//     label.addEventListener("click", function () {
+//       const radioInput = document.getElementById(label.getAttribute("for"));
+//       if (radioInput) {
+//         radioInput.click();
+//         selectedValue = parseInt(radioInput.getAttribute("data-value")) || 1;
+//         quantity = 1;
+//         updateQuantityDisplay();
+//       }
+//     });
+//     const radioInput = document.getElementById(label.getAttribute("for"));
+//     if (radioInput && radioInput.checked) {
+//       selectedValue = parseInt(radioInput.getAttribute("data-value")) || 1;
+//     }
+//   });
+//   submitButton.addEventListener("click", function () {
+//     const multiBuyOptions = document.querySelector(".multi-buy-options");
+//     document.querySelector(".subscription-container").classList.add("active");
+//     const radios = document.querySelectorAll('input[name="options"]');
+//     setTimeout(() => {
+//       const subOption = document.querySelector(".sub-option input[type='radio']");
+//         if (subOption) {
+//           subOption.click();
+//         }
+//     quantitySpan.textContent = `Add to basket`;
+//     }, 3000);
+    
+//   });
+//   function updateQuantityDisplay() {
+//     const totalValue = selectedValue * quantity;
+//     quantitySpan.textContent = `Add to basket`;
+//     decrementButton.disabled = quantity === 1;
+//   }
+//   updateQuantityDisplay();
+// });
+
+//   document.addEventListener("DOMContentLoaded", function () {
+//     let firstOption = document.querySelector("input[name='selling_plan']");
+//     if (firstOption) {
+//         firstOption.checked = true;
+//     }
+// });
+
+// document.addEventListener("DOMContentLoaded", function () {
+//   const buyOneOpDiv = document.querySelector(".buy-one-op");
+//   const multiBuyOptions = document.querySelector(".multi-buy-options");
+//   const subOptionDivs = document.querySelectorAll(".sub-option");
+
+//   if (!buyOneOpDiv || !multiBuyOptions) {
+//     console.error("One or more elements not found. Check your selectors.");
+//     return;
+//   }
+//   document.querySelector(".buy-one-op-wapper").classList.add("active");
+  
+//   buyOneOpDiv.addEventListener("click", function () {
+//     document.querySelector(".buy-one-op-wapper").classList.add("active");
+//     document.querySelector(".subscription-container").classList.remove("active");
+//     multiBuyOptions.style.setProperty("display", "block", "important");
+
+//     const firstOptionInput = multiBuyOptions.querySelector("input[type='radio']");
+//     if (firstOptionInput) {
+//       firstOptionInput.click();
+//     }
+    
+//   });
+//   subOptionDivs.forEach((subOption) => {
+//     subOption.addEventListener("click", function () {
+//       document.querySelector(".subscription-container").classList.add("active");
+//       document.querySelectorAll('input[name="options"]').forEach((radio) => {
+//         radio.checked = false;
+//       });
+//     });
+//   });
+
+// document.addEventListener("click", function (event) {
+//   const labels = document.querySelectorAll(".multi-buy-label");
+
+//   for (let i = 0; i < labels.length; i++) {
+//     if (labels[i].contains(event.target)) {
+//       const customLabel = document.querySelector(".buy-one-op .custom-label");
+//       if (customLabel) {
+//         customLabel.click();
+//       }
+//       break;
+//     }
+//   }
+// });
+
+// });
+
+// document.addEventListener("DOMContentLoaded", function () {
+//   const subOption = document.querySelector(".sub-option input[type='radio']");
+//   if (subOption) {
+//     subOption.click();
+//   }
+// });
+
+// document.addEventListener("DOMContentLoaded", function () {
+//     const productButton = document.querySelector(".product-card-button");
+
+//     if (productButton) {
+//       productButton.addEventListener("click", function () {
+//         alert("Button clicked!");
+//       });
+//     } else {
+//       console.warn("Button not found");
+//     }
+//   });
+
+// // scroll js
+
+// document.addEventListener("DOMContentLoaded", function () {
+//   function updateSubscriptionBodies() {
+//     document.querySelectorAll('.peer').forEach(peer => {
+//       const input = peer.querySelector("input[type='radio'][name='selling_plan']");
+//       const container = peer.querySelector(".subscription-container");
+//       const body = peer.querySelector(".subscription_feature_list");
+
+//       if (!input || !body || !container) return;
+
+//       if (input.checked) {
+//         container.classList.add("active");
+//         body.classList.add("open");
+//         body.style.maxHeight = body.scrollHeight + "px";
+//       } else {
+//         container.classList.remove("active");
+//         body.style.maxHeight = body.scrollHeight + "px";
+//         void body.offsetHeight;
+//         body.classList.remove("open");
+//         body.style.maxHeight = "0";
+//       }
+//     });
+//   }
+
+//   function updateMultiBuyFeatureList() {
+//     document.querySelectorAll(".multi-buy-options .flex-1").forEach(option => {
+//       const input = option.querySelector("input[type='radio'][name='options']");
+//       const featureList = option.querySelector(".multi-buy_feature_list");
+
+//       if (!input || !featureList) return;
+
+//       if (input.checked) {
+//         featureList.classList.add("open");
+//         featureList.style.maxHeight = featureList.scrollHeight + "px";
+//       } else {
+//         featureList.style.maxHeight = featureList.scrollHeight + "px";
+//         void featureList.offsetHeight;
+//         featureList.classList.remove("open");
+//         featureList.style.maxHeight = "0";
+//       }
+//     });
+//   }
+//   const allRadios = document.querySelectorAll("input[type='radio'][name='selling_plan'], input[type='radio'][name='options']");
+//   allRadios.forEach(radio => {
+//     radio.addEventListener("change", () => {
+//       updateSubscriptionBodies();
+//       updateMultiBuyFeatureList();
+//     });
+//   });
+//   updateSubscriptionBodies();
+//   updateMultiBuyFeatureList();
+// });
+
+
+
+
+  
+</script>
+
+{% schema %}
+{
+  "name": "Product template",
+  "tag": "section",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Styling"
+    },
+    {
+      "type": "range",
+      "id": "desktop_padding_top",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Desktop padding top",
+      "default": 32
+    },
+    {
+      "type": "range",
+      "id": "desktop_padding_bottom",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Desktop padding bottom",
+      "default": 32
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_top",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Mobile padding top",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_bottom",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Mobile padding bottom",
+      "default": 16
+    },
+  ],
+  "blocks": [
+    {
+      "type": "title",
+      "name": "Title",
+      "settings": [
+        {
+          "type": "checkbox",
+          "id": "show_dosage",
+          "label": "Show dosage",
+          "default": true,
+          "info": "Dosage is defined in the product metafields."
+        }
+      ],
+      "limit": 1
+    },
+    {
+      "type": "prescription",
+      "name": "Prescription",
+      "limit": 1
+    },
+    {
+      "type": "benefits",
+      "name": "Benefits",
+      "limit": 1
+    },
+    {
+      "type": "description",
+      "name": "Description",
+      "limit": 1
+    },
+    {
+      "type": "product-form",
+      "name": "Product Form",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "text",
+          "id": "bundles_button_text",
+          "label": "Bundles CTA Text",
+          "default":"View bundles including this product"
+        }
+      ]
+    },
+    {
+      "type": "tabs",
+      "name": "Tabs",
+      "limit": 1
+    },
+    {
+      "type": "modal",
+      "name": "Product Modal",
+      "settings": [
+        {
+          "type": "paragraph",
+          "content": "This block will display a modal with nutrition, ingredients, and description information. Content for each section is defined in the product metafields."
+        }
+      ],
+      "limit": 1
+    },
+    {
+      "type": "highlights",
+      "name": "Highlights",
+      "limit": 1
+    },
+    {
+      "type": "rating",
+      "name": "Rating",
+      "limit": 1
+    },
+    {
+      "type": "subscription-benefits",
+      "name": "Subscription benefits",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading"
+        },
+        {
+          "type": "header",
+          "content": "Benefit #1"
+        },
+        {
+          "type": "image_picker",
+          "id": "image_1",
+          "label": "Image"
+        },
+        {
+          "type": "text",
+          "id": "title_1",
+          "label": "Title"
+        },
+        {
+          "type": "header",
+          "content": "Benefit #2"
+        },
+        {
+          "type": "image_picker",
+          "id": "image_2",
+          "label": "Image"
+        },
+        {
+          "type": "text",
+          "id": "title_2",
+          "label": "Title"
+        },
+        {
+          "type": "header",
+          "content": "Benefit #3"
+        },
+        {
+          "type": "image_picker",
+          "id": "image_3",
+          "label": "Image"
+        },
+        {
+          "type": "text",
+          "id": "title_3",
+          "label": "Title"
+        },
+        {
+          "type": "header",
+          "content": "Benefit #4"
+        },
+        {
+          "type": "image_picker",
+          "id": "image_4",
+          "label": "Image"
+        },
+        {
+          "type": "text",
+          "id": "title_4",
+          "label": "Title"
+        }
+      ]
+    },
+    {
+      "type": "custom-html",
+      "name": "Custom HTML",
+      "settings": [
+        {
+          "type": "html",
+          "id": "html",
+          "label": "HTML code"
+        }
+      ]
+    },
+    {
+      "type": "custom-liquid",
+      "name": "Custom Liquid",
+      "settings": [
+        {
+          "type": "liquid",
+          "id": "liquid",
+          "label": "Liquid code"
+        }
+      ]
+    },
+    {
+      "type": "bundle-upsell",
+      "name": "Bundle Upsell",
+      "settings": [
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading",
+          "default": "UPGRADE TO A BUNDLE & SAVE 10%"
+        },
+        {
+          "type": "product_list",
+          "id": "bundle_products",
+          "label": "Select Bundle Products"
+        }
+      ]
+    },
+    {
+      "type": "product_expert_block",
+      "name": "Product Expert Block",
+      "settings": [
+        {
+          "type": "text",
+          "id": "expert_block",
+          "label": "Heading"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

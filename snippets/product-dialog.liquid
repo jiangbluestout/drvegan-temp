@@ -1,0 +1,125 @@
+{% liquid
+  layout none
+  assign benefits = product.metafields.product_metafields.benefits.value
+  assign prescription = product.metafields.product_metafields.prescription
+  assign overview = product.metafields.product_metafields.overview.value
+  assign highlights = product.metafields.product_metafields.highlights.value
+  assign rating = product.metafields.product_metafields.rating
+  assign reviews_count = product.metafields.product_metafields.reviews_count | default: '0'
+%}
+<product-dialog class="product-dialog">
+  <div
+    data-dynamic-product-dialog-content
+    class="size-full rounded-t-2xl max-sm:overflow-y-scroll sm:grid @xs:!flex @xs:flex-col @xs:overflow-y-scroll sm:grid-cols-2 scrollbar-hidden"
+  >
+    {% if product.media.size > 1 %}
+      {% render 'image-slider' %}
+    {% else %}
+      <div class="relative aspect-square bg-gray-50">
+        {% if product.media.media_type == 'image' %}
+          {{
+            product.media
+            | image_url: width: 1024
+            | image_tag: class: 'aspect-square object-contain', alt: product.title, preload: true
+          }}
+        {% endif %}
+      </div>
+    {% endif %}
+    <div class="flex flex-col gap-3 px-4 py-6 sm:p-8 bg-gray-50 product-dialog-box">
+      <h3 class="text-2xl font-bold mr-12">{{ product.title | replace: '®', '<sup>&reg;</sup>' }}</h3>
+      {% if prescription %}
+        <p>{{ prescription }}</p>
+      {% endif %}
+      {%- if rating -%}
+        <div class="flex items-center gap-1.5 -mt-0.5 product-dialog-rating">
+        {%- render 'rating', stars: rating, classes: 'size-4 text-teal' -%}
+        
+        {% comment %}
+        {%- render 'trustpilot-rating', stars: rating, classes: 'size-4 text-teal fill-grey' -%}
+         {% endcomment %}
+          <span class="text-sm !leading-4 pt-0.5">{{- reviews_count | prepend: '(' | append: ')' -}}</span>
+        </div>
+      {%- endif -%}
+      {% if benefits %}
+        <div class="flex flex-wrap gap-2">
+          {% for benefit in benefits %}
+            <div class="bg-gray-200/75 rounded-full px-2 py-1.5 pr-3 flex items-center gap-1">
+              {% case benefit %}
+                {% when 'Energy' %}
+                  {% render 'icon-energy', classes: 'size-5 text-gray-500' %}
+                  {% when 'Metabolism' %}
+                  {% render 'icon-metabolism', classes: 'size-5 text-gray-500' %}
+                {% when 'Stress' %}
+                  {% render 'icon-stress', classes: 'size-5 text-gray-500' %}
+                {% when 'Sleep' %}
+                  {% render 'icon-sleep', classes: 'size-5 text-gray-500' %}
+                {% when 'Hair, Skin, Nails' %}
+                  {% render 'icon-hair-skin-nails', classes: 'size-5 text-gray-500' %}
+                {% when 'Bones' %}
+                  {% render 'icon-bones', classes: 'size-5 text-gray-500' %}
+                {% when 'Muscles' %}
+                  {% render 'icon-muscles', classes: 'size-5 text-gray-500' %}
+                {% when 'Mental Performace' %}
+                  {% render 'icon-mental-performance', classes: 'size-5 text-gray-500' %}
+                {% when 'Brain' %}
+                  {% render 'icon-brain', classes: 'size-5 text-gray-500' %}
+                {% when 'Immunity' %}
+                  {% render 'icon-immunity', classes: 'size-5 text-gray-500' %}
+                {% when 'Heart' %}
+                  {% render 'icon-heart', classes: 'size-5 text-gray-500' %}
+                {% when 'Digestion' %}
+                  {% render 'icon-digestion', classes: 'size-5 text-gray-500' %}
+                {% when 'Eyes' %}
+                  {% render 'icon-eyes', classes: 'size-5 text-gray-500' %}
+                {% when 'Liver' %}
+                  {% render 'icon-liver', classes: 'size-5 text-gray-500' %}
+                {% when 'Blood Sugar' %}
+                  {% render 'icon-blood-sugar', classes: 'size-5 text-gray-500' %}
+                {% when 'Vaginal Health' %}
+                  {% render 'icon-vaginal-health', classes: 'size-5 text-gray-500' %}
+                {% when 'Libido' %}
+                  {% render 'icon-libido', classes: 'size-5 text-gray-500' %}
+                {% when 'Prostate' %}
+                  {% render 'icon-prostate', classes: 'size-5 text-gray-500' %}
+                {% when 'Testosterone' %}
+                  {% render 'icon-testosterone', classes: 'size-5 text-gray-500' %}
+              {% endcase %}
+              <span class="text-sm">{{ benefit }}</span>
+            </div>
+          {% endfor %}
+        </div>
+      {% endif %}
+
+      {% if overview %}
+        <div class="space-y-1 my-3">
+          {% for line in overview %}
+            <div class="flex items-start gap-1.5">
+              {% render 'icon-checkmark', classes: 'size-5 shrink-0 text-teal mt-[3px]' %}
+              <span>{{ line | replace: '®', '<sup>&reg;</sup>' }}</span>
+            </div>
+          {% endfor %}
+        </div>
+      {% endif %}
+      {% comment %} {% render 'product-form', product: product %} {% endcomment %}
+
+        {% comment %} {% render 'product-form-electrolytes', product: product %} {% endcomment %}
+
+      {% if template.name contains 'product.electrolytes' or product.template_suffix == 'electrolytes' or template.name contains 'product.protein-creatine' or product.template_suffix == 'protein-creatine' %}
+        {% render 'product-form-electrolytes', product: product %}
+      {% else %}
+        {% render 'product-form', product: product %}
+      {% endif %}
+
+      {% if highlights %}
+        <div class="space-y-1">
+          {% for highlight in highlights limit: 2 %}
+            <div class="flex gap-1.5 items-start">
+              {% render 'icon-bullet', classes: 'size-5 shrink-0 text-teal mt-[3px]' -%}
+              <span>{{ highlight | replace: '®', '<sup>&reg;</sup>' }}</span>
+            </div>
+          {% endfor %}
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</product-dialog>

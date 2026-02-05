@@ -1,0 +1,116 @@
+{
+  "type": "header",
+  "name": "Header Group",
+  "sections": {
+    "announcement-bar": {
+      "type": "announcement-bar",
+      "blocks": {
+        "announcement_xTTKcQ": {
+          "type": "announcement",
+          "disabled": true,
+          "settings": {
+            "text": "Order by 18 Dec for delivery before 25 Dec 🎄",
+            "link": ""
+          }
+        },
+        "announcement_zPTFkN": {
+          "type": "announcement",
+          "settings": {
+            "text": "Free UK delivery over £20 | Worldwide shipping",
+            "link": ""
+          }
+        },
+        "announcement_ekrNBP": {
+          "type": "announcement",
+          "settings": {
+            "text": "11,000+ reviews",
+            "link": "https:\/\/uk.trustpilot.com\/review\/drvegan.com",
+            "image": "shopify:\/\/shop_images\/trustpilot_for_announcement_bar.png"
+          }
+        },
+        "announcement_kAxhkG": {
+          "type": "announcement",
+          "settings": {
+            "text": "Plant-based | Made in the UK",
+            "link": ""
+          }
+        },
+        "announcement_9F3z7Y": {
+          "type": "announcement",
+          "settings": {
+            "text": "Give your friends £10 off & get £10 off",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "announcement_xTTKcQ",
+        "announcement_zPTFkN",
+        "announcement_ekrNBP",
+        "announcement_kAxhkG",
+        "announcement_9F3z7Y"
+      ],
+      "settings": {
+        "background": "navy",
+        "interval": 6
+      }
+    },
+    "main-navigation": {
+      "type": "main-navigation",
+      "blocks": {
+        "product_Hfjz6Q": {
+          "type": "product",
+          "settings": {
+            "menu_name": "Shop",
+            "collection_product": "all-products-in-menu",
+            "product_tab_title": "<h2>Not sure where to begin?<\/h2>",
+            "product_tab_text": "<p>Let our<br\/>Virtual Nutritionist<br\/>Help.<\/p>",
+            "product_tab_button_label": "Try Now",
+            "product_tab_button_url": "https:\/\/drvegan.com\/pages\/cf"
+          }
+        },
+        "bundle_TLeGJa": {
+          "type": "bundle",
+          "settings": {
+            "menu_name": "Shop",
+            "collection": "bundles-for-menu",
+            "bundle_tab_title": "<h2>Not sure where to begin?<\/h2>",
+            "bundle_tab_text": "<p>Let our<br\/>Virtual Nutritionist<br\/>Help.<\/p>",
+            "bundle_tab_button_label": "Try Now",
+            "bundle_tab_button_url": "https:\/\/drvegan.com\/pages\/cf"
+          }
+        },
+        "mobile_menu_RFnGiR": {
+          "type": "mobile_menu",
+          "settings": {
+            "mobile_menu_list": "drvegan-os20-collections-copy-mobile",
+            "select_menu_item": "Shop",
+            "menu_top_button_1": "Try Virtual Nutritionist",
+            "menu_top_button_1_url": "https:\/\/drvegan.com\/pages\/cf",
+            "menu_top_button_2": "Give £10, Get £10",
+            "menu_top_button_2_url": "\/pages\/refer-a-friend"
+          }
+        }
+      },
+      "block_order": [
+        "product_Hfjz6Q",
+        "bundle_TLeGJa",
+        "mobile_menu_RFnGiR"
+      ],
+      "settings": {
+        "menu": "drvegan-os20-collections-copy",
+        "show_featured_product": true,
+        "image": "shopify:\/\/shop_images\/wms.jpg",
+        "title": "\"This is a great product for weight support.\" - Linda Perkins, Nutritional Therapist",
+        "button": "Shop now",
+        "link": "shopify:\/\/products\/weight-management-support",
+        "menu_bottom_button_text": "Try Virtual Nutritionist",
+        "menu_bottom_button_url": "https:\/\/drvegan.com\/pages\/cf"
+      }
+    }
+  },
+  "order": [
+    "announcement-bar",
+    "main-navigation"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "sections": {
+    "template": {
+      "type": "template-page-ingredient",
+      "settings": {
+        "references_title": "Evidence backed studies"
+      }
+    }
+  },
+  "order": [
+    "template"
+  ]
+}

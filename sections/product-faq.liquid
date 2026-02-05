@@ -1,0 +1,77 @@
+{% assign title = section.settings.title | replace: '®', '<sup>&reg;</sup>' %}
+{% if section.blocks.size > 0 %}
+<div class="mx-auto max-w-6xl space-y-4 max-xl:px-6 max-sm:px-4 2xl:max-w-7xl">
+  {% if title != blank %}
+    <h2 class="text-center">{{ title }}</h2>
+  {% endif %}
+  {% if section.blocks.size > 0 %}
+    <dl class="content divide-y">
+      {% for block in section.blocks %}
+        <details class="group cursor-pointer py-4">
+          <summary class="relative list-none text-sm font-medium uppercase after:absolute after:right-0 after:size-5 group-open:after:rotate-180 max-lg:pe-8 after:max-lg:top-0 after:lg:top-1/2 after:lg:-translate-y-1/2">
+            {{ block.settings.question | replace: '®', '<sup>&reg;</sup>' }}
+          </summary>
+          <div class="content mt-2 space-y-4 ">
+            {{ block.settings.answer | replace: '®', '<sup>&reg;</sup>' }}
+          </div>
+        </details>
+      {% endfor %}
+    </dl>
+  {% endif %}
+</div>
+{% endif %}
+
+{% schema %}
+{
+  "name": "Product FAQ",
+  "tag": "section",
+  "class": "product-faqs-wrapper",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "faq",
+      "name": "FAQ",
+      "settings": [
+        {
+          "type": "text",
+          "id": "question",
+          "label": "Question"
+        },
+        {
+          "type": "richtext",
+          "id": "answer",
+          "label": "Answer"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product FAQ",
+      "settings": {
+        "title": "Frequently Asked Questions"
+      },
+      "blocks": [
+        {
+          "type": "faq"
+        },
+        {
+          "type": "faq"
+        },
+        {
+          "type": "faq"
+        }
+      ]
+    }
+  ],
+  "enabled_on": {
+    "templates": ["product"]
+  }
+}
+{% endschema %}

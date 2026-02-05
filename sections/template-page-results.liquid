@@ -1,0 +1,704 @@
+{% liquid
+  if customer and customer.tags contains 'dietprofile'
+    assign custom_data = customer.metafields.customer_fields.data
+    assign whitemeat = custom_data.whitemeat | default: 0 | times: 1
+    assign redmeat = custom_data.redmeat | default: 0 | times: 1
+    assign fruit = custom_data.fruit | default: 0
+    assign vegetables = custom_data.vegetables | default: 0 | times: 1
+    assign exercise = custom_data.exercise | default: 0
+    assign energy = custom_data.energy | default: 0
+    assign stress = custom_data.stress | default: 0
+    assign summary = 'eggs, grains, dairy, meat, fruitveg, fats, fish, meatsubstitutes, legumes, shellfish' | split: ', '
+    assign needs = page.metafields.dietprofile.bodysneeds
+    assign nutrients = page.metafields.dietprofile.dietsnutrients
+  endif
+%}
+{{ 'results.css' | asset_url | stylesheet_tag }}
+<script src="{{ 'diet-profile.js' | asset_url }}" defer></script>
+<script src="{{ 'diet-profile-chart.js' | asset_url }}" defer></script>
+<script src="{{ 'diet-profile-result-card.js' | asset_url }}" defer></script>
+{% render 'customer-fields' %}
+<diet-profile
+  class="relative mx-auto block h-[calc(100svh_-_var(--header-group-height))] max-w-6xl overflow-hidden 2xl:max-w-7xl"
+>
+  {% if customer %}
+    {% assign customer_firstname_last = customer.first_name | last %}
+    {% assign tags = customer.tags | join: ' ' %}
+    {% if customer.tags contains 'dietprofile' %}
+      {% assign products = collections['diet-profile-products'].products %}
+      <div class="mx-auto block max-w-6xl bg-white max-xl:absolute max-xl:inset-x-0 max-xl:bottom-0 max-xl:z-20 2xl:max-w-7xl">
+        <div data-tabs class="flex max-xl:border-t xl:border-b ">
+          <button
+            data-active
+            class="group flex flex-1 flex-col items-center justify-center gap-0.5 border-transparent py-2 text-gray-400 hover:text-gray-500 data-[active]:border-teal data-[active]:text-teal max-lg:-mt-px max-lg:border-t-2 lg:-mb-px lg:border-b-2"
+          >
+            {% render 'summary-solid',
+              class: 'size-5 shrink-0 stroke-current group-data-[active]:block hidden pointer-events-none'
+            %}
+            {% render 'summary',
+              class: 'size-5 shrink-0 stroke-current group-data-[active]:hidden block pointer-events-none'
+            %}
+            <span class="text-xs font-medium">Summary</span>
+          </button>
+          <button class="group flex flex-1 flex-col items-center justify-center gap-0.5 border-transparent py-2 text-gray-400 hover:text-gray-500 data-[active]:border-teal data-[active]:text-teal max-lg:-mt-px max-lg:border-t-2 lg:-mb-px lg:border-b-2">
+            {% render 'recommendations-solid',
+              class: 'size-5 shrink-0 stroke-current group-data-[active]:block hidden pointer-events-none'
+            %}
+            {% render 'recommendations',
+              class: 'size-5 shrink-0 stroke-current group-data-[active]:hidden block pointer-events-none'
+            %}
+            <span class="text-xs font-medium">For You</span>
+          </button>
+          <button class="group flex flex-1 flex-col items-center justify-center gap-0.5 border-transparent py-2 text-gray-400 hover:text-gray-500 data-[active]:border-teal data-[active]:text-teal max-lg:-mt-px max-lg:border-t-2 lg:-mb-px lg:border-b-2">
+            {% render 'ranking-solid',
+              class: 'size-5 shrink-0 stroke-current group-data-[active]:block hidden pointer-events-none'
+            %}
+            {% render 'ranking',
+              class: 'size-5 shrink-0 stroke-current group-data-[active]:hidden block pointer-events-none'
+            %}
+            <span class="text-xs font-medium">Compare</span>
+          </button>
+          <button class="group flex flex-1 flex-col items-center justify-center gap-0.5 border-transparent py-2 text-gray-400 hover:text-gray-500 data-[active]:border-teal data-[active]:text-teal max-lg:-mt-px max-lg:border-t-2 lg:-mb-px lg:border-b-2">
+            {% render 'bodyneeds-solid',
+              class: 'size-5 shrink-0 stroke-current group-data-[active]:block hidden pointer-events-none'
+            %}
+            {% render 'bodyneeds',
+              class: 'size-5 shrink-0 stroke-current group-data-[active]:hidden block pointer-events-none'
+            %}
+            <span class="text-xs font-medium">Needs</span>
+          </button>
+          <button class="group flex flex-1 flex-col items-center justify-center gap-0.5 border-transparent py-2 text-gray-400 hover:text-gray-500 data-[active]:border-teal data-[active]:text-teal max-lg:-mt-px max-lg:border-t-2 lg:-mb-px lg:border-b-2">
+            {% render 'nutrients-solid',
+              class: 'size-5 shrink-0 stroke-current group-data-[active]:block hidden pointer-events-none'
+            %}
+            {% render 'nutrients',
+              class: 'size-5 shrink-0 stroke-current group-data-[active]:hidden block pointer-events-none'
+            %}
+            <span class="text-xs font-medium">Nutrients</span>
+          </button>
+        </div>
+      </div>
+      {% comment %} Summary tab {% endcomment %}
+      <div
+        data-tab-content
+        data-active
+        class="scrollbar-hidden pointer-events-none absolute inset-0 mx-auto h-[calc(100svh_-_var(--header-group-height))] max-w-6xl space-y-4 overflow-y-scroll pb-20 pt-10 opacity-0 transition-all data-[active]:pointer-events-auto data-[active]:opacity-100 xl:top-14 2xl:max-w-7xl"
+      >
+        <h2 class="text-center max-lg:px-6 max-sm:px-4">
+          {%- if customer_firstname_last == 's' -%}
+            {{- customer.first_name | append: "' Diet Profile" -}}
+          {%- else -%}
+            {{- customer.first_name | append: "'s Diet Profile" -}}
+          {%- endif %}
+        </h2>
+        <div id="results" class="flex w-full flex-wrap items-center justify-center gap-4 md:mx-auto md:max-w-sm">
+          <p class="w-full px-4 pt-4 text-center sm:px-6 lg:px-8">
+            Here is a summary of the foods you eat. Click through the tabs to see how these foods support your diet, how
+            you compare and our nutritionists' recommendations.
+          </p>
+          {% for cat in summary %}
+            {% if cat == 'meat' %}
+              {% assign meat = whitemeat | plus: redmeat %}
+              {% assign meathalf = meat | divided_by: 2 %}
+              <div class="m-3 grid h-24 w-20 animate-[donutfade_1s] place-items-center">
+                <svg viewBox="0 0 40 40" class="donut col-[1] row-[1] h-16 w-16 shrink-0">
+                  <circle class="donut-hole" cx="20" cy="20" r="15.91549430918954" fill="transparent"></circle>
+                  <circle class="donut-ring" cx="20" cy="20" r="15.91549430918954" fill="transparent" stroke-width="2"></circle>
+                  <circle class="donut-segment donut-segment-{{ meathalf }}" cx="20" cy="20" r="15.91549430918954" fill="transparent" stroke-width="2" stroke-dasharray="{{ meathalf }} {{ 100 | minus: meathalf }}" stroke-dashoffset="25" stroke-linecap="round"></circle>
+                </svg>
+                {% render 'meat', class: 'col-[1] row-[1] h-6 w-6' %}
+                <h4 class="h-6 text-center text-[0.625rem] font-medium leading-snug text-black">
+                  {{ cat | upcase }}
+                </h4>
+              </div>
+
+            {% elsif cat == 'fruitveg' %}
+              {% assign fruitveg = fruit | plus: vegetables %}
+              {% assign fruitveghalf = fruitveg | divided_by: 2 %}
+              <div class="m-3 grid h-24 w-20 animate-[donutfade_1s] place-items-center">
+                <svg viewBox="0 0 40 40" class="donut col-[1] row-[1] h-16 w-16 shrink-0">
+                  <circle class="donut-hole" cx="20" cy="20" r="15.91549430918954" fill="transparent"></circle>
+                  <circle class="donut-ring" cx="20" cy="20" r="15.91549430918954" fill="transparent" stroke-width="2"></circle>
+                  <circle class="donut-segment donut-segment-{{ fruitveghalf }}" cx="20" cy="20" r="15.91549430918954" fill="transparent" stroke-width="2" stroke-dasharray="{{ fruitveghalf }} {{ 100 | minus: fruitveghalf }}" stroke-dashoffset="25" stroke-linecap="round"></circle>
+                </svg>
+                {% render 'fruitveg', class: 'col-[1] row-[1] h-6 w-6' %}
+                <h4 class="h-6 text-center text-[0.625rem] font-medium leading-snug text-black">
+                  {{ 'fruit & vegetables' | upcase }}
+                </h4>
+              </div>
+
+            {% elsif cat == 'meatsubstitutes' %}
+              <div class="m-3 grid h-24 w-20 animate-[donutfade_1s] place-items-center">
+                <svg viewBox="0 0 40 40" class="donut col-[1] row-[1] h-16 w-16 shrink-0">
+                  <circle class="donut-hole" cx="20" cy="20" r="15.91549430918954" fill="transparent"></circle>
+                  <circle class="donut-ring" cx="20" cy="20" r="15.91549430918954" fill="transparent" stroke-width="2"></circle>
+                  <circle class="donut-segment donut-segment-{{ custom_data[cat] }}" cx="20" cy="20" r="15.91549430918954" fill="transparent" stroke-width="2" stroke-dasharray="{{ custom_data[cat] }} {{ 100 | minus: custom_data[cat] }}" stroke-dashoffset="25" stroke-linecap="round"></circle>
+                </svg>
+                {% render 'meatsubstitute', class: 'col-[1] row-[1] h-6 w-6' %}
+                <h4 class="h-6 text-center text-[0.625rem] font-medium leading-snug text-black">
+                  {{ 'meat substitutes' | upcase }}
+                </h4>
+              </div>
+
+            {% else %}
+              <div class="m-3 grid h-24 w-20 animate-[donutfade_1s] place-items-center">
+                <svg viewBox="0 0 40 40" class="donut col-[1] row-[1] h-16 w-16 shrink-0">
+                  <circle class="donut-hole" cx="20" cy="20" r="15.91549430918954" fill="transparent"></circle>
+                  <circle class="donut-ring" cx="20" cy="20" r="15.91549430918954" fill="transparent" stroke-width="2"></circle>
+                  <circle class="donut-segment donut-segment-{{ custom_data[cat] }}" cx="20" cy="20" r="15.91549430918954" fill="transparent" stroke-width="2" stroke-dasharray="{{ custom_data[cat] | default: 0 }} {{ 100 | minus: custom_data[cat] | default: 0 }}" stroke-dashoffset="25" stroke-linecap="round"></circle>
+                </svg>
+                {% liquid
+                  case cat
+                    when 'eggs'
+                      render 'eggs', class: 'col-[1] row-[1] h-6 w-6'
+                    when 'grains'
+                      render 'grains', class: 'col-[1] row-[1] h-6 w-6'
+                    when 'dairy'
+                      render 'dairy', class: 'col-[1] row-[1] h-6 w-6'
+                    when 'meat'
+                      render 'meat', class: 'col-[1] row-[1] h-6 w-6'
+                    when 'fats'
+                      render 'fats', class: 'col-[1] row-[1] h-6 w-6'
+                    when 'fish'
+                      render 'fish', class: 'col-[1] row-[1] h-6 w-6'
+                    when 'legumes'
+                      render 'legumes', class: 'col-[1] row-[1] h-6 w-6'
+                    when 'shellfish'
+                      render 'shellfish', class: 'col-[1] row-[1] h-6 w-6'
+                  endcase
+                %}
+                <h4 class="h-6 text-center text-[0.625rem] font-medium leading-snug text-black">
+                  {{ cat | upcase }}
+                </h4>
+              </div>
+            {% endif %}
+          {% endfor %}
+        </div>
+      </div>
+      {% comment %} For You tab {% endcomment %}
+      <div
+        data-tab-content
+        class="scrollbar-hidden pointer-events-none absolute inset-0 mx-auto h-[calc(100svh_-_var(--header-group-height))] max-w-6xl space-y-4 overflow-y-scroll pb-20 pt-10 opacity-0 transition-all data-[active]:pointer-events-auto data-[active]:opacity-100 xl:top-14 2xl:max-w-7xl"
+      >
+        <h2 class="text-center max-lg:px-6 max-sm:px-4">Practitioner Recommendations</h2>
+        <div id="recommendations" class="space-y-4 max-lg:px-6 max-sm:px-4">
+          <p class="text-center">
+            Based on what you've told us about you and your diet, our nutritionists recommend you consider the following
+            from our award-winning range of effective, naturally sourced and plant-based supplements.
+          </p>
+          <p class="border border-dashed px-4 py-4 text-center">
+            Get <span class="font-medium text-teal">15% off</span> your order with code
+            <span class="font-medium">NUTRITION15</span>
+          </p>
+          <div class="scrollbar-hidden grid snap-x snap-mandatory gap-4 overflow-x-scroll sm:grid-cols-2 lg:grid-cols-3">
+            {% for product in products %}
+              {%- assign product_id = product.id -%}
+              {%- if tags contains product_id -%}
+                {% render 'product-card', product: product, classes: 'shrink-0 grow-0 snap-start' %}
+              {%- endif -%}
+            {% endfor %}
+          </div>
+        </div>
+      </div>
+      {% comment %} Compare tab {% endcomment %}
+      <div
+        data-tab-content
+        class="scrollbar-hidden pointer-events-none absolute inset-0 mx-auto h-[calc(100svh_-_var(--header-group-height))] max-w-6xl space-y-4 overflow-y-scroll pb-20 pt-10 opacity-0 transition-all data-[active]:pointer-events-auto data-[active]:opacity-100 xl:top-14 2xl:max-w-7xl"
+      >
+        <h2 class="text-center max-lg:px-6 max-sm:px-4">How You Compare?</h2>
+        <div id="charts" class="group space-y-4">
+          <p class="text-center max-lg:px-6 max-md:px-4">
+            Tens of thousands of people have completed their Diet Profile.
+          </p>
+          <content-slider class="mx-auto block max-w-6xl py-4 2xl:max-w-7xl">
+            <div class="relative">
+              <button
+                data-track-action="prev"
+                disabled
+                class="absolute left-0 top-1/2 z-20 block -translate-y-1/2 bg-black/20 p-4 transition-all focus-visible:outline-none group-hover:opacity-100 group-hover:disabled:opacity-0"
+              >
+                {% render 'icon-arrow-long-left', classes: 'size-5 pointer-events-none text-white' %}
+              </button>
+              <button
+                data-track-action="next"
+                class="absolute right-0 top-1/2 z-20 block -translate-y-1/2 bg-black/20 p-4 transition-all focus-visible:outline-none group-hover:opacity-100 group-hover:disabled:opacity-0"
+              >
+                {% render 'icon-arrow-long-right', classes: 'size-5 pointer-events-none text-white' %}
+              </button>
+              <div
+                data-track
+                class="scrollbar-hidden mx-auto grid max-w-6xl snap-x snap-mandatory auto-cols-[minmax(calc(100%_-_1rem),_1fr)] grid-flow-col gap-4 overflow-x-scroll max-lg:scroll-ps-6 max-lg:px-6 max-md:scroll-ps-4 max-md:px-4 lg:auto-cols-[minmax(calc((100%_-_2rem)/3),_1fr)] 2xl:max-w-7xl"
+              >
+                {% comment %}
+                  {% render 'diet-profile-chart',
+                    title: 'How much fruit do you eat?',
+                    customer_response: fruit,
+                    legend: shop.metaobjects.questionnaire_chart_legend['questionnaire-chart-legend-fruit'].legend
+                  %}
+                {% endcomment %}
+                {% render 'diet-profile-chart',
+                  title: 'How often do you eat vegetables?',
+                  customer_response: vegetables,
+                  legend: shop.metaobjects.questionnaire_chart_legend['questionnaire-chart-legend-vegetables'].legend
+                %}
+                {% render 'diet-profile-chart',
+                  title: 'How often do you exercise each week?',
+                  customer_response: exercise,
+                  legend: shop.metaobjects.questionnaire_chart_legend['questionnaire-chart-legend-exercises'].legend
+                %}
+                {% render 'diet-profile-chart',
+                  title: 'How would you describe your energy levels?',
+                  customer_response: energy,
+                  legend: shop.metaobjects.questionnaire_chart_legend['questionnaire-chart-legend-energy'].legend
+                %}
+                {% render 'diet-profile-chart',
+                  title: 'How would you describe your stress levels?',
+                  customer_response: stress,
+                  legend: shop.metaobjects.questionnaire_chart_legend['questionnaire-chart-legend-stress'].legend
+                %}
+              </div>
+            </div>
+          </content-slider>
+        </div>
+      </div>
+      {% comment %} Needs tab {% endcomment %}
+      <div
+        data-tab-content
+        class="scrollbar-hidden pointer-events-none absolute inset-0 mx-auto h-[calc(100svh_-_var(--header-group-height))] max-w-6xl space-y-4 overflow-y-scroll pb-20 pt-10 opacity-0 transition-all data-[active]:pointer-events-auto data-[active]:opacity-100 xl:top-14 2xl:max-w-7xl"
+      >
+        <h2 class="text-center max-lg:px-6 max-sm:px-4">Your Body's Needs</h2>
+        <div id="bodysneeds" class="space-y-4 max-lg:px-6 max-sm:px-4">
+          <p class="text-center">
+            Here are some of the most important nutrients for your health goals and the foods they're most commonly
+            found in.
+          </p>
+          {% for n in needs %}
+            <dp-result-card class="flex shrink-0 items-center border max-sm:flex-col max-sm:divide-y sm:divide-x">
+              <div class="dp-drawer content gap-4 p-4 pb-0">
+                <div class="flex items-center justify-between">
+                  <h2>{{ n.need }}</h2>
+                  <button
+                    data-dp-drawer
+                    type="button"
+                    class="-m-2 rounded-full bg-white p-2 text-gray-400 hover:bg-gray-50 hover:text-gray-500 focus:outline-none focus:ring-2 focus:ring-teal"
+                  >
+                    {% render 'icon-x', classes: 'size-4' %}
+                  </button>
+                </div>
+                <div class="scrollbar-hidden flex-1 overflow-scroll pb-4">
+                  {% case n.need %}
+                    {% when 'Mental Performance' %}
+                      {{ shop.metaobjects.need.brain.description | metafield_tag }}
+                    {% when 'Digestion & Metabolism' %}
+                      {{ shop.metaobjects.need.digestion.description | metafield_tag }}
+                    {% when 'Hair, Skin, Nails' %}
+                      {{ shop.metaobjects.need['skin-hair-nails'].description | metafield_tag }}
+                    {% else %}
+                      {% assign need = n.need | downcase %}
+                      {{ shop.metaobjects.need[need].description | metafield_tag }}
+                  {% endcase %}
+                </div>
+              </div>
+              <div class="w-full py-4 text-black md:w-1/3 lg:w-1/4">
+                <div class="relative flex flex-col items-center justify-center gap-2 sm:h-32">
+                  {% liquid
+                    case n.need
+                      when 'Energy'
+                        render 'energy', class: 'size-6'
+                      when 'Mental Performance'
+                        render 'brain', class: 'size-6'
+                      when 'Immunity'
+                        render 'immunity', class: 'size-6'
+                      when 'Heart'
+                        render 'heart', class: 'size-6'
+                      when 'Bones'
+                        render 'bones', class: 'size-6'
+                      when 'Muscles'
+                        render 'muscles', class: 'size-6'
+                      when 'Digestion & Metabolism'
+                        render 'digestion', class: 'size-6'
+                      when 'Hair, Skin, Nails'
+                        render 'hair', class: 'size-6'
+                      when 'Liver'
+                        render 'liver', class: 'size-6'
+                      when 'Eyes'
+                        render 'eyes', class: 'size-6'
+                    endcase
+                  %}
+                  <h4 class="flex justify-center text-center text-[0.625rem] font-medium leading-snug text-black">
+                    {{ n.need | upcase }}
+                  </h4>
+                  <button
+                    data-action="toggle-drawer"
+                    class="absolute right-0 top-0 z-10 !-mt-4 p-4"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke-width="1.5"
+                      stroke="currentColor"
+                      class="h-6 w-6 text-gray-400 hover:text-gray-500"
+                    >
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M9.879 7.519c1.171-1.025 3.071-1.025 4.242 0 1.172 1.025 1.172 2.687 0 3.712-.203.179-.43.326-.67.442-.745.361-1.45.999-1.45 1.827v.75M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-9 5.25h.008v.008H12v-.008z" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+              <div class="relative flex w-full items-center justify-around gap-1 py-4 text-black md:w-2/3 lg:w-3/4">
+                {% for food in n.foods %}
+                  {% if food.food == 'Meat' %}
+                    {% assign meat = whitemeat | plus: redmeat %}
+                    {% assign meathalf = meat | divided_by: 2 %}
+                    <div class="h-32 w-20 space-y-1 text-center">
+                      <h4 class="flex h-6 justify-center text-center text-[0.625rem] font-medium leading-snug text-black">
+                        {{ food.ingredients | upcase }}
+                      </h4>
+                      <div class="grid animate-[donutfade_1s] place-items-center">
+                        <svg viewBox="0 0 40 40" class="donut col-[1] row-[1] h-16 w-16 shrink-0">
+                          <circle class="donut-hole" cx="20" cy="20" r="15.91549430918954" fill="transparent"></circle>
+                          <circle class="donut-ring" cx="20" cy="20" r="15.91549430918954" fill="transparent" stroke-width="2"></circle>
+                          <circle class="donut-segment donut-segment-{{ meathalf }}" cx="20" cy="20" r="15.91549430918954" fill="transparent" stroke-width="2" stroke-dasharray="{{ meathalf }} {{ 100 | minus: meathalf }}" stroke-dashoffset="25" stroke-linecap="round"></circle>
+                        </svg>
+                        {% render 'meat', class: 'col-[1] row-[1] h-6 w-6' %}
+                        <p class="h6 text-center text-xs">{{ food.food }}</p>
+                      </div>
+                    </div>
+                  {% elsif food.food == 'Fruit & Vegetables' %}
+                    {% assign fruitveg = fruit | plus: vegetables %}
+                    {% assign fruitveghalf = fruitveg | divided_by: 2 %}
+                    <div class="h-32 w-20 space-y-1 text-center">
+                      <h4 class="flex h-6 justify-center text-center text-[0.625rem] font-medium leading-snug text-black">
+                        {{ food.ingredients | upcase }}
+                      </h4>
+                      <div class="grid animate-[donutfade_1s] place-items-center">
+                        <svg viewBox="0 0 40 40" class="donut col-[1] row-[1] h-16 w-16 shrink-0">
+                          <circle class="donut-hole" cx="20" cy="20" r="15.91549430918954" fill="transparent"></circle>
+                          <circle class="donut-ring" cx="20" cy="20" r="15.91549430918954" fill="transparent" stroke-width="2"></circle>
+                          <circle class="donut-segment donut-segment-{{ fruitveghalf }}" cx="20" cy="20" r="15.91549430918954" fill="transparent" stroke-width="2" stroke-dasharray="{{ fruitveghalf }} {{ 100 | minus: fruitveghalf }}" stroke-dashoffset="25" stroke-linecap="round"></circle>
+                        </svg>
+                        {% render 'fruitveg', class: 'col-[1] row-[1] h-6 w-6' %}
+                        <p class="h6 text-center text-xs">{{ food.food }}</p>
+                      </div>
+                    </div>
+                  {% else %}
+                    {% assign ingredients = food.food | downcase %}
+                    <div class="h-32 w-20 space-y-1 text-center">
+                      <h4 class="flex h-6 justify-center text-center text-[0.625rem] font-medium leading-snug text-black">
+                        {{ food.ingredients | upcase }}
+                      </h4>
+                      <div class="grid animate-[donutfade_1s] place-items-center">
+                        <svg viewBox="0 0 40 40" class="donut col-[1] row-[1] h-16 w-16 shrink-0">
+                          <circle class="donut-hole" cx="20" cy="20" r="15.91549430918954" fill="transparent"></circle>
+                          <circle class="donut-ring" cx="20" cy="20" r="15.91549430918954" fill="transparent" stroke-width="2"></circle>
+                          <circle class="donut-segment donut-segment-{{ custom_data[ingredients] }}" cx="20" cy="20" r="15.91549430918954" fill="transparent" stroke-width="2" stroke-dasharray="{{ custom_data[ingredients] | default: 0 }} {{ 100 | minus: custom_data[ingredients] | default: 0 }}" stroke-dashoffset="25" stroke-linecap="round"></circle>
+                        </svg>
+                        {% case food.food %}
+                          {% when 'Grains' %}
+                            {% render 'grains', class: 'col-[1] row-[1] h-6 w-6' %}
+                          {% when 'Legumes' %}
+                            {% render 'legumes', class: 'col-[1] row-[1] h-6 w-6' %}
+                          {% when 'Fish' %}
+                            {% render 'fish', class: 'col-[1] row-[1] h-6 w-6' %}
+                          {% when 'Dairy' %}
+                            {% render 'dairy', class: 'col-[1] row-[1] h-6 w-6' %}
+                          {% when 'Shellfish' %}
+                            {% render 'shellfish', class: 'col-[1] row-[1] h-6 w-6' %}
+                          {% when 'Eggs' %}
+                            {% render 'eggs', class: 'col-[1] row-[1] h-6 w-6' %}
+                        {% endcase %}
+                        <p class="h6 text-center text-xs">{{ food.food }}</p>
+                      </div>
+                    </div>
+                  {% endif %}
+                {% endfor %}
+              </div>
+            </dp-result-card>
+          {% endfor %}
+        </div>
+      </div>
+      {% comment %} Nutrients {% endcomment %}
+      <div
+        data-tab-content
+        class="scrollbar-hidden pointer-events-none absolute inset-0 mx-auto h-[calc(100svh_-_var(--header-group-height))] max-w-6xl space-y-4 overflow-y-scroll pb-20 pt-10 opacity-0 transition-all data-[active]:pointer-events-auto data-[active]:opacity-100 xl:top-14 2xl:max-w-7xl"
+      >
+        <h2 class="text-center max-lg:px-6 max-sm:px-4">Your Diet's Nutrients</h2>
+        <div id="dietsnutrients" class="space-y-4 max-lg:px-6 max-md:px-4">
+          <p class="text-center">
+            These are the main nutrients provided by the foods in your diet and their health benefits.
+          </p>
+          {% for n in nutrients %}
+            <dp-result-card class="flex shrink-0 items-center border max-sm:flex-col max-sm:divide-y sm:divide-x">
+              {% comment %}
+                <div class="dp-drawer content gap-4 p-4 pb-0">
+                  <div class="flex items-center justify-between">
+                    <h2>{{ n.nutrient }}</h2>
+                    <button
+                      data-dp-drawer
+                      type="button"
+                      class="-m-2 rounded-full bg-white p-2 text-gray-400 hover:bg-gray-50 hover:text-gray-500 focus:outline-none focus:ring-2 focus:ring-teal"
+                    >
+                      {% render 'icon-x', classes: 'size-4' %}
+                    </button>
+                  </div>
+                  <div class="scrollbar-hidden flex-1 overflow-scroll pb-4">
+                    {% case n.nutrient %}
+                      {% when 'Fruit & Vegetables' %}
+                        {{ shop.metaobjects.food.fruitveg.description | metafield_tag }}
+                      {% when 'Meat Substitutes' %}
+                        No content available
+                      {% when 'Shellfish' %}
+                        No content available
+                      {% else %}
+                        {% assign nutrient = n.nutrient | downcase %}
+                        {{ shop.metaobjects.food[nutrient].description | metafield_tag }}
+                    {% endcase %}
+                  </div>
+                </div>
+              {% endcomment %}
+              {% if n.nutrient == 'Meat' %}
+                {% assign meat = whitemeat | plus: redmeat %}
+                {% assign meathalf = meat | divided_by: 2 %}
+                <div class="relative isolate h-full w-full space-y-1 py-4 text-center max-sm:h-28 md:w-1/3 lg:w-1/4">
+                  <div class="grid animate-[donutfade_1s] place-items-center">
+                    <svg viewBox="0 0 40 40" class="donut col-[1] row-[1] h-16 w-16 shrink-0">
+                      <circle class="donut-hole" cx="20" cy="20" r="15.91549430918954" fill="transparent"></circle>
+                      <circle class="donut-ring" cx="20" cy="20" r="15.91549430918954" fill="transparent" stroke-width="2"></circle>
+                      <circle class="donut-segment donut-segment-{{ meathalf }}" cx="20" cy="20" r="15.91549430918954" fill="transparent" stroke-width="2" stroke-dasharray="{{ meathalf }} {{ 100 | minus: meathalf }}" stroke-dashoffset="25" stroke-linecap="round"></circle>
+                    </svg>
+                    {% render 'meat', class: 'col-[1] row-[1] h-6 w-6' %}
+                  </div>
+                  <h4 class="flex h-6 justify-center text-center text-[0.625rem] font-medium leading-snug text-black">
+                    {{ n.nutrient | upcase }}
+                  </h4>
+                  <button
+                    class="absolute right-0 top-0 z-10 !m-0 p-4"
+                    data-action="toggle-drawer"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke-width="1.5"
+                      stroke="currentColor"
+                      class="h-6 w-6 text-gray-400 hover:text-gray-500"
+                    >
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M9.879 7.519c1.171-1.025 3.071-1.025 4.242 0 1.172 1.025 1.172 2.687 0 3.712-.203.179-.43.326-.67.442-.745.361-1.45.999-1.45 1.827v.75M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-9 5.25h.008v.008H12v-.008z" />
+                    </svg>
+                  </button>
+                </div>
+              {% elsif n.nutrient == 'Fruit & Vegetables' %}
+                {% assign fruitveg = fruit | plus: vegetables %}
+                {% assign fruitveghalf = fruitveg | divided_by: 2 %}
+                <div class="relative isolate h-full  w-full space-y-1 py-4 text-center max-sm:h-28 md:w-1/3 lg:w-1/4">
+                  <div class="grid animate-[donutfade_1s] place-items-center">
+                    <svg viewBox="0 0 40 40" class="donut col-[1] row-[1] h-16 w-16 shrink-0">
+                      <circle class="donut-hole" cx="20" cy="20" r="15.91549430918954" fill="transparent"></circle>
+                      <circle class="donut-ring" cx="20" cy="20" r="15.91549430918954" fill="transparent" stroke-width="2"></circle>
+                      <circle class="donut-segment donut-segment-{{ fruitveghalf }}" cx="20" cy="20" r="15.91549430918954" fill="transparent" stroke-width="2" stroke-dasharray="{{ fruitveghalf }} {{ 100 | minus: fruitveghalf }}" stroke-dashoffset="25" stroke-linecap="round"></circle>
+                    </svg>
+                    {% render 'fruitveg', class: 'col-[1] row-[1] h-6 w-6' %}
+                  </div>
+                  <h4 class="flex h-6 justify-center text-center text-[0.625rem] font-medium leading-snug text-black">
+                    {{ n.nutrient | upcase }}
+                  </h4>
+                  <button
+                    class="absolute right-0 top-0 z-10 !m-0 p-4"
+                    data-action="toggle-drawer"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke-width="1.5"
+                      stroke="currentColor"
+                      class="h-6 w-6 text-gray-400 hover:text-gray-500"
+                    >
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M9.879 7.519c1.171-1.025 3.071-1.025 4.242 0 1.172 1.025 1.172 2.687 0 3.712-.203.179-.43.326-.67.442-.745.361-1.45.999-1.45 1.827v.75M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-9 5.25h.008v.008H12v-.008z" />
+                    </svg>
+                  </button>
+                </div>
+              {% elsif n.nutrient == 'Meat Substitutes' %}
+                <div class="relative isolate h-full w-full space-y-1 py-4 text-center max-sm:h-28 md:w-1/3 lg:w-1/4">
+                  <div class="grid animate-[donutfade_1s] place-items-center">
+                    <svg viewBox="0 0 40 40" class="donut col-[1] row-[1] h-16 w-16 shrink-0">
+                      <circle class="donut-hole" cx="20" cy="20" r="15.91549430918954" fill="transparent"></circle>
+                      <circle class="donut-ring" cx="20" cy="20" r="15.91549430918954" fill="transparent" stroke-width="2"></circle>
+                      <circle class="donut-segment donut-segment-{{ custom_data['meatsubstitutes'] }}" cx="20" cy="20" r="15.91549430918954" fill="transparent" stroke-width="2" stroke-dasharray="{{ custom_data['meatsubstitutes'] }} {{ 100 | minus: custom_data['meatsubstitutes'] }}" stroke-dashoffset="25" stroke-linecap="round"></circle>
+                    </svg>
+                    {% render 'meatsubstitute', class: 'col-[1] row-[1] h-6 w-6' %}
+                  </div>
+                  <h4 class="flex h-6 justify-center text-center text-[0.625rem] font-medium leading-snug text-black">
+                    {{ n.nutrient | upcase }}
+                  </h4>
+                  <button
+                    class="absolute right-0 top-0 z-10 !m-0 p-4"
+                    data-action="toggle-drawer"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke-width="1.5"
+                      stroke="currentColor"
+                      class="h-6 w-6 text-gray-400 hover:text-gray-500"
+                    >
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M9.879 7.519c1.171-1.025 3.071-1.025 4.242 0 1.172 1.025 1.172 2.687 0 3.712-.203.179-.43.326-.67.442-.745.361-1.45.999-1.45 1.827v.75M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-9 5.25h.008v.008H12v-.008z" />
+                    </svg>
+                  </button>
+                </div>
+              {% else %}
+                {% assign nutrient = n.nutrient | downcase %}
+                <div class="relative isolate h-full w-full space-y-1 py-4 text-center max-sm:h-28 md:w-1/3 lg:w-1/4">
+                  <div class="grid animate-[donutfade_1s] place-items-center">
+                    <svg viewBox="0 0 40 40" class="donut col-[1] row-[1] h-16 w-16 shrink-0">
+                      <circle class="donut-hole" cx="20" cy="20" r="15.91549430918954" fill="transparent"></circle>
+                      <circle class="donut-ring" cx="20" cy="20" r="15.91549430918954" fill="transparent" stroke-width="2"></circle>
+                      <circle class="donut-segment donut-segment-{{ custom_data[nutrient] }}" cx="20" cy="20" r="15.91549430918954" fill="transparent" stroke-width="2" stroke-dasharray="{{ custom_data[nutrient] }} {{ 100 | minus: custom_data[nutrient] }}" stroke-dashoffset="25" stroke-linecap="round"></circle>
+                    </svg>
+                    {% case n.nutrient %}
+                      {% when 'Grains' %}
+                        {% render 'grains', class: 'col-[1] row-[1] h-6 w-6' %}
+                      {% when 'Legumes' %}
+                        {% render 'legumes', class: 'col-[1] row-[1] h-6 w-6' %}
+                      {% when 'Fish' %}
+                        {% render 'fish', class: 'col-[1] row-[1] h-6 w-6' %}
+                      {% when 'Fats' %}
+                        {% render 'fats', class: 'col-[1] row-[1] h-6 w-6' %}
+                      {% when 'Dairy' %}
+                        {% render 'dairy', class: 'col-[1] row-[1] h-6 w-6' %}
+                      {% when 'Shellfish' %}
+                        {% render 'shellfish', class: 'col-[1] row-[1] h-6 w-6' %}
+                      {% when 'Eggs' %}
+                        {% render 'eggs', class: 'col-[1] row-[1] h-6 w-6' %}
+                    {% endcase %}
+                  </div>
+                  <h4 class="flex h-6 justify-center text-center text-[0.625rem] font-medium leading-snug text-black">
+                    {{ n.nutrient | upcase }}
+                  </h4>
+                  {% case nutrient %}
+                    {% when 'shellfish' %}
+                      <button
+                        class="absolute right-0 top-0 z-10 !m-0 p-4"
+                        data-action="toggle-drawer"
+                      >
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          fill="none"
+                          viewBox="0 0 24 24"
+                          stroke-width="1.5"
+                          stroke="currentColor"
+                          class="h-6 w-6 text-gray-400 hover:text-gray-500"
+                        >
+                          <path stroke-linecap="round" stroke-linejoin="round" d="M9.879 7.519c1.171-1.025 3.071-1.025 4.242 0 1.172 1.025 1.172 2.687 0 3.712-.203.179-.43.326-.67.442-.745.361-1.45.999-1.45 1.827v.75M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-9 5.25h.008v.008H12v-.008z" />
+                        </svg>
+                      </button>
+                    {% else %}
+                      <button
+                        class="absolute right-0 top-0 z-10 !m-0 p-4"
+                        data-action="toggle-drawer"
+                      >
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          fill="none"
+                          viewBox="0 0 24 24"
+                          stroke-width="1.5"
+                          stroke="currentColor"
+                          class="h-6 w-6 text-gray-400 hover:text-gray-500"
+                        >
+                          <path stroke-linecap="round" stroke-linejoin="round" d="M9.879 7.519c1.171-1.025 3.071-1.025 4.242 0 1.172 1.025 1.172 2.687 0 3.712-.203.179-.43.326-.67.442-.745.361-1.45.999-1.45 1.827v.75M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-9 5.25h.008v.008H12v-.008z" />
+                        </svg>
+                      </button>
+                  {% endcase %}
+                </div>
+              {% endif %}
+              <div class="relative flex w-full items-center justify-around gap-1 py-4 text-black md:w-2/3 lg:w-3/4">
+                {% for benefit in n.benefits %}
+                  <div class="h-24 w-20 space-y-1 text-center">
+                    <h4 class="flex h-6 justify-center text-center text-[0.625rem] font-medium leading-snug text-black">
+                      {{ benefit.ingredients | upcase }}
+                    </h4>
+                    <div class="grid animate-[donutfade_1s] place-items-center">
+                      {% case benefit.benefit %}
+                        {% when 'Bones' %}
+                          {% render 'bones', class: 'col-[1] row-[1] h-6 w-6' %}
+                        {% when 'Hair, Skin, Nails' %}
+                          {% render 'hair', class: 'col-[1] row-[1] h-6 w-6' %}
+                        {% when 'Hiar, Skin, Nails' %}
+                          {% render 'hair', class: 'col-[1] row-[1] h-6 w-6' %}
+                        {% when 'Energy' %}
+                          {% render 'energy', class: 'col-[1] row-[1] h-6 w-6' %}
+                        {% when 'Mental Performance' %}
+                          {% render 'brain', class: 'col-[1] row-[1] h-6 w-6' %}
+                        {% when 'Digestion' %}
+                          {% render 'digestion', class: 'col-[1] row-[1] h-6 w-6' %}
+                        {% when 'Liver' %}
+                          {% render 'liver', class: 'col-[1] row-[1] h-6 w-6' %}
+                        {% when 'Heart' %}
+                          {% render 'heart', class: 'col-[1] row-[1] h-6 w-6' %}
+                        {% when 'Eyes' %}
+                          {% render 'eyes', class: 'col-[1] row-[1] h-6 w-6' %}
+                        {% when 'Immunity' %}
+                          {% render 'immunity', class: 'col-[1] row-[1] h-6 w-6' %}
+                      {% endcase %}
+                      <p class="h6 mt-[7px] text-center text-xs">{{ benefit.benefit }}</p>
+                    </div>
+                  </div>
+                {% endfor %}
+              </div>
+            </dp-result-card>
+          {% endfor %}
+        </div>
+      </div>
+      {% comment %} {% render 'results-page-drawer' %} {% endcomment %}
+    {% endif %}
+    {% unless customer.tags contains 'dietprofile' %}
+      <div class="cf-no-user text-center">
+        <p>You haven't filled in your Diet Profile questionnaire.</p>
+      </div>
+    {% endunless %}
+  {% else %}
+    <p>Please {{ 'log in' | customer_login_link }} to view your results.</p>
+  {% endif %}
+</diet-profile>
+
+{% comment %}
+  <script>
+    const DietProfile = Vue.createApp({
+      data() {
+        return {
+          charts: [
+            {
+              title: "How much fruit do you eat?",
+              conic_gradient: this.css_string({{ fruit }}, [
+                { value: 4,   set: 100 },
+                { value: 34,  set: 70   },
+                { value: 42,  set: 30   },
+                { value: 20,  set: 0    }
+              ]),
+              conic_outer_gradient: this.css_outer_string({{ fruit }}, [
+                { value: 4,   set: 100 },
+                { value: 34,  set: 70   },
+                { value: 42,  set: 30   },
+                { value: 20,  set: 0    }
+              ]),
+            },
+          ],
+        }
+      }
+    });
+  </script>
+{% endcomment %}
+
+{% schema %}
+{
+  "name": "Results template",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "wave",
+      "label": "Wave"
+    }
+  ]
+}
+{% endschema %}

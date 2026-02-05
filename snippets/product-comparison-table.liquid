@@ -1,0 +1,151 @@
+<style>
+    .Common_medium_title_new.Product_object_table_list_sides_innertitle_new * {
+        font-size: {{ product_compare_table_column_item_selections.font_size_desktop.value }}px;
+    }
+    .Product_object_table_list_sides_innertable_innerloops_innercolumn_title_new sup {
+        top: -10px;
+    }
+    @media (max-width: 767px){
+         .Common_medium_title_new.Product_object_table_list_sides_innertitle_new * {
+           font-size: {{ product_compare_table_column_item_selections.font_size_mobile.value }}px;
+    }
+  }
+   @media (max-width: 1024px){
+        .pct-wp{
+        padding: 0 20px;
+    }
+  }
+</style>
+{%- if product_compare_table_column_item_selections.main_compare_table_column_item.value != blank and product_compare_table_column_item_selections.main_compare_table_column_lists.value != blank -%}
+  <div class="mx-auto block max-w-6xl space-y-6 2xl:max-w-7xl text-black pct-wp" style="
+      margin-top: {{ section.settings.mar_top }}px;
+    margin-bottom: {{ section.settings.mar_bottom }}px;
+    padding-top: {{ section.settings.pad_top }}px;
+    padding-bottom: {{ section.settings.pad_bottom }}px;>
+  <div class="Product_object_table_list_main_new" style="background: {{ section.settings.main_background_color }};">
+    <div class="page-width row">
+      <div class="Product_object_table_list_inner_new">
+        <div class="Product_object_table_list_sides_new">
+          {%- if product_compare_table_column_item_selections.main_common_top_heading_text.value != blank -%}
+            <div class="Product_object_table_list_sides_maintitle_new">
+              <div class="Common_medium_title_new Product_object_table_list_sides_innertitle_new">
+                <{{ section.settings.main_heading_size }}>
+                   {{ product_compare_table_column_item_selections.main_common_top_heading_text.value }}
+                </{{ section.settings.main_heading_size }}>
+              </div>
+              <div class="Product_object_table_list_sides_innertext_new">
+                {{ product_compare_table_column_item_selections.main_common_page_name_discription | metafield_tag }}
+              </div>
+            </div>
+          {%- endif -%}
+          {%- if product_compare_table_column_item_selections.main_compare_table_column_item.value != blank and product_compare_table_column_item_selections.main_compare_table_column_lists.value != blank -%}
+            <div class="Product_object_table_list_sides_maintable_new">
+              <div class="Product_object_table_list_sides_innertable_new">
+                {%- if product_compare_table_column_item_selections.main_compare_table_column_item.value != blank -%}
+                  {%- assign main_compare_table_column_item = product_compare_table_column_item_selections.main_compare_table_column_item.value -%}
+                  <div class="Product_object_table_list_sides_innertable_mainblock_new">
+                    <div class="Product_object_table_list_sides_innertable_innerblock_new">
+                      <div class="Product_object_table_list_sides_innertable_innerblock_title_new">
+    
+                      </div>
+                      {%- if main_compare_table_column_item.main_column_detail_list_text.value != blank -%}
+                        <div class="Product_object_table_list_sides_innertable_innerblock_lists_new">
+                          {%- for main_column_detail_list_text in main_compare_table_column_item.main_column_detail_list_text.value -%}
+                            {%- if main_column_detail_list_text != blank -%}
+                              <div class="Product_object_table_list_sides_innertable_innerblock_lists_texts_new">
+                                {{ main_column_detail_list_text }}
+                              </div>
+                            {%- endif -%}
+                          {%- endfor -%}
+                        </div>
+                      {%- endif -%}
+                    </div>
+                  </div>
+                {%- endif -%}
+                {%- if product_compare_table_column_item_selections.main_compare_table_column_lists.value != blank -%}
+                  <div class="Product_object_table_list_sides_innertable_mainloops_new">
+                    <div class="Product_object_table_list_sides_innertable_innerloops_new">
+                      {%- for main_compare_table_column_lists in product_compare_table_column_item_selections.main_compare_table_column_lists.value -%}
+                        {%- if main_compare_table_column_lists.main_column_detail_list_text.value != blank -%}
+                          <div class="Product_object_table_list_sides_innertable_innerloops_maincolumn_new{% if forloop.first %} Product_object_table_list_sides_innertable_innerloops_firstcolumn_new{% endif %} main_compare_table_column_{{ forloop.index }}">
+                            <div class="Product_object_table_list_sides_innertable_innerloops_innercolumn_new">
+                              {%- if main_compare_table_column_lists.main_column_custom_image.value != blank or main_compare_table_column_lists.main_column_heading_text.value != blank -%}
+                                {%- if main_compare_table_column_lists.main_column_custom_image.value != blank and main_compare_table_column_lists.main_column_heading_text.value != blank -%}
+                                  <div class="Product_object_table_list_sides_innertable_innerloops_innercolumn_boths_new">
+                                    {% if main_compare_table_column_lists.main_column_custom_image.value != blank and main_compare_table_column_lists.main_column_custom_image.value contains "files" %}
+                                    {%- if main_compare_table_column_lists.main_column_custom_image.value != blank -%}
+                                      {%- if main_compare_table_column_lists.main_column_custom_image.value contains "files" -%}
+                                        <div class="Product_object_table_list_sides_innertable_innerloops_innercolumn_boths_image_new">
+                                          {{
+                                            main_compare_table_column_lists.main_column_custom_image.value | 
+                                            image_url: width: img.width | 
+                                            image_tag: widths: '750, 900, 1080, 1296, 1512, 1728, 1944, 2048', 
+                                            fetchpriority: 'high', 
+                                            class: 'Static_image_new'
+                                          }}
+                                        </div>
+                                      {%- endif -%}
+                                    {%- endif -%}
+                                    {% elsif main_compare_table_column_lists.main_column_heading_text.value != blank %}
+                                    {%- if main_compare_table_column_lists.main_column_heading_text.value != blank -%}
+                                      <div class="Product_object_table_list_sides_innertable_innerloops_innercolumn_boths_texts_new">
+                                        {{ main_compare_table_column_lists.main_column_heading_text.value }}
+                                      </div>
+                                    {%- endif -%}
+                                    {%- endif -%}
+                                  </div>
+                                {%- elsif main_compare_table_column_lists.main_column_heading_text.value != blank -%}
+                                  <div class="Product_object_table_list_sides_innertable_innerloops_innercolumn_title_new">
+                                    <span>
+                                    {{ main_compare_table_column_lists.main_column_heading_text.value }}
+                                    </span>
+                                  </div>
+                                {%- endif -%}
+                              {%- endif -%}
+                              {%- if main_compare_table_column_lists.main_column_detail_list_text.value != blank -%}
+                                <div class="Product_object_table_list_sides_innertable_innerloops_innercolumn_lists_new">
+                                  {%- for main_column_detail_list_text in main_compare_table_column_lists.main_column_detail_list_text.value -%}
+                                    {%- if main_column_detail_list_text != blank -%}
+                                      {% assign answer = main_column_detail_list_text | downcase | replace: ' ', '' %}
+                                      <div class="Product_object_table_list_sides_innertable_innerloops_innercolumn_lists_texts_new {% if answer == "yes" %}yes{% else %}no{% endif %}">
+                                        {% assign answer = main_column_detail_list_text | downcase | replace: ' ', '' %}
+                                        {%- if answer == "yes" -%}
+                                            <svg width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                              <rect width="26" height="26" rx="13" fill="white"/>
+                                              <path d="M7.3125 12.2034L11.4375 16.7916L18.6875 9.20825" stroke="black" stroke-width="1.5"/>
+                                            </svg>
+                                        {%- elsif answer == "no" -%}
+                                            <svg width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                              <rect x="0.5" y="0.5" width="25" height="25" rx="12.5" stroke="black"/>
+                                              <path d="M8.6665 8.66675L17.3332 17.3334" stroke="black" stroke-width="1.5"/>
+                                              <path d="M17.333 8.66675L8.66634 17.3334" stroke="black" stroke-width="1.5"/>
+                                            </svg>
+                                        {%- else -%}
+                                            {{ main_column_detail_list_text }}
+                                        {%- endif -%} 
+                                      </div>
+                                    {%- endif -%}
+                                  {%- endfor -%}
+                                </div>
+                              {%- endif -%}
+                            </div>
+                          </div>
+                        {%- endif -%}
+                      {%- endfor -%}
+                    </div>
+                  </div>
+                {%- endif -%}
+              </div>
+                {%- if product_compare_table_column_item_selections.main_compare_table_bottom_text != blank -%}
+                    <div class="compaire_table_bot_text">
+                        {{ product_compare_table_column_item_selections.main_compare_table_bottom_text | metafield_tag }}
+                    </div>
+                {%- endif -%}
+            </div>
+          {%- endif -%}
+        </div>
+      </div>
+    </div>
+  </div>
+  </div>
+{%- endif -%}

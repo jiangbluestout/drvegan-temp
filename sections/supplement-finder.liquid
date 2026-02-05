@@ -1,0 +1,796 @@
+{% comment %}
+{% if customer.email == 'martydimitrov@gmail.com'
+  or customer.email == 'sophienwatson@gmail.com'
+  or customer.email == 'tharunisareddy@gmail.com'
+  or customer.email == 'saskiadyer@googlemail.com'
+  or customer.email == 'saskia@drvegan.com'
+  or customer.email == 'emma@drvegan.com'
+  or customer.email == 'gordonlott@me.com'
+  or customer.email contains 'quickfiredigital'
+%}
+{% endcomment %}
+  {%- liquid 
+    assign is_customer = false
+    if customer
+      assign is_customer = true
+    endif
+  -%}
+  <div
+    class="
+      JS-sf
+      fixed
+      bottom-0
+      right-0
+      top-0
+      z-[65]
+      h-dvh
+      w-[calc(100dvw-36px)]
+      max-w-[631px]
+      translate-x-[110%]
+      bg-navy
+      text-white
+      transition-transform
+    "
+  >
+    <form id="supplement_finder_form" class="isolate h-full" data-customer="{{- is_customer -}}">
+      {% comment %} Main Content {% endcomment %}
+      <div class="relative z-10 h-full overflow-auto p-5 md:p-9" data-scroll>
+        {% for block in section.blocks %}
+          {% assign step = forloop.index | plus: 0.0 %}
+          {% assign steps = forloop.length | plus: 0.0 %}
+          {%- comment -%}Initial Step{%- endcomment -%}
+          {% assign validation = '' %}
+          {% assign types = block.settings.handles | replace: ' ', '' | split: ',' %}
+          {% for type in types %}
+            {% assign metaobject_parent = shop.metaobjects.supplement_finder_bundle[type] %}
+            {% if metaobject_parent.needs_to_be_answered == true %}
+              {% assign handle = metaobject_parent.name.value | handleize %}
+              {% if forloop.first == false %}
+                {% assign validation = validation | append: ',' %}
+              {% endif %}
+              {% assign validation = validation | append: handle %}
+              {% if metaobject_parent.conditional.value != blank %}
+                {% assign validation = validation | append: ':' | append: metaobject_parent.conditional.value %}
+              {% endif %}
+            {% endif %}
+          {% endfor %}
+          <div
+            class="{% unless forloop.last %}min-h-[calc(100%-38px)]{% else %}mb-5{% endunless %} flex flex-col {% unless forloop.first %}justify-between{% else %}justify-center{% endunless %} {% if forloop.first == false and request.design_mode == false %}hidden{% endif %}"
+            data-block="{{ forloop.index0 }}"
+            data-validate="{{ validation }}{% if block.settings.type_in_field %},{{ block.settings.type_in_field }}{% endif %}"
+          >
+            {% if block.type != 'endpage' %}
+              {% if forloop.first %}
+                {% comment %} Header {% endcomment %}
+                {% comment %}
+                  <div class="text-center">
+                    <h2 class="text-3xl md:text-[40px] mb-9 font-bold">
+                      {{ section.settings.heading }}
+                    </h2>
+                    <p class="text-sm mx-auto max-w-[440px] font-normal">
+                      {{ section.settings.description }}
+                    </p>
+                  </div>
+                {% endcomment %}
+              {% else %}
+                {% comment %} Header {% endcomment %}
+                <div class="text-center">
+                  <h2 class="mb-9 text-3xl font-bold md:text-[40px]">
+                    {% assign percentage = step | divided_by: steps | times: 100.0 | round %}
+                    <span class="font-bold">{{ percentage }}% complete.</span>
+                  </h2>
+                  <div class="mx-auto h-[10px] max-w-[300px] overflow-hidden rounded-full bg-white">
+                    <div style="width: {{ percentage }}%" class="h-[10px] bg-teal ">&nbsp;</div>
+                  </div>
+                </div>
+              {% endif %}
+              <div>
+                {% comment %} Content {% endcomment %}
+                {% if block.type == 'list' %}
+                  {% render 'supplement-finder-list', block: block %}
+                {% elsif block.type == 'list_type' %}
+                  {% render 'supplement-finder-block-with-type', block: block %}
+                {% elsif block.type == 'text_page' %}
+                  {% render 'supplement-finder-text_page', block: block %}
+                {% else %}
+                  {% render 'supplement-finder-icons-grid', block: block %}
+                {% endif %}
+              </div>
+              <div>&nbsp;</div>
+            {% else %}
+              {% render 'supplement-finder-endpage', block: block %}
+            {% endif %}
+          </div>
+        {% endfor %}
+
+        {%- comment -%}Buttons Step{%- endcomment -%}
+        <div data-buttons-wrapper class="flex flex-wrap items-center justify-end gap-4">
+          <button
+            data-back
+            class="flex max-w-xs items-center justify-center gap-3 border border-white bg-transparent px-4 py-2 text-sm font-medium uppercase text-white shadow-sm hover:cursor-pointer  hover:border-teal hover:bg-teal focus:outline-none focus:ring-0 focus:ring-transparent focus:ring-offset-0 max-[390px]:w-full"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" width="20.243" height="13.501" viewBox="0 0 20.243 13.501">
+              <path id="Icon_ionic-ios-arrow-round-forward" data-name="Icon ionic-ios-arrow-round-forward" d="M15.209,11.51a.919.919,0,0,1,.007,1.294l-4.275,4.282h16.27a.914.914,0,0,1,0,1.828H10.948L15.223,23.2a.925.925,0,0,1-.007,1.294.91.91,0,0,1-1.287-.007L8.135,18.647h0a1.026,1.026,0,0,1-.19-.288.872.872,0,0,1-.07-.352.916.916,0,0,1,.26-.64l5.794-5.836A.9.9,0,0,1,15.209,11.51Z" transform="translate(-7.875 -11.252)" fill="currentColor"/>
+            </svg>
+            Back
+          </button>
+
+          <button
+            data-next
+            {% comment %} class="button-primary !w-auto max-[390px]:w-full" {% endcomment %}
+            class="inline-flex items-center justify-center gap-3 border border-transparent bg-white px-4 py-2 text-sm font-medium uppercase text-black shadow-sm hover:cursor-pointer hover:bg-teal hover:text-white focus:outline-none  focus:ring-0 focus:ring-transparent focus:ring-offset-0 disabled:opacity-50 max-[390px]:w-full"
+          >
+            Next
+            <svg xmlns="http://www.w3.org/2000/svg" width="20.243" height="13.501" viewBox="0 0 20.243 13.501">
+              <path id="Icon_ionic-ios-arrow-round-forward" data-name="Icon ionic-ios-arrow-round-forward" d="M20.784,11.51a.919.919,0,0,0-.007,1.294l4.275,4.282H8.782a.914.914,0,0,0,0,1.828H25.045L20.77,23.2a.925.925,0,0,0,.007,1.294.91.91,0,0,0,1.287-.007l5.794-5.836h0a1.026,1.026,0,0,0,.19-.288.872.872,0,0,0,.07-.352.916.916,0,0,0-.26-.64l-5.794-5.836A.9.9,0,0,0,20.784,11.51Z" transform="translate(-7.875 -11.252)" fill="currentColor"/>
+            </svg>
+          </button>
+
+          <button
+            data-start-over
+            class="hidden border border-transparent bg-transparent px-4 py-2 text-sm font-medium text-white underline hover:cursor-pointer hover:bg-white hover:text-black hover:no-underline focus:outline-none focus:ring-2 focus:ring-teal focus:ring-offset-2 max-[390px]:w-full"
+          >
+            Start Over
+          </button>
+        </div>
+
+        {%- comment -%}Advert {%- endcomment -%}
+        <div data-advert class="relative mt-5 {% if request.design_mode == false %}hidden{% endif %}">
+          <div class="relative z-20 text-white">
+            <h2 class="text-2xl ">
+              <span class="text-base">{{ section.settings.advert_title_1 }}</span><br>
+              <span class="text-2xl">{{ section.settings.advert_title_2 }}</span>
+            </h2>
+            <p class="my-4 text-sm ">
+              {{ section.settings.advert_text }}
+            </p>
+            <a
+              href="{{ section.settings.advert_button_url }}"
+              class="hover:bg-indigo-700 inline-block w-full gap-3 border border-transparent bg-white px-4 py-2 text-center text-sm font-medium uppercase text-black shadow-sm hover:cursor-pointer focus:outline-none focus:ring-2 focus:ring-teal focus:ring-offset-2 md:w-auto"
+            >
+              {{ section.settings.advert_button_text }}
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <button class="JS-sf-toggle -m-top-[25px] absolute -left-[25px] top-1/2 -z-10 grid h-[50px] w-[50px] place-items-center rounded-full bg-navy">
+        <svg
+          class="size-4"
+          xmlns="http://www.w3.org/2000/svg"
+          width="20.042"
+          height="20.042"
+          viewBox="0 0 20.042 20.042"
+        >
+          <path id="Icon_material-close" data-name="Icon material-close" d="M27.542,9.519,25.523,7.5l-8,8-8-8L7.5,9.519l8,8-8,8,2.019,2.019,8-8,8,8,2.019-2.019-8-8Z" transform="translate(-7.5 -7.5)" fill="#fff"/>
+        </svg>
+      </button>
+    </form>
+  </div>
+
+  <div
+    class="JS-sf-overlay pointer-events-none fixed inset-0 z-[60] h-full w-full bg-white opacity-0 transition-opacity"
+  >
+    &nbsp;
+  </div>
+
+  <div class="fixed -right-[85px] top-1/2 z-[35] flex -translate-y-1/2 -rotate-90 items-stretch">
+    <button class="JS-sf-toggle bg-navy px-4 pr-2 text-sm font-medium uppercase text-white">Supplement Finder</button>
+    <button data-action="remove-sf" class="bg-navy p-2 text-white">
+      {% render 'icon-x', classes: 'text-white size-4' %}
+    </button>
+  </div>
+
+  <script>
+    start = ()=>{
+      window.supplement_finder_data = {
+        version: '{{ section.settings.version }}',
+        page: 0,
+        last_page: {{ steps }},
+        products: [],
+        qId: crypto.randomUUID(),
+        pvid:'',
+        firing_analytics: true,
+        completed: null,
+        main_form: document.querySelector('#supplement_finder_form'),
+        {% if customer %}
+          customer: {{ customer.id }},
+        {% else %}
+          customer: null,
+        {% endif %}
+        doAnalytics(event){
+          if(this.firing_analytics == true){
+            Shopify.analytics.publish(event, this.generateEventData())
+          }
+          else{
+            console.log(this.generateEventData())
+          }
+        },
+        init(){
+          this.is_customer = this.main_form.dataset.customer;
+          this.pvid = sessionStorage.getItem('qi-pwh');
+          this.formSubmitted = false;
+          if(localStorage.getItem('supplement_finder_'+this.version) != null){
+            var data = JSON.parse(localStorage.getItem('supplement_finder_'+this.version))
+            this.qId = data.qId
+            this.completed = data.completed
+            var keys = Object.keys(data.questions)
+            for(var i = 0;i < keys.length;i++){
+              if(keys[i] != 'issues'){
+                var type = this.main_form.querySelector('[name="'+keys[i]+'"]').getAttribute('type')
+                if(type != 'checkbox' && type != 'radio'){
+                  this.main_form.querySelector('[name="'+keys[i]+'"]').value = data.questions[keys[i]]
+                }
+                else{
+                  this.main_form.querySelector('[name="'+keys[i]+'"][value="'+data.questions[keys[i]]+'"]').checked = true
+                }
+              }
+            }
+            var keys = Object.keys(data.questions.issues)
+            for(var i = 0;i < keys.length;i++){
+              for(var j = 0;j < data.questions.issues[keys[i]].length;j++){
+                this.main_form.querySelector('[name="'+keys[i]+'"][value="'+data.questions.issues[keys[i]][j]+'"]').checked = true
+              }
+            }
+          }
+          this.populateProductsCount()
+          var _this = this
+          this.main_form.addEventListener('submit',(e)=>{
+            e.preventDefault()
+          })
+          this.main_form.querySelector('[data-next]').addEventListener('click',(e)=>{
+            if(e.target.disabled == false){
+              if(_this.page < _this.last_page && _this.checkValidation(_this.page) == true){
+                _this.page += 1
+                _this.setPage(true)
+                _this.checkConditionals()
+                _this.populateProductsCount()
+                this.doAnalytics('supplement_finder_next_page')
+              }
+              else if(_this.checkValidation(_this.page) == false){
+                alert('Please fill out the form completely')
+              }
+            }
+            else if(_this.checkValidation(_this.page) == false){
+              alert('Please fill out the form completely')
+            }
+          })
+          this.main_form.querySelector('[data-back]').addEventListener('click',(e)=>{
+            if(_this.page > 0){
+              _this.page -= 1
+              _this.setPage(true)
+              _this.checkConditionals()
+              _this.populateProductsCount()
+            }
+          })
+          this.main_form.querySelectorAll('[data-change-validation]').forEach(node=>node.addEventListener('change',(e)=>{
+            _this.nextButtonValidation()
+          }))
+          this.main_form.querySelector('[data-start-over]').addEventListener('click',(e)=>{
+            this.doAnalytics('supplement_finder_start_over')
+            this.formSubmitted = false;
+            this.completed = null
+            this.main_form.querySelectorAll('input')
+            .forEach(node=>{
+              if(node.getAttribute('type') != 'checkbox' && node.getAttribute('type') != 'radio'){
+                node.value=null
+              }
+              else{
+                node.checked = false
+              }
+            })
+            _this.page = 0
+            _this.setPage()
+            _this.checkConditionals()
+            _this.populateProductsCount()
+          })
+          this.main_form.querySelector('[data-email-field]').addEventListener('change',(e)=>{
+            if(e.target.checkValidity() == true){
+              this.main_form.querySelector('[data-email-submit]').removeAttribute('disabled')
+            }
+            else{
+              this.main_form.querySelector('[data-email-submit]').setAttribute('disabled',true)
+            }
+          })
+          this.main_form.querySelector('[data-recommended-button]').addEventListener('click',(e)=>{
+            e.preventDefault()
+            this.doAnalytics('supplement_finder_recommended_clicked')
+            window.location.href=e.currentTarget.getAttribute('href')
+          })
+          {% comment %} 
+            setTimeout(()=>{
+              this.main_form.querySelector('.klaviyo-form-SwY8qP button').addEventListener('click',(e)=>{
+                this.doAnalytics('supplement_finder_email_submit')
+              })
+            },1500) 
+          {% endcomment %}
+          
+          // Submit Form Data from - LOGGED OUT
+          this.main_form.querySelector('[data-email-submit]').addEventListener('click',(e)=>{
+            this.submitFormData();
+          })
+          document.querySelectorAll('.JS-sf-toggle').forEach(node=>node.addEventListener('click',()=>{
+            let supplement_finder = document.querySelector('.JS-sf');
+            let supplement_finder_overlay = document.querySelector('.JS-sf-overlay');
+
+            if (supplement_finder.classList.contains('translate-x-[110%]')) {
+              // open
+              this.doAnalytics('supplement_finder_open')
+              freezeBody(true);
+              //pannal
+              supplement_finder.classList.remove('translate-x-[110%]');
+              supplement_finder.classList.add('translate-x-0');
+              //overlay
+              supplement_finder_overlay.classList.remove('pointer-events-none');
+              supplement_finder_overlay.classList.remove('opacity-0');
+              supplement_finder_overlay.classList.add('opacity-50');
+            } else {
+              //
+              this.doAnalytics('supplement_finder_close')
+              freezeBody(false);
+              //pannal
+              supplement_finder.classList.add('translate-x-[110%]');
+              supplement_finder.classList.remove('translate-x-0');
+              //overlay
+              supplement_finder_overlay.classList.add('pointer-events-none');
+              supplement_finder_overlay.classList.add('opacity-0');
+              supplement_finder_overlay.classList.remove('opacity-50');
+            }
+          }))
+          if(localStorage.getItem('supplement_finder_page_'+this.version) != null){
+            this.page = parseInt(localStorage.getItem('supplement_finder_page_'+this.version))
+          }
+          this.setPage()
+          this.checkConditionals()
+          if(document.location.hash == '#supplement_finder'){
+            document.querySelector('.JS-sf-toggle').click()
+          }
+          window.onhashchange = function () {
+            if(document.location.hash == '#supplement_finder'){
+              document.querySelector('.JS-sf-toggle').click()
+            }
+          }
+          document.querySelector('button[data-action="remove-sf"]').addEventListener('click',()=>{
+            this.doAnalytics('supplement_finder_close')
+            document.querySelector('section.supplement-finder').remove()
+          })
+        },
+        // Submit Form Data
+        submitFormData() {
+          this.doAnalytics('supplement_finder_email_submit')
+          var email = this.main_form.querySelector('[data-email-field]').value
+          var found = document.querySelector('[data-message-submit]')
+          var error = document.querySelector('[data-error-submit]')
+          var submitting = document.querySelector('[data-message-submitting]')
+          if(found != null){
+            found.innerHTML = ''
+          }
+          if(error != null){
+            error.innerHTML = ''
+          }
+          if(submitting != null){
+            submitting.innerHTML = 'Please wait...'
+          }
+          fetch('{{ section.settings.submit_endpoint }}'+encodeURIComponent(email),{
+            method: "POST",
+            mode: "cors",
+            headers: {
+              "Content-Type": "application/json",
+              'Accept': 'application/json',
+            },
+            body: JSON.stringify(this.generateEventData()),
+          })
+          .then(response=>response.json())
+          .then(response=>{
+            if(submitting != null){
+              submitting.innerHTML = ''
+            }
+            if(response.result == 'OK'){
+              if(found != null){
+                found.innerHTML = response.message
+                this.formSubmitted = true;
+              }
+              else{
+                alert(response.message)
+              }
+            }
+            else{
+              if(error != null){
+                error.innerHTML = response.message
+              }
+              else{
+                alert(response.message)
+              }
+            }
+          })
+        },
+        nextButtonValidation(){
+          this.main_form.querySelector('[data-next]').disabled=true
+          if(this.checkValidation(this.page) == true){
+            this.main_form.querySelector('[data-next]').disabled=false
+          }
+        },
+        checkValidation(page){
+          var form_data = new FormData(this.main_form)
+          var page_validation = this.main_form.querySelector('[data-block="'+page+'"]').getAttribute('data-validate')
+          if(page_validation.length > 0){
+            var fields_to_check = page_validation.split(',')
+            var condition_states = this.getConditionalStates()
+            for(var i = 0;i < fields_to_check.length;i++){
+              var tokenizer = fields_to_check[i].split(':')
+              var need_to_check = true
+              if(tokenizer.length == 2){
+                var conditionals = tokenizer[1].split('|')
+                var passed = false
+                for(var j = 0;j < conditionals.length;j++){
+                  if(condition_states.includes(conditionals[j])){
+                    passed = true
+                  }
+                }
+                need_to_check = passed
+              }
+              if(need_to_check == true){
+                if(form_data.get(tokenizer[0]) == null || form_data.get(tokenizer[0]).trim() == '' || form_data.getAll(tokenizer[0]).length == 0){
+                  return false
+                }
+              }
+            }
+          }
+          return true
+        },
+        getConditionalStates(){
+          var form_data = new FormData(this.main_form)
+          var condition_states = ['']
+          for (const pair of form_data.entries()) {
+            condition_states.push(pair[0]+'='+pair[1])
+          }
+          return condition_states
+        },
+        checkConditionals(){
+          var form_data = new FormData(this.main_form)
+          var condition_states = this.getConditionalStates()
+          this.main_form.querySelectorAll('[data-conditional]').forEach((node)=>{
+            var conditionals = node.getAttribute('data-conditional').split(' ').map((part)=>part.trim()).join('').split('|')
+            node.classList.add('hidden')
+            node.classList.add('md:hidden')
+            for(var i = 0;i < conditionals.length;i++){
+              if(condition_states.includes(conditionals[i])){
+                node.classList.remove('hidden')
+                node.classList.remove('md:hidden')
+              }
+            }
+          })
+        },
+        getRecommendedUrl(){
+          var uniques = [...new Set(this.products)].filter(n => n!=''&&n!=null)
+          const url = new URL(window.location.origin);
+          url.pathname = '{{ section.settings.recommended_url }}';
+          url.searchParams.set("recommendations", uniques.join('+'));
+          return url.href
+        },
+        populateProductsCount(){
+          this.products = []
+          const els = this.main_form.querySelectorAll('input:checked')
+          for(let i = 0;i < els.length;i++){
+            if (els[i].getAttribute('data-products').includes(',')){
+              const products = els[i].getAttribute('data-products').split(',')
+              for(let j = 0;j < products.length;j++){
+                this.products.push(products[j])
+              }
+            }
+            else{
+            this.products.push(els[i].getAttribute('data-products'))
+            }
+          }
+          const anchor = this.main_form.querySelector('[data-recommended-button]')
+          anchor.setAttribute('href',this.getRecommendedUrl())
+        },
+        setPage( userInteraction = false ){
+          this.main_form.querySelectorAll('[data-block]').forEach(node=>node.classList.add('hidden'))
+          this.main_form.querySelector('[data-block="'+this.page+'"]').classList.remove('hidden')
+          this.main_form.querySelector('[data-next]').classList.remove('hidden')
+          this.main_form.querySelector('[data-next]').innerHTML = 'Next'
+          this.main_form.querySelector('[data-back]').classList.remove('hidden')
+          this.main_form.querySelector('[data-start-over]').classList.add('hidden')
+          this.main_form.querySelector('[data-advert]').classList.add('hidden')
+          this.main_form.querySelector('[data-buttons-wrapper]').classList.remove('justify-end')
+          this.main_form.querySelector('[data-buttons-wrapper]').classList.add('justify-between')
+          if(this.page == 0){
+            this.main_form.querySelector('[data-back]').classList.add('hidden')
+            this.main_form.querySelector('[data-start-over]').classList.add('hidden')
+            this.main_form.querySelector('[data-buttons-wrapper]').classList.remove('justify-between')
+            this.main_form.querySelector('[data-buttons-wrapper]').classList.add('justify-end')
+            this.main_form.querySelector('[data-next]').innerHTML = 'Get Started'
+          }
+          if(this.page == this.last_page-1){
+            this.completed = Date.now()
+            this.main_form.querySelector('[data-advert]').classList.remove('hidden')
+            this.main_form.querySelector('[data-start-over]').classList.remove('hidden')
+            this.main_form.querySelector('[data-next]').classList.add('hidden')
+          }
+          localStorage.setItem('supplement_finder_'+this.version,JSON.stringify(this.generateEventData()))
+          localStorage.setItem('supplement_finder_page_'+this.version,this.page)
+          this.main_form.querySelector('[data-scroll]').scrollTop = 0
+          this.nextButtonValidation()
+
+          // Submit form data if you are logged in
+          if ( userInteraction && !this.formSubmitted && this.is_customer == true && this.page == ( this.last_page - 1 ) ) {
+            this.submitFormData();
+            console.log('LAST PAGE SUBMITTING FORM');
+          }
+          console.log('THIS.IS_CUSTOMER: ', this.is_customer);
+          
+        },
+        generateEventData(){
+          var form_data = new FormData(this.main_form)
+          var data = {
+            qId: this.qId,
+            pageviewid: this.pvid,
+            completed: this.completed,
+            customerid: this.customer,
+            questions: {
+              issues: {
+              }
+            },
+            recommendations: {
+            },
+            url: this.getRecommendedUrl()
+          }
+          for (const key of form_data.keys()) {
+            var value = form_data.getAll(key)
+            var is_checkbox = this.main_form.querySelector('[name="'+key+'"]').getAttribute('type') == 'checkbox'
+            if(value.length == 1 && is_checkbox == false){
+              value = value[0]
+            }
+            if(is_checkbox == false){
+              data.questions[key] = value
+            }
+            else{
+              data.questions.issues[key] = value
+            }
+          }
+          var filter_products = this.products.filter(n => n!=''&&n!=null)
+          var total = filter_products.length+0.0
+          for(var i = 0;i < filter_products.length;i++){
+            data.recommendations[filter_products[i]] = data.recommendations[filter_products[i]] ?? 0.0
+            data.recommendations[filter_products[i]] += 1.0
+          }
+          var keys = Object.keys(data.recommendations)
+          for(var i = 0;i < keys.length;i++){
+            data.recommendations[keys[i]] = Math.round((data.recommendations[keys[i]]/total)*100.0)
+          }
+          return data
+        }
+      }
+      window.supplement_finder_data.init()
+    }
+    document.addEventListener('shopify:section:load',()=>{
+      start()
+    })
+    start()
+  </script>
+{% comment %} {% endif %} {% endcomment %}
+
+{% schema %}
+{
+  "name": "Supplement Finder",
+  "tag": "section",
+  "class": "supplement-finder",
+  "settings": [
+    {
+      "id": "heading",
+      "label": "Heading",
+      "type": "textarea"
+    },
+    {
+      "id": "description",
+      "label": "Description",
+      "type": "textarea"
+    },
+    {
+      "id": "submit_endpoint",
+      "label": "Submit endpoint",
+      "type": "text"
+    },
+    {
+      "id": "recommended_url",
+      "label": "Recommended URL base",
+      "type": "text"
+    },
+    {
+      "id": "advert_title_1",
+      "label": "Advert Title Top",
+      "type": "text"
+    },
+    {
+      "id": "advert_title_2",
+      "label": "Advert Title Bottom",
+      "type": "text"
+    },
+    {
+      "id": "advert_text",
+      "label": "Advert Text",
+      "type": "textarea"
+    },
+    {
+      "id": "advert_button_url",
+      "label": "Advert Button URL",
+      "type": "text"
+    },
+    {
+      "id": "advert_button_text",
+      "label": "Advert Button Text",
+      "type": "text"
+    },
+    {
+      "type": "image_picker",
+      "id": "advert_image",
+      "label": "Advert Image"
+    },
+    {
+      "type": "text",
+      "id": "version",
+      "label": "Version",
+      "default": "1",
+      "info": "Forces clients to clear the storage if their are changes to the questions or structure"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text_page",
+      "name": "Text page",
+      "settings": [
+        {
+          "id": "content",
+          "label": "Content",
+          "type": "richtext"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "name": "Answer List",
+      "settings": [
+        {
+          "id": "question",
+          "label": "Title",
+          "type": "textarea"
+        },
+        {
+          "id": "description",
+          "label": "Description",
+          "type": "textarea"
+        },
+        {
+          "type": "image_picker",
+          "id": "icon",
+          "label": "Icon"
+        },
+        {
+          "id": "handles",
+          "label": "Answer Meta Object Fields",
+          "type": "textarea",
+          "info": "A field meta object with answers needed, can be multiple split by commas"
+        }
+      ]
+    },
+    {
+      "type": "list_type",
+      "name": "List with type in answer",
+      "settings": [
+        {
+          "id": "question",
+          "label": "Title",
+          "type": "textarea"
+        },
+        {
+          "id": "description",
+          "label": "Description",
+          "type": "textarea"
+        },
+        {
+          "id": "type_in_question",
+          "label": "Type In Question",
+          "type": "textarea",
+          "info": "Only needed if the above type is Answer List with type in section"
+        },
+        {
+          "id": "type_in_field",
+          "label": "Type In Field",
+          "type": "text",
+          "info": "Only needed if the above type is Answer List with type in section"
+        },
+        {
+          "id": "type_in_extra_attribs",
+          "label": "Type In Extra Attribs",
+          "type": "textarea"
+        },
+        {
+          "id": "handles",
+          "label": "Answer Meta Object Fields",
+          "type": "textarea",
+          "info": "A field meta object with answers needed, can be multiple split by commas"
+        }
+      ]
+    },
+    {
+      "type": "icons",
+      "name": "Multi-select icons",
+      "settings": [
+        {
+          "id": "question",
+          "label": "Title",
+          "type": "textarea"
+        },
+        {
+          "id": "description",
+          "label": "Description",
+          "type": "textarea"
+        },
+        {
+          "id": "handles",
+          "label": "Answer Meta Object Fields",
+          "type": "textarea",
+          "info": "A field meta object with answers needed, can be multiple split by commas"
+        }
+      ]
+    },
+    {
+      "type": "endpage",
+      "name": "Final Stage",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "id": "title",
+          "label": "Title",
+          "type": "textarea"
+        },
+        {
+          "id": "description",
+          "label": "Description",
+          "type": "textarea"
+        },
+        {
+          "id": "button_text",
+          "label": "Button Text",
+          "type": "text"
+        },
+        {
+          "id": "email_heading",
+          "label": "Email Heading",
+          "type": "text",
+          "default": "Email recommendations"
+        },
+        {
+          "id": "email_description",
+          "label": "Email description",
+          "type": "text",
+          "default": "Enter your email below to receive your recommendations straight to your inbox."
+        },
+        {
+          "id": "email_after",
+          "label": "Email after field",
+          "type": "inline_richtext",
+          "default": "Have a question? Email our nutritionists at <a href=\"mailto:team@drvegan.com\">team@drvegan.com</a> and they'll be delighted to help."
+        },
+        {
+          "id": "email_terms",
+          "label": "Email terms",
+          "type": "text",
+          "default": "By entering my email I agree to receive email communication from DR.VEGAN with nutrition advice and offers."
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Supplement Finder",
+      "category": "Brand"
+    }
+  ]
+}
+{% endschema %}

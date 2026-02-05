@@ -1,0 +1,186 @@
+{% assign active_tags = request.path | split: '/tagged/' | last | split: '+' %}
+
+{% if blog.all_tags.size > 0 %}
+  <div class="max-lg:hidden max-w-6xl 2xl:max-w-7xl  mx-auto py-6 flex flex-col items-center gap-6">
+    <h1>{{ blog.title }}</h1>
+    {% if blog.all_tags.size > 0 %}
+      <div class="flex flex-wrap items-center gap-2.5 max-w-6xl 2xl:max-w-7xl  mx-auto justify-center">
+        {%- for tag in blog.all_tags -%}
+          {% assign tag_handle = tag | handleize %}
+          {%- capture link_to_remove_tag -%}
+                {%- assign url = tag | link_to_remove_tag: tag -%}
+                {{- url | remove: '<a href="' | split: '"' | first -}}
+              {%- endcapture -%}
+          {% comment %} {%- assign link_to_add = tag | link_to_add: tag -%} {% endcomment %}
+
+          <span
+            {% if active_tags contains tag_handle %}
+              data-active
+            {% endif %}
+            class="whitespace-nowrap data-[active]:bg-gray-100 rounded-full border border-gray-200 *:has-[a]:px-3 *:has-[a]:py-1.5 text-sm font-medium *:has-[a]:inline-flex *:has-[a]:items-center"
+          >
+            {% if active_tags contains tag_handle %}
+              <a href="{{- link_to_remove_tag -}}">
+                <span class="">{{ tag }}</span>
+                <span
+                  class="flex-shrink-0 ml-1 -my-1 -mr-1 size-5 rounded-full grid place-items-center text-gray-400 hover:bg-gray-200 hover:text-gray-500"
+                >
+                  <svg class="size-2" stroke="currentColor" fill="none" viewBox="0 0 8 8">
+                    <path stroke-linecap="round" stroke-width="1.5" d="M1 1l6 6m0-6L1 7"></path>
+                  </svg>
+                </span>
+              </a>
+            {% else %}
+              {{ tag | link_to_add_tag: tag }}
+            {% endif %}
+          </span>
+        {%- endfor -%}
+      </div>
+    {% endif %}
+  </div>
+  <details
+    class="group max-lg:block hidden py-6"
+  >
+    <summary
+      class="list-none max-w-6xl 2xl:max-w-7xl  mx-auto after:!content-none"
+    >
+      <h2 class="max-sm:px-4 flex items-center justify-center gap-3 blog-main-heading">
+        {{ blog.title -}}
+        {% render 'icon-chevron-down', classes: 'size-5 text-gray-700 group-open:rotate-180' %}
+      </h2>
+      {%- if blog.all_tags.size > 0 -%}
+        <div class="empty:hidden flex group-open:hidden items-center justify-center flex-wrap gap-2.5 overflow-hidden max-lg:scroll-ps-4 max-lg:p-4">
+          {%- for tag in blog.all_tags -%}
+            {%- assign tag_handle = tag | handleize -%}
+            {%- capture link_to_remove_tag -%}
+              {%- assign url = tag | link_to_remove_tag: tag -%}
+              {{- url | remove: '<a href="' | split: '"' | first -}}
+            {%- endcapture -%}
+            {%- if active_tags contains tag_handle -%}
+              <span
+                data-active
+                class="empty:hidden whitespace-nowrap data-[active]:bg-gray-100 rounded-full border border-gray-200 *:has-[a]:px-3 *:has-[a]:py-1.5 text-sm font-medium *:has-[a]:inline-flex *:has-[a]:items-center"
+              >
+                <a href="{{- link_to_remove_tag -}}">
+                  <span class="">{{- tag -}}</span>
+                  <span class="flex-shrink-0 ml-1 -my-1 -mr-1 size-5 rounded-full grid place-items-center text-gray-400 hover:bg-gray-200 hover:text-gray-500">
+                    <svg class="size-2" stroke="currentColor" fill="none" viewBox="0 0 8 8">
+                      <path stroke-linecap="round" stroke-width="1.5" d="M1 1l6 6m0-6L1 7"></path>
+                    </svg>
+                  </span>
+                </a>
+              </span>
+            {%- endif -%}
+          {%- endfor -%}
+        </div>
+      {%- endif -%}
+    </summary>
+    <div class="flex flex-wrap gap-2.5 items-center justify-center p-4 max-sm:pb-0 bg-white">
+      {%- for tag in blog.all_tags -%}
+        {% assign tag_handle = tag | handleize %}
+        {%- capture link_to_remove_tag -%}
+              {%- assign url = tag | link_to_remove_tag: tag -%}
+              {{- url | remove: '<a href="' | split: '"' | first -}}
+            {%- endcapture -%}
+        {% comment %} {%- assign link_to_add = tag | link_to_add: tag -%} {% endcomment %}
+
+        <span
+          {% if active_tags contains tag_handle %}
+            data-active
+          {% endif %}
+          class="whitespace-nowrap data-[active]:bg-gray-100 data-[active]:order-first rounded-full border border-gray-200 *:has-[a]:px-3 *:has-[a]:py-1.5 text-sm font-medium *:has-[a]:inline-flex *:has-[a]:items-center"
+        >
+          {% if active_tags contains tag_handle %}
+            <a href="{{- link_to_remove_tag -}}">
+              <span class="">{{ tag }}</span>
+              <span
+                class="flex-shrink-0 ml-1 -my-1 -mr-1 size-5 rounded-full grid place-items-center text-gray-400 hover:bg-gray-200 hover:text-gray-500"
+              >
+                <svg class="size-2" stroke="currentColor" fill="none" viewBox="0 0 8 8">
+                  <path stroke-linecap="round" stroke-width="1.5" d="M1 1l6 6m0-6L1 7"></path>
+                </svg>
+              </span>
+            </a>
+          {% else %}
+            {{ tag | link_to_add_tag: tag }}
+          {% endif %}
+        </span>
+      {%- endfor -%}
+    </div>
+  </details>
+{% endif %}
+
+{% if blog.articles.size > 0 %}
+  {%- paginate blog.articles by 50 -%}
+
+  <div id="articles-pagination"
+       data-next-url="{{ paginate.next.url }}"
+       data-current="{{ paginate.current_page }}"
+       data-pages="{{ paginate.pages }}">
+
+    <articles-grid class="articles-grid group max-w-6xl 2xl:max-w-7xl mx-auto grid gap-4 md:grid-cols-2 lg:grid-cols-3 max-xl:px-4">
+
+      {% for article in blog.articles %}
+        {% render 'article-card', article: article, index: forloop.index %}
+      {% endfor %}
+
+    </articles-grid>
+
+    {% if paginate.next %}
+      <div class="blog-loader flex justify-center py-12">
+        <span class="loader">Loading…</span>
+      </div>
+    {% endif %}
+
+  </div>
+
+  {%- endpaginate -%}
+
+{% else %}
+  <div class="max-w-6xl 2xl:max-w-7xl  mx-auto mb-4 p-16 grid place-items-center gap-4 border-2 border-dashed rounded-sm">
+    {% render 'icon-funnel', classes: 'size-16 text-gray-500' %}
+    <p>No articles found. Reset your filters.</p>
+  </div>
+{% endif %}
+{% comment %}
+<script>
+ document.addEventListener('DOMContentLoaded', () => {
+      class BlogTags extends HTMLElement {
+        constructor() {
+          super();
+          this.tags = [];
+          this.url = new URL(window.location.href);
+          this.timeout = null;
+        }
+
+        connectedCallback() {
+          this.tags = this.querySelectorAll(".articles-grid a"); // Reinitialize tags after element is connected
+          if (this.tags.length > 0) {
+            this.tags.forEach(tag => {
+              tag.addEventListener("click", event => {
+                this.handleChange(event);
+              });
+            });
+          } else {
+            console.warn('No articles found. Reset your filters.');
+          }
+        }
+
+        handleChange(event) {
+          console.log(event.target.innerText); // Log the inner text of the clicked button
+        }
+      }
+
+      customElements.define("blog-tags", BlogTags);
+    });
+</script>
+{% endcomment %}
+  <script src="{{ 'blog-tags.js' | asset_url }}" defer></script>
+
+{% schema %}
+{
+  "name": "Blog Template",
+  "tag": "section",
+  "settings": []
+}
+{% endschema %}

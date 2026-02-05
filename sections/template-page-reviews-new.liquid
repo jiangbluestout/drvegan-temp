@@ -1,0 +1,70 @@
+<div class="max-w-6xl 2xl:max-w-7xl  mx-auto px-4 sm:px-6 lg:px-8 grid gap-12 overflow-hidden mb-6 sm:mb-12">
+  <div class="mx-auto w-full sm:max-w-sm">
+    <div class="relative">
+      <button
+        id="reviews-select"
+        type="button"
+        class="relative w-full cursor-default bg-white py-1.5 pl-3 pr-10 text-left text-gray-900 ring-1 ring-inset ring-gray-200 focus:outline-none focus:ring-2 focus:ring-teal sm:text-sm sm:leading-6"
+        aria-haspopup="listbox"
+        aria-expanded="true"
+        aria-labelledby="listbox-label"
+      >
+        <span class="block truncate text-gray-400 pointer-events-none">Select a product</span>
+        <span class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-2">
+          <svg class="h-5 w-5 text-gray-400" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+            <path fill-rule="evenodd" d="M10 3a.75.75 0 01.55.24l3.25 3.5a.75.75 0 11-1.1 1.02L10 4.852 7.3 7.76a.75.75 0 01-1.1-1.02l3.25-3.5A.75.75 0 0110 3zm-3.76 9.2a.75.75 0 011.06.04l2.7 2.908 2.7-2.908a.75.75 0 111.1 1.02l-3.25 3.5a.75.75 0 01-1.1 0l-3.25-3.5a.75.75 0 01.04-1.06z" clip-rule="evenodd" />
+          </svg>
+        </span>
+      </button>
+      <span id="clear-all" class="absolute inset-y-0 right-8 hidden items-center px-2 cursor-pointer">
+        {% render 'icon-x', classes: 'h-5 w-5 text-gray-400' %}
+      </span>
+      <ul
+        id="reviews-ul"
+        class="invisible pointer-events-none data-[active='true']:visible data-[active='true']:pointer-events-auto ml-0 absolute z-10 mt-1 max-h-60 w-full overflow-auto bg-white py-1 text-base shadow-lg ring-1 ring-black ring-opacity-5 focus:outline-none sm:text-sm"
+        tabindex="-1"
+        role="listbox"
+        aria-labelledby="listbox-label"
+        aria-activedescendant="listbox-option-3"
+      >
+        {%- for product in collections.reviews.products -%}
+          <li
+            class="text-gray-900 relative cursor-pointer hover:bg-gray-100 py-2 px-2"
+            id="listbox-option-0"
+            role="option"
+          >
+            {{ product.title | replace: '®', '<sup>&reg;</sup>' }}
+          </li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+  {%- for product in collections.reviews.products -%}
+    {% assign testimonials = product.metafields.product_metafields.testimonials.value %}
+    {% paginate testimonials by 50 %}
+      {% assign pages = paginate.pages %}
+    {% endpaginate %}
+
+    <product-review data-handle="{{ product.handle }}" data-pages="{{ pages }}" data-modal-open="false">
+      <h2 class="text-2xl text-center -tracking-wide font-bold text-gray-900">
+        {{ product.title | replace: '®', '<sup>&reg;</sup>' }}
+      </h2>
+      <button data-show-modal class="text-sm text-teal mx-auto w-max block">
+        {{- testimonials.count | default: 0 | prepend: 'Read all ' | append: ' reviews' }}
+      </button>
+      <div class="grid lg:grid-cols-4 gap-4 overflow-hidden mt-4 relative">
+        {% for testimonial in testimonials limit: 4 %}
+          <blockquote class="flex flex-col gap-3 items-center {% if forloop.last %}max-xl:hidden{% endif %} text-center">
+            {% render 'icon-blockquote', classes: 'flex-shrink-0 text-gray-300 size-4 mx-auto' %}
+            <p class="text-center text-balance font-light">{{ testimonial.description }}</p>
+            {% render 'rating', stars: testimonial.rating %}
+            <cite class="block font-medium not-italic text-sm text-gray-700 ">
+              {{- testimonial.author -}}
+            </cite>
+          </blockquote>
+        {% endfor %}
+      </div>
+    </product-review>
+  {%- endfor -%}
+  {% comment %} <p id="search-empty" class="hidden">No product reviews found.</p> {% endcomment %}
+</div>

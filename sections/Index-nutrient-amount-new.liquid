@@ -1,0 +1,135 @@
+{{ 'Index-nutrient-amount-new.css' | asset_url | stylesheet_tag }}
+
+{%- if product.metafields.custom.nutrient_amount_selection != blank or product.metafields.custom.nutrient_amount_heading != blank -%}
+
+<div class="Index_nutrient_amount_main_new">
+  <div class="page-width">
+    <div class="Index_nutrient_amount_main_background_color" style="background-color: {{ section.settings.bg-color }};">
+     
+      {%- if product.metafields.custom.nutrient_amount_heading != blank  -%}
+        <div class="Index_nutrient_amount_main_heading">
+          <h2 class="Index_nutrient_amount_heading">{{ product.metafields.custom.nutrient_amount_heading }}</h2>
+        </div>
+      {%- endif -%}
+
+      {%- if product.metafields.custom.nutrient_amount_selection.value != blank -%}
+
+        {% assign lengthcount = 0 %}
+        {%- for nutrient_amount_selection in product.metafields.custom.nutrient_amount_selection.value -%}
+          {% assign lengthcount = forloop.length %}
+          {% break %}
+        {% endfor %}
+        
+        {% if lengthcount <= 1 %}
+          {% assign tab_length = 0 %}
+        {% endif %}
+        
+        
+        <div class="Index_nutrient_amount_main_details">
+              <div class="Index_nutrient_amount_main_dropdown {% if tab_length == 0 %}hidden{% endif %}">
+                <select id="Index_nutrient_amount_drop" class="Index_nutrient_amount_tabs_mobile_dropdown">
+                 {%- for nutrient_amount_selection in product.metafields.custom.nutrient_amount_selection.value -%}
+                    <option value="tab_{{ nutrient_amount_selection.tab_name | handle }}">{{ nutrient_amount_selection.tab_name }}</option>
+                  {% endfor %}
+                </select>
+              </div>
+              
+                <ul id="Index_nutrient_amount_tabs-nav" class="Index_nutrient_amount_main_tab_flex Index_nutrient_amount_tabs_desktop_tab_slider">
+                  {%- for nutrient_amount_selection in product.metafields.custom.nutrient_amount_selection.value -%}
+                    {% if forloop.length > 1 %}
+                    <li style="list-style-type: none;" data-tab="#tab_{{ nutrient_amount_selection.tab_name | handle }}"><a class="Index_nutrient_amount_main_tab_main" href="javascript:void(0);">{{ nutrient_amount_selection.tab_name }}</a></li>
+                    {% comment %}
+                    <li style="list-style-type: none;"><a class="Index_nutrient_amount_main_tab_main" href="#tab_{{ nutrient_amount_selection.tab_name | handle }}">{{ nutrient_amount_selection.tab_name }}</a></li>
+                    {% endcomment %}
+                    {% endif %}
+                    {% endfor %}
+                </ul> 
+            
+                <div id="Index_nutrient_amount_tabs-content" class="Index_nutrient_amount_tabs-content">
+                   {%- for nutrient_amount_selection in product.metafields.custom.nutrient_amount_selection.value -%}
+                     <div id="tab_{{ nutrient_amount_selection.tab_name | handle }}" class="Index_nutrient_amount_tab-content Index_nutrient_amount_inner_drop">
+          
+                        <div class="Index_nutrient_amount_main_progress_bar_details_1">
+                          {%- if nutrient_amount_selection.progress_bar_detail_1 != blank  -%}
+                            <div class="Index_nutrient_amount_main_progress_bar_details_description">
+                              {{ nutrient_amount_selection.progress_bar_detail_1 | metafield_tag }}
+                            </div>
+                          {%- endif -%}
+                          
+                          {%- if nutrient_amount_selection.progress_bar_inner_detail_1 != blank  -%}
+                            <div class="Index_nutrient_amount_main_progress_bar_inner_progress" style="">
+                            	<div class="Index_nutrient_amount_main_progress_bar_inner_bar" style="width:{{ nutrient_amount_selection.progress_bar_width_1 }}%;background-color: {{ nutrient_amount_selection.progress_bar_color_1 }}">
+                                <div class="Index_nutrient_amount_main_progress_bar_inner_bar_flex">
+                                  <div class="Index_nutrient_amount_main_progress_bar_inner_bar_text_percent">
+                                    <p class="Index_nutrient_amount_main_progress_bar_inner_percent">{{ nutrient_amount_selection.progress_bar_inner_detail_1 }}</p>
+                                  </div>
+                                </div>
+                            	</div>
+                            </div>
+                          {%- endif -%}
+                        </div>
+            
+                        <div class="Index_nutrient_amount_main_progress_bar_details_2">
+                          {%- if nutrient_amount_selection.progress_bar_detail_2 != blank  -%}
+                            <div class="Index_nutrient_amount_main_progress_bar_details_description">
+                              {{ nutrient_amount_selection.progress_bar_detail_2 | metafield_tag }}
+                            </div>
+                          {%- endif -%}
+                          
+                          {%- if nutrient_amount_selection.progress_bar_inner_detail_2 != blank  -%}
+                            <div class="Index_nutrient_amount_main_progress_bar_inner_progress" style="">
+                            	<div class="Index_nutrient_amount_main_progress_bar_inner_bar" style="width:{{ nutrient_amount_selection.progress_bar_width_2 }}%;background-color: {{ nutrient_amount_selection.progress_bar_color_2 }}">
+      
+                                <div class="Index_nutrient_amount_main_progress_bar_inner_bar_flex">
+                                  <div class="Index_nutrient_amount_main_progress_bar_inner_bar_text_percent">
+                                    <p class="Index_nutrient_amount_main_progress_bar_inner_percent">{{ nutrient_amount_selection.progress_bar_inner_detail_2 }}</p>
+                                  </div>
+                                  
+                                  {%- if nutrient_amount_selection.progress_bar_logo_2 != blank  -%}
+                                    <div class="Index_nutrient_amount_main_progress_bar_logo_2">
+                                     <img src="{{ nutrient_amount_selection.progress_bar_logo_2 | img_url: 'master' }}">
+                                    </div>
+                                  {%- endif -%}
+                                </div>
+                            	</div>
+                            </div>
+                          {%- endif -%}
+                        </div>
+            
+                        <div class="Index_nutrient_amount_main_bottom_main">
+                          <div class="Index_nutrient_amount_main_bottom_description">
+                            {{ nutrient_amount_selection.tab_bottom_description | metafield_text }}
+                          </div> 
+                        </div>
+                        
+                      </div>
+                   {% endfor %}
+                </div> <!-- END tabs-content -->
+        
+            </div>
+          {% endif %}
+
+    </div>
+  </div>
+</div>
+
+{%- endif -%}
+   
+{% schema %}
+  {
+    "name": "Index Nutrient Amount",
+    "settings": [
+      {
+        "type": "color",
+        "id": "bg-color",
+        "label": "Background Color",
+        "default": "#F9FAFB"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Index Nutrient Amount"
+      }
+    ]
+  }
+{% endschema %}

@@ -1,0 +1,131 @@
+{
+  "sections": {
+    "collection-hero": {
+      "type": "collection-hero",
+      "settings": {
+        "background_color": "#ffffff"
+      }
+    },
+    "product-features": {
+      "type": "product-features",
+      "settings": {
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background_color": "#ffffff"
+      }
+    },
+    "1729081752ddff4387": {
+      "type": "apps",
+      "settings": {}
+    },
+    "product-grid": {
+      "type": "product-grid",
+      "disabled": true,
+      "settings": {}
+    },
+    "custom-collection-product-grid": {
+      "type": "custom-collection-product-grid",
+      "settings": {}
+    },
+    "media_logos_ydrzm8": {
+      "type": "media-logos",
+      "blocks": {
+        "logo_YnVAta": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/bella_media_logos.png",
+            "content": "\"Best supplements we've come across.\""
+          }
+        },
+        "logo_BFD39h": {
+          "type": "logo",
+          "disabled": true,
+          "settings": {
+            "image": "shopify:\/\/shop_images\/glamour_media_logos.png",
+            "content": "\"Best probiotic for relieving IBS.\""
+          }
+        },
+        "logo_BbyQE6": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/closer_media_logos.png",
+            "content": "\"Noticed a real difference after a couple of weeks.\""
+          }
+        },
+        "logo_xFVXB4": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/yours_media_logos.png",
+            "content": "\"DR.VEGAN is known for its range of high-quality supplements.\""
+          }
+        }
+      },
+      "block_order": [
+        "logo_YnVAta",
+        "logo_BFD39h",
+        "logo_BbyQE6",
+        "logo_xFVXB4"
+      ],
+      "settings": {
+        "title": "",
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 48,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background_color": "#ffffff"
+      }
+    },
+    "custom_html_gxFy8f": {
+      "type": "custom-html",
+      "disabled": true,
+      "settings": {
+        "custom_html": "<!-- TrustBox widget - Mini Carousel -->\n<div class=\"trustpilot-widget\" data-locale=\"en-GB\" data-template-id=\"539ad0ffdec7e10e686debd7\" data-businessunit-id=\"5eac057295915b000184274f\" data-style-height=\"350px\" data-style-width=\"100%\" data-tags=\"SelectedReview\" data-review-languages=\"en\">\n  <a href=\"https:\/\/uk.trustpilot.com\/review\/drvegan.com\" target=\"_blank\" rel=\"noopener\">Trustpilot<\/a>\n<\/div>\n<!-- End TrustBox widget -->",
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 16,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 16,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 16,
+        "background": "#ffffff"
+      }
+    },
+    "1658405959dfa4839d": {
+      "type": "apps",
+      "settings": {}
+    }
+  },
+  "order": [
+    "collection-hero",
+    "product-features",
+    "1729081752ddff4387",
+    "product-grid",
+    "custom-collection-product-grid",
+    "media_logos_ydrzm8",
+    "custom_html_gxFy8f",
+    "1658405959dfa4839d"
+  ]
+}

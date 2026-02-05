@@ -1,0 +1,112 @@
+{% unless product.metafields.custom.hidden_from_store %}
+  {%- liquid
+    assign stars = product.metafields.product_metafields.rating
+    assign reviews_count = product.metafields.product_metafields.reviews_count | default: '0'
+    assign product_selected_or_first_available_selling_plan_allocation_price = product.selected_or_first_available_selling_plan_allocation.price | money
+    assign product_price = product.price | money
+    assign product_price_min = product.price_min | money
+    assign product_price_max = product.price_max | money
+  -%}
+  <product-card
+    data-product="{{- product.handle -}}"
+    data-product-id="{{ product.id }}"
+    class="product-card-items product-card {{ classes | default: '' -}} "
+    data-variant-id="{% if product.selected_or_first_available_variant.available %}{{ product.selected_or_first_available_variant.id }}{% endif %}"
+  >
+    <a href="{{- product.url -}}" class="col-span-full flex flex-col space-y-2 !no-underline">
+      <h4 class="text-balance !no-underline">{{- product.title | replace: '®', '<sup>®</sup>' -}}</h4>
+      
+      <div class="-mt-px flex items-stretch gap-1.5">
+        {%- if stars -%}
+          
+          {%- render 'rating', stars: stars, classes: 'size-4 text-teal' -%}
+          
+          {% comment %}
+          {%- render 'trustpilot-rating', stars: stars, classes: 'size-4 text-teal fill-grey' -%}
+          {% endcomment %}
+          <span class="pt-px text-sm leading-none">{{- reviews_count | prepend: '(' | append: ')' -}}</span>
+        {%- else -%}
+          <span class="leading-none">&nbsp;</span>
+        {%- endif -%}
+      </div>
+    </a>
+    
+    <div class="flex flex-1 flex-col items-start justify-start">
+      <a
+        href="{{- product.url -}}"
+        class="h-full text-balance pr-3 pt-3 text-gray-700 !no-underline max-[376px]:text-sm"
+      >
+        {{-
+          product.metafields.product_metafields.product_card_one_liner
+          | default: product.description
+          | strip_html
+          | truncatewords: 20, '...'
+          | replace: '®', '<sup>®</sup>'
+        -}}
+      </a>
+
+      <button
+        type="button"
+        data-action="open-dialog"
+        class="product-card-button  mt-4 whitespace-nowrap"
+      >
+        {%- render 'icon-shopping-bag', classes: 'shrink-0 size-5 text-gray-700 -mt-0.5' -%}
+        {%- if product.selected_or_first_available_selling_plan_allocation != blank -%}
+          <p class="h5">
+            {{-
+              product_selected_or_first_available_selling_plan_allocation_price
+              | append: ' — '
+              | append: product_price
+            -}}
+          </p>
+        {%- elsif product.has_only_default_variant == false -%}
+          <p class="h5">
+            {{- product_price_min | append: ' — ' | append: product_price_max -}}
+          </p>
+        {%- else -%}
+          <p class="h5">{{- product.price | money -}}</p>
+        {%- endif -%}
+      </button>
+    </div>
+    <a
+      href="{{- product.url -}}"
+      class="md:48 -mt-5 grid w-40 shrink-0 place-items-start justify-center max-[400px]:-ml-5 max-[400px]:w-36"
+    >
+      {{-
+        product.featured_image
+        | image_url: width: 320
+        | image_tag: class: 'aspect-square object-cover object-center'
+      -}}
+    </a>
+    <product-dialog
+      class="product-dialog"
+    >
+      <div data-product-dialog-content class="grid size-full place-items-center">
+        <div class="flex gap-1.5 p-12">
+          <svg
+            class="size-5 animate-spin text-teal"
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            width="24"
+            height="24"
+          >
+            <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+            <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+          </svg>
+          <span class="text-sm font-medium">Loading...</span>
+        </div>
+      </div>
+      <button
+        data-action="close-dialog"
+        type="button"
+        class="group absolute right-6 top-6 -m-3 rounded-full p-3 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-teal"
+      >
+        {%- render 'icon-x', classes: 'size-5 pointer-events-none text-gray-700 group-hover:text-black' -%}
+      </button>
+    </product-dialog>
+
+  </product-card>
+{% endunless %}
+
+        

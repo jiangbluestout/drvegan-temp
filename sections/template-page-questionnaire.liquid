@@ -1,0 +1,105 @@
+{{ 'questionnaire.css' | asset_url | stylesheet_tag }}
+<div id="cf-loading" class="flex items-center justify-center">
+  <div class="inline-flex items-center px-4 py-2 font-semibold leading-6 text-sm text-teal transition ease-in-out duration-150">
+    <svg class="animate-spin -ml-1 mr-3 h-5 w-5 text-teal" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+      <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+      <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+    </svg>
+    Loading...
+  </div>
+</div>
+{% comment %}
+  {% render "customer-fields", form_id: "3JtdBW" %}
+  <form data-cf-form="3JtdBW"></form>
+  <form data-cf-form="OLtYR7"></form>
+{% endcomment %}
+
+<style>
+  progress {
+    position: fixed;
+    top: 89px;
+    left: 0;
+    right: 0;
+  }
+
+  .cf-field progress[value]::-moz-progress-bar { 
+    background-color: #00909D; 
+  }
+  .cf-field progress[value]::-webkit-progress-value { 
+    background-color: #00909D; 
+  }
+  .cf-field progress::-webkit-progress-bar { 
+    background-color: #E5E7EB; 
+  }
+  .cf-field input[type=checkbox] {
+    border: 1px solid #E5E7EB; //bg-gray-200
+  }
+</style>
+
+{% liquid
+  assign country = localization.country.iso_code
+  if country == 'GB'
+    assign form_id = '3JtdBW'
+  elsif country == 'US'
+    assign form_id = 'OLtYR7'
+  else 
+    assign form_id = '3JtdBW'
+  endif
+%}
+
+<script>
+  const formId = {{ form_id | json }};
+  const form = document.querySelector(`form[data-cf-form="${formId}"]`);
+  const loading = document.getElementById('cf-loading')
+  form.style.display = 'none'
+  
+  CF.ready(function() {
+    // First step hide "Next" button since there's a custom button implemented.
+
+    if (CF.customer.id === null) {
+    	document.querySelector('.cf-form-actions').style.display = "none";
+    
+      const btn_next = document.querySelector('#step-1-next');
+      btn_next?.addEventListener("click", function(){
+        form.cfForm.goToStep(1);
+        document.querySelector('.cf-form-actions').style.display = "flex";
+      });
+    
+      form.addEventListener('cf:step_changed', function(event) {
+        if(event.detail.toIndex === 0) { 
+            document.querySelector('.cf-form-actions').style.display = "none";
+          } else {
+            document.querySelector('.cf-form-actions').style.display = "flex";
+        }
+        const btn_next = document.querySelector('#step-1-next');
+        btn_next?.addEventListener("click", function(event){
+          form.cfForm.goToStep(1);
+        });
+      });
+    }
+    loading.style.display = 'none'
+    form.style.display = 'flex'
+  });
+</script>
+
+<script>
+function updateSignInLink() {
+  const el = document.querySelector('a.signin[href="/account/login"]');
+  if (el) {
+    el.href = "/account/login?return_url=/pages/cf";
+    return;
+  }
+  setTimeout(updateSignInLink, 300);
+}
+updateSignInLink();
+</script>
+
+{% schema %}
+{
+  "name": "Questionnaire template",
+  "class": "template-section",
+  "settings": [
+
+  ]
+}
+{% endschema %}

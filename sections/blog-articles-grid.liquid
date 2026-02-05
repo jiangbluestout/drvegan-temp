@@ -1,0 +1,32 @@
+{% if blog.articles.size > 0 %}
+  {%- paginate blog.articles by 12 -%}
+    <articles-grid
+      data-pages="{{ paginate.pages }}"
+      data-loading="false"
+      class="group max-w-6xl 2xl:max-w-7xl  mx-auto grid gap-4 md:grid-cols-2 lg:grid-cols-3 max-xl:px-4"
+    >
+      {% for article in blog.articles %}
+        {% render 'article-card', article: article, index: forloop.index %}
+      {% endfor %}
+      <div class="group-data-[loading=true]:grid hidden place-items-center w-full h-full col-span-full order-last pb-4">
+        <div class="flex items-center gap-1.5">
+          <svg
+            class="animate-spin size-4 text-teal"
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+          >
+            <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+            <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+          </svg>
+          <p>Loading...</p>
+        </div>
+      </div>
+    </articles-grid>
+  {%- endpaginate -%}
+{% else %}
+  <div class="max-w-6xl 2xl:max-w-7xl  mx-auto mb-4 p-16 grid place-items-center gap-4 border-2 border-dashed rounded-sm">
+    {% render 'icon-funnel', classes: 'size-16 text-gray-500' %}
+    <p>No articles found. Reset your filters.</p>
+  </div>
+{% endif %}

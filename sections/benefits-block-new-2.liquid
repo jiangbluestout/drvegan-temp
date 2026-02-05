@@ -1,0 +1,374 @@
+
+{% assign benefits_list = section.settings.benefits_metaobject %}
+
+<section class="benefits-block-2" style="
+    margin-top: {{ section.settings.mar_top }}px;
+    margin-bottom: {{ section.settings.mar_bottom }}px;
+    padding-top: {{ section.settings.pad_top }}px;
+    padding-bottom: {{ section.settings.pad_bottom }}px;
+    ">
+  <div class="benefits-block-2__inner">
+    <div class="benefits-block-2__heading">
+      <div class="benefits-block-2__eyebrow benefits-block-2__eyebrow--bold">
+        {{ section.settings.heading }}
+      </div>
+
+      {% if section.settings.subheading != blank %}
+        <h3 class="benefits-block-2__subheading">
+          {{ section.settings.subheading }}
+        </h3>
+      {% endif %}
+
+      {% if section.settings.intro_text != blank %}
+        <p class="benefits-block-2__intro">
+          {{ section.settings.intro_text }}
+        </p>
+      {% endif %}
+    </div>
+
+    {% if benefits_list != blank %}
+      <div class="benefits-block-2__grid benefits-block-2__grid-1 benefits-dynamic-{{ benefits_list.size }}">
+        {% for benefit in benefits_list %}
+          <button class="benefits-pill" type="button" aria-expanded="false">
+
+            <div class="benefits-pill__header">
+              {% if benefit.icon %}
+                {{ benefit.icon
+                  | image_url: width: 64
+                  | image_tag: class: 'benefits-pill__icon', loading: 'lazy', alt: benefit.title
+                }}
+              {% endif %}
+
+              <span class="benefits-pill__title">
+                {{ benefit.title }}
+              </span>
+
+              <span class="benefits-pill__toggle" aria-hidden="true">
+                <span class="benefits-pill__toggle-line benefits-pill__toggle-line--horizontal"></span>
+                <span class="benefits-pill__toggle-line benefits-pill__toggle-line--vertical"></span>
+              </span>
+            </div>
+
+            {% if benefit.description %}
+              <div class="benefits-pill__content">
+                {{ benefit.description | metafield_tag }}
+              </div>
+            {% endif %}
+          </button>
+        {% endfor %}
+      </div>
+
+    {% else %}
+      <div class="benefits-block-2__grid benefits-dynamic-{{ benefits_list.size }}">
+        {% for block in section.blocks %}
+          {% if block.type == 'benefit' %}
+            <button class="benefits-pill" type="button" aria-expanded="false" {{ block.shopify_attributes }}>
+
+              <div class="benefits-pill__header">
+                {% if block.settings.icon %}
+                  {{ block.settings.icon
+                    | image_url: width: 64
+                    | image_tag: class: 'benefits-pill__icon', loading: 'lazy', alt: block.settings.title
+                  }}
+                {% endif %}
+
+                <span class="benefits-pill__title">
+                  {{ block.settings.title }}
+                </span>
+
+                <span class="benefits-pill__toggle" aria-hidden="true">
+                  <span class="benefits-pill__toggle-line benefits-pill__toggle-line--horizontal"></span>
+                  <span class="benefits-pill__toggle-line benefits-pill__toggle-line--vertical"></span>
+                </span>
+              </div>
+
+              {% if block.settings.description != blank %}
+                <div class="benefits-pill__content">
+                  {{ block.settings.description }}
+                </div>
+              {% endif %}
+            </button>
+          {% endif %}
+        {% endfor %}
+      </div>
+    {% endif %}
+
+  </div>
+
+  <style>
+    .benefits-block-2 {
+      padding: 30px 16px;
+    }
+
+    .benefits-block-2__inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      text-align: center;
+      font-family: inherit;
+    }
+
+    .benefits-block-2__heading {
+      margin-bottom: 32px;
+    }
+
+    .benefits-block-2__eyebrow--bold span {
+      font-style: italic;
+    }
+
+    @media (min-width: 768px) {
+      .benefits-block-2__eyebrow * {
+        font-size: {{ section.settings.font_size_desktop }}px;
+        line-height: 1.2;
+        margin-bottom: 5px;
+        font-weight: 500 !important;
+        color: #000;
+      }
+    }
+
+    .benefits-block-2__subheading {
+      margin-top: 10px;
+      margin-bottom: 8px;
+      font-size: 20px;
+      font-weight: 500;
+      color: #000;
+    }
+
+    .benefits-block-2__intro {
+      max-width: 520px;
+      margin: 0 auto;
+      font-size: 16px;
+      line-height: 1.5;
+      color: #4b5563;
+      font-weight: 500;
+    }
+
+    .benefits-block-2__grid {
+          display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+      margin-top: 32px;
+      {% comment %} display: grid;
+      grid-template-columns: 1fr;
+      align-items: start; {% endcomment %}
+      gap: 12px;
+      max-width: 850px;
+      margin: 0 auto;
+    }
+
+    @media (min-width: 768px) {
+      .benefits-block-2__grid {
+        {% comment %} grid-template-columns: repeat(2, minmax(0, 1fr)); {% endcomment %}
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .benefits-block-2__grid {
+        {% comment %} grid-template-columns: repeat(3, minmax(0, 1fr)); {% endcomment %}
+      }
+    }
+    .benefits-dynamic-4 .benefits-pill{
+    width:49%;
+    }
+    .benefits-pill {
+      background-color: #F1F6FC;
+      border-radius: 999px;
+      padding: 10px 18px;
+      border: none;
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      transition: box-shadow 0.2s ease, transform 0.2s ease;
+      align-self: flex-start;
+      width:32%;
+    }
+
+    .benefits-pill:focus-visible {
+      outline: 2px solid #173f72;
+      outline-offset: 2px;
+    }
+
+    .benefits-pill__header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .benefits-pill__icon {
+      width: 32px;
+      height: 32px;
+      object-fit: contain;
+    }
+
+    .benefits-pill__title {
+      flex: 1;
+      font-size: 16px;
+      font-weight: 700;
+      color: #173f72;
+    }
+
+    .benefits-pill__toggle {
+      width: 18px;
+      height: 18px;
+      min-width: 18px;
+      border-radius: 999px;
+      background-color: #c6cfdf;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      opacity: 0.6;
+    }
+
+    .benefits-pill__toggle-line {
+      position: absolute;
+      background-color: #173f72;
+      border-radius: 999px;
+    }
+
+    .benefits-pill__toggle-line--horizontal {
+      width: 8px;
+      height: 1px;
+    }
+
+    .benefits-pill__toggle-line--vertical {
+      width: 1px;
+      height: 8px;
+      transition: opacity 0.15s ease;
+    }
+
+    .benefits-pill__content {
+      display: none;
+      padding-left: 44px;
+      padding-right: 8px;
+      font-size: 16px;
+      line-height: 1.5;
+      color: #173f72;
+    }
+
+    .benefits-pill[aria-expanded="true"]{
+      border-radius: 20px;
+    }
+
+    .benefits-pill[aria-expanded="true"] .benefits-pill__content {
+      display: block;
+    }
+
+    .benefits-pill[aria-expanded="true"] .benefits-pill__toggle-line--vertical {
+      opacity: 0;
+    }
+
+    @media (max-width: 767px) {
+      .benefits-block-2__grid{
+        max-width: 100%;
+        padding: 0 15px;
+      }
+      .benefits-pill,.benefits-dynamic-4 .benefits-pill{
+        width: 100%;
+      }
+      .benefits-pill__header{
+        gap: 20px;
+      }
+      .benefits-pill__title{
+        font-size: 16px;
+      }
+      .benefits-block-2__intro{
+        max-width: 260px;
+      }
+      .benefits-block-2__eyebrow *{
+        font-size: {{ section.settings.font_size_mobile }}px;
+        margin: 0 0 30px;
+        font-weight: 500 !important;
+        
+      }
+      .benefits-block-2__eyebrow--bold span{
+        font-style: normal;
+      }
+
+    }
+  </style>
+
+  <script>
+    document.addEventListener('click', function (e) {
+      const pill = e.target.closest('.benefits-pill');
+      if (!pill) return;
+      document.querySelectorAll('.benefits-block-2 .benefits-pill[aria-expanded="true"]').forEach((el) => {
+        if (el !== pill) el.setAttribute('aria-expanded', 'false');
+      });
+
+      const isExpanded = pill.getAttribute('aria-expanded') === 'true';
+      pill.setAttribute('aria-expanded', String(!isExpanded));
+    });
+  </script>
+
+</section>
+
+{% schema %}
+{
+  "name": "Benefits block new 2",
+  "settings": [
+    {
+      "type": "metaobject_list",
+      "id": "benefits_metaobject",
+      "label": "Select benefits (metaobject list)",
+      "metaobject_type": "benefits_block_new_2"
+    },
+    {
+      "type": "richtext",
+      "id": "heading",
+      "label": "Heading"
+    },
+    {
+      "type": "text",
+      "id": "subheading",
+      "label": "Subheading"
+    },
+    {
+      "type": "range",
+      "id": "font_size_desktop",
+      "label": "Font size desktop",
+      "min": 10,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "font_size_mobile",
+      "label": "Font size mobile",
+      "min": 10,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 35
+    },
+    {
+      "type": "text",
+      "id": "intro_text",
+      "label": "Intro text"
+    },
+
+    { "type": "header", "content": "Spacing" },
+    { "type": "range", "id": "mar_top", "label": "Margin top", "min": 0, "max": 120, "step": 2, "default": 0 },
+    { "type": "range", "id": "mar_bottom", "label": "Margin bottom", "min": 0, "max": 120, "step": 2, "default": 0 },
+    { "type": "range", "id": "pad_top", "label": "Padding top", "min": 0, "max": 120, "step": 2, "default": 0 },
+    { "type": "range", "id": "pad_bottom", "label": "Padding bottom", "min": 0, "max": 120, "step": 2, "default": 0 }
+  ],
+  "blocks": [
+    {
+      "type": "benefit",
+      "name": "Add Benefit",
+      "settings": [
+        { "type": "text", "id": "title", "label": "Title" },
+        { "type": "image_picker", "id": "icon", "label": "Icon" },
+        { "type": "richtext", "id": "description", "label": "Description" }
+      ]
+    }
+  ],
+  "presets": [
+    { "name": "Benefits block new 2" }
+  ]
+}
+{% endschema %}

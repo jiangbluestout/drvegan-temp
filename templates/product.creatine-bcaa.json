@@ -1,0 +1,793 @@
+{
+  "sections": {
+    "17377217527a89eb05": {
+      "type": "apps",
+      "blocks": {
+        "revhope_countdown_timer_bar_app_block_GpEWhy": {
+          "type": "shopify:\/\/apps\/revhope-countdown-timer-bar\/blocks\/app-block\/ebb004f1-bc37-4e90-8960-e02292092449",
+          "disabled": true,
+          "settings": {
+            "blockId": "c5f9ca54-0411-47cf-8a62-c55c6b099312"
+          }
+        }
+      },
+      "block_order": [
+        "revhope_countdown_timer_bar_app_block_GpEWhy"
+      ],
+      "settings": {}
+    },
+    "template": {
+      "type": "template-product-electrolytes",
+      "blocks": {
+        "title_PDK4mi": {
+          "type": "title",
+          "settings": {
+            "show_dosage": true
+          }
+        },
+        "prescription_hg6CDr": {
+          "type": "prescription",
+          "settings": {}
+        },
+        "rating": {
+          "type": "rating",
+          "settings": {}
+        },
+        "benefits_ex6eBL": {
+          "type": "benefits",
+          "settings": {}
+        },
+        "description_iEbFzB": {
+          "type": "description",
+          "settings": {}
+        },
+        "product_form_EQgwGz": {
+          "type": "product-form",
+          "settings": {
+            "bundles_button_text": "Bundle & Save 15%"
+          }
+        },
+        "custom_liquid_qQahTV": {
+          "type": "custom-liquid",
+          "settings": {
+            "liquid": "<style>\n  .custom-award-badges-container {\n    position: absolute;\n    top: 0;\n    right: 0;\n    z-index: 1;\n    display: flex;\n    flex-direction: column;\n    align-items: center;\n    pointer-events: none;\n  }\n\n  .badge-one {\n    width: 130px;\n  }\n\n  @media (max-width: 768px) {\n    .custom-award-badges-container {\n      top: 10px;\n      right: 10px;\n    }\n  }\n<\/style>\n\n<script>\n  document.addEventListener('DOMContentLoaded', function () {\n    const slider = document.querySelector('.product--image--sldier');\n\n    if (!slider) {\n      console.warn('Slider not found');\n      return;\n    }\n\n    const mainImage = slider.querySelector('img');\n\n    if (!mainImage) {\n      console.warn('Main image not found');\n      return;\n    }\n\n    const parent = mainImage.parentElement;\n    parent.style.position = 'relative';\n\n    const container = document.createElement('div');\n    container.className = 'custom-award-badges-container';\n\n    container.innerHTML = `\n      <img class=\"badge-one\"\n           src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0358\/4501\/3642\/files\/Seal.png?v=1753454786\"\n           alt=\"Award logo\"\n           loading=\"eager\">\n    `;\n\n    parent.appendChild(container);\n  });\n<\/script>"
+          }
+        },
+        "subscription_benefits_TTL4GE": {
+          "type": "subscription-benefits",
+          "settings": {
+            "heading": "",
+            "image_1": "shopify:\/\/shop_images\/the_drv_diff-01.png",
+            "title_1": "Scientifically studied ingredients",
+            "image_2": "shopify:\/\/shop_images\/money_back.png",
+            "title_2": "Money-back guarantee",
+            "image_3": "shopify:\/\/shop_images\/shipping.png",
+            "title_3": "Free UK delivery",
+            "image_4": "shopify:\/\/shop_images\/loved_by_customers.png",
+            "title_4": "Loved by over 150,000 customers"
+          }
+        },
+        "highlights_wefrfn": {
+          "type": "highlights",
+          "settings": {}
+        },
+        "tabs_twxJmB": {
+          "type": "tabs",
+          "settings": {}
+        },
+        "modal_WbQqbT": {
+          "type": "modal",
+          "settings": {}
+        },
+        "custom_html_MM7tEA": {
+          "type": "custom-html",
+          "disabled": true,
+          "settings": {
+            "html": "<div class=\"quiz-promo-block\">\n  <div class=\"quiz-promo-inner\">\n    <h3>Not sure where to begin?<\/h3>\n    <p><i><strong>Let our Virtual Nutritionist help.<\/strong><\/i><\/p>\n    <a href=\"https:\/\/drvegan.com\/pages\/cf\" class=\"quiz-button\">Try now<\/a>\n  <\/div>\n<\/div>\n\n<style>\n  .quiz-promo-block {\n    max-width: 1080px;\n    margin: px auto;\n    padding: 0;\n  }\n\n  .quiz-promo-inner {\n    background-color: #EAF8F9;\n    border-radius: 8px;\n    padding: 16px 12px;\n    text-align: center;\n  }\n\n  .quiz-promo-inner h3 {\n    font-size: 16px;\n    margin-bottom: 4px;\n    font-weight: 600;\n    color: #008d9d;\n  }\n\n  .quiz-promo-inner p {\n    font-size: 14px;\n    color: #008d9d;\n    margin-bottom: 16px;\n  }\n\n  .quiz-button {\n    display: inline-block;\n    background-color: #008d9d;\n    color: #fff;\n    padding: 10px 20px;\n    border-radius: 3px;\n    text-decoration: none;\n    font-weight: 600;\n    font-size: 13px;\n    transition: background-color 0.3s ease;\n  }\n\n  .quiz-button:hover {\n    background-color: #006b7d;\n  }\n<\/style>"
+          }
+        }
+      },
+      "block_order": [
+        "title_PDK4mi",
+        "prescription_hg6CDr",
+        "rating",
+        "benefits_ex6eBL",
+        "description_iEbFzB",
+        "product_form_EQgwGz",
+        "custom_liquid_qQahTV",
+        "subscription_benefits_TTL4GE",
+        "highlights_wefrfn",
+        "tabs_twxJmB",
+        "modal_WbQqbT",
+        "custom_html_MM7tEA"
+      ],
+      "settings": {
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 16
+      }
+    },
+    "product-features": {
+      "type": "product-features",
+      "settings": {
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 16,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background_color": "#ffffff"
+      }
+    },
+    "experts_recommendations_e3tjwQ": {
+      "type": "experts-recommendations",
+      "blocks": {
+        "slide_zAnak6": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/nutritionist_judith.jpg",
+            "comment": "This is a well-balanced formula for those looking to build muscle, aid muscle recovery after a workout and overall metabolic health. I especially love the fact that the creatine is included in the formula, saving me having to buy this separately to add. Well done Dr Vegan",
+            "name": "Judith Davis Roach",
+            "position": "Nutritional Therapist"
+          }
+        },
+        "slide_HnY6mB": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/nutritionist_rohini.jpg",
+            "comment": "A great option especially for those with active plant-based lifestyles. It offers 20g per serving which is optimal for muscle protein synthesis. I love the fact it's unflavoured makes it easy to add to smoothies or overnight oats or porridge - super versatile. The 3g creatine is the exact maintenance dose I recommend to most of my clients. I love that it is combined with the protein blend so there is no reason to buy two separate products and mix it yourself.",
+            "name": "Rohini Bajekal",
+            "position": "Nutritionist and Board-Certified Lifestyle Medicine Professional"
+          }
+        },
+        "slide_tpaxep": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/nutritionist_kate.jpg",
+            "comment": "I was really impressed with the Protein & Creatine Superblend. It’s rare to see a plant-based product that combines high-quality protein sources with 3g of creatine per serving — providing excellent support for muscle repair, strength, and energy. It’s a versatile option that works well for both active individuals and anyone looking to boost daily protein intake.",
+            "name": "Kate Percival",
+            "position": "Nutritional Therapist"
+          }
+        },
+        "slide_BNqmQC": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Louise_Jane_Linked_In_Profile.png",
+            "comment": "Designed with a touch of genius to support muscle health, bone strength, and overall performance, it is an excellent option for just about anyone. Whether you're a dedicated gym enthusiast or just someone wanting to keep your health and vitality in check, the rewards are for all! Another noteworthy benefit is its unflavoured nature, allowing for incredible versatility in how you incorporate it into your diet. It dissolves seamlessly without messing with the taste – a major bonus!",
+            "name": "Louise Jane",
+            "position": "CEO The Vegan Choice Awards"
+          }
+        },
+        "slide_jCVWYT": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/nutritionist_kenneth.jpg",
+            "comment": "A great product, and I love the addition of mushrooms. As a plant based personal trainer and nutrition professional, I personally really notice a difference in my performance when I use creatine. That´s why it's so great to see a protein powder that includes it, making it perfect as a post exercise protein shake or blended in a smoothie for those extra sporty people out there.",
+            "name": "Kennet Robertsen",
+            "position": "Nutritional Therapist & Personal Trainer"
+          }
+        },
+        "slide_FqEixK": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/nutritionist_sarah.jpg",
+            "comment": "I really love this Protein & Creatine blend from Dr Vegan. It is two products in one and means I don't have to ask clients to purchase a protein powder AND a creatine supplement. The inclusion of creatine is excellent, I use this a lot with clients (and myself) to support muscle maintenance and energy levels.",
+            "name": "Sarah Trimble",
+            "position": "Nutritional Therapist"
+          }
+        },
+        "slide_fcgFXN": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/nutritionist_Julia.jpg",
+            "comment": "Protein & Creatine Superblend A well-designed product that combines quality plant protein with creatine in a simple, allergen-free formula. It’s ideal for those wanting to support muscle health and recovery in an easy, vegan-friendly way.",
+            "name": "Julia Young",
+            "position": "Nutritional Therapist"
+          }
+        },
+        "slide_3EcgEt": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/nutritionist_Tabitha.jpg",
+            "comment": "At last! A creatine supplement that I can trust to do the job without causing any other unpleasant responses! And fits into my ethos of Responsible Dietetics.",
+            "name": "Tabitha Hume",
+            "position": "Registered Clinical Dietician-Nutritionist"
+          }
+        }
+      },
+      "block_order": [
+        "slide_zAnak6",
+        "slide_HnY6mB",
+        "slide_tpaxep",
+        "slide_BNqmQC",
+        "slide_jCVWYT",
+        "slide_FqEixK",
+        "slide_fcgFXN",
+        "slide_3EcgEt"
+      ],
+      "name": "Experts recommendations",
+      "settings": {
+        "title": "Hear from experts",
+        "text_alignment": "text-center",
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "product_call_to_action_QnxRye": {
+      "type": "product-call-to-action",
+      "name": "Product CTA",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/mark_page_blocks.jpg",
+        "image_mobile": "shopify:\/\/shop_images\/mark_page_blocks_mobile.jpg",
+        "title": "\"This is my perfect post-workout recovery protein\"",
+        "description": "Mark Foster",
+        "button": "",
+        "link": "",
+        "text_alignment": "right",
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 16,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "text_color": "#ffffff",
+        "button_color": "#ffffff",
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "text_color_mobile": "#ffffff",
+        "button_color_mobile": "#ffffff"
+      }
+    },
+    "advantages": {
+      "type": "product-advantages",
+      "settings": {
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32
+      }
+    },
+    "research": {
+      "type": "product-research",
+      "settings": {
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_padding_left": 32,
+        "desktop_padding_right": 32,
+        "mobile_padding_left": 32,
+        "mobile_padding_right": 32
+      }
+    },
+    "ingredients-slider": {
+      "type": "content-slider",
+      "blocks": {
+        "slide_rHGGLJ": {
+          "type": "slide",
+          "repeater": "{{ product.metafields.product_metafields.ingredients_slider.value }}",
+          "settings": {
+            "image": "{{ block.repeater.image.value }}",
+            "title": "{{ block.repeater.title.value }}",
+            "description": "{{ block.repeater.description | metafield_tag }}",
+            "url": "{{ block.repeater.url.value }}"
+          }
+        }
+      },
+      "block_order": [
+        "slide_rHGGLJ"
+      ],
+      "settings": {
+        "custom_ID": "",
+        "title": "Effective ingredients",
+        "text_alignment": "text-center",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "background": "#ffffff"
+      }
+    },
+    "custom_html_RURUXE": {
+      "type": "custom-html",
+      "disabled": true,
+      "name": "Custom HTML",
+      "settings": {
+        "custom_html": "<style>\n  \/* Removed scroll-indicator styles *\/\n\n  \/* === MOBILE STYLES === *\/\n  @media (max-width: 768px) {\n    .comparison-container {\n      max-width: 100% !important;\n      padding-left: 10px !important;\n      padding-right: 10px !important;\n      margin: 0 auto !important;\n      box-sizing: border-box;\n    }\n\n    .comparison-grid {\n      grid-template-columns: repeat(5, 1fr) !important;\n      padding: 0 5px !important;\n      max-width: 100% !important;\n      margin: 0 auto !important;\n    }\n\n    .cell {\n      font-size: 12.5px !important;  \/* keep original text size *\/\n      padding: 6px 4px !important;   \/* slightly smaller padding *\/\n      text-align: center !important; \/* default center *\/\n    }\n\n    \/* First column labels left aligned *\/\n    .comparison-grid .label {\n      text-align: left !important;\n      padding-left: 8px !important; \/* add some left padding *\/\n      align-items: flex-start !important;\n    }\n    \n    \/* More horizontal padding for dark blue product column *\/\n    .comparison-grid .product {\n      padding-left: 16px !important;\n      padding-right: 16px !important;\n    }\n\n    .comparison-grid .top-rounded img {\n      height: 40px !important;\n      width: 40px !important;\n      margin-bottom: 4px !important;\n      object-fit: contain;\n      display: block;\n      flex-shrink: 0;\n    }\n\n    .comparison-grid .top-rounded .product-name {\n      font-size: 12.5px !important;   \/* keep original font size *\/\n      white-space: normal !important; \/* allow wrap *\/\n      padding: 0 2px !important;\n      min-height: auto !important;\n      line-height: 1.2 !important;\n    }\n\n    .comparison-grid .top-rounded {\n      padding: 6px 0 !important;\n      display: flex;\n      flex-direction: column;\n      align-items: center;\n      justify-content: center;\n      border-top-left-radius: 16px;\n      border-top-right-radius: 16px;\n      overflow: visible;\n      box-sizing: border-box;\n    }\n  }\n\n  \/* === DESKTOP STYLES === *\/\n  .comparison-container {\n    overflow-x: auto;\n    padding: 20px;\n    font-family: 'Inter', sans-serif;\n    max-width: 1000px;\n    margin: 0 auto;\n  }\n\n  .comparison-grid {\n    display: grid;\n    grid-template-columns: 180px 200px repeat(3, 1fr);\n    background: white;\n    max-width: 100%;\n    margin: 0 auto;\n    direction: ltr;\n    overflow: visible;\n  }\n\n  .cell {\n    padding: 8px 12px;\n    text-align: center;\n    font-size: 13px;\n    background: white;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    flex-direction: column;\n    border-bottom: 1px solid #e0e0e0;\n    box-sizing: border-box;\n  }\n\n  .label {\n    text-align: left;\n    font-weight: bold;\n    color: #000;\n    padding-top: 8px;\n    padding-bottom: 8px;\n    background: white;\n    align-items: flex-start;\n  }\n\n  .product {\n    background-color: #003366;\n    font-weight: 600;\n    border-bottom: 1px solid white;\n    position: relative;\n    z-index: 1;\n  }\n\n  .white-text {\n    color: white !important;\n  }\n\n  .comparison-grid .top-rounded {\n    display: flex;\n    flex-direction: column;\n    align-items: center;\n    justify-content: center;\n    border-top-left-radius: 16px;\n    border-top-right-radius: 16px;\n    overflow: visible;\n    padding: 8px 0;\n    box-sizing: border-box;\n  }\n\n  .comparison-grid .top-rounded img {\n    max-height: 80px;\n    width: auto;\n    margin-bottom: 6px;\n    object-fit: contain;\n    display: block;\n    flex-shrink: 0;\n  }\n\n  .product-name {\n    font-size: 14px;\n    font-weight: 600;\n    color: inherit;\n    line-height: 1.2;\n    text-align: center;\n    min-height: 1.4em;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    padding: 0 4px;\n    flex-shrink: 0;\n  }\n\n  .comparison-grid .product.top-rounded .product-name {\n    color: white !important;\n  }\n\n  .comparison-grid .top-rounded:not(.product) .product-name {\n    color: #000;\n    font-weight: bold;\n  }\n\n  .top-rounded {\n    border-top-left-radius: 16px;\n    border-top-right-radius: 16px;\n    overflow: visible;\n  }\n\n  .bottom-rounded {\n    border-radius: 0 0 16px 16px;\n    border-bottom: none;\n  }\n\n  .comparison-grid .cell:nth-last-child(-n+5) {\n    border-bottom: none;\n  }\n\n  .disclaimer {\n    font-size: 11px;\n    font-style: italic;\n    color: #666;\n    max-width: 1000px;\n    margin: 8px auto 0 auto;\n    text-align: center;\n    font-family: 'Inter', sans-serif;\n  }\n<\/style>\n\n<div class=\"comparison-container\">\n  <div class=\"comparison-grid\">\n    <!-- Headings -->\n    <div class=\"cell label top-rounded\"> <\/div>\n    <div class=\"cell product top-rounded\">\n      <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0358\/4501\/3642\/files\/dual_flavour.png?v=1751465901\" alt=\"Your Product\">\n      <div class=\"product-name\">Hydrate+<\/div>\n    <\/div>\n    <div class=\"cell top-rounded\">\n      <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0358\/4501\/3642\/files\/comparison_image_bottle.png?v=1752151967\" alt=\"Bottle\">\n      <div class=\"product-name\">Bottle<\/div>\n    <\/div>\n    <div class=\"cell top-rounded\">\n      <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0358\/4501\/3642\/files\/comparison_image_sachet.png?v=1752151966\" alt=\"Sachet\">\n      <div class=\"product-name\">Sachet<\/div>\n    <\/div>\n    <div class=\"cell top-rounded\">\n      <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0358\/4501\/3642\/files\/comparison_image_Effervescent.png?v=1752151965\" alt=\"Effervescent\">\n      <div class=\"product-name\">Effervescent<\/div>\n    <\/div>\n\n    <!-- Data Rows -->\n    <div class=\"cell label\">Price per serving<\/div>\n    <div class=\"cell product white-text\">£1.16<\/div>\n    <div class=\"cell\">£1.00<\/div>\n    <div class=\"cell\">£1.19<\/div>\n    <div class=\"cell\">£0.83<\/div>\n\n    <div class=\"cell label\">Sodium<\/div>\n    <div class=\"cell product white-text\">600mg<\/div>\n    <div class=\"cell\">630mg<\/div>\n    <div class=\"cell\">525mg<\/div>\n    <div class=\"cell\">455mg<\/div>\n\n    <div class=\"cell label\">Potassium  \/ Phosphorous<\/div>\n    <div class=\"cell product white-text\">250mg<\/div>\n    <div class=\"cell\">x<\/div>\n    <div class=\"cell\">250mg<\/div>\n    <div class=\"cell\">185mg<\/div>\n\n    <div class=\"cell label\">Calcium<\/div>\n    <div class=\"cell product white-text\">250mg<\/div>\n    <div class=\"cell\">x<\/div>\n    <div class=\"cell\">45mg<\/div>\n    <div class=\"cell\">30mg<\/div>\n\n    <div class=\"cell label\">Magnesium<\/div>\n    <div class=\"cell product white-text\">150mg<\/div>\n    <div class=\"cell\">x<\/div>\n    <div class=\"cell\">70mg<\/div>\n    <div class=\"cell\">50mg<\/div>\n\n    <div class=\"cell label\">Chloride<\/div>\n    <div class=\"cell product white-text\">572mg<\/div>\n    <div class=\"cell\">x<\/div>\n    <div class=\"cell\">600mg<\/div>\n    <div class=\"cell\">400mg<\/div>\n\n    <div class=\"cell label\">Vitamin C<\/div>\n    <div class=\"cell product white-text\">300mg<\/div>\n    <div class=\"cell\">x<\/div>\n    <div class=\"cell\">80mg<\/div>\n    <div class=\"cell\">150mg<\/div>\n\n    <div class=\"cell label\">L-Taurine<\/div>\n    <div class=\"cell product white-text\">300mg<\/div>\n    <div class=\"cell\">x<\/div>\n    <div class=\"cell\">x<\/div>\n    <div class=\"cell\">x<\/div>\n\n    <div class=\"cell label\">Vitamin B12<\/div>\n    <div class=\"cell product white-text\">300mcg<\/div>\n    <div class=\"cell\">0.43mcg<\/div>\n    <div class=\"cell\">35mcg<\/div>\n    <div class=\"cell\">1mcg<\/div>\n\n    <div class=\"cell label\">Sugar, Stevia, or<br>Artificial Sweetener<\/div>\n    <div class=\"cell product white-text\">x<\/div>\n    <div class=\"cell\">Yes<\/div>\n    <div class=\"cell\">Yes<\/div>\n    <div class=\"cell\">Yes<\/div>\n\n    <div class=\"cell label bottom-rounded\">Synthetic or Binding Additives<\/div>\n    <div class=\"cell product white-text bottom-rounded\">x<\/div>\n    <div class=\"cell bottom-rounded\">Yes<\/div>\n    <div class=\"cell bottom-rounded\">Yes<\/div>\n    <div class=\"cell bottom-rounded\">Yes<\/div>\n  <\/div>\n\n  <div class=\"disclaimer\">\n    *Based on a comparison of leading UK electrolyte brands\n  <\/div>\n<\/div>",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 16,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 16,
+        "background": "#ffffff"
+      }
+    },
+    "incentives_UDCFxD": {
+      "type": "incentives",
+      "blocks": {
+        "block_a9MdDh": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Open_2.svg",
+            "title": "Open",
+            "content": ""
+          }
+        },
+        "block_qHFXxq": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Pour_2.svg",
+            "title": "Pour into your bottle",
+            "content": ""
+          }
+        },
+        "block_ttxr6C": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Mix_2.svg",
+            "title": "Shake",
+            "content": ""
+          }
+        },
+        "block_QFEtfq": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Drink_2.svg",
+            "title": "Enjoy!",
+            "content": ""
+          }
+        }
+      },
+      "block_order": [
+        "block_a9MdDh",
+        "block_qHFXxq",
+        "block_ttxr6C",
+        "block_QFEtfq"
+      ],
+      "disabled": true,
+      "name": "Incentives",
+      "settings": {
+        "title": "Add water, sip and enjoy",
+        "content": "",
+        "button": "",
+        "link": "",
+        "desktop_padding_top": 56,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_margin_top": 16,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "product_call_to_action_LKCnFe": {
+      "type": "product-call-to-action",
+      "name": "Product CTA",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/protein_page_blocks.jpg",
+        "image_mobile": "shopify:\/\/shop_images\/protein_page_blocks_mobile.jpg",
+        "title": "Mix 2 tablespoons",
+        "description": "<strong><h3>into water, smoothies, shakes, lattes, yoghurts, smoothie bowls or your meals <i>and enjoy!<\/i>\n<\/h3><\/strong>",
+        "button": "",
+        "link": "",
+        "text_alignment": "left",
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 16,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 48,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "text_color": "#ffffff",
+        "button_color": "#ffffff",
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 32,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "text_color_mobile": "#ffffff",
+        "button_color_mobile": "#ffffff"
+      }
+    },
+    "custom_liquid_pCifya": {
+      "type": "custom-liquid",
+      "name": "Custom Liquid",
+      "settings": {
+        "custom_liquid": "<section class=\"recipe-image-stack-container\">\n  <div class=\"page-width\">\n    <h2 class=\"section-header\">{{ '3 easy ways to include ' | append: product.title }}<\/h2>\n\n    <div class=\"recipe-image-stack\">\n      <!-- Breakfast -->\n      <a href=\"https:\/\/drvegan.com\/blogs\/recipes\/protein-powered-breakfast-bowl-ve\" class=\"recipe-stack-item breakfast\">\n        <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0358\/4501\/3642\/files\/breakfast.jpg?v=1755527547\" alt=\"Breakfast\">\n        <span class=\"recipe-pill\">Breakfast<\/span>\n      <\/a>\n\n      <!-- Lunch -->\n      <a href=\"https:\/\/drvegan.com\/blogs\/recipes\/warm-protein-lunch-bowl-ve\" class=\"recipe-stack-item lunch\">\n        <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0358\/4501\/3642\/files\/protein_lunch.jpg?v=1755527569\" alt=\"Lunch\">\n        <span class=\"recipe-pill\">Lunch<\/span>\n      <\/a>\n\n      <!-- Dinner -->\n      <a href=\"https:\/\/drvegan.com\/blogs\/recipes\/creamy-protein-mushroom-pasta-ve\" class=\"recipe-stack-item dinner\">\n        <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0358\/4501\/3642\/files\/mushroom_pasta.jpg?v=1755527528\" alt=\"Dinner\">\n        <span class=\"recipe-pill\">Dinner<\/span>\n      <\/a>\n    <\/div>\n  <\/div>\n<\/section>\n\n<style>\n\/* Container max-width for desktop *\/\n.recipe-image-stack-container .page-width {\n  max-width: 1280px;\n  margin: 0 auto;\n}\n\n\/* Heading: center and spacing *\/\n.recipe-image-stack-container .section-header {\n  text-align: center;\n  margin-bottom: 50px; \/* extra space under heading *\/\n}\n\n\/* General Styles *\/\n.recipe-image-stack {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  gap: 80px;\n  position: relative;\n  flex-wrap: nowrap;\n}\n\n.recipe-stack-item {\n  position: relative;\n  display: inline-block;\n  max-width: 450px;  \/* slightly smaller than before *\/\n  width: 30%;        \/* slightly smaller on desktop *\/\n  transform-origin: center;\n}\n\n.recipe-stack-item img {\n  width: 100%;\n  border-radius: 20px;\n  box-shadow: 0 10px 20px rgba(0,0,0,0.15);\n  display: block;\n}\n\n.recipe-pill {\n  position: absolute;\n  top: 10px;\n  right: 10px;\n  background: #e7eff7;\n  color: #173f72;\n  font-weight: bold;\n  font-size: 0.75rem;\n  padding: 5px 10px;\n  border-radius: 50px;\n}\n\n.recipe-image-stack a:hover img {\n  transform: scale(1.05);\n  transition: transform 0.4s ease;\n}\n\n\/* Desktop rotations and overlap *\/\n.recipe-stack-item.breakfast { transform: rotate(-5deg); z-index:3; margin-right:-50px; }\n.recipe-stack-item.lunch     { transform: rotate(3deg); z-index:2; margin-left:-25px; margin-right:-25px; }\n.recipe-stack-item.dinner    { transform: rotate(-2deg); z-index:1; margin-left:-50px; }\n\n\/* Mobile: vertical stacking, larger width, spaced out, random rotation *\/\n@media (max-width: 900px) {\n  .recipe-image-stack {\n    flex-direction: column;\n    align-items: center;\n    gap: 20px; \/* increased spacing to make pills visible *\/\n    max-width: 100%;\n    padding: 0 10px;\n  }\n\n  .recipe-stack-item {\n    width: 90%;       \/* slightly smaller to allow spacing *\/\n    max-width: none;\n    margin-left: 0 !important;\n    margin-right: 0 !important;\n  }\n\n  \/* Vertical overlap with reduced negative margin so pills show *\/\n  .recipe-stack-item.breakfast { margin-bottom: -10px; transform: rotate(-3deg); z-index:3; }\n  .recipe-stack-item.lunch     { margin-bottom: -10px; transform: rotate(2deg); z-index:2; }\n  .recipe-stack-item.dinner    { margin-bottom: 0; transform: rotate(-1deg); z-index:1; }\n}\n<\/style>",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "blocks_pGwkCP": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_5caf83d_37JX6T": {
+          "type": "ai_gen_block_5caf83d",
+          "settings": {
+            "heading": "Download our FREE Bone & Muscle guide",
+            "description": "<p>Get expert insights and practical tips to support your journey.<\/p>",
+            "button_text": "Download Now",
+            "button_link": "https:\/\/cdn.shopify.com\/s\/files\/1\/0358\/4501\/3642\/files\/DR.VEGAN_Bone_Muscle_Health_Booklet.pdf?v=1761120052",
+            "guide_image": "shopify:\/\/shop_images\/osteo_booklet.png",
+            "image_border_radius": 8,
+            "max_width": 800,
+            "padding_desktop": 50,
+            "padding_mobile": 32,
+            "border_radius": 12,
+            "heading_size": 24,
+            "text_size": 17,
+            "button_text_size": 12,
+            "background_color": "#ffffff",
+            "border_color": "#ffffff",
+            "heading_color": "#000000",
+            "text_color": "#666666",
+            "button_background": "#00909d",
+            "button_text_color": "#ffffff",
+            "button_hover_background": "#007a85",
+            "button_hover_text_color": "#ffffff",
+            "button_border_radius": 8
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_5caf83d_37JX6T"
+      ],
+      "settings": {}
+    },
+    "timeline": {
+      "type": "product-timeline",
+      "settings": {
+        "title": "What to expect",
+        "padding_top": 48,
+        "padding_bottom": 48
+      }
+    },
+    "custom_html_gwpKnn": {
+      "type": "custom-html",
+      "disabled": true,
+      "name": "Custom HTML",
+      "settings": {
+        "custom_html": "<div class=\"protein-calculator-container\">\n  <div class=\"protein-calculator-card\">\n    <h2 class=\"protein-heading\">Protein requirements calculator<\/h2>\n\n    <!-- Weight input -->\n    <div class=\"input-group\">\n      <label for=\"weightInput\">Your bodyweight (kg)<\/label>\n      <input type=\"number\" id=\"weightInput\" min=\"1\" placeholder=\"e.g. 70\">\n    <\/div>\n\n    <!-- Lifestage selection -->\n    <div class=\"input-group\">\n      <label for=\"lifestageSelect\">Lifestage<\/label>\n      <select id=\"lifestageSelect\">\n        <option value=\"\" disabled selected>-- Select lifestage --<\/option>\n        <option value=\"1.52\">Infants (0–6 months)<\/option>\n        <option value=\"1.2\">Infants (7–12 months)<\/option>\n        <option value=\"1.05\">Toddlers (1–3 years)<\/option>\n        <option value=\"0.95\">Children (4–13 years)<\/option>\n        <option value=\"0.85\">Adolescents (14–18 years)<\/option>\n        <option value=\"0.8\">Adults (19–39 years)<\/option>\n        <option value=\"1.0-1.2\">Adults 40+<\/option>\n        <option value=\"1.2-1.5\">Older adults with illness\/injury<\/option>\n        <option value=\"1.1\">Pregnant women (2nd &amp; 3rd trimester)<\/option>\n        <option value=\"1.3\">Breastfeeding women<\/option>\n        <option value=\"1.2-2.0\">Critically ill patients<\/option>\n      <\/select>\n    <\/div>\n\n    <!-- Activity selection -->\n    <div class=\"input-group\">\n      <label for=\"activitySelect\">Activity Level<\/label>\n      <select id=\"activitySelect\">\n        <option value=\"\" disabled selected>-- Select activity level --<\/option>\n        <option value=\"0\">Sedentary<\/option>\n        <option value=\"1.2-1.4\">Endurance athlete<\/option>\n        <option value=\"1.6-2.0\">Strength \/ power athlete<\/option>\n      <\/select>\n    <\/div>\n\n    <!-- Result -->\n    <div id=\"proteinResult\" class=\"protein-result\">\n      Enter your details to calculate your protein needs.\n    <\/div>\n  <\/div>\n<\/div>\n\n<style>\n.protein-calculator-container {\n  max-width: 1280px;\n  margin: 0 auto;\n  padding: 40px 20px;\n}\n\n.protein-calculator-card {\n  background: #fff;\n  border-radius: 16px;\n  padding: 30px;\n  box-shadow: 0 4px 20px rgba(0,0,0,0.05);\n  display: flex;\n  flex-direction: column;\n  gap: 24px;\n}\n\n.protein-heading {\n  text-align: center;\n  margin-bottom: 10px;\n}\n\n.input-group {\n  display: flex;\n  flex-direction: column;\n  gap: 6px;\n}\n\n.input-group label {\n  font-weight: 600;\n}\n\n.protein-calculator-card input,\n.protein-calculator-card select {\n  width: 100%;\n  border-radius: 8px;\n  padding: 10px 12px;\n}\n\n.protein-result {\n  margin-top: 10px;\n  text-align: center;\n  padding: 15px;\n  border-radius: 10px;\n  background: #f9fafb;\n  font-weight: 500;\n  border: 1px solid #e5e7eb;\n}\n<\/style>\n\n<script>\ndocument.addEventListener(\"DOMContentLoaded\", function() {\n  const weightInput = document.getElementById(\"weightInput\");\n  const lifestageSelect = document.getElementById(\"lifestageSelect\");\n  const activitySelect = document.getElementById(\"activitySelect\");\n  const resultDiv = document.getElementById(\"proteinResult\");\n\n  function parseRange(value) {\n    if (value.includes(\"-\")) {\n      const [min, max] = value.split(\"-\").map(parseFloat);\n      return { min, max };\n    }\n    const single = parseFloat(value);\n    return { min: single, max: single };\n  }\n\n  function calculateProtein() {\n    const weight = parseFloat(weightInput.value);\n    const lifestageValue = lifestageSelect.value;\n    const activityValue = activitySelect.value;\n\n    if (!weight || (!lifestageValue && !activityValue)) {\n      resultDiv.textContent = \"Enter your details to calculate your protein needs.\";\n      return;\n    }\n\n    let lifestageRange = lifestageValue ? parseRange(lifestageValue) : {min:0, max:0};\n    let activityRange = activityValue ? parseRange(activityValue) : {min:0, max:0};\n\n    const minMultiplier = Math.max(lifestageRange.min, activityRange.min);\n    const maxMultiplier = Math.max(lifestageRange.max, activityRange.max);\n\n    const minProtein = (weight * minMultiplier).toFixed(1);\n    const maxProtein = (weight * maxMultiplier).toFixed(1);\n\n    if (minProtein === maxProtein) {\n      resultDiv.textContent = `You need approximately ${minProtein} g of protein per day.`;\n    } else {\n      resultDiv.textContent = `You need approximately ${minProtein} – ${maxProtein} g of protein per day.`;\n    }\n  }\n\n  weightInput.addEventListener(\"input\", calculateProtein);\n  lifestageSelect.addEventListener(\"change\", calculateProtein);\n  activitySelect.addEventListener(\"change\", calculateProtein);\n});\n<\/script>",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 16,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 16,
+        "background": "#ffffff"
+      }
+    },
+    "product-upsells": {
+      "type": "product-upsells",
+      "settings": {
+        "title": "Frequently paired with...",
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16
+      }
+    },
+    "reviews": {
+      "type": "product-reviews",
+      "settings": {
+        "title": "Read customer reviews",
+        "button": "Read all reviews",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 16,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 16,
+        "background": "#ffffff"
+      }
+    },
+    "custom_html_kbH7KG": {
+      "type": "custom-html",
+      "disabled": true,
+      "name": "Custom HTML",
+      "settings": {
+        "custom_html": "<div class=\"hydrate-expand-wrapper\">\n  <div class=\"hydrate-expand-container\">\n    <h2>👅 What does Hydrate+ really taste like?<\/h2>\n    <p>Tap a tile to reveal the flavour facts:<\/p>\n\n    <div class=\"expand-grid\">\n      <div class=\"expand-card\" onclick=\"this.classList.toggle('open')\">\n        <div class=\"expand-header\">\n          <div class=\"expand-icon\">🍭<\/div>\n          <div class=\"expand-title\">Sweetness<\/div>\n        <\/div>\n        <div class=\"expand-content\">\n          <p><strong>Hydrate+ is sweet—but not too sweet.<\/strong> We use <strong>Monk Fruit Extract<\/strong>, a naturally sweet fruit that skips the sugar and the weird stevia aftertaste.<\/p>\n        <\/div>\n      <\/div>\n\n      <div class=\"expand-card\" onclick=\"this.classList.toggle('open')\">\n        <div class=\"expand-header\">\n          <div class=\"expand-icon\">💧<\/div>\n          <div class=\"expand-title\">Texture<\/div>\n        <\/div>\n        <div class=\"expand-content\">\n          <p><strong>Slightly thicker than water—and satisfying.<\/strong> That’s because it's actually full of nutrients. No watered-down doses here.<\/p>\n        <\/div>\n      <\/div>\n\n      <div class=\"expand-card\" onclick=\"this.classList.toggle('open')\">\n        <div class=\"expand-header\">\n          <div class=\"expand-icon\">🌀<\/div>\n          <div class=\"expand-title\">Residue?<\/div>\n        <\/div>\n        <div class=\"expand-content\">\n          <p><strong>That’s Magnesium Glycinate.<\/strong> It takes a little longer to dissolve—but it’s the good stuff. Swirl and sip!<\/p>\n        <\/div>\n      <\/div>\n\n      <div class=\"expand-card\" onclick=\"this.classList.toggle('open')\">\n        <div class=\"expand-header\">\n          <div class=\"expand-icon\">🧠<\/div>\n          <div class=\"expand-title\">Why different?<\/div>\n        <\/div>\n        <div class=\"expand-content\">\n          <p><strong>No stevia. No sucralose. No compromise.<\/strong> Just smart hydration for <em>focus, energy, and recovery<\/em>.<\/p>\n        <\/div>\n      <\/div>\n    <\/div>\n  <\/div>\n<\/div>\n\n<style>\n  .hydrate-expand-wrapper {\n    font-family: inherit;\n    color: inherit;\n  }\n\n  .hydrate-expand-container {\n    max-width: 1000px;\n    margin: 0 auto;\n    padding: 2rem;\n    background: linear-gradient(135deg, #e0f7ff, #f5faff);\n    border-radius: 24px;\n  }\n\n  .hydrate-expand-container h2 {\n    font-size: 2rem;\n    margin-bottom: 1.2rem;\n    font-family: inherit;\n  }\n\n  .hydrate-expand-container p {\n    font-size: 1.1rem;\n    margin-bottom: 2rem;\n    font-family: inherit;\n  }\n\n  .expand-grid {\n    display: grid;\n    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));\n    gap: 1rem;\n  }\n\n  .expand-card {\n    background: #ffffff;\n    border-radius: 16px;\n    padding: 1.2rem;\n    cursor: pointer;\n    transition: all 0.3s ease;\n    box-shadow: 0 3px 6px rgba(0,0,0,0.05);\n    overflow: hidden;\n    display: flex;\n    flex-direction: column;\n    justify-content: flex-start;\n    align-items: center;\n    text-align: center;\n    min-height: 160px;\n    font-family: inherit;\n  }\n\n  .expand-card.open {\n    text-align: left;\n    align-items: flex-start;\n  }\n\n  .expand-header {\n    display: flex;\n    flex-direction: column;\n    align-items: center;\n    transition: all 0.3s ease;\n  }\n\n  .expand-card.open .expand-header {\n    align-items: flex-start;\n  }\n\n  .expand-icon {\n    font-size: 1.8rem;\n    margin-bottom: 0.3rem;\n  }\n\n  .expand-title {\n    font-weight: bold;\n    font-size: 1rem;\n    font-family: inherit;\n  }\n\n  .expand-content {\n    display: none;\n    margin-top: 1rem;\n    font-size: 0.95rem;\n    line-height: 1.5;\n    font-family: inherit;\n  }\n\n  .expand-card.open .expand-content {\n    display: block;\n  }\n\n  .expand-content p {\n    margin: 0;\n  }\n\n  @media (max-width: 600px) {\n    .expand-grid {\n      grid-template-columns: 1fr 1fr;\n    }\n\n    .expand-card {\n      padding: 1rem;\n    }\n  }\n<\/style>",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 16,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 16,
+        "background": "#ffffff"
+      }
+    },
+    "incentives_dCbwVW": {
+      "type": "incentives",
+      "blocks": {
+        "block_4FfeQE": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/cancel_anytime.png",
+            "title": "Cancel at any time",
+            "content": ""
+          }
+        },
+        "block_6zT47R": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/change_delivery.png",
+            "title": "Change the delivery frequency",
+            "content": ""
+          }
+        },
+        "block_DHbJJj": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/pause_subscription.png",
+            "title": "Delay or pause at any time",
+            "content": ""
+          }
+        }
+      },
+      "block_order": [
+        "block_4FfeQE",
+        "block_6zT47R",
+        "block_DHbJJj"
+      ],
+      "settings": {
+        "title": "Subscribe and save up to 20%",
+        "content": "When you subscribe to any DR.VEGAN® supplement, you're in complete control.",
+        "button": "Learn more",
+        "link": "https:\/\/drvegan.com\/pages\/dr-vegan-subscriptions",
+        "desktop_padding_top": 48,
+        "desktop_padding_bottom": 48,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_margin_top": 16,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "media_logos": {
+      "type": "media-logos",
+      "blocks": {
+        "logo_iR6kaL": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/bella_media_logos.png",
+            "content": "\"Best supplements we've come across.\""
+          }
+        },
+        "logo_kymUPx": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/stylist_media_logos.png",
+            "content": "\"DR.VEGAN are progressive and nutritionally astounding.\""
+          }
+        },
+        "logo_687ekQ": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/the_gaurdian_media_logos.png",
+            "content": "\"DR.VEGAN is pioneering sustainable wellness, providing the quality you deserve.\""
+          }
+        },
+        "logo_z9T9DF": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/mail_online_media_logos.png",
+            "content": "\"Dr Vegan puts its consumers first. And we love to see it.\""
+          }
+        }
+      },
+      "block_order": [
+        "logo_iR6kaL",
+        "logo_kymUPx",
+        "logo_687ekQ",
+        "logo_z9T9DF"
+      ],
+      "settings": {
+        "title": "",
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 40,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 40,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "mobile_margin_top": 32,
+        "mobile_margin_bottom": 40,
+        "background_color": "#f9fafb"
+      }
+    },
+    "faq": {
+      "type": "product-faq",
+      "blocks": {
+        "faq_8iJNmj": {
+          "type": "faq",
+          "repeater": "{{ product.metafields.product_metafields.faq.value }}",
+          "settings": {
+            "question": "{{ block.repeater.question.value }}",
+            "answer": "{{ block.repeater.answer | metafield_tag }}"
+          }
+        }
+      },
+      "block_order": [
+        "faq_8iJNmj"
+      ],
+      "settings": {
+        "title": "Questions? We have answers:"
+      }
+    },
+    "call-to-action-AshwSs": {
+      "type": "product-call-to-action",
+      "disabled": true,
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Diet_profile_website_page_block_DT.jpg",
+        "image_mobile": "shopify:\/\/shop_images\/Diet_profile_website_page_block_MOB.jpg",
+        "title": "NOT SURE WHAT YOUR DIET IS MISSING?",
+        "description": "Discover the nutrients your body needs and what it may be missing with our free Diet Profile.",
+        "button": "Create your free Diet Profile",
+        "link": "shopify:\/\/pages\/virtual-nutritionist",
+        "text_alignment": "left",
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 16,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "text_color": "#ffffff",
+        "button_color": "#ffffff",
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "text_color_mobile": "#ffffff",
+        "button_color_mobile": "#ffffff"
+      }
+    },
+    "call-to-action-8iJNmj": {
+      "type": "product-call-to-action",
+      "disabled": true,
+      "settings": {
+        "image": "shopify:\/\/shop_images\/page_blocks_sustainability_new_aug_24.jpg",
+        "image_mobile": "shopify:\/\/shop_images\/page_blocks_mobile_sustainablity_aug_24.jpg",
+        "title": "PLANET POSITIVE",
+        "description": "<strong>\"Sustainable packaging too which is important as most places use too much plastic!\"<\/strong><p> - Jakob, DR.VEGAN® customer.<\/p><p>\n<br>It's easy to make the right choice and help protect our planet. Our customers have already helped save over 20 tonnes of plastic waste.<\/p>",
+        "button": "",
+        "link": "",
+        "text_alignment": "right",
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 16,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "text_color": "#ffffff",
+        "button_color": "#ffffff",
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "text_color_mobile": "#ffffff",
+        "button_color_mobile": "#ffffff"
+      }
+    },
+    "articles-slider": {
+      "type": "content-slider",
+      "blocks": {
+        "slide_fHnFTD": {
+          "type": "slide",
+          "repeater": "{{ product.metafields.product_metafields.articles_slider.value }}",
+          "settings": {
+            "image": "{{ block.repeater.image.value }}",
+            "title": "{{ block.repeater.title.value }}",
+            "description": "{{ block.repeater.description | metafield_tag }}",
+            "url": "{{ block.repeater.url.value }}"
+          }
+        }
+      },
+      "block_order": [
+        "slide_fHnFTD"
+      ],
+      "settings": {
+        "custom_ID": "",
+        "title": "Hear from our expert nutritionists",
+        "text_alignment": "text-center",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "background": "#ffffff"
+      }
+    },
+    "172486017491217c26": {
+      "type": "apps",
+      "settings": {}
+    }
+  },
+  "order": [
+    "17377217527a89eb05",
+    "template",
+    "product-features",
+    "experts_recommendations_e3tjwQ",
+    "product_call_to_action_QnxRye",
+    "advantages",
+    "research",
+    "ingredients-slider",
+    "custom_html_RURUXE",
+    "incentives_UDCFxD",
+    "product_call_to_action_LKCnFe",
+    "custom_liquid_pCifya",
+    "blocks_pGwkCP",
+    "timeline",
+    "custom_html_gwpKnn",
+    "product-upsells",
+    "reviews",
+    "custom_html_kbH7KG",
+    "incentives_dCbwVW",
+    "media_logos",
+    "faq",
+    "call-to-action-AshwSs",
+    "call-to-action-8iJNmj",
+    "articles-slider",
+    "172486017491217c26"
+  ]
+}

@@ -1,0 +1,19 @@
+<a href="{{ article.url }}" class="{{index}}">
+  <div class="flex flex-col overflow-hidden">
+    <div class="flex-shrink-0 rounded-sm overflow-clip">
+      {{
+        article.image
+        | image_url: width: 500, format: 'pjpg', crop: 'center'
+        | image_tag: srcset: null, alt: article.image.alt, loading: 'lazy', class: 'aspect-[16/9] w-full object-cover'
+      }}
+    </div>
+    <div class="flex-1 bg-white py-3 flex flex-col justify-between">
+      <div class="flex-1">
+        <p class="font-bold text-gray-900">{{ article.title | replace: '®', '<sup>&reg;</sup>' }}</p>
+        <p class="mt-1.5 text-gray-500 font-light">
+          {{ article.excerpt_or_content | strip_html | truncatewords: 30, '...' | replace: '®', '<sup>&reg;</sup>' }}
+        </p>
+      </div>
+    </div>
+  </div>
+</a>

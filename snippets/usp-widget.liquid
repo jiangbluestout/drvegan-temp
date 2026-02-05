@@ -1,0 +1,37 @@
+{% assign features = 'vegan, vegetarian, allergen-free, additives-free, gluten-free, dairy-free, lactose-free, non-gmo, halal, kosher, kind on stomach, easy to swallow' %}
+{% assign array = features | split: ', ' %}
+<div class="max-w-6xl 2xl:max-w-7xl  mx-auto px-4 sm:px-6 lg:px-8 py-6 overflow-scroll scrollbar-hidden snap-x snap-mandatory grid grid-flow-col auto-cols-[minmax(5.375rem,_1fr)] sm:gap-4 text-black">
+  {% for item in array %}
+    <div class="snap-center flex flex-col items-center text-center gap-1.5">
+      {% liquid
+        case item
+          when 'vegan'
+            render 'icon-vegan', classes: 'size-10 lg:size-12'
+          when 'vegetarian'
+            render 'icon-vegetarian', classes: 'size-10 lg:size-12'
+          when 'allergen-free'
+            render 'icon-allergen-free', classes: 'size-10 lg:size-12'
+          when 'additives-free'
+            render 'icon-additives-free', classes: 'size-10 lg:size-12'
+          when 'gluten-free'
+            render 'icon-gluten-free', classes: 'size-10 lg:size-12'
+          when 'dairy-free'
+            render 'icon-dairy-free', classes: 'size-10 lg:size-12'
+          when 'lactose-free'
+            render 'icon-lactose-free', classes: 'size-10 lg:size-12'
+          when 'non-gmo'
+            render 'icon-non-gmo', classes: 'size-10 lg:size-12'
+          when 'halal'
+            render 'icon-halal', classes: 'size-10 lg:size-12'
+          when 'kosher'
+            render 'icon-kosher', classes: 'size-10 lg:size-12'
+          when 'kind on stomach'
+            render 'icon-kind-on-stomach', classes: 'size-10 lg:size-12'
+          when 'easy to swallow'
+            render 'icon-easy-to-swallow', classes: 'size-10 lg:size-12'
+        endcase
+      %}
+      <p class="text-xs">{{ item | upcase }}</p>
+    </div>
+  {% endfor %}
+</div>

@@ -1,0 +1,16 @@
+{
+  "sections": {
+    "contact-form": {
+      "type": "contact-form",
+      "settings": {
+        "heading": "How can we help?",
+        "content": "<p>For more information about DR.VEGAN <strong>products<\/strong>, your best place to start is <a href=\"https:\/\/drvegan.myshopify.com\/collections\/all\" title=\"All Products\">Our Products<\/a>.<\/p><p>For information on your diet and the <strong>foods<\/strong> you eat, visit <a href=\"https:\/\/drvegan.myshopify.com\/pages\/foods-2\" title=\"Foods-2\">Foods<\/a>.<\/p><p>For information on your <strong>health goals<\/strong> and the foods and nutrients important to these, visit <a href=\"https:\/\/drvegan.myshopify.com\/pages\/health-goals\" title=\"Your Health Goals\">Health Goals<\/a>. <\/p><p>For information on individual <strong>vitamins and minerals<\/strong>, how they support your body and the best way to get them in your diet, visit <a href=\"https:\/\/drvegan.myshopify.com\/pages\/vitamins-minerals\" title=\"Vitamins & Minerals\">Vitamins and Minerals<\/a>.<\/p><p>For information on <strong>delivery<\/strong>, visit <a href=\"https:\/\/drvegan.com\/pages\/shipping-policy\" title=\"Shipping Policy\">Shipping<\/a>.<\/p>",
+        "form_heading": "Get in touch",
+        "form_subheading": "<p>If you’d like help with an order, have a question or would like to send us some feedback, we’d love to hear from you.<\/p>"
+      }
+    }
+  },
+  "order": [
+    "contact-form"
+  ]
+}

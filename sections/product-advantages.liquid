@@ -1,0 +1,103 @@
+{% liquid
+  assign image = product.metafields.product_metafields.advantages_image
+  assign advantages = product.metafields.product_metafields.advantages.value
+%}
+{% if image and advantages %}
+  <div
+    style="
+      --desktop-padding-top: {{ section.settings.desktop_padding_top | append: 'px' }};
+      --desktop-padding-bottom: {{ section.settings.desktop_padding_bottom | append: 'px' }};
+      --mobile-padding-top: {{ section.settings.mobile_padding_top | append: 'px' }};
+      --mobile-padding-bottom: {{ section.settings.mobile_padding_bottom | append: 'px' }};
+    "
+    class="isolate mx-auto grid max-w-6xl px-4 pb-[var(--mobile-padding-bottom)] pt-[var(--mobile-padding-top)] sm:max-xl:px-6 lg:grid-cols-3 lg:place-items-stretch lg:pb-[var(--desktop-padding-bottom)] lg:pt-[var(--desktop-padding-top)] 2xl:max-w-7xl"
+  >
+    {%- for advantage in advantages limit: 2 -%}
+      <dl class="{% if forloop.first %}pd-advantages-left lg:-me-32{% elsif forloop.last %} pd-advantages-right lg:-ms-32{% endif %} justify-center max-lg:space-y-4 max-lg:pt-12 lg:grid lg:grid-rows-4 lg:gap-4 lg:py-6 {% if forloop.first %}order-1{% else %}order-2 lg:text-right{% endif %}">
+        <dt>
+          <h2 class="lg:text-balance {% if forloop.first %}lg:pe-36{% elsif forloop.last %}lg:ps-36{% endif %}">
+            {{ advantage.title | replace: '®', '<sup>®</sup>' }}
+          </h2>
+        </dt>
+        {%- for content in advantage.contents.value limit: 3 -%}
+          <dd class="border-t py-2 lg:text-balance {% if forloop.parentloop.first %}lg:pe-36{% else %}lg:ps-36{% endif %}">
+            {{ content | replace: '®', '<sup>®</sup>' }}
+          </dd>
+        {%- endfor -%}
+      </dl>
+    {%- endfor -%}
+    {{
+      image
+      | image_url: width: 2028
+      | image_tag: alt: product.title, class: 'lg:order-1 z-10 w-2/3 md:w-1/2 lg:w-full mx-auto'
+    }}
+  </div>
+{% endif %}
+{% schema %}
+{
+  "name": "Product Advantages",
+  "tag": "section",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Image",
+      "info": "The image for this section is defined in the product's metafields under Template: Advantages image."
+    },
+    {
+      "type": "header",
+      "content": "Content",
+      "info": "The content for this section is defined in the product's metafields under Template: Advantages. The section takes a maximum of 2 Product advantage metaobjects with maximum 3 items each."
+    },
+    {
+      "type": "header",
+      "content": "Styling"
+    },
+    {
+      "type": "range",
+      "id": "desktop_padding_top",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Desktop padding top",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "desktop_padding_bottom",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Desktop padding bottom",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_top",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Mobile padding top",
+      "default": 32
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_bottom",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Mobile padding bottom",
+      "default": 32
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product Advantages",
+      "settings": {}
+    }
+  ]
+}
+{% endschema %}

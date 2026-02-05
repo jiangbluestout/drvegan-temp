@@ -1,0 +1,161 @@
+{%- assign default_selling_plan_id = '' -%}
+{%- if item.selling_plan_allocation != blank -%}
+  {%- assign default_selling_plan_id = item.selling_plan_allocation.selling_plan.id -%}
+{%- elsif item.variant.selling_plan_allocations != blank -%}
+  {%- assign first_variant_selling_plan_allocation = item.variant.selling_plan_allocations | first -%}
+  {%- if first_variant_selling_plan_allocation != blank -%}
+    {%- assign default_selling_plan_id = first_variant_selling_plan_allocation.selling_plan.id -%}
+  {%- endif -%}
+{%- elsif item.product.selected_or_first_available_selling_plan_allocation != blank -%}
+  {%- assign default_selling_plan_id = item.product.selected_or_first_available_selling_plan_allocation.selling_plan.id -%}
+{%- endif -%}
+<cart-item
+  {% if default_selling_plan_id != blank %}
+    selling-plan="{{ default_selling_plan_id }}"
+  {% endif %}
+  class="flex w-full items-start py-3 gap-3"
+>
+  <div class="relative shrink-0">
+    {{ item.image | image_url: width: 200 | image_tag: class: 'size-14 aspect-square' }}
+    <div class="absolute h-6 min-w-6 flex items-center justify-center top-0 right-0 rounded-full bg-gray-500">
+      <span class="text-white text-sm font-normal px-1.5">{{ item.quantity }}</span>
+    </div>
+  </div>
+  <div class="flex-1 flex flex-col gap-3">
+    <div class="flex justify-between items-start">
+      <div>
+        <a href="{{ item.url }}" tabindex="-1">
+          <h4 class="text-balance no-underline">{{ item.product.title | replace: '®', '<sup>&reg;</sup>' }}</h4>
+        </a>
+
+        {%- unless item.product.type == 'Gift Cards'
+          or item.product.type == 'Pill Tin'
+          or item.properties._subscription_only
+        -%}
+          <p class="text-gray-700 font-light">{% if item.selling_plan_allocation != blank %}Subscription{% else %}One-time purchase{% endif %}</p>
+        {%- endunless -%}
+        {%- for option in item.options_with_values -%}
+          {% comment %}
+            {% unless option.name == 'Title' or item.selling_plan_allocation != blank%}
+              <p class="text-gray-700 font-light">{{ option.value }}</p>
+            {% endunless %}
+          {% endcomment %}
+          {% unless option.name == 'Title' %}
+            <p class="text-gray-700 font-light">{{ option.value }}</p>
+          {% endunless %}
+        {%- endfor -%}
+      </div>
+      <div data-dynamic class="text-right">
+        <h4>{{ item.line_price | money }}</h4>
+      </div>
+    </div>
+      <form
+        action="{{ routes.cart_change_url }}"
+        class="flex gap-3 {% if item.properties._subscription_only %}justify-end{% endif %}"
+      >
+        <input type="hidden" name="quantity" value="{{ item.quantity }}">
+        <input type="hidden" name="id" value="{{ item.key }}">
+        <input
+          type="hidden"
+          name="selling_plan"
+          value="{% if item.selling_plan_allocation != blank %}{{ item.selling_plan_allocation.selling_plan.id }}{% endif %}"
+        >
+        <input type="hidden" name="sections" value="cart-item-count,cart-subtotal,cart-item-list">
+        {% if item.product.tags contains 'subscription only' %}
+          <input type="hidden" name="properties[_subscription_only]" value="true">
+        {% endif %}
+        {% if item.product.metafields.product_metafields.show_qty_selectors == nil or item.product.metafields.product_metafields.show_qty_selectors == true %}
+          <span class="relative flex mr-auto">
+            <button
+              data-action="decrement"
+              class="group product-card-group-button rounded-l-sm"
+              {% if item.quantity == 1 %}
+                disabled
+              {% endif %}
+            >
+              {% render 'icon-minus', classes: 'size-5 group-disabled:text-current text-gray-700' %}
+            </button>
+            <button data-action="increment" class="group product-card-group-button rounded-r-sm -ml-px"{% if item.properties._Gifted %}disabled{% endif %}>
+              {% render 'icon-plus', classes: 'size-5 group-disabled:text-current text-gray-700' %}
+            </button>
+          </span>
+        {% endif %}
+        {% unless item.product.tags contains 'subscription only' or default_selling_plan_id == blank %}
+         {%- for option in item.options_with_values -%}
+          {% comment %}
+          {%- if option.value == "1 month supply" -%}
+            {%- unless item.properties._Gifted %}
+           <button data-action="swap" class="product-card-button">
+            {% render 'icon-arrow-path-rounded-square', classes: 'size-5 shrink-0 text-gray-700' %}
+            <span class="text-sm font-medium pr-1">
+              {%- if item.selling_plan_allocation %}Buy once{% else %}Subscribe{% endif -%}
+            </span>
+          </button>
+          {% endunless %}
+          {%- endif -%}
+          {% endcomment %}
+
+         {% comment %} {%- unless item.properties._Gifted %}
+           <button data-action="swap" class="product-card-button">
+            {% render 'icon-arrow-path-rounded-square', classes: 'size-5 shrink-0 text-gray-700' %}
+            <span class="text-sm font-medium pr-1">
+              {%- if item.selling_plan_allocation %}Buy once{% else %}Subscribe{% endif -%}
+            </span>
+          </button>
+          {% endunless %}
+
+          {% if option.value == "Default Title" %}
+            {%- unless item.properties._Gifted %}
+            <button data-action="swap" class="product-card-button">
+            {% render 'icon-arrow-path-rounded-square', classes: 'size-5 shrink-0 text-gray-700' %}
+            <span class="text-sm font-medium pr-1">
+              {%- if item.selling_plan_allocation %}Buy once{% else %}Subscribe{% endif -%}
+            </span>
+          </button>
+          {% endunless %}
+          {% endif %} {% endcomment %}
+
+
+        {% assign option_value_down = option.value | downcase %}
+        {% if option.value == "Default Title" or option.name == "Quantity" or option_value_down contains "pouches" or option_value_down contains "pouch" %}
+          {%- unless item.properties._Gifted %}
+            <button
+              data-action="swap"
+              class="product-card-button"
+              data-selling-plan-id="{{ default_selling_plan_id }}"
+            >
+              {% render 'icon-arrow-path-rounded-square', classes: 'size-5 shrink-0 text-gray-700' %}
+              <span class="text-sm font-medium pr-1">
+                {%- if item.selling_plan_allocation %}Buy once{% else %}Subscribe{% endif -%}
+              </span>
+            </button>
+          {% endunless %}
+        {% endif %}
+
+           {% comment %} {% if option.name == "Quantity" %}
+            {%- unless item.properties._Gifted %}
+            <button data-action="swap" class="product-card-button">
+              {% render 'icon-arrow-path-rounded-square', classes: 'size-5 shrink-0 text-gray-700' %}
+              <span class="text-sm font-medium pr-1">
+                {%- if item.selling_plan_allocation %}Buy once{% else %}Subscribe{% endif -%}
+              </span>
+            </button>
+           {% endunless %}
+          {% endif %} {% endcomment %}
+        {%- endfor -%}
+          {% comment %}
+          <button data-action="swap" class="product-card-button">
+            {% render 'icon-arrow-path-rounded-square', classes: 'size-5 shrink-0 text-gray-700' %}
+            <span class="text-sm font-medium pr-1">
+              {%- if item.selling_plan_allocation %}Buy once{% else %}Subscribe{% endif -%}
+            </span>
+          </button>
+          {% endcomment %}
+        {% endunless %}
+        <button data-action="remove" class="product-card-button">
+          {% render 'icon-archive-box-x-mark', classes: 'size-5 text-gray-700' %}
+          <span class="max-sm:hidden text-sm font-medium">Remove</span>
+        </button>
+      </form>
+  </div>
+</cart-item>

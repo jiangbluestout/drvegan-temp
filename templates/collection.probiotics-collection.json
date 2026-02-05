@@ -1,0 +1,155 @@
+{
+  "sections": {
+    "collection-hero": {
+      "type": "collection-hero",
+      "settings": {
+        "background_color": "#ffffff"
+      }
+    },
+    "product-features": {
+      "type": "product-features",
+      "settings": {
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background_color": "#ffffff"
+      }
+    },
+    "product-grid": {
+      "type": "product-grid",
+      "disabled": true,
+      "settings": {}
+    },
+    "custom-collection-product-grid": {
+      "type": "custom-collection-product-grid",
+      "settings": {}
+    },
+    "product_call_to_action_CmUdcH": {
+      "type": "product-call-to-action",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/lady_how_to_take_page_blocks.jpg",
+        "image_mobile": "shopify:\/\/shop_images\/lady_how_to_take_page_blocks_mobile.jpg",
+        "title": "Tip: Take at least 20 minutes before or after hot food or drinks and ideally on an empty stomach.",
+        "description": "Probiotics are very sensitive to heat and warm air, so keep your pouch away from any warm air or moisture, including radiators, steam from a kettle or showers in a bathroom. If at all uncertain, store in your fridge if it is frost-free.",
+        "button": "",
+        "link": "",
+        "text_alignment": "left",
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 16,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "text_color": "#ffffff",
+        "button_color": "#ffffff",
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "text_color_mobile": "#ffffff",
+        "button_color_mobile": "#ffffff"
+      }
+    },
+    "media_logos_ydrzm8": {
+      "type": "media-logos",
+      "blocks": {
+        "logo_YnVAta": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/bella_media_logos.png",
+            "content": "\"Best supplements we've come across.\""
+          }
+        },
+        "logo_BFD39h": {
+          "type": "logo",
+          "disabled": true,
+          "settings": {
+            "image": "shopify:\/\/shop_images\/glamour_media_logos.png",
+            "content": "\"Best probiotic for relieving IBS.\""
+          }
+        },
+        "logo_BbyQE6": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/closer_media_logos.png",
+            "content": "\"Noticed a real difference after a couple of weeks.\""
+          }
+        },
+        "logo_BCzyhQ": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/yours_media_logos.png",
+            "content": "\"DR.VEGAN is known for its range of high-quality supplements.\""
+          }
+        }
+      },
+      "block_order": [
+        "logo_YnVAta",
+        "logo_BFD39h",
+        "logo_BbyQE6",
+        "logo_BCzyhQ"
+      ],
+      "settings": {
+        "title": "",
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 48,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background_color": "#f9fafb"
+      }
+    },
+    "custom_html_7iBwqN": {
+      "type": "custom-html",
+      "disabled": true,
+      "settings": {
+        "custom_html": "<style>\n  .trustpilot-container {\n    padding-left: 70px;\n    padding-right: 70px;\n    margin: 0 auto;\n    max-width: 1280px;\n  }\n\n  @media (max-width: 768px) {\n    .trustpilot-container {\n      padding-left: 15px;\n      padding-right: 15px;\n    }\n  }\n<\/style>\n\n<div class=\"trustpilot-container\">\n<!-- TrustBox widget - Mini Carousel -->\n<div class=\"trustpilot-widget\" data-locale=\"en-GB\" data-template-id=\"539ad0ffdec7e10e686debd7\" data-businessunit-id=\"5eac057295915b000184274f\" data-style-height=\"350px\" data-style-width=\"100%\" data-tags=\"SelectedReview\" data-review-languages=\"en\">\n  <a href=\"https:\/\/uk.trustpilot.com\/review\/drvegan.com\" target=\"_blank\" rel=\"noopener\">Trustpilot<\/a>\n<\/div>\n<!-- End TrustBox widget -->\n<\/div>",
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 16,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 16,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 16,
+        "background": "#ffffff"
+      }
+    },
+    "1658405959dfa4839d": {
+      "type": "apps",
+      "settings": {}
+    }
+  },
+  "order": [
+    "collection-hero",
+    "product-features",
+    "product-grid",
+    "custom-collection-product-grid",
+    "product_call_to_action_CmUdcH",
+    "media_logos_ydrzm8",
+    "custom_html_7iBwqN",
+    "1658405959dfa4839d"
+  ]
+}

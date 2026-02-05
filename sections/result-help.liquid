@@ -1,0 +1,204 @@
+{% liquid
+  if customer and customer.tags contains 'dietprofile'
+    assign custom_data = customer.metafields.customer_fields.data
+    assign issues_available = false
+    if custom_data.issues.size > 0
+      assign issues_available = true
+    endif
+    if custom_data.issues.size == 1 and custom_data.issues[0] == 'None'
+      assign issues_available = false
+    endif
+  endif
+%}
+
+{%- if customer and customer.tags contains 'dietprofile' and issues_available -%}
+      <div id="{{ section.settings.custom_ID }}" class="result-help-wrapper max-w-6xl mx-auto text-center pb-20 pt-10 2xl:max-w-7xl">
+        {%- if section.settings.heading != blank -%}
+          <h2 class="w-full text-center">
+             {{ section.settings.heading }}
+          </h2>
+        {%- endif -%}
+        {%- if section.settings.sub_heading != blank -%}
+          <p class="w-full px-4 pt-4 pb-4 text-center">{{ section.settings.sub_heading }}</p>
+        {%- endif -%}
+
+
+
+         <div class="swiper-container help-slider" js-stack-card>
+      <div class="swiper-wrapper">
+        {%- for issue in custom_data.issues -%}
+        
+              
+                  {%- assign field_value = issue | downcase | escape -%}
+                    {%- assign meta_objects = shop.metaobjects.body_and_mind_card.values -%}
+                     {%- paginate meta_objects by 1000 -%}
+                            {%- for item in meta_objects -%}
+                               {%- assign value_handle = item.value | downcase | escape -%}
+                               {%- if value_handle == field_value -%} 
+                                 
+                                      <div class="card Page_gut_page_image_text_Inner swiper-slide">
+            <div class="Page_gut_page_image_text_Inner_flex">
+                                 
+                                  {%- if item.title != blank -%}<h2>{{ item.title }}</h2>{%- endif -%}
+                                    
+                                  {%- if item.text != blank -%}<div>{{ item.text | metafield_tag }}</div>{%- endif -%}
+                                    
+                                  {%- if item.food_recommendation != blank -%}   
+                                  <div class="card-item">
+                                      <div class="heading">Food recommendations:</div>
+                                      <div class="text">{{ item.food_recommendation | metafield_tag }}</div>
+                                  </div>
+                                  {%- endif -%}
+              
+                                {%- if item.lifestyle_tips != blank -%}   
+                                  <div class="card-item">
+                                    <div class="heading">Lifestyle tips:</div>
+                                    <div class="text">{{ item.lifestyle_tips | metafield_tag }}</div>
+                                  </div>
+                                {%- endif -%}
+              
+                                 
+                                  {%- if item.button_link != blank -%}   
+                                     <a href="{{ item.button_link.value.url }}" class="button">{{ item.button_link.value.text }}</a>
+                                  {%- endif -%}
+                          </div>
+          </div>
+                               {%- endif  -%} 
+                            {%-endfor  -%} 
+                      {%- endpaginate -%}
+         
+        {%- endfor -%}
+      </div>
+      <!-- Add Navigation Buttons -->
+      <div class="hb-swiper-slider-btn hb-swiper-slider-next-btn" js-gut_page_image_text_next-btn>
+        <svg
+          width="7"
+          height="14"
+          viewBox="0 0 7 14"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg">
+          <path d="M0.700001 14C0.910001 14 1.05 13.9222 1.19 13.7667L6.79 7.54444C6.93 7.38889 7 7.15556 7 7C7 6.76667 6.93 6.61111 6.79 6.45556L1.19 0.233333C0.91 -0.0777778 0.49 -0.0777778 0.21 0.233333C-0.0699997 0.544444 -0.0699997 1.01111 0.21 1.32222L5.32 7L0.21 12.6778C-0.0699997 12.9889 -0.0699997 13.4556 0.21 13.7667C0.35 13.9222 0.490001 14 0.700001 14Z" fill="#008D9D" />
+        </svg>
+      </div>
+      <div class="hb-swiper-slider-btn hb-swiper-slider-prev-btn" js-gut_page_image_text_prev-btn>
+        <svg
+          width="7"
+          height="14"
+          viewBox="0 0 7 14"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg">
+          <path d="M6.3 14C6.09 14 5.95 13.9222 5.81 13.7667L0.21 7.54444C0.0700001 7.38889 0 7.15556 0 7C0 6.76667 0.0700001 6.61111 0.21 6.45556L5.81 0.233333C6.09 -0.0777778 6.51 -0.0777778 6.79 0.233333C7.07 0.544444 7.07 1.01111 6.79 1.32222L1.68 7L6.79 12.6778C7.07 12.9889 7.07 13.4556 6.79 13.7667C6.65 13.9222 6.51 14 6.3 14Z" fill="#008D9D" />
+        </svg>
+      </div>
+    </div>
+  
+
+        {% comment %}
+        <image-slider style="background:{{ section.settings.bg_color }};"  class="block group relative bg-white">
+          <div data-track="" class="help-slider scrollbar-hidden flex aspect-square snap-x snap-mandatory overflow-x-scroll">
+                  {%- for issue in custom_data.issues -%}
+      
+                    {%- assign field_value = issue | downcase | escape -%}
+                    {%- assign meta_objects = shop.metaobjects.body_and_mind_card.values -%}
+                     {%- paginate meta_objects by 1000 -%}
+                            {%- for item in meta_objects -%}
+                               {%- assign value_handle = item.value | downcase | escape -%}
+                               {%- if value_handle == field_value -%} 
+                                  <div data-slide="" class="card aspect-square w-full shrink-0 snap-start">
+                                    
+                                  {%- if item.title != blank -%}<h2>{{ item.title }}</h2>{%- endif -%}
+                                    
+                                  {%- if item.text != blank -%}<div>{{ item.text | metafield_tag }}</div>{%- endif -%}
+                                    
+                                  {%- if item.food_recommendation != blank -%}   
+                                  <div class="card-item">
+                                      <div class="heading">Food recommendations:</div>
+                                      <div class="text">{{ item.food_recommendation | metafield_tag }}</div>
+                                  </div>
+                                  {%- endif -%}
+              
+                                {%- if item.lifestyle_tips != blank -%}   
+                                  <div class="card-item">
+                                    <div class="heading">Lifestyle things:</div>
+                                    <div class="text">{{ item.lifestyle_tips | metafield_tag }}</div>
+                                  </div>
+                                {%- endif -%}
+              
+                                 
+                                  {%- if item.button_link != blank -%}   
+                                     <a href="{{ item.button_link.value.url }}" class="button">{{ item.button_link.value.text }}</a>
+                                  {%- endif -%}
+                          </div>
+                               {%- endif  -%} 
+                            {%-endfor  -%} 
+                      {%- endpaginate -%}
+                  {%- endfor -%}
+            
+          </div>
+          <button tabindex="-1" type="button" class="left-btn opacity-100 transition-all disabled:opacity-0 block absolute left-0 top-1/2 -translate-y-1/2 bg-white/30 z-10 p-4 focus-visible:outline-none" disabled="">
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" width="24" height="24" class="size-5 pointer-events-none text-black">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5 8.25 12l7.5-7.5"></path>
+</svg>
+
+    <span class="sr-only">Show previous</span>
+  </button>
+          <button tabindex="-1" type="button" class="right-btn opacity-100 transition-all disabled:opacity-0 block absolute right-0 top-1/2 -translate-y-1/2 bg-white/30 z-10 p-4 focus-visible:outline-none">
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" width="24" height="24" class="size-5 pointer-events-none text-black">
+  <path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5"></path>
+</svg>
+
+    <span class="sr-only">Show next</span>
+  </button>
+        </image-slider>
+       {% endcomment %} 
+      </div>
+
+
+  <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css">
+<script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+<script>
+  const stackSlider = new Swiper('[js-stack-card]', {
+    effect: "cards",
+    slidesPerView: 1,
+    autoHeight: false,
+    navigation: {
+      nextEl: '[js-gut_page_image_text_next-btn]',
+      prevEl: '[js-gut_page_image_text_prev-btn]',
+    },
+  });
+</script>
+  
+{%- endif -%}  
+
+{% schema %}
+  {
+    "name": "Result Help",
+    "settings": [
+      {
+        "type": "text",
+        "id": "custom_ID",
+        "label": "Add Custom ID"
+      },
+       {
+        "type":"text",
+        "id": "heading",
+        "label": "Heading"
+      },
+      {
+        "type":"text",
+        "id": "sub_heading",
+         "label": "Sub Heading"
+      },
+      {
+        "type":"color",
+        "id": "bg_color",
+        "label": "Background Color"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Result Help"
+      }
+    ]
+  }
+{% endschema %}

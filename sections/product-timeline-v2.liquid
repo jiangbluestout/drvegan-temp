@@ -1,0 +1,356 @@
+{% liquid
+  assign timeline = product.metafields.product_metafields.what_to_expect.value
+%}
+
+{% if timeline != blank %}
+<div class="expect-wrapper">
+    <div class="expect-title">
+      <h2>{{ section.settings.title | replace: '®', '<sup>®</sup>' }}</h2>
+      <h3 class="mb-4">
+      {{ section.settings.sub_heading | replace: '®', '<sup>®</sup>' }}
+     </h3>
+      <h4 class="mb-4">
+        {{ section.settings.third_heading | replace: '®', '<sup>®</sup>' }}
+      </h4>
+    </div>
+
+
+  <div class="expect-timeline-vertical">
+    {% for slot in timeline %}
+      <div class="expect-step {% if forloop.index <= 4 %} expect-step--common{% endif %}" data-step>
+        
+        <!-- Pill -->
+        <div class="expect-pill">
+          {{ slot.title }}
+        </div>
+
+        <!-- Description -->
+        <div class="expect-text">
+          {{ slot.description | metafield_tag }}
+        </div>
+
+        <!-- Vertical dotted line for mobile -->
+        {% unless forloop.last %}
+          <div class="expect-dots"></div>
+        {% endunless %}
+
+      </div>
+    {% endfor %}
+  </div>
+</div>
+{% endif %}
+
+
+<style>
+.expect-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-top:{{ section.settings.padding_top }}px;
+  padding-bottom:{{ section.settings.padding_bottom }}px;
+  text-align: center;
+}
+
+.expect-title{
+margin-bottom: 60px;
+}
+.expect-title h2 {
+  font-size: 40px;
+  font-weight: 700;
+  width: 100%;
+  line-height: normal;
+}
+.expect-timeline-vertical {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.expect-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  transition: all 0.35s ease;
+}
+
+.expect-pill {
+  padding: 16px 10px;
+  border-radius: 999px;
+  background: #FAFAFA;      
+  color: #707070;    
+  font-weight: 600;
+  font-size: 18px;
+  margin-bottom: 14px;
+  transition: all 0.3s ease;
+  position: relative;
+  z-index: 1;
+  text-transform: lowercase;
+  width: 85%;
+}
+.expect-text .metafield-rich_text_field p {
+    font-weight: initial;
+    color: #000;
+    font-size: 16px;
+}
+.expect-step.active .expect-pill {
+  background: #F1F6FC;     
+  color: #173F72;          
+}
+
+.expect-text {
+  max-width: 230px;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #707070; 
+  margin-bottom: 10px;
+  transition: all 0.35s ease;
+}
+
+.expect-step.active .expect-text {
+  color: #173F72;      
+}
+
+.expect-dots {
+  width: 2px;
+  height: 58px;
+  display:block !important;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    #E5E5E5 0,
+    #E5E5E5 4px,
+    transparent 4px,
+    transparent 10px
+  );
+  margin-bottom: 2px;
+  transition: background-color 0.35s ease;
+}
+
+.expect-step.transition .expect-dots {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    #C6D3E2 0,
+    #C6D3E2 4px,
+    transparent 4px,
+    transparent 10px
+  );
+}
+
+.expect-step.active .expect-dots {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    #173F72 0,
+    #173F72 4px,
+    transparent 4px,
+    transparent 10px
+  );
+}
+
+@media (min-width: 991px) {
+  .expect-timeline-vertical {
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    position: relative;
+  }
+
+  .expect-step {
+    width: 20%;
+    position: relative;
+    padding:0 10px;
+    overflow:hidden;
+  }
+  .expect-step--common {
+    width: 25%;
+  }
+
+  .expect-text {
+    max-width: 100%;
+  }
+  .expect-step:after {
+    content: "";
+    position: absolute;
+    top: 28px;
+    left:50%;
+    transform: translate(-50%, 0);
+    width: 200%;
+    height: 2px;
+    background-image: repeating-linear-gradient(
+      to right,
+      #E5E5E5 0,
+      #E5E5E5 4px,
+      transparent 4px,
+      transparent 10px
+    );
+    transition: background-color 0.3s ease;
+  }
+
+  .expect-step.transition::after {
+    background-image: repeating-linear-gradient(
+      to right,
+      #C6D3E2 0,
+      #C6D3E2 4px,
+      transparent 4px,
+      transparent 10px
+    );
+  }
+
+  .expect-step.active:after {
+    background-image: repeating-linear-gradient(
+      to right,
+    #173F72 0,
+    #173F72 4px,
+      transparent 4px,
+      transparent 10px
+    );
+  }
+  .expect-dots {
+    display: none !important;
+  }
+}
+@media (max-width: 749px){
+  .expect-pill {
+    width: 60%;
+  }
+  .expect-title h2 {
+  font-size: 35px;
+  }
+}
+</style>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const section = document.querySelector(".expect-wrapper");
+  const steps = document.querySelectorAll("[data-step]");
+  steps.forEach(s => s.classList.remove("active", "transition"));
+
+  let stepObserver = null;
+  let sequentialTimer = null;
+  let sequentialStarted = false;
+
+  function activateStepsSequentially() {
+    if (sequentialStarted) return;
+    sequentialStarted = true;
+
+    let index = 0;
+
+    function activateNext() {
+      if (index >= steps.length) return;
+
+      steps[index].classList.add("active");
+
+      index++;
+      sequentialTimer = setTimeout(activateNext, 500);
+    }
+
+    activateNext();
+  }
+
+  function activateStepObserver() {
+    if (stepObserver) return;
+
+    stepObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          const step = entry.target;
+
+          if (entry.intersectionRatio >= 0.75) {
+            step.classList.remove("transition");
+          }
+          else if (entry.intersectionRatio >= 0.35) {
+            step.classList.add("transition");
+          } 
+          else {
+            step.classList.remove("transition");
+          }
+        });
+      },
+      { threshold: [0, 0.35, 0.75, 1] }
+    );
+
+    steps.forEach(step => stepObserver.observe(step));
+  }
+  const sectionObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        
+        if (entry.isIntersecting) {
+          activateStepsSequentially();
+          activateStepObserver();
+        } 
+        else {
+          steps.forEach(s => s.classList.remove("active", "transition"));
+
+          sequentialStarted = false;
+
+          if (stepObserver) {
+            stepObserver.disconnect();
+            stepObserver = null;
+          }
+          if (sequentialTimer) {
+            clearTimeout(sequentialTimer);
+            sequentialTimer = null;
+          }
+        }
+      });
+    },
+    {
+      threshold: 0,
+      rootMargin: "0px 0px -60% 0px"
+    }
+  );
+
+  sectionObserver.observe(section);
+});
+</script>
+
+
+{% schema %}
+{
+  "name": "Product Timeline V2",
+  "tag": "section",
+  "class": "template-section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title"
+    },
+    {
+      "type": "text",
+      "id": "sub_heading",
+      "label": "Sub heading"
+    },
+    { 
+        "type": "text", 
+        "id": "third_heading", 
+        "label": "Third heading"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 64,
+      "step": 8,
+      "unit": "px",
+      "label": "Padding top",
+      "default": 48
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 64,
+      "step": 8,
+      "unit": "px",
+      "label": "Padding bottom",
+      "default": 48
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product Timeline V2",
+      "settings": {}
+    }
+  ]
+}
+{% endschema %}

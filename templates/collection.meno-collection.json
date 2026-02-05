@@ -1,0 +1,200 @@
+{
+  "sections": {
+    "1737731691fdfb1985": {
+      "type": "apps",
+      "blocks": {
+        "revhope_countdown_timer_bar_app_block_dgWhpM": {
+          "type": "shopify:\/\/apps\/revhope-countdown-timer-bar\/blocks\/app-block\/ebb004f1-bc37-4e90-8960-e02292092449",
+          "settings": {
+            "blockId": "a16bb56e-14fb-4224-98de-dead4af89299"
+          }
+        }
+      },
+      "block_order": [
+        "revhope_countdown_timer_bar_app_block_dgWhpM"
+      ],
+      "disabled": true,
+      "settings": {}
+    },
+    "collection-hero": {
+      "type": "collection-hero",
+      "settings": {
+        "background_color": "#ffffff"
+      }
+    },
+    "product-features": {
+      "type": "product-features",
+      "settings": {
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background_color": "#ffffff"
+      }
+    },
+    "1729081752ddff4387": {
+      "type": "apps",
+      "settings": {}
+    },
+    "product-grid": {
+      "type": "product-grid",
+      "disabled": true,
+      "settings": {}
+    },
+    "custom-collection-product-grid": {
+      "type": "custom-collection-product-grid",
+      "settings": {}
+    },
+    "custom_html_EBaPVX": {
+      "type": "custom-html",
+      "disabled": true,
+      "settings": {
+        "custom_html": "<style>\n  .trustpilot-container {\n    padding-left: 70px;\n    padding-right: 70px;\n    margin: 0 auto;\n    max-width: 1280px;\n  }\n\n  @media (max-width: 768px) {\n    .trustpilot-container {\n      padding-left: 15px;\n      padding-right: 15px;\n    }\n  }\n<\/style>\n\n<div class=\"trustpilot-container\">\n<!-- TrustBox widget - Mini Carousel -->\n<div class=\"trustpilot-widget\" data-locale=\"en-GB\" data-template-id=\"539ad0ffdec7e10e686debd7\" data-businessunit-id=\"5eac057295915b000184274f\" data-style-height=\"350px\" data-style-width=\"100%\" data-tags=\"SelectedReview\" data-review-languages=\"en\">\n  <a href=\"https:\/\/uk.trustpilot.com\/review\/drvegan.com\" target=\"_blank\" rel=\"noopener\">Trustpilot<\/a>\n<\/div>\n<!-- End TrustBox widget -->\n<\/div>",
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 16,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 16,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 16,
+        "background": "#ffffff"
+      }
+    },
+    "quick_links_EhgFtG": {
+      "type": "quick-links",
+      "blocks": {
+        "link_FTb8FY": {
+          "type": "link",
+          "settings": {
+            "title": "Starting perimenopause?",
+            "description": "Explore our perimenopause collection for support throughout your journey.",
+            "text_color": "#581e7a",
+            "button": "Shop now",
+            "link": "shopify:\/\/collections\/perimenopause",
+            "button_color": "#581e7a",
+            "button_text_color": "#ffffff",
+            "background_type": "color",
+            "background": "#f7f2fc"
+          }
+        },
+        "link_qCf8Dk": {
+          "type": "link",
+          "settings": {
+            "title": "Menopause Hub",
+            "description": "Tips and expert advice to support you through the menopause.",
+            "text_color": "#581e7a",
+            "button": "Discover now",
+            "link": "shopify:\/\/pages\/menopause-hub",
+            "button_color": "#581e7a",
+            "button_text_color": "#ffffff",
+            "background_type": "color",
+            "background": "#f7f2fc"
+          }
+        }
+      },
+      "block_order": [
+        "link_FTb8FY",
+        "link_qCf8Dk"
+      ],
+      "settings": {
+        "shape": "rectangle",
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 16,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 16
+      }
+    },
+    "media_logos_ydrzm8": {
+      "type": "media-logos",
+      "blocks": {
+        "logo_YnVAta": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/bella_media_logos.png",
+            "content": "\"Best supplements we've come across.\""
+          }
+        },
+        "logo_BFD39h": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/glamour_media_logos.png",
+            "content": "\"Best probiotic for relieving IBS.\""
+          }
+        },
+        "logo_BbyQE6": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/closer_media_logos.png",
+            "content": "\"Noticed a real difference after a couple of weeks.\""
+          }
+        },
+        "logo_nG4jwM": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/yours_media_logos.png",
+            "content": "\"DR.VEGAN is known for its range of high-quality supplements.\""
+          }
+        }
+      },
+      "block_order": [
+        "logo_YnVAta",
+        "logo_BFD39h",
+        "logo_BbyQE6",
+        "logo_nG4jwM"
+      ],
+      "settings": {
+        "title": "",
+        "desktop_padding_top": 24,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background_color": "#f9fafb"
+      }
+    },
+    "1658405959dfa4839d": {
+      "type": "apps",
+      "settings": {}
+    }
+  },
+  "order": [
+    "1737731691fdfb1985",
+    "collection-hero",
+    "product-features",
+    "1729081752ddff4387",
+    "product-grid",
+    "custom-collection-product-grid",
+    "custom_html_EBaPVX",
+    "quick_links_EhgFtG",
+    "media_logos_ydrzm8",
+    "1658405959dfa4839d"
+  ]
+}

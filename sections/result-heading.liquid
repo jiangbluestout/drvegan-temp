@@ -1,0 +1,63 @@
+{{ 'results.css' | asset_url | stylesheet_tag }}
+
+{% liquid
+   if customer 
+    assign customer_firstname_last = customer.first_name | last 
+   endif
+%}
+
+{%- if customer -%}
+   {%- if customer.tags contains 'dietprofile' -%}
+     <div id="{{ section.settings.custom_ID }}" class="result-heading-wrapper max-w-6xl mx-auto text-center pb-8 pt-6 2xl:max-w-7xl">
+  {%- if section.settings.heading != blank -%}
+    <h2>
+       {%- if customer_firstname_last == 's' -%}
+            {{- customer.first_name | append: "' " | append: section.settings.heading -}}
+          {%- else -%}
+            {{- customer.first_name | append: "'s " | append: section.settings.heading -}}
+          {%- endif %}
+    </h2>
+  {%- endif -%}
+  {%- if section.settings.sub_heading != blank -%}
+    <p>{{ section.settings.sub_heading }}</p>
+  {%- endif -%}
+</div>
+   {%- endif -%}
+   {%- unless customer.tags contains 'dietprofile' -%}
+      <div class="cf-no-user text-center p-16">
+        <p>You haven't filled in your Diet Profile questionnaire.</p>
+      </div>
+    {%- endunless -%}
+{%- else -%}  
+    <div class="cf-no-user text-center p-16"><p>Please {{ 'log in' | customer_login_link }} to view your results.</p></div>
+{%- endif -%}
+
+
+
+{% schema %}
+  {
+    "name": "Result Heading",
+    "settings": [
+      {
+        "type": "text",
+        "id": "custom_ID",
+        "label": "Add Custom ID"
+      },
+      {
+        "type":"text",
+        "id": "heading",
+         "label": "Heading"
+      },
+      {
+        "type":"textarea",
+        "id": "sub_heading",
+         "label": "Sub Heading"
+      }
+    ],
+     "presets": [
+      {
+        "name": "Result Heading"
+      }
+    ]
+  }
+{% endschema %}

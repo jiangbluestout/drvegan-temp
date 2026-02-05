@@ -1,0 +1,322 @@
+{%- assign cz_master = section.settings.cz_metaobject -%}
+{%- assign use_meta = false -%}
+{%- if cz_master != blank -%}
+  {%- assign use_meta = true -%}
+{%- endif -%}
+
+{% assign has_content = false %}
+
+{% if use_meta %}
+  {% if cz_master.heading != blank or cz_master.subheading != blank %}
+    {% assign has_content = true %}
+  {% endif %}
+  {% assign _icons_check = cz_master.icons.value | default: blank %}
+  {% assign _pills_check = cz_master.pills.value | default: blank %}
+  {% if _icons_check != blank or _pills_check != blank %}
+    {% assign has_content = true %}
+  {% endif %}
+{% else %}
+  {% if section.settings.heading != blank or section.settings.subheading != blank %}
+    {% assign has_content = true %}
+  {% endif %}
+  {% if section.blocks.size > 0 %}
+    {% assign has_content = true %}
+  {% endif %}
+{% endif %}
+
+{% if has_content %}
+  <section class="cz-section" style="
+    margin-top: {{ section.settings.mar_top }}px;
+    margin-bottom: {{ section.settings.mar_bottom }}px;
+    padding-top: {{ section.settings.pad_top }}px;
+    padding-bottom: {{ section.settings.pad_bottom }}px;
+    ">
+    <div class="cz-container">
+
+      {% if use_meta %}
+        {% if cz_master.heading != blank %}
+          <h2 class="cz-heading">{{ cz_master.heading }}</h2>
+        {% endif %}
+      {% else %}
+        {% if section.settings.heading != blank %}
+          <h2 class="cz-heading">{{ section.settings.heading }}</h2>
+        {% endif %}
+      {% endif %}
+
+      {% if use_meta %}
+        {% assign cz_icons = cz_master.icons.value | default: blank %}
+        {% if cz_icons != blank %}
+          <div class="cz-icons">
+            {% for icon in cz_icons %}
+              <div class="cz-icon">
+                {% if icon.svg != blank %}
+                  <div class="cz-icon-svg">
+                    {{ icon.svg | image_url: width: 88 | image_tag: loading: 'lazy', alt: icon.title }}
+                  </div>
+                {% endif %}
+
+                {% if icon.title != blank %}
+                  <div class="cz-icon-title">{{ icon.title }}</div>
+                {% endif %}
+              </div>
+            {% endfor %}
+          </div>
+        {% endif %}
+      {% else %}
+        {% assign icon_blocks = section.blocks | where: "type", "icon" %}
+        {% if icon_blocks != blank and icon_blocks.size > 0 %}
+          <div class="cz-icons">
+            {% for block in icon_blocks %}
+              <div class="cz-icon" {{ block.shopify_attributes }}>
+                {% if block.settings.svg != blank %}
+                  <div class="cz-icon-svg">
+                    {{ block.settings.svg | image_url: width: 88 | image_tag: loading: 'lazy', alt: block.settings.title }}
+                  </div>
+                {% endif %}
+
+                {% if block.settings.title != blank %}
+                  <div class="cz-icon-title">{{ block.settings.title }}</div>
+                {% endif %}
+              </div>
+            {% endfor %}
+          </div>
+        {% endif %}
+      {% endif %}
+
+      {% if use_meta %}
+        {% if cz_master.subheading != blank %}
+          <h3 class="cz-subheading">{{ cz_master.subheading }}</h3>
+        {% endif %}
+      {% else %}
+        {% if section.settings.subheading != blank %}
+          <h3 class="cz-subheading">{{ section.settings.subheading }}</h3>
+        {% endif %}
+      {% endif %}
+
+      {% if use_meta %}
+        {% assign cz_pills = cz_master.pills.value | default: blank %}
+        {% if cz_pills != blank %}
+          <div class="cz-pills">
+            {% for pill in cz_pills %}
+              {% if pill.label != blank %}
+                <span class="cz-pill">
+                  <span class="cz-pill-x">×</span>
+                  <span class="cz-pill-text">{{ pill.label }}</span>
+                </span>
+              {% endif %}
+            {% endfor %}
+          </div>
+        {% endif %}
+      {% else %}
+        {% assign pill_blocks = section.blocks | where: "type", "pill" %}
+        {% if pill_blocks != blank and pill_blocks.size > 0 %}
+          <div class="cz-pills">
+            {% for block in pill_blocks %}
+              {% if block.settings.label != blank %}
+                <span class="cz-pill" {{ block.shopify_attributes }}>
+                  <span class="cz-pill-x">×</span>
+                  <span class="cz-pill-text">{{ block.settings.label }}</span>
+                </span>
+              {% endif %}
+            {% endfor %}
+          </div>
+        {% endif %}
+      {% endif %}
+
+    </div>
+  </section>
+
+  <style>
+    .cz-section{
+      padding: 44px 0;
+    }
+
+    .cz-container{
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 0 16px;
+      text-align: center;
+    }
+
+    .cz-heading{
+      margin: 0 0 18px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      font-size: {{  section.settings.font_size_desktop }}px;
+      line-height: 1.05;
+    }
+
+    .cz-icons{
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 26px;
+      margin: 0 0 26px;
+    }
+
+    .cz-icon{
+      width: 50px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+    .cz-icon-svg img {
+        width: 100%;
+        height: auto;
+        max-width: 40px;
+    }
+
+    .cz-icon-svg{
+      line-height: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .cz-icon-svg svg{
+      width: 44px;
+      height: 44px;
+      display: block;
+    }
+
+    .cz-icon-title{
+      font-size: 12px;
+      line-height: 1.2;
+      letter-spacing: .8px;
+      text-transform: uppercase;
+    }
+
+    .cz-subheading{
+      margin: 0 0 22px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      font-size: clamp(18px, 2.7vw, 26px);
+      line-height: 1.15;
+    }
+
+    .cz-pills{
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .cz-pill{
+      background: #F1F6FC; 
+      color: #173F72;
+      padding: 10px 16px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      line-height: 1;
+      white-space: nowrap;
+    }
+
+    .cz-pill-x{
+      color: #808080;
+      font-weight: 100;
+      font-size: 16px;
+      line-height: 1;
+      transform: translateY(-0.5px);
+    }
+
+    @media (max-width: 767px) {
+      .cz-heading {
+        font-size: {{ section.settings.font_size_mobile }}px;
+      }
+      .cz-icon{
+            width: 40px;
+      }
+      .cz-icon-title{
+            font-size: 8px;
+      }
+      .cz-subheading{
+            font-size: clamp(30px, 2.7vw, 26px);
+      }
+    }
+  </style>
+{% endif %}
+
+{% schema %}
+{
+  "name": "Clean / Zero Nasties",
+  "settings": [
+    {
+      "type": "metaobject",
+      "id": "cz_metaobject",
+      "label": "Select Clean Zero Nasties Block",
+      "metaobject_type": "clean_zero_nasties_block"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading"
+    },
+    {
+      "type": "text",
+      "id": "subheading",
+      "label": "Subheading"
+    },
+    {
+      "type": "range",
+      "id": "font_size_desktop",
+      "label": "Font size desktop",
+      "min": 10,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "font_size_mobile",
+      "label": "Font size mobile",
+      "min": 10,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 35
+    },
+    { "type": "header", "content": "Spacing" },
+    { "type": "range", "id": "mar_top", "label": "Margin top", "min": 0, "max": 120, "step": 2, "default": 0 },
+    { "type": "range", "id": "mar_bottom", "label": "Margin bottom", "min": 0, "max": 120, "step": 2, "default": 0 },
+    { "type": "range", "id": "pad_top", "label": "Padding top", "min": 0, "max": 120, "step": 2, "default": 0 },
+    { "type": "range", "id": "pad_bottom", "label": "Padding bottom", "min": 0, "max": 120, "step": 2, "default": 0 }
+  ],
+  "blocks": [
+    {
+      "type": "icon",
+      "name": "Icon",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "svg",
+          "label": "Icon image (SVG/PNG)"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Icon title"
+        }
+      ]
+    },
+    {
+      "type": "pill",
+      "name": "Pill",
+      "settings": [
+        {
+          "type": "text",
+          "id": "label",
+          "label": "Pill label"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    { "name": "Clean / Zero Nasties" }
+  ]
+}
+{% endschema %}

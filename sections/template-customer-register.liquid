@@ -1,0 +1,121 @@
+<div class="bg-gray-50 flex flex-col justify-start py-6 2xl:py-12 sm:px-6 lg:px-8">
+  <div class="sm:mx-auto sm:w-full sm:max-w-md px-4">
+    <h2 class="mt-6 text-center h2 text-gray-900">{{ 'customer.register.page_heading' | t }}</h2>
+    <p class="mt-2 text-center text-gray-600">
+      {{ 'customer.register.page_subheading_html' | t: url: routes.account_login_url }}
+    </p>
+  </div>
+
+  <div class="mt-8 sm:mx-auto sm:w-full sm:max-w-md">
+    <div class="bg-white py-8 px-4 shadow sm:px-10">
+      {% form 'create_customer', data-shopify-captcha: "true", return_to: routes.account_url %}
+        {% if form.posted_successfully? %}
+          <p>Comment posted successfully!</p>
+        {% elsif form.errors %}
+          <div class="rounded-md bg-red/50 p-4">
+            <div class="flex">
+              <div class="flex-shrink-0">
+                <!-- Heroicon name: solid/x-circle -->
+                {% render 'icon-x-circle', classes: 'size-5 text-red/40' %}
+              </div>
+              <div class="ml-3">
+                <h3 class="text-sm font-medium text-red">
+                  There were {{ form.errors.size }} errors with your submission
+                </h3>
+                <div class="mt-2 text-sm text-red/70">
+                  <ul role="list" class="list-disc space-y-1">
+                    {% for field in form.errors %}
+                      <li>{{ form.errors.messages[field] }}</li>
+                    {% endfor %}
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        {% endif %}
+        <div
+          {% if form.errors %}
+            class="mt-6"
+          {% endif %}
+        >
+          <label for="first_name" class="block text-sm font-medium text-gray-700">First Name</label>
+          <input
+            id="first_name"
+            name="customer[first_name]"
+            size="30"
+            type="text"
+            {% if form.first_name %}
+              value="{{ form.first_name }}"
+            {% endif %}
+            autocomplete="first_name"
+            required
+            class="mt-1 appearance-none block w-full px-3 py-2 border border-gray-300 shadow-sm rounded-sm placeholder-gray-400 focus:outline-none focus:ring-teal focus:border-teal sm:text-sm"
+          >
+        </div>
+
+        <div class="mt-6">
+          <label for="last_name" class="block text-sm font-medium text-gray-700">Last Name</label>
+          <input
+            id="last_name"
+            name="customer[last_name]"
+            size="30"
+            type="text"
+            {% if form.last_name %}
+              value="{{ form.last_name }}"
+            {% endif %}
+            autocomplete="last_name"
+            required
+            class="mt-1 appearance-none block w-full px-3 py-2 border border-gray-300 shadow-sm rounded-sm placeholder-gray-400 focus:outline-none focus:ring-teal focus:border-teal sm:text-sm"
+          >
+        </div>
+
+        <div class="mt-6">
+          <label for="email" class="block text-sm font-medium text-gray-700">Email address</label>
+          <input
+            id="email"
+            name="customer[email]"
+            size="30"
+            type="email"
+            {% if form.email %}
+              value="{{ form.email }}"
+            {% endif %}
+            spellcheck="false"
+            autocapitalize="off"
+            autocomplete="email"
+            required
+            class="mt-1 appearance-none block w-full px-3 py-2 border border-gray-300 shadow-sm rounded-sm placeholder-gray-400 focus:outline-none focus:ring-teal focus:border-teal sm:text-sm"
+          >
+        </div>
+
+        <div class="my-6">
+          <label for="password" class="block text-sm font-medium text-gray-700">Password</label>
+          <input
+            id="password"
+            name="customer[password]"
+            size="30"
+            type="password"
+            autocomplete="current-password"
+            required
+            class="mt-1 appearance-none block w-full px-3 py-2 border border-gray-300 shadow-sm rounded-sm placeholder-gray-400 focus:outline-none focus:ring-teal focus:border-teal sm:text-sm"
+          >
+        </div>
+        <button
+          type="submit"
+          class="w-full flex justify-center py-2 px-4 border border-transparent shadow-sm rounded-sm text-sm font-medium text-white bg-teal hover:bg-opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-teal"
+        >
+          {{ 'general.form_buttons.sign_up' | t }}
+        </button>
+      {% endform %}
+    </div>
+    <small class="block text-gray-500 text-xs text-center py-4">
+      {{- 'shopify.online_store.spam_detection.disclaimer_html' | t -}}
+    </small>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Customer Register",
+  "settings": []
+}
+{% endschema %}

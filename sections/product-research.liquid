@@ -1,0 +1,133 @@
+{% liquid
+  assign research = product.metafields.product_metafields.product_research.value
+  assign title = research.title | replace: '®', '<sup>&reg;</sup>'
+  assign description = research.description | replace: '®', '<sup>&reg;</sup>'
+  assign button = research.button_text | replace: '®', '<sup>&reg;</sup>'
+  assign link = research.button_url
+  assign background_brightness = research.background.value | color_brightness
+%}
+{% if research %}
+  <div
+    style="
+      --desktop-padding-top: {{ section.settings.desktop_padding_top | append: 'px' }};
+      --desktop-padding-bottom: {{ section.settings.desktop_padding_bottom | append: 'px' }};
+      --mobile-padding-top: {{ section.settings.mobile_padding_top | append: 'px' }};
+      --mobile-padding-bottom: {{ section.settings.mobile_padding_bottom | append: 'px' }};
+      --background-color: {{ research.background | default: '#f9fafb' }};
+    "
+    class="mx-auto max-w-6xl pb-[var(--mobile-padding-bottom)] pt-[var(--mobile-padding-top)]  lg:pb-[var(--desktop-padding-bottom)] lg:pt-[var(--desktop-padding-top)] 2xl:max-w-7xl"
+  >
+    <div
+      id="{{ research.title | handleize }}"
+      class="bg-[var(--background-color)] {% if background_brightness > 186 %}text-black{% else %}text-white{% endif %} py-6 max-xl:px-6 max-sm:px-4"
+    >
+      <div class="space-y-4 text-center">
+        <h2 class="h-hero text-balance">{{ title }}</h2>
+        <p style="--desktop-padding-left: {{ section.settings.desktop_padding_left | append: 'px' }};
+      --desktop-padding-right: {{ section.settings.desktop_padding_right | append: 'px' }};
+      --mobile-padding-left: {{ section.settings.mobile_padding_left | append: 'px' }};
+      --mobile-padding-right: {{ section.settings.mobile_padding_right | append: 'px' }};" class="test pl-[var(--mobile-padding-left)] pr-[var(--mobile-padding-right)] lg:pl-[var(--desktop-padding-left)] lg:pr-[var(--desktop-padding-right)]">{{ description }}</p>
+        {{ button | link_to: link, class: 'product-card-button !px-3 text-sm font-medium mx-auto w-fit' }}
+      </div>
+    </div>
+  </div>
+{% endif %}
+
+{% schema %}
+{
+  "name": "Product research",
+  "tag": "section",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Styling"
+    },
+    {
+      "type": "range",
+      "id": "desktop_padding_top",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Desktop padding top",
+      "default": 32
+    },
+    {
+      "type": "range",
+      "id": "desktop_padding_bottom",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Desktop padding bottom",
+      "default": 32
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_top",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Mobile padding top",
+      "default": 32
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_bottom",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Mobile padding bottom",
+      "default": 32
+    },
+    {
+      "type": "range",
+      "id": "desktop_padding_left",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Desktop padding left",
+      "default": 32
+    },
+    {
+      "type": "range",
+      "id": "desktop_padding_right",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Desktop padding right",
+      "default": 32
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_left",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Mobile padding left",
+      "default": 32
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_right",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Mobile padding right",
+      "default": 32
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product research",
+      "settings": {}
+    }
+  ]
+}
+{% endschema %}

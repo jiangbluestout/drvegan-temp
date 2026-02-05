@@ -1,0 +1,100 @@
+.Page_gut_page_click_video_new {
+    max-width: 1441px;
+    width: 100%;
+    margin: 0 auto 120px;
+    padding: 0px 30px;
+}  
+.Page_gut_page_click_video_new #video-poster img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+}
+.Page_gut_page_click_video_new #video-poster {
+    background: #fff;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    top: 0;
+    cursor: pointer;
+    border-radius: 20px;
+}  
+.Page_gut_page_click_video_new .Page_gut_page_click_video_video-wrapper {
+    position: relative;
+    width: 100%;
+    height: 100%;
+      max-width: 1200px;
+    margin: 0 auto;
+}
+.Page_gut_page_click_video_new .Page_gut_page_click_video_main_video {
+      position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    padding-bottom: 500px;
+}
+.Page_gut_page_click_video_new .Page_gut_page_click_video_main_video iframe,
+.Page_gut_page_click_video_new .Page_gut_page_click_video_main_video video {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: content;
+    border-radius: 20px;
+}
+.Page_gut_page_click_video_new #video-poster img {
+    transition:all .3s ease;
+    -moz-transition:all .3s ease;
+    -webkit-transition:all .3s ease;
+}
+.Page_gut_page_click_video_new #video-poster:hover img {
+    opacity: 0.8;
+}
+.Page_gut_page_click_video_new .play-icon {
+    display: block;
+    text-align: center;
+    line-height: 70px;
+    width:60px;
+    height:60px;
+    border-radius: 100%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform:translate(-50%, -50%);
+    -moz-transform:translate(-50%, -50%);
+    -webkit-transform:translate(-50%, -50%);
+}
+.Page_gut_page_click_video_new .play-icon svg{
+    fill:#fff;
+}
+
+@media (max-width: 749px){
+.Page_gut_page_click_video_new .Page_gut_page_click_video_main_video {
+    padding-bottom: 223px;
+}
+.Page_gut_page_click_video_new .play-icon{
+    width: 40px;
+    height: 40px;
+}
+.Page_gut_page_click_video_new .play-icon svg {
+    width: 40px;
+    height: 40px;
+}
+.Page_gut_page_click_video_new {
+    margin:10px 0 0;
+    padding: 0 7px;
+}
+.Page_gut_page_click_video_new .Page_gut_page_click_video_main_video iframe,
+.Page_gut_page_click_video_new .Page_gut_page_click_video_main_video video {
+    border-radius: 0px;
+}
+.Page_gut_page_click_video_new #video-poster {
+    border-radius: 0px;
+}
+.Page_gut_page_click_video_new #video-poster img {
+    border-radius: 0px;
+}  
+} 
+.my-video-swiper{
+    overflow: hidden;
+}

@@ -1,0 +1,146 @@
+<div class="mx-auto h-full max-w-6xl px-4  py-4 sm:px-6 sm:py-8 lg:px-8 2xl:max-w-7xl">
+  <div>
+    <h3 class="h3 text-gray-900">
+      {{ title }}
+    </h3>
+    <p class="mt-1 text-gray-500">Use a permanent address where you can receive mail.</p>
+  </div>
+  <div class="mt-6 grid grid-cols-1 gap-x-4 gap-y-6 sm:grid-cols-6">
+    <div class="sm:col-span-3">
+      <label for="address_fname_{{ form.id }}" class="block text-sm font-medium text-gray-700"> First name </label>
+      <div class="mt-1">
+        <input
+          type="text"
+          name="address[first_name]"
+          id="address_fname_{{ form.id }}"
+          value="{{ form.first_name }}"
+          class="block w-full border-gray-200 focus:border-teal focus:ring-teal sm:text-sm"
+        >
+      </div>
+    </div>
+
+    <div class="sm:col-span-3">
+      <label for="address_lname_{{ form.id }}" class="block text-sm font-medium text-gray-700"> Last name </label>
+      <div class="mt-1">
+        <input
+          type="text"
+          name="address[last_name]"
+          id="address_lname_{{ form.id }}"
+          value="{{ form.last_name }}"
+          class="block w-full border-gray-200 focus:border-teal focus:ring-teal sm:text-sm"
+        >
+      </div>
+    </div>
+
+    <div class="sm:col-span-3">
+      <label for="address_phone_{{ form.id }}" class="block text-sm font-medium text-gray-700">Phone number</label>
+      <div class="mt-1">
+        <input
+          type="tel"
+          name="address[phone]"
+          id="address_phone_{{ form.id }}"
+          value="{{ form.phone }}"
+          class="block w-full border-gray-200 focus:border-teal focus:ring-teal sm:text-sm"
+        >
+      </div>
+    </div>
+
+    <div class="sm:col-span-3">
+      <label for="address_country_{{ form.id }}" class="block text-sm font-medium text-gray-700"> Country </label>
+      <div class="mt-1">
+        <select
+          name="address[country]"
+          id="address_country_{{ form.id }}"
+          value="{{ form.country }}"
+          class="block w-full border-gray-200 focus:border-teal focus:ring-teal sm:text-sm"
+          data-country-selector
+          data-id="{{ form.id }}"
+        >
+          {{ all_country_option_tags }}
+        </select>
+      </div>
+    </div>
+
+    <div class="col-span-full">
+      <label for="address_address1_{{ form.id }}" class="block text-sm font-medium text-gray-700">Address</label>
+      <div class="mt-1">
+        <input
+          type="text"
+          name="address[address1]"
+          id="address_address1_{{ form.id }}"
+          value="{{ form.address1 }}"
+          class="block w-full border-gray-200 focus:border-teal focus:ring-teal sm:text-sm"
+        >
+      </div>
+    </div>
+
+    <div class="col-span-full">
+      <label for="address_address2_{{ form.id }}" class="block text-sm font-medium text-gray-700"
+        >Apartment, suite, etc.</label
+      >
+      <div class="mt-1">
+        <input
+          type="text"
+          name="address[address2]"
+          id="address_address2_{{ form.id }}"
+          value="{{ form.address2 }}"
+          class="block w-full border-gray-200 focus:border-teal focus:ring-teal sm:text-sm"
+        >
+      </div>
+    </div>
+
+    <div class="sm:col-span-3">
+      <label for="address_city_{{ form.id }}" class="block text-sm font-medium text-gray-700"> City </label>
+      <div class="mt-1">
+        <input
+          type="text"
+          name="address[city]"
+          id="address_city_{{ form.id }}"
+          value="{{ form.city }}"
+          class="block w-full border-gray-200 focus:border-teal focus:ring-teal sm:text-sm"
+        >
+      </div>
+    </div>
+
+    <div class="sm:col-span-3">
+      <label for="address_zip_{{ form.id }}" class="block text-sm font-medium text-gray-700"> ZIP / Postal code </label>
+      <div class="mt-1">
+        <input
+          type="text"
+          name="address[zip]"
+          id="address_zip_{{ form.id }}"
+          value="{{ form.zip }}"
+          class="block w-full border-gray-200 focus:border-teal focus:ring-teal sm:text-sm"
+        >
+      </div>
+    </div>
+
+    <div class="flex items-center sm:col-span-full">
+      <input
+        id="address_default_address_{{ form.id }}"
+        name="address[default]"
+        type="checkbox"
+        class="h-4 w-4 border-gray-300 text-teal focus:ring-teal"
+      >
+      <label for="address_default_address_{{ form.id }}" class="ml-3 block text-sm font-medium text-gray-700"
+        >Set as default address</label
+      >
+    </div>
+  </div>
+  <div class="mt-6 border-t pt-5 sm:col-span-full">
+    <div class="grid grid-cols-2 gap-3 sm:ml-auto sm:max-w-sm">
+      <button
+        data-action="cancel"
+        class="product-card-button justify-center !px-3 text-sm font-medium"
+      >
+        <span>Cancel</span>
+      </button>
+      <button
+        type="submit"
+        class="button-primary"
+      >
+        {{ title }}
+      </button>
+    </div>
+  </div>
+</div>

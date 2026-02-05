@@ -1,0 +1,402 @@
+{% liquid
+  assign font_size = settings.font_size
+  case font_size
+    when 'small'
+      assign font_size = 'text-sm'
+    when 'base'
+      assign font_size = 'text-base'
+    when 'large'
+      assign font_size = 'text-lg'
+  endcase
+  assign font_weight = settings.font_weight
+  case font_weight
+    when 'light'
+      assign font_weight = 'font-light'
+    when 'normal'
+      assign font_weight = 'font-normal'
+    when 'medium'
+      assign font_weight = 'font-medium'
+  endcase
+%}
+<!doctype html>
+<html class="scroll-smooth" lang="{{ request.locale.iso_code }}">
+  <head>
+    {% render 'replo-head' %}
+
+    <meta charset="utf-8">
+    <!-- - StudioHawk - Structured Data ======= -->
+    {% include 'structured-data-sh' %}
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="">
+    <link rel="canonical" href="{{ canonical_url }}">
+    <link rel="preconnect" href="https://cdn.shopify.com" crossorigin>
+    <link rel="shortcut icon" href="{{ 'DV-Icon-teal.png' | file_img_url: '32x32' }}" type="image/png">
+    {% render 'critical-css' %}
+
+    <title>
+      {{ page_title }}
+      {%- if current_tags %} &ndash; tagged "{{ current_tags | join: ', ' }}"{% endif -%}
+      {%- if current_page != 1 %} &ndash; Page {{ current_page }}{% endif -%}
+      {%- unless page_title contains shop.name %} &ndash; {{ shop.name }}{% endunless -%}
+    </title>
+
+    {% if page_description %}
+      <meta name="description" content="{{ page_description | escape }}">
+    {% endif %}
+
+    {% render 'meta-tags' %}
+
+    <script src="https://cdn.pockla.io/pockla.min.js"></script>
+
+    {{ 'AkzidenzGroteskLight.ttf' | asset_url | preload_tag: as: 'font' }}
+    {{ 'AkzidenzGroteskRegular.ttf' | asset_url | preload_tag: as: 'font' }}
+    {{ 'AkzidenzGroteskMedium.ttf' | asset_url | preload_tag: as: 'font' }}
+    {{ 'AkzidenzGroteskBold.ttf' | asset_url | preload_tag: as: 'font' }}
+    {{ 'AkzidenzGroteskExtraBold.ttf' | asset_url | preload_tag: as: 'font' }}
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <style>
+      .rating-review-size-pdp{
+           max-width: 85%;
+           display: flex!important;
+            justify-content: center;
+            margin: auto;
+         }
+         @media (min-width: 2000px){
+           .rating-review-size-pdp{
+             max-width: 65%;
+         }
+         }
+         @media (max-width: 1024px){
+           .rating-review-size-pdp{
+             max-width: 100%!important;
+         }
+         }
+         @media (max-width: 768px){
+           .rating-review-size-pdp{
+             max-width: 40%!important;
+         }
+         }
+          @media (max-width: 480px){
+           .rating-review-size-pdp{
+             max-width: 90%!important;
+         }
+         }
+         @font-face {
+           font-family: 'akzidenz-grotesk';
+           src: url('{{ 'AkzidenzGroteskLight.ttf' | asset_url }}') format('truetype');
+           font-weight: 300;
+           font-style: normal;
+           font-display: swap;
+         }
+
+         @font-face {
+           font-family: 'akzidenz-grotesk';
+           src: url('{{ 'AkzidenzGroteskRegular.ttf' | asset_url }}') format('truetype');
+           font-weight: 400;
+           font-style: normal;
+           font-display: swap;
+         }
+
+         @font-face {
+           font-family: 'akzidenz-grotesk';
+           src: url('{{ 'AkzidenzGroteskMedium.ttf' | asset_url }}') format('truetype');
+           font-weight: 500;
+           font-style: normal;
+           font-display: swap;
+         }
+
+         @font-face {
+           font-family: 'akzidenz-grotesk';
+           src: url('{{ 'AkzidenzGroteskBold.ttf' | asset_url }}') format('truetype');
+           font-weight: 700;
+           font-style: normal;
+           font-display: swap;
+         }
+
+         @font-face {
+           font-family: 'akzidenz-grotesk';
+           src: url('{{ 'AkzidenzGroteskExtraBold.ttf' | asset_url }}') format('truetype');
+           font-weight: 900;
+           font-style: normal;
+           font-display: swap;
+         }
+         @font-face {
+           font-family: 'Berthold Akzidenz-Grotesk';
+           src: url("{{ 'AkzidenzGroteskBE-Super.woff2' | asset_url }}") format('woff2'),
+               url("{{ 'AkzidenzGroteskBE-Super.woff' | asset_url }}") format('woff');
+           font-weight: normal;
+           font-style: normal;
+           font-display: swap;
+       }
+    </style>
+    <script>
+      window.Shopify = window.Shopify || {};
+      window.Shopify.routes = {
+        root: '{{ routes.root_url }}',
+        cart_url: '{{ routes.cart_url }}',
+        cart_add_url: '{{ routes.cart_add_url }}.js',
+        cart_change_url: '{{ routes.cart_change_url }}.js',
+        cart_update_url: '{{ routes.cart_update_url }}.js',
+        cart_clear_url: '{{ routes.cart_clear_url }}.js',
+      };
+    </script>
+    <script src="{{ 'common.js' | asset_url }}" defer></script>
+
+    {{ content_for_header }}
+    {{ 'application.css' | asset_url | stylesheet_tag: preload: true }}
+    {{ 'custom.css' | asset_url | stylesheet_tag: preload: true }}
+
+    {% comment %} Start Typekit {% endcomment %}
+    {% comment %}
+      <link rel="preconnect" href="https://use.typekit.net" crossorigin>
+      <link rel="preconnect" href="https://p.typekit.net" crossorigin>
+      <link rel="preload" as="style" href="https://use.typekit.net/doc4tnb.css">
+      <link rel="stylesheet" href="https://use.typekit.net/doc4tnb.css" media="print" onload="this.media='all'">
+      <noscript><link rel="stylesheet" href="https://use.typekit.net/doc4tnb.css"></noscript>
+    {% endcomment %}
+    {% comment %} End Typekit {% endcomment %}
+
+    {% if template.suffix == 'reviews-new' %}
+      <script src="{{ 'product-reviews.js' | asset_url }}" defer></script>
+    {% endif %}
+    {% if template.name == 'blog' %}
+      <script src="{{ 'articles-grid.js' | asset_url }}" defer></script>
+    {% endif %}
+    <script src="{{ 'featured-collections.js' | asset_url }}" defer></script>
+    <script src="{{ 'content-slider.js' | asset_url }}" defer></script>
+    <script src="{{ 'image-slider.js' | asset_url }}" defer></script>
+    <script src="{{ 'hero-slider.js' | asset_url }}" defer></script>
+    <script src="{{ 'search-drawer.js' | asset_url }}" defer></script>
+    <script src="{{ 'product-card.js' | asset_url }}" defer></script>
+    <script src="{{ 'product-card-upsell.js' | asset_url }}" defer></script>
+    <script src="{{ 'product-form.js' | asset_url }}" defer></script>
+    <script src="{{ 'cart-item.js' | asset_url }}" defer></script>
+    <script src="{{ 'localization-form.js' | asset_url }}" defer></script>
+    {% unless template.name == 'cart' %}
+      <script src="{{ 'cart-drawer.js' | asset_url }}" defer></script>
+    {% endunless %}
+    <script src="{{ 'cart-upsells.js' | asset_url }}" defer></script>
+    <script src="{{ 'video-player.js' | asset_url }}" defer></script>
+    <script src="{{ 'custom.js' | asset_url }}" defer></script>
+
+    {%- if content_for_header contains 'elevateab.app' -%}
+      {%- unless request.design_mode -%}
+        <script>try{window.eab_data={selectors:JSON.parse(`{{shop.metafields.elevateab.select}}`)||{},allTests:JSON.parse(`{{shop.metafields.elevateab.tests}}`)||{},currencyFormat:{% if settings.currency_code_enabled %}"{{ shop.money_with_currency_format}}"{% else %}"{{ shop.money_format}}"{% endif %}};}catch(error){console.log(error);window.eab_data={selectors:{},allTests:{},currencyFormat:{% if settings.currency_code_enabled %}"{{ shop.money_with_currency_format}}"{% else %}"{{ shop.money_format}}"{% endif %}};}
+        </script>
+        <script src="https://ds0wlyksfn0sb.cloudfront.net/redirect.js"></script>
+      {%- endunless -%}
+    {%- endif -%}
+    {% if product.type == 'Bundles' or product.type == 'Gift Cards' %}
+      <style>
+        .has-\[\:checked\]\:ring-teal:has(:checked) {
+            background: #FCFFFF;
+            --tw-ring-color:#173f72;
+        }
+        input[type="radio"]:checked + label {
+            border-color:#173f72!important;
+        }
+        .subscription-container.active .subscription-badge {
+            background: #173f72!important;
+            --tw-ring-color:#fff;
+        }
+        .gift_card .has-\[\:checked\]\:ring-teal:has(:checked){
+          --tw-ring-color: #173f72 !important;
+        }
+      </style>
+    {% endif %}
+
+    <!-- Google Tag Manager -->
+    <script>
+      (function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+        var f = d.getElementsByTagName(s)[0],
+          j = d.createElement(s),
+          dl = l != 'dataLayer' ? '&l=' + l : '';
+        j.async = true;
+        j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+        f.parentNode.insertBefore(j, f);
+      })(window, document, 'script', 'dataLayer', 'GTM-K2CH8JHV');
+    </script>
+    <!-- End Google Tag Manager -->
+
+    <script>
+  // Call after gtag is available AND after Shopify customerPrivacy is available.
+  function updateGoogleConsentFromShopify() {
+    if (!window.gtag || !window.Shopify?.customerPrivacy) return;
+
+    const marketing = window.Shopify.customerPrivacy.marketingAllowed();
+    const analytics = window.Shopify.customerPrivacy.analyticsProcessingAllowed();
+
+    window.gtag('consent', 'update', {
+      ad_storage: marketing ? 'granted' : 'denied',
+      ad_user_data: marketing ? 'granted' : 'denied',
+      ad_personalization: marketing ? 'granted' : 'denied',
+      analytics_storage: analytics ? 'granted' : 'denied',
+    });
+  }
+
+  // Try once on load
+  document.addEventListener('DOMContentLoaded', updateGoogleConsentFromShopify);
+
+  // Optional: poll briefly because consent can be set asynchronously by CMP/banner
+  let tries = 0;
+  const t = setInterval(() => {
+    updateGoogleConsentFromShopify();
+    if (++tries > 20) clearInterval(t);
+  }, 500);
+</script>
+
+    <script>
+      (function (w, d, t, r, u) {
+        var f, n, i;
+        (w[u] = w[u] || []),
+          (f = function () {
+            var o = { ti: '56358726', enableAutoSpaTracking: true };
+            (o.q = w[u]), (w[u] = new UET(o)), w[u].push('pageLoad');
+          }),
+          (n = d.createElement(t)),
+          (n.src = r),
+          (n.async = 1),
+          (n.onload = n.onreadystatechange =
+            function () {
+              var s = this.readyState;
+              (s && s !== 'loaded' && s !== 'complete') || (f(), (n.onload = n.onreadystatechange = null));
+            }),
+          (i = d.getElementsByTagName(t)[0]),
+          i.parentNode.insertBefore(n, i);
+      })(window, document, 'script', '//bat.bing.com/bat.js', 'uetq');
+    </script>
+  </head>
+
+  <body
+    class="bg-white {{ font_size }} {{ font_weight }} leading-relaxed text-black template-{{ template.suffix }}"
+    data-template="{{ template.suffix }}"
+  >
+    <!-- Google Tag Manager (noscript) -->
+    <noscript
+      ><iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-K2CH8JHV"
+        height="0"
+        width="0"
+        style="display:none;visibility:hidden"
+      ></iframe
+    ></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <header class="sticky inset-x-0 top-0 z-40 bg-white">
+      {% sections 'header-group' %}
+    </header>
+    <main>
+      {{ content_for_layout }}
+
+      {%- if request.path contains '/tools/recurring/portal/' -%}
+        {%- section 'recharge-faqs' -%}
+        {%- section 'recharge-refer-friend' -%}
+      {%- endif -%}
+    </main>
+    <footer
+      {% if template.name == 'cart' %}
+        class="pb-16"
+      {% endif %}
+    >
+      {% sections 'footer-group' %}
+    </footer>
+    {% render 'tracking-scripts' %}
+    {% if template == 'customers/account' %}
+      {% render 'smile-initializer' %}
+    {% endif %}
+    {% if template.name == 'login' %}
+      <script src="{{ 'login-forms.js' | asset_url }}" defer></script>
+    {% endif %}
+    <div
+      data-backdrop
+      class="backdrop"
+    >
+      &nbsp;
+    </div>
+    <search-drawer class="search-drawer">
+      <div class="relative mx-6 overflow-clip rounded-sm shadow-xl">
+        {% render 'icon-search', classes: 'size-5 text-gray-700 absolute top-3.5 left-3' %}
+        <input type="text" class="w-full rounded-t-sm border-none py-3 pl-10 focus:outline-none focus:ring-0">
+        <div id="search-results" class="rounded-b-sm border-t bg-white p-3 empty:hidden"></div>
+      </div>
+    </search-drawer>
+    {% unless template.name == 'cart' %}
+      {% render 'cart-drawer' %}
+    {% endunless %}
+
+    <script src="//cdnjs.cloudflare.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <script defer src="{{ 'footer.js' | asset_url }}"></script>
+
+    <script>
+      //if ($(window).width() >= 769) {
+      //     // Show the first tab and hide the rest
+      //     $('#Index_nutrient_amount_tabs-nav li:first-child').addClass('active');
+      //     $('.Index_nutrient_amount_tab-content').hide();
+      //     $('.Index_nutrient_amount_tab-content:first').show();
+
+      //     // Click function
+      //     $('#Index_nutrient_amount_tabs-nav li').click(function() {
+      //         $('#Index_nutrient_amount_tabs-nav li').removeClass('active');
+      //         $(this).addClass('active');
+      //         $('.Index_nutrient_amount_tab-content').hide();
+
+      //         var activeTab = $(this).find('a').attr('href');
+      //         $(activeTab).fadeIn();
+      //         return false;
+      //     });
+      // }
+
+      if ($(window).width() >= 769) {
+        $('#Index_nutrient_amount_tabs-nav li:first-child').addClass('active');
+        $('.Index_nutrient_amount_tab-content').hide();
+        $('.Index_nutrient_amount_tab-content:first').show();
+
+        $('#Index_nutrient_amount_tabs-nav li').on('click', function () {
+          $('#Index_nutrient_amount_tabs-nav li').removeClass('active');
+          $(this).addClass('active');
+          $('.Index_nutrient_amount_tab-content').hide();
+
+          const activeTab = $(this).data('tab');
+          $(activeTab).fadeIn();
+        });
+      }
+
+      if ($(window).width() <= 768) {
+        $(document).ready(function () {
+          //hides dropdown content
+          $('.Index_nutrient_amount_inner_drop').hide();
+
+          //unhides first option content
+
+          $('.Index_nutrient_amount_tabs-content .Index_nutrient_amount_inner_drop:first-child').show();
+          //listen to dropdown for change
+          $('#Index_nutrient_amount_drop').change(function () {
+            //rehide content on change
+            $('.Index_nutrient_amount_inner_drop').hide();
+            //unhides current item
+            $('#' + $(this).val()).show();
+          });
+        });
+      }
+      document.addEventListener('DOMContentLoaded', () => {
+        const elementsHavingSuperscript = document.querySelectorAll('.super-script-available');
+        if (elementsHavingSuperscript.length > 0) {
+          elementsHavingSuperscript.forEach((element) => {
+            element.innerHTML = element.innerHTML.replace(/®/g, '<sup>®</sup>');
+          });
+        }
+
+        if (document.location.hash == '#supplement_finder') {
+          console.log('open sf');
+          document.querySelector('.JS-sf-toggle').click();
+        }
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,191 @@
+{% comment %} <image-slider class="block group relative aspect-square bg-white overflow-hidden product--image--sldier">
+  <div
+    data-track
+    class="scrollbar-hidden flex aspect-square snap-x snap-mandatory overflow-x-scroll"
+  >
+    {% for media in product.media %}
+      {% if media.media_type == 'image' %}
+        <div
+          data-slide
+          class="aspect-square w-full shrink-0 snap-start"
+        >
+          {% if forloop.first %}
+            {{
+              media
+              | image_url: width: 2048
+              | image_tag:
+                class: 'w-full aspect-square object-contain pointer-events-none',
+                alt: product.title,
+                preload: true,
+                fetchpriority: 'high'
+            }}
+          {% else %}
+            {{
+              media
+              | image_url: width: 2048
+              | image_tag:
+                class: 'w-full aspect-square object-contain pointer-events-none',
+                alt: product.title,
+                loading: 'lazy'
+            }}
+          {% endif %}
+        </div>
+      {% endif %}
+    {% endfor %}
+  </div>
+  <button
+    disabled
+    tabindex="-1"
+    type="button"
+    class="opacity-100 transition-all disabled:opacity-0 block absolute left-0 top-1/2 -translate-y-1/2 bg-white/30 z-10 p-4 focus-visible:outline-none"
+  >
+    {% render 'icon-chevron-left', classes: 'size-5 pointer-events-none text-black' %}
+    <span class="sr-only">Show previous</span>
+  </button>
+  <button
+    tabindex="-1"
+    type="button"
+    class="opacity-100 transition-all disabled:opacity-0 block absolute right-0 top-1/2 -translate-y-1/2 bg-white/30 z-10 p-4 focus-visible:outline-none"
+  >
+    {% render 'icon-chevron-right', classes: 'size-5 pointer-events-none text-black' %}
+    <span class="sr-only">Show next</span>
+  </button>
+</image-slider> {% endcomment %}
+
+{{ 'image-slider.css' | asset_url | stylesheet_tag: preload: true }}
+<image-slider class="product-gallery">
+  <div class="gallery-main-wrapper product--image--sldier">
+    <div class="gallery-main">
+      <div
+        data-track
+        class="scrollbar-hidden flex snap-x snap-mandatory overflow-x-scroll"
+      >
+        {% for media in product.media %}
+          {% if media.media_type == 'image' %}
+            <div data-slide class="w-full aspect-square shrink-0 snap-start">
+              <img
+                src="{{ media | img_url: '2048x' }}"
+                class="main-img"
+                alt="{{ media.alt | escape }}"
+              >
+            </div>
+          {% endif %}
+        {% endfor %}
+      </div>
+
+      {% comment %} <button
+        disabled
+        tabindex="-1"
+        type="button"
+        class="main-prev opacity-100 transition-all disabled:opacity-0 block absolute left-0 top-1/2 -translate-y-1/2 bg-white/30 z-10 p-4 focus-visible:outline-none"
+      >
+        {% render 'icon-chevron-left', classes: 'size-5 pointer-events-none text-black' %}
+        <span class="sr-only">Show previous</span>
+      </button>
+
+      <button
+        tabindex="-1"
+        type="button"
+        class="main-next opacity-100 transition-all disabled:opacity-0 block absolute right-0 top-1/2 -translate-y-1/2 bg-white/30 z-10 p-4 focus-visible:outline-none"
+      >
+        {% render 'icon-chevron-right', classes: 'size-5 pointer-events-none text-black' %}
+        <span class="sr-only">Show next</span>
+      </button> {% endcomment %}
+    </div>
+  </div>
+
+  {%- comment -%}
+    MOBILE THUMBNAILS ROW
+  {%- endcomment -%}
+  <div class="gallery-thumbs-wrapper">
+    <button class="thumb-nav thumb-prev" type="button">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none"
+        viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+        width="22" height="22" class="pointer-events-none text-gray-700">
+        <path stroke-linecap="round" stroke-linejoin="round"
+          d="M15.75 19.5 8.25 12l7.5-7.5" />
+      </svg>
+    </button>
+
+    <div class="gallery-thumbs">
+      {% for media in product.media %}
+        {% if media.media_type == 'image' %}
+          <img
+            class="thumb"
+            src="{{ media | img_url: '200x' }}"
+            data-index="{{ forloop.index0 }}"
+            alt="{{ media.alt | escape }}"
+          >
+        {% endif %}
+      {% endfor %}
+    </div>
+
+    <button class="thumb-nav thumb-next" type="button">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none"
+        viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+        width="22" height="22" class="pointer-events-none text-gray-700">
+        <path stroke-linecap="round" stroke-linejoin="round"
+          d="m8.25 4.5 7.5 7.5-7.5 7.5" />
+      </svg>
+    </button>
+  </div>
+
+  {%- comment -%}
+    DESKTOP GALLERY GRID (2 columns)
+  {%- endcomment -%}
+  <div class="desktop-gallery product--image--sldier-ga">
+  {% for media in product.media %}
+    {% if forloop.first %}
+      {% continue %}
+    {% endif %}
+
+    {% if media.media_type == 'image' %}
+      <button
+        type="button"
+        class="desktop-gallery-item"
+        data-index="{{ forloop.index0 }}"
+      >
+        <img
+          src="{{ media | img_url: '800x' }}"
+          alt="{{ media.alt | escape }}"
+        >
+      </button>
+    {% endif %}
+  {% endfor %}
+</div>
+
+
+  {%- comment -%}
+    LIGHTBOX POPUP
+  {%- endcomment -%}
+  <div class="lightbox" data-lightbox>
+    <!-- close button on top center -->
+    <button type="button" class="lightbox-close" aria-label="Close">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true" width="24" height="24" class="size-5 pointer-events-none text-gray-700 group-hover:text-black">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M6 18L18 6M6 6l12 12"></path>
+      </svg>
+    </button>
+
+    <!-- white box container -->
+    <div class="lightbox-inner">
+      <button type="button" class="lightbox-arrow lightbox-prev" aria-label="Previous image">
+        {% render 'icon-chevron-left', classes: 'size-6 pointer-events-none text-black' %}
+      </button>
+
+      <button type="button" class="lightbox-arrow lightbox-next" aria-label="Next image">
+        {% render 'icon-chevron-right', classes: 'size-6 pointer-events-none text-black' %}
+      </button>
+
+      {% for media in product.media %}
+        {% if media.media_type == 'image' %}
+          <div class="lightbox-slide" data-index="{{ forloop.index0 }}">
+            <img
+              src="{{ media | img_url: '2048x' }}"
+              alt="{{ media.alt | escape }}"
+            >
+          </div>
+        {% endif %}
+      {% endfor %}
+    </div>
+  </div>
+</image-slider>

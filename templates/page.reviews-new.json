@@ -1,0 +1,46 @@
+{
+  "sections": {
+    "page": {
+      "type": "template-page",
+      "settings": {
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "background": "#ffffff"
+      }
+    },
+    "custom_html_39YrHC": {
+      "type": "custom-html",
+      "settings": {
+        "custom_html": "<script type=\"text\/javascript\" src=\"https:\/\/testimonial.to\/js\/iframeResizer.min.js\"><\/script>\n<iframe id=\"testimonialto-carousel-dr-vegan-tag-all-light\" src=\"https:\/\/embed-v2.testimonial.to\/carousel\/all\/dr-vegan?theme=light&amp;autoplay=off&amp;showmore=off&amp;one-row=on&amp;same-height=off&amp;tag=all&amp;arrowColor=9BA9B4&amp;column-scale=2.5&amp;cc=off\" frameborder=\"0\" scrolling=\"no\" width=\"100%\"><\/iframe>\n<script type=\"text\/javascript\">iFrameResize({log: false, checkOrigin: false}, '#testimonialto-carousel-dr-vegan-tag-all-light');<\/script>",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 80,
+        "desktop_padding_right": 80,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 56,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 56,
+        "background": "#ffffff"
+      }
+    },
+    "template": {
+      "type": "template-page-reviews-new",
+      "settings": {}
+    }
+  },
+  "order": [
+    "page",
+    "custom_html_39YrHC",
+    "template"
+  ]
+}

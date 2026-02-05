@@ -1,0 +1,310 @@
+<div class="Page_gut_punch_large_banner_text_new id-{{ section.id }}">
+  <div class="Page_gut_punch_large_banner_text_inner_new">
+    <div class="page-width">
+      <div class="Page_gut_punch_large_banner_text_large_image_text_main">
+        <div class="page_gut_punch_banner-coverflow-slider-parent">
+          <div class="swiper-container Page_gut_punch_large_banner_text_large_image" js-coverflow-slider>
+            <div class="swiper-wrapper">
+              {% for i in (1..3) %}
+                {% for block in section.blocks %}
+                  <div class="swiper-slide">
+                    <div class="hb-cover-inner-image">
+                      <img src="{{ block.settings.image |  image_url: width: "2000x" }}">
+                    </div>
+                  </div>
+                {% endfor %}
+              {% endfor %}
+            </div>
+          </div>
+          <div class="hb-swiper-slider-btn hb-swiper-slider-next-btn" js-coverflow-next-btn>
+            <svg
+              width="7"
+              height="14"
+              viewBox="0 0 7 14"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg">
+              <path d="M0.700001 14C0.910001 14 1.05 13.9222 1.19 13.7667L6.79 7.54444C6.93 7.38889 7 7.15556 7 7C7 6.76667 6.93 6.61111 6.79 6.45556L1.19 0.233333C0.91 -0.0777778 0.49 -0.0777778 0.21 0.233333C-0.0699997 0.544444 -0.0699997 1.01111 0.21 1.32222L5.32 7L0.21 12.6778C-0.0699997 12.9889 -0.0699997 13.4556 0.21 13.7667C0.35 13.9222 0.490001 14 0.700001 14Z" fill="#008D9D" />
+            </svg>
+          </div>
+          <div class="hb-swiper-slider-btn hb-swiper-slider-prev-btn" js-coverflow-prev-btn>
+            <svg
+              width="7"
+              height="14"
+              viewBox="0 0 7 14"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg">
+              <path d="M6.3 14C6.09 14 5.95 13.9222 5.81 13.7667L0.21 7.54444C0.0700001 7.38889 0 7.15556 0 7C0 6.76667 0.0700001 6.61111 0.21 6.45556L5.81 0.233333C6.09 -0.0777778 6.51 -0.0777778 6.79 0.233333C7.07 0.544444 7.07 1.01111 6.79 1.32222L1.68 7L6.79 12.6778C7.07 12.9889 7.07 13.4556 6.79 13.7667C6.65 13.9222 6.51 14 6.3 14Z" fill="#008D9D" />
+            </svg>
+          </div>
+        </div>
+        <div class="Page_gut_punch_large_banner_text_detail ">
+          {% for item in (1..3) %}
+            {% for block in section.blocks %}
+              <div class="main-coverflow-text"  js-coverflow-bottom-text>
+                <div class="Page_gut_punch_large_banner_text__parent">
+                <div class="Page_gut_punch_large_banner_text_detail_heading super-script-available">
+                  <h2>{{ block.settings.heading }}</h2>
+                </div>
+                <div class="Page_gut_punch_large_banner_text_detail_description super-script-available">
+                  {{ block.settings.description }}
+                </div>
+              </div>
+              {% if  block.settings.title != blank %}
+                <div class="Page_gut_punch_large_banner_text_detail_button">
+                <a href="{{ block.settings.url }}" class="product-card-button product-card-button-{{ block.id }}">{{ block.settings.title }}</a>
+              </div>
+              {% endif %}
+              </div>
+            {% endfor %}
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const bottomTexts = document.querySelectorAll('[js-coverflow-bottom-text]');
+
+    function updateActiveText(activeIndex) {
+      if (!bottomTexts || bottomTexts.length === 0) {
+        console.error('No elements found with [js-coverflow-bottom-text].');
+        return;
+      }
+
+      bottomTexts.forEach((text, index) => {
+        text.classList.toggle('active', index === activeIndex);
+      });
+    }
+
+    const mySwiper = new Swiper('[js-coverflow-slider]', {
+      loop: true,
+      speed: 600,
+      effect: 'coverflow',
+      grabCursor: true,
+      centeredSlides: true,
+      slidesPerView: 3,
+      coverflowEffect: {
+        rotate: 0,
+        stretch: 10,
+        depth: 220,
+        modifier: 1,
+        slideShadows: false,
+      },
+      navigation: {
+        nextEl: '[js-coverflow-next-btn]',
+        prevEl: '[js-coverflow-prev-btn]',
+      },
+      breakpoints: {
+        0: {
+          slidesPerView: 2.3,
+        },
+        360: {
+          slidesPerView: 2.3,
+        },
+        768: {
+          slidesPerView: 2.4,
+        },
+        990: {
+          slidesPerView: 2.4,
+        },
+        1200: {
+          slidesPerView: 2.4,
+        },
+      },
+      on: {
+        slideChange: function () {
+          updateActiveText(this.realIndex);
+        },
+      },
+    });
+
+    // Set the initial active text
+    updateActiveText(mySwiper.realIndex);
+  });
+</script>
+
+{% schema %}
+  {
+    "name": "Gut Punch Large Img Text",
+    "settings": [
+    
+    ],
+    "blocks": [
+      {
+        "name": "block",
+        "type": "block",
+        "settings": [
+          {
+            "type": "image_picker",
+            "id": "image",
+            "label": "Image"
+          }, {
+            "type": "text",
+            "id": "heading",
+            "label": "Heading"
+          }, {
+            "type": "richtext",
+            "id": "description",
+            "label": "Description"
+          },
+            {
+        "type": "text",
+        "id": "title",
+        "label": "Button Title"
+      }, {
+        "type": "url",
+        "id": "url",
+        "label": "Button Url"
+      },
+        {
+        "type": "color",
+        "id": "background_color",
+        "label": "Button Background color",
+        "default": "#FFFFFF"
+      },
+      {
+        "type": "color",
+        "id": "text_color",
+        "label": "Button Text color",
+        "default": "#374151"
+      }
+        
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Gut Punch Large Img Text"
+      }
+    ]
+  }
+{% endschema %}
+
+
+<style>
+    {%- for block in section.blocks -%}
+    .Page_gut_punch_large_banner_text_new .product-card-button-{{ block.id }} {
+            background-color: {{ block.settings.background_color}} !important;
+            color: {{ block.settings.text_color}} !important;
+    }
+    {%- endfor -%}
+  .Page_gut_punch_large_banner_text_new {
+    margin-bottom:50px;
+  }
+  .Page_gut_punch_large_banner_text_detail_heading h2 {
+    color: #1D1D1B;
+    text-align: center;
+    margin-bottom: 17px;
+    font-size: 24px;
+    font-weight: 400 !important;
+    line-height: 1;
+    text-transform: capitalize;
+  }
+  .Page_gut_punch_large_banner_text_detail_description {
+    max-width: 897px;
+    width: 100%;
+    margin: auto;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    text-align: center;
+    letter-spacing: 0;
+  }
+  .Page_gut_punch_large_banner_text_detail_button {
+    text-align: center;
+    margin-top: 40px;
+  }
+  .Page_gut_punch_large_banner_text_detail_button {
+    text-align: center;
+    max-width: 109px;
+    padding: 40px 0;
+    margin: auto;
+  }
+  .Page_gut_punch_large_banner_text_detail_button a.product-card-button {
+    justify-content: center;
+  }
+  .Page_gut_punch_large_banner_text_large_image_text_main {
+    background-image: linear-gradient(0, #F9FAFC 55%, transparent 50%);
+    max-width: 1080px;
+    margin: auto;
+  }
+  .Page_gut_punch_large_banner_text_new .hb-cover-inner-image{
+    aspect-ratio:1 / 0.9;
+  }
+  .Page_gut_punch_large_banner_text_new .swiper-slide-active .hb-cover-inner-image{
+    aspect-ratio:1;
+  }
+
+  .Page_gut_punch_large_banner_text_new img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    /* position:absolute;
+    left:0; */
+    /* right:0; */
+    border-radius: 20px;
+  }
+  .page_gut_punch_banner-coverflow-slider-parent {
+    margin: 0 0 35px;
+    padding: 0 30px;
+    position: relative;
+  }
+  .page_gut_punch_banner-coverflow-slider-parent .hb-swiper-slider-next-btn {
+    right: 0;
+  }
+  .page_gut_punch_banner-coverflow-slider-parent .hb-swiper-slider-prev-btn {
+    left: 0;
+  }
+  .Page_gut_punch_large_banner_text_large_image_text_main .swiper-container {
+    overflow: hidden;
+  }
+  .main-coverflow-text {
+    display: none;
+  }
+  .main-coverflow-text.active {
+    display: block;
+  }
+  @media (max-width: 989px) {
+    .Page_gut_punch_large_banner_text_detail_description {
+      padding: 0 25px;
+      line-height: 1.375;
+    }
+  }
+
+  @media (min-width: 748px) {
+    .Page_gut_punch_large_banner_text_large_image_mobile {
+      display: none;
+    }
+  }
+  @media (max-width: 749px) {
+     .Page_gut_punch_large_banner_text_new {
+      margin-bottom:10px;
+    }
+    .Page_gut_punch_large_banner_text_inner_new {
+      margin-top: 10px;
+    }
+    .Page_gut_punch_large_banner_text_large_image_desktop {
+      display: none;
+    }
+    .Page_gut_punch_large_banner_text_large_image_text_main {
+      background-image: linear-gradient(0, #F9FAFC 73%, transparent 50%);
+    }
+    .page_gut_punch_banner-coverflow-slider-parent {
+      padding: 0 20px;
+      margin: 0 0 17px;
+    }
+    .page_gut_punch_banner-coverflow-slider-parent .hb-swiper-slider-prev-btn {
+      left: 10px;
+    }
+    .page_gut_punch_banner-coverflow-slider-parent .hb-swiper-slider-next-btn {
+      right: 10px;
+    }
+    .Page_gut_punch_large_banner_text_detail_heading h2 {
+      margin-bottom: 14px;
+      font-size: 18px;
+    }
+  }
+</style>

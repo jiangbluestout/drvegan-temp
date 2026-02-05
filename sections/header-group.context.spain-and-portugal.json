@@ -1,0 +1,35 @@
+{
+  "parent": "header-group.json",
+  "context": {
+    "market": "spain-and-portugal"
+  },
+  "sections": {
+    "announcement-bar": {
+      "settings": {},
+      "blocks": {
+        "announcement_kAxhkG": {
+          "disabled": false,
+          "settings": {}
+        },
+        "announcement_dW7dV": {
+          "type": "announcement",
+          "disabled": false,
+          "settings": {
+            "text": "Local shipping from Portugal"
+          }
+        }
+      },
+      "block_order": [
+        "announcement_9F3z7Y",
+        "announcement_ekrNBP",
+        "announcement_kAxhkG",
+        "announcement_zPTFkN",
+        "announcement_dW7dV"
+      ]
+    }
+  },
+  "order": [
+    "announcement-bar",
+    "main-navigation"
+  ]
+}

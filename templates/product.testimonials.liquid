@@ -1,0 +1,16 @@
+{% liquid
+  layout none
+  assign testimonials = product.metafields.product_metafields.testimonials.value
+%}
+{% paginate testimonials by 50 %}
+  {% for testimonial in testimonials %}
+    <blockquote class="{% unless forloop.first %}mt-8{% endunless %} flex flex-col gap-3">
+      {% render 'icon-blockquote', classes: 'flex-shrink-0 text-gray-300 size-4' %}
+      <p class="text-balance font-light">{{ testimonial.description }}</p>
+      {% render 'rating', stars: testimonial.rating %}
+      <cite class="mt-2 block font-medium not-italic text-sm text-gray-700">
+        {{- testimonial.author -}}
+      </cite>
+    </blockquote>
+  {% endfor %}
+{% endpaginate %}

@@ -1,0 +1,107 @@
+{
+  "general": {
+    "404": {
+      "title": "Not found",
+      "subtext_html": "The page you were looking for does not exist"
+    },
+    "form_buttons": {
+      "sign_in": "Sign in",
+      "sign_up": "Sign up",
+      "newsletter": "Sign in",
+      "cancel": "Cancel",
+      "create_address": "Create address",
+      "delete_address": "Delete address",
+      "edit": "Edit",
+      "delete": "Delete",
+      "back_to_account_html": "Back to account"
+    },
+    "header": {
+      "sign_in": "Sign in",
+      "logout": "Log out",
+      "create_account": "Create account",
+      "account": "Account",
+      "search_placeholder": "Search..."
+    },
+    "footer": {
+      "brand_statement": "We believe in bettering ourselves and the planet. Our mission is to bring clarity, simplicity and ethics to your nutrition and supplements.",
+      "newsletter_heading": "Sign up for our newsletter",
+      "newsletter_description": "The latest news, articles, and resources, sent to your inbox.",
+      "section_heading": "Friends Referral",
+      "section_description_html": "Refer a friend. Get 30% off your next order and give your friend 30% off their first order. Applies to \"Buy once\" orders only. <a href=\"{{ url }}\" class=\"font-bold text-white whitespace-nowrap\">Create account now<span> →<\/span><\/a>",
+      "company": "&copy; 2024, {{ shop }}, Company Number 12476870"
+    }
+  },
+  "products": {
+    "product_card": {
+      "quick_view": "Quick view"
+    }
+  },
+  "cart": {
+    "drawer": {
+      "heading": "Basket",
+      "empty": "No products in the basket yet!",
+      "empty_cart": "Your shopping basket is empty. Need some help?  [br] Our Virtual Nutritionist is here to assist you.",
+      "view_now_link": "https:\/\/drvegan.com\/pages\/cf",
+      "shipping_and_taxes": "Shipping and taxes calculated at checkout.",
+      "basket_route": "Go to basket",
+      "checkout_route": "Checkout"
+    },
+    "message": {
+      "title": "Free Pill Tin",
+      "description": "If you're a first time subscriber, you will receive your free refillable Pill Tin on your first order."
+    }
+  },
+  "customer": {
+    "account": {
+      "addresses_route": "Manage addresses",
+      "diet_profile_heading": "Diet profile",
+      "diet_profile_create": "View your most recent diet profile results.",
+      "diet_profile_update": "Discover the nutrients your diet provides and what your body needs.",
+      "diet_profile_create_button": "Create diet profile",
+      "diet_profile_update_button": "Update diet profile",
+      "diet_profile_view_button": "View diet profile",
+      "subscriptions_heading": "Subscriptions",
+      "subscriptions": "Access your customer portal to edit and manage your subscriptions.",
+      "subscriptions_button": "Manage subscriptions",
+      "friends_referral_heading": "Friends referral",
+      "friends_referral": "Refer a friend. Get £10 off your next order and give your friend £10 off their first order.",
+      "friends_referral_button": "Refer a friend",
+      "no_orders_heading": "No orders yet",
+      "no_orders": "Get started by reviewing our range of nutrients."
+    },
+    "login": {
+      "page_heading": "Sign in to your account",
+      "page_subheading_html": "Or <a href=\"{{ url }}\" class=\"font-medium text-teal\"> create an account now<\/a>",
+      "forgot_password": "Forgot your password?",
+      "error_message": "If an account is associated with this email, you’ll receive a password reset link shortly. Didn’t get anything? It’s possible you haven’t created an account yet, please register with the same email.",
+      "form_button": "Sign in",
+      "subscription_management_heading": "Subscription management",
+      "subscription_management_description": "Click here if you are having issues managing your subscription?"
+    },
+    "register": {
+      "page_heading": "Sign up for you personalised supplements",
+      "page_subheading_html": "If you already have an account <a href=\"{{ url }}\" class=\"font-medium text-teal\">sign in here<\/a> "
+    },
+    "addresses": {
+      "default_address": "Default address",
+      "set_as_default_address": "Set as default address",
+      "create_address_button": "Create a new address",
+      "create_address_form_heading": "Create address",
+      "create_address_form_description": "Use a permanent address where you can receive mail.",
+      "delete_address_popup_heading": "Delete address",
+      "delete_address_popup_description": "Are you sure you want to delete this address? Your address data will be permanently removed from our servers forever. This action cannot be undone."
+    }
+  },
+  "shopify": {
+    "checkout": {
+      "marketing": {
+        "accept_marketing_checkbox_label": "Email me with relevant product information",
+        "sms": {
+          "disclaimer": {
+            "description_html": "By signing up via text, you agree to receive recurring automated marketing text messages (e.g. promos, cart reminders) from DR.VEGAN Ltd at the phone number provided, including messages sent by autodialer. Consent is not a condition of purchase. Unsubscribe at any time by replying STOP or clicking the unsubscribe link (where available). For help reply HELP or email team@drvegan.com. Message frequency varies. Msg and data rates may apply. View our {{ privacy_policy_link }} and {{ terms_of_service_link }}."
+          }
+        }
+      }
+    }
+  }
+}

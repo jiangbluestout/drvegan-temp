@@ -1,0 +1,30 @@
+{{ 'product-expert-block.css' | asset_url | stylesheet_tag: preload: true }}
+{% assign expert_list = product.metafields.custom.product_expert_block.value %}
+{% if expert_list != blank %}
+{% for expert in expert_list %}
+<div class="expert-block-wrapper">
+   <div class="expert-images">
+      {% if expert.image_1 != blank %}
+      <img src="{{ expert.image_1 | image_url: width: 120 }}">
+      {% endif %}
+      {% if expert.image_2 != blank %}
+      <img src="{{ expert.image_2 | image_url: width: 120 }}">
+      {% endif %}
+      {% if expert.image_3 != blank %}
+      <img src="{{ expert.image_3 | image_url: width: 120 }}">
+      {% endif %}
+   </div>
+   <div class="expert-content">
+      {% if expert.heading != blank %}
+      <h3>{{ expert.heading }}</h3>
+      {% endif %}
+      {% if expert.sub_heading != blank %}
+      <p>{{ expert.sub_heading }}</p>
+      {% endif %}
+      {% if expert.link_text != blank and expert.link_url != blank %}
+      <a href="{{ expert.link_url }}">{{ expert.link_text }}</a>
+      {% endif %}
+   </div>
+</div>
+{% endfor %}
+{% endif %}

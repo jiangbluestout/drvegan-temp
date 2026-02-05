@@ -1,0 +1,56 @@
+{%- liquid 
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# 
+#   -== Overview ==- 
+#     This section generates product recommendations based on results from
+#     the Supplement Finder form. 
+#
+#     * The form generates a custom URL which provides recommendations that
+#       are section rendered in. 
+#     * If a user returns to this page without the URL their customer 
+#       metafields are used to populate the content.
+# 
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+  assign recommendationsMetafield = customer.metafields.customer_data.quiz_question_data.value
+  assign recommendationsJSON = recommendationsMetafield.recommendations
+-%}
+
+<div class="page-width">
+    {%- liquid 
+      assign rec_handles = ''
+      for rec in recommendationsJSON
+        assign rec_json = rec | remove: '["' | remove: "]"
+        assign rec_handle = rec_json | split: '",' | first
+        
+        assign rec_handles = rec_handles | append: rec_handle
+        unless forloop.last
+          assign rec_handles = rec_handles | append: '+'
+        endunless
+      endfor
+    -%}
+</div>
+
+<sf-recommendations class="mx-auto grid max-w-6xl gap-4 py-4 max-sm:px-4 sm:grid-cols-2 2xl:max-w-7xl" data-recommendations="{{- rec_handles -}}">
+  <div id="loader" class="col-span-full flex items-center justify-center gap-1.5 py-6">
+    <svg
+      class="size-4 animate-spin text-teal"
+      xmlns="http://www.w3.org/2000/svg"
+      fill="none"
+      viewBox="0 0 24 24"
+    >
+      <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+      <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+    </svg>
+    <p>Loading...</p>
+  </div>
+</sf-recommendations>
+
+<script defer>
+  const productsOrder = {
+    {%- for product in collections.all.products %}
+      '{{- product.handle -}}': {{- forloop.index -}}{%- unless forloop.last -%},{%- endunless -%}
+    {% endfor -%}
+  };
+</script>
+<script src="{{- 'sf-recommendations.js' | asset_url -}}" defer></script>

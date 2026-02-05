@@ -1,0 +1,116 @@
+{% assign frequently_paired_products = product.metafields.product_metafields.frequently_paired_products.value %}
+
+{% if frequently_paired_products %}
+  <content-slider
+    style="
+      --desktop-padding-top: {{ section.settings.desktop_padding_top | append: 'px' }};
+      --desktop-padding-bottom: {{ section.settings.desktop_padding_bottom | append: 'px' }};
+      --mobile-padding-top: {{ section.settings.mobile_padding_top | append: 'px' }};
+      --mobile-padding-bottom: {{ section.settings.mobile_padding_bottom | append: 'px' }};
+    "
+    class="group block max-w-6xl 2xl:max-w-7xl  mx-auto pt-[var(--mobile-padding-top)] pb-[var(--mobile-padding-bottom)] md:pt-[var(--desktop-padding-top)] md:pb-[var(--desktop-padding-bottom)]"
+  >
+    <h2 class="text-center">{{ section.settings.title }}</h2>
+    <div class="relative">
+      <button
+        data-track-action="prev"
+        disabled
+        class="group-hover:opacity-100 opacity-0 transition-all disabled:group-hover:opacity-0 block absolute left-0 top-1/2 -translate-y-1/2 bg-black/20 z-10 px-4 py-8 focus-visible:outline-none"
+      >
+        {% render 'icon-arrow-long-left', classes: 'size-5 pointer-events-none text-white' %}
+      </button>
+      <button
+        data-track-action="next"
+        class="group-hover:opacity-100 opacity-0 transition-all disabled:group-hover:opacity-0 block absolute right-0 top-1/2 -translate-y-1/2 bg-black/20 z-10 px-4 py-8 focus-visible:outline-none"
+      >
+        {% render 'icon-arrow-long-right', classes: 'size-5 pointer-events-none text-white' %}
+      </button>
+      <div
+        data-track
+        class="grid grid-flow-col auto-cols-[minmax(calc(100%_-_1rem),_1fr)] xl:auto-cols-[minmax(calc((100%_-_3rem)/4),_1fr)] gap-4 py-4 snap-x snap-mandatory overflow-x-scroll scrollbar-hidden max-md:scroll-ps-4 max-lg:scroll-ps-6 max-md:px-4 max-lg:px-6"
+      >
+        {% for product in frequently_paired_products %}
+          {% render 'product-card', product: product, classes: 'max-lg:min-w-[90%]' %}
+        {% endfor %}
+      </div>
+    </div>
+  </content-slider>
+{% endif %}
+
+{% comment %}
+  <transition
+    enter-active-class="transition transform ease-out duration-[275ms]"
+    enter-from-class="translate-y-full"
+    enter-to-class="translate-y-0"
+    leave-active-class="transition transform ease-in duration-150"
+    leave-from-class="translate-y-0"
+    leave-to-class="translate-y-full"
+  >
+    <div
+      v-show="show_confirmation"
+      v-html='`<span class="text-balance">${product} added to basket.</span><a href="${cart_url}" class="flex shrink-0 text-nowrap no-underline text-teal brightness-125">View basket</a>`'
+      class="z-50 fixed rounded-sm bottom-4 sm:bottom-12 inset-x-4 bg-gray-800 text-white font-medium shadow-xl p-4 flex items-center justify-between sm:max-w-xl sm:mx-auto"
+    ></div>
+  </transition>
+{% endcomment %}
+
+{% schema %}
+{
+  "name": "Product Upsells",
+  "tag": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "Frequently paired with..."
+    },
+    {
+      "type": "range",
+      "id": "desktop_padding_top",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Desktop padding top",
+      "default": 32
+    },
+    {
+      "type": "range",
+      "id": "desktop_padding_bottom",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Desktop padding bottom",
+      "default": 32
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_top",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Mobile padding top",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_bottom",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Mobile padding bottom",
+      "default": 16
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product Upsells",
+      "settings": {}
+    }
+  ]
+}
+{% endschema %}

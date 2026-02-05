@@ -1,0 +1,747 @@
+{{ "hb-benefits.css" | asset_url | stylesheet_tag }}
+
+
+<style>
+  .hb_benefits__title span {
+    color: {{ section.settings.highlighted_word_color }} !important;
+  }
+</style>
+<div class="hb_benefits">
+    <div class="page-width">
+        <div class="hb_benefits__wrapper">
+            <div class="hb_benefits__header">
+                {% if section.settings.title != blank %}
+                    <h2 class="hb_benefits__title">
+                        {{ section.settings.title }}
+                    </h2>
+                {% endif %}
+                {% if  section.settings.description != blank %}
+                    <div class="hb_benefits__description">
+                        {{ section.settings.description }}
+                    </div>
+                {% endif %}
+            </div>
+            <div class="hb_benefits__table">
+                <div class="hb_benefits__table--alpha">
+                    <div class="hb_benefits__table--alpha-child">
+                        <h4 class="hb_benefits__table--alpha__label hb_benefits__table-box">
+                            {{ section.settings.row_1_label }}
+                        </h4>
+                        <h4 class="hb_benefits__table--alpha__label hb_benefits__table-box">
+                            {{ section.settings.row_2_label }}
+                        </h4>
+                        <h4 class="hb_benefits__table--alpha__label hb_benefits__table-box">
+                            {{ section.settings.row_3_label }}
+                        </h4>
+                        <h4 class="hb_benefits__table--alpha__label hb_benefits__table-box">
+                            {{ section.settings.row_4_label }}
+                        </h4>
+                        <h4 class="hb_benefits__table--alpha__label hb_benefits__table-box">
+                            {{ section.settings.row_5_label }}
+                        </h4>
+                        <h4 class="hb_benefits__table--alpha__label hb_benefits__table-box">
+                            {{ section.settings.row_6_label }}
+                        </h4>
+                        <h4 class="hb_benefits__table--alpha__label hb_benefits__table-box">
+                            {{ section.settings.row_7_label }}
+                        </h4>
+                        <h4 class="hb_benefits__table--alpha__label hb_benefits__table-box">
+                            {{ section.settings.row_8_label }}
+                        </h4>
+                        <h4 class="hb_benefits__table--alpha__label hb_benefits__table-box">
+                            {{ section.settings.row_9_label }}
+                        </h4>
+                        <h4 class="hb_benefits__table--alpha__label hb_benefits__table-box">
+                            {{ section.settings.row_10_label }}
+                        </h4>
+                        <h4 class="hb_benefits__table--alpha__label hb_benefits__table-box">
+                            {{ section.settings.row_11_label }}
+                        </h4>
+                        <h4 class="hb_benefits__table--alpha__label hb_benefits__table-box">
+                            {{ section.settings.row_12_label }}
+                        </h4>
+                        <h4 class="hb_benefits__table--alpha__label hb_benefits__table-box">
+                            {{ section.settings.row_13_label }}
+                        </h4>
+                        <h4 class="hb_benefits__table--alpha__label hb_benefits__table-box">
+                            {{ section.settings.row_14_label }}
+                        </h4>
+                        <h4 class="hb_benefits__table--alpha__label hb_benefits__table-box">
+                            {{ section.settings.row_15_label }}
+                        </h4>
+                        <h4 class="hb_benefits__table--alpha__label hb_benefits__table-box">
+                            {{ section.settings.row_16_label }}
+                        </h4>
+                    </div>
+                   
+                </div>
+                <div class="hb_benefits__table--beta" js-benefits-swiper>
+                    <div class="swiper-wrapper">
+                        {% for block in section.blocks %}
+                            {% if block.type == "block" %}
+                                <div class="swiper-slide hb_benefits__table-slide">
+                                    <div class="hb_benefits__beta_label_tick--parent">
+                                        {% if block.settings.tick_header != blank %}
+                                            <h4 class="hb_benefits__block--label">
+                                                {{ block.settings.tick_header }}
+                                            </h4>
+                                        {% endif %}
+                                        <div class="hb_benefits__block--tick-parent hb_benefits__table-box">
+                                            {% if block.settings.row_1_tick %}
+                                                <div class="hb_benefits__tick--icon">
+                                                    <svg width="22" height="16" viewBox="0 0 22 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                        <path d="M7.06365 15.8745C6.84692 15.8758 6.63827 15.7921 6.48223 15.6412L0.252664 9.57455C0.174129 9.49794 0.111401 9.40657 0.0680629 9.30564C0.024725 9.20472 0.00162531 9.09622 8.2724e-05 8.98633C-0.00145986 8.87645 0.018585 8.76734 0.0590726 8.66523C0.0995602 8.56312 0.159698 8.47001 0.236052 8.39122C0.312406 8.31243 0.40348 8.24949 0.504076 8.20601C0.604672 8.16253 0.71282 8.13936 0.822343 8.13781C0.931866 8.13626 1.04062 8.15637 1.1424 8.19699C1.24417 8.23761 1.33698 8.29795 1.41552 8.37455L7.06365 13.8745L20.1873 1.10792C20.3459 0.953209 20.5592 0.868051 20.7804 0.871177C21.0016 0.874302 21.2125 0.965456 21.3667 1.12459C21.5209 1.28371 21.6058 1.49778 21.6027 1.7197C21.5996 1.94162 21.5087 2.1532 21.3501 2.30791L7.64508 15.6412C7.48903 15.7921 7.28038 15.8758 7.06365 15.8745Z" fill="black"/>
+                                                    </svg>
+                                                </div>
+                                            {%- else -%}
+                                                <div class="hb_benefits__tick--icon-cross">
+                                                    
+                                                </div>
+                                            {% endif %}
+                                           {% if block.settings.row_1_stairic %}
+                                             <span class="stairic">*</span>
+                                           {% endif %}
+                                        </div>
+                                        <div class="hb_benefits__block--tick-parent hb_benefits__table-box">
+                                            {% if block.settings.row_2_tick %}
+                                                <div class="hb_benefits__tick--icon">
+                                                    <svg width="22" height="16" viewBox="0 0 22 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                        <path d="M7.06365 15.8745C6.84692 15.8758 6.63827 15.7921 6.48223 15.6412L0.252664 9.57455C0.174129 9.49794 0.111401 9.40657 0.0680629 9.30564C0.024725 9.20472 0.00162531 9.09622 8.2724e-05 8.98633C-0.00145986 8.87645 0.018585 8.76734 0.0590726 8.66523C0.0995602 8.56312 0.159698 8.47001 0.236052 8.39122C0.312406 8.31243 0.40348 8.24949 0.504076 8.20601C0.604672 8.16253 0.71282 8.13936 0.822343 8.13781C0.931866 8.13626 1.04062 8.15637 1.1424 8.19699C1.24417 8.23761 1.33698 8.29795 1.41552 8.37455L7.06365 13.8745L20.1873 1.10792C20.3459 0.953209 20.5592 0.868051 20.7804 0.871177C21.0016 0.874302 21.2125 0.965456 21.3667 1.12459C21.5209 1.28371 21.6058 1.49778 21.6027 1.7197C21.5996 1.94162 21.5087 2.1532 21.3501 2.30791L7.64508 15.6412C7.48903 15.7921 7.28038 15.8758 7.06365 15.8745Z" fill="black"/>
+                                                    </svg>
+                                                </div>
+                                            {%- else -%}
+                                                <div class="hb_benefits__tick--icon-cross">
+                                                    
+                                                </div>
+                                            {% endif %}
+                                           {% if block.settings.row_2_stairic %}
+                                             <span class="stairic">*</span>
+                                           {% endif %}
+                                        </div>
+                                        <div class="hb_benefits__block--tick-parent hb_benefits__table-box">
+                                            {% if block.settings.row_3_tick %}
+                                                <div class="hb_benefits__tick--icon">
+                                                    <svg width="22" height="16" viewBox="0 0 22 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                        <path d="M7.06365 15.8745C6.84692 15.8758 6.63827 15.7921 6.48223 15.6412L0.252664 9.57455C0.174129 9.49794 0.111401 9.40657 0.0680629 9.30564C0.024725 9.20472 0.00162531 9.09622 8.2724e-05 8.98633C-0.00145986 8.87645 0.018585 8.76734 0.0590726 8.66523C0.0995602 8.56312 0.159698 8.47001 0.236052 8.39122C0.312406 8.31243 0.40348 8.24949 0.504076 8.20601C0.604672 8.16253 0.71282 8.13936 0.822343 8.13781C0.931866 8.13626 1.04062 8.15637 1.1424 8.19699C1.24417 8.23761 1.33698 8.29795 1.41552 8.37455L7.06365 13.8745L20.1873 1.10792C20.3459 0.953209 20.5592 0.868051 20.7804 0.871177C21.0016 0.874302 21.2125 0.965456 21.3667 1.12459C21.5209 1.28371 21.6058 1.49778 21.6027 1.7197C21.5996 1.94162 21.5087 2.1532 21.3501 2.30791L7.64508 15.6412C7.48903 15.7921 7.28038 15.8758 7.06365 15.8745Z" fill="black"/>
+                                                    </svg>
+                                                </div>
+                                            {%- else -%}
+                                                <div class="hb_benefits__tick--icon-cross">
+                                                    
+                                                </div>
+                                            {% endif %}
+                                           {% if block.settings.row_3_stairic %}
+                                             <span class="stairic">*</span>
+                                           {% endif %}
+                                        </div>
+                                        <div class="hb_benefits__block--tick-parent hb_benefits__table-box">
+                                            {% if block.settings.row_4_tick %}
+                                                <div class="hb_benefits__tick--icon">
+                                                    <svg width="22" height="16" viewBox="0 0 22 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                        <path d="M7.06365 15.8745C6.84692 15.8758 6.63827 15.7921 6.48223 15.6412L0.252664 9.57455C0.174129 9.49794 0.111401 9.40657 0.0680629 9.30564C0.024725 9.20472 0.00162531 9.09622 8.2724e-05 8.98633C-0.00145986 8.87645 0.018585 8.76734 0.0590726 8.66523C0.0995602 8.56312 0.159698 8.47001 0.236052 8.39122C0.312406 8.31243 0.40348 8.24949 0.504076 8.20601C0.604672 8.16253 0.71282 8.13936 0.822343 8.13781C0.931866 8.13626 1.04062 8.15637 1.1424 8.19699C1.24417 8.23761 1.33698 8.29795 1.41552 8.37455L7.06365 13.8745L20.1873 1.10792C20.3459 0.953209 20.5592 0.868051 20.7804 0.871177C21.0016 0.874302 21.2125 0.965456 21.3667 1.12459C21.5209 1.28371 21.6058 1.49778 21.6027 1.7197C21.5996 1.94162 21.5087 2.1532 21.3501 2.30791L7.64508 15.6412C7.48903 15.7921 7.28038 15.8758 7.06365 15.8745Z" fill="black"/>
+                                                    </svg>
+                                                </div>
+                                            {%- else -%}
+                                                <div class="hb_benefits__tick--icon-cross">
+                                                    
+                                                </div>
+                                            {% endif %}
+                                          {% if block.settings.row_4_stairic %}
+                                             <span class="stairic">*</span>
+                                           {% endif %}
+                                        </div>
+                                        <div class="hb_benefits__block--tick-parent hb_benefits__table-box">
+                                            {% if block.settings.row_5_tick %}
+                                                <div class="hb_benefits__tick--icon">
+                                                    <svg width="22" height="16" viewBox="0 0 22 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                        <path d="M7.06365 15.8745C6.84692 15.8758 6.63827 15.7921 6.48223 15.6412L0.252664 9.57455C0.174129 9.49794 0.111401 9.40657 0.0680629 9.30564C0.024725 9.20472 0.00162531 9.09622 8.2724e-05 8.98633C-0.00145986 8.87645 0.018585 8.76734 0.0590726 8.66523C0.0995602 8.56312 0.159698 8.47001 0.236052 8.39122C0.312406 8.31243 0.40348 8.24949 0.504076 8.20601C0.604672 8.16253 0.71282 8.13936 0.822343 8.13781C0.931866 8.13626 1.04062 8.15637 1.1424 8.19699C1.24417 8.23761 1.33698 8.29795 1.41552 8.37455L7.06365 13.8745L20.1873 1.10792C20.3459 0.953209 20.5592 0.868051 20.7804 0.871177C21.0016 0.874302 21.2125 0.965456 21.3667 1.12459C21.5209 1.28371 21.6058 1.49778 21.6027 1.7197C21.5996 1.94162 21.5087 2.1532 21.3501 2.30791L7.64508 15.6412C7.48903 15.7921 7.28038 15.8758 7.06365 15.8745Z" fill="black"/>
+                                                    </svg>
+                                                </div>
+                                            {%- else -%}
+                                                <div class="hb_benefits__tick--icon-cross">
+                                                    
+                                                </div>
+                                            {% endif %}
+                                                          {% if block.settings.row_5_stairic %}
+                                             <span class="stairic">*</span>
+                                           {% endif %}
+                                        </div>
+                                        <div class="hb_benefits__block--tick-parent hb_benefits__table-box">
+                                            {% if block.settings.row_6_tick %}
+                                                <div class="hb_benefits__tick--icon">
+                                                    <svg width="22" height="16" viewBox="0 0 22 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                        <path d="M7.06365 15.8745C6.84692 15.8758 6.63827 15.7921 6.48223 15.6412L0.252664 9.57455C0.174129 9.49794 0.111401 9.40657 0.0680629 9.30564C0.024725 9.20472 0.00162531 9.09622 8.2724e-05 8.98633C-0.00145986 8.87645 0.018585 8.76734 0.0590726 8.66523C0.0995602 8.56312 0.159698 8.47001 0.236052 8.39122C0.312406 8.31243 0.40348 8.24949 0.504076 8.20601C0.604672 8.16253 0.71282 8.13936 0.822343 8.13781C0.931866 8.13626 1.04062 8.15637 1.1424 8.19699C1.24417 8.23761 1.33698 8.29795 1.41552 8.37455L7.06365 13.8745L20.1873 1.10792C20.3459 0.953209 20.5592 0.868051 20.7804 0.871177C21.0016 0.874302 21.2125 0.965456 21.3667 1.12459C21.5209 1.28371 21.6058 1.49778 21.6027 1.7197C21.5996 1.94162 21.5087 2.1532 21.3501 2.30791L7.64508 15.6412C7.48903 15.7921 7.28038 15.8758 7.06365 15.8745Z" fill="black"/>
+                                                    </svg>
+                                                </div>
+                                            {%- else -%}
+                                                <div class="hb_benefits__tick--icon-cross">
+                                                    
+                                                </div>
+                                            {% endif %}
+                                                          {% if block.settings.row_6_stairic %}
+                                             <span class="stairic">*</span>
+                                           {% endif %}
+                                        </div>
+                                        <div class="hb_benefits__block--tick-parent hb_benefits__table-box">
+                                            {% if block.settings.row_7_tick %}
+                                                <div class="hb_benefits__tick--icon">
+                                                    <svg width="22" height="16" viewBox="0 0 22 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                        <path d="M7.06365 15.8745C6.84692 15.8758 6.63827 15.7921 6.48223 15.6412L0.252664 9.57455C0.174129 9.49794 0.111401 9.40657 0.0680629 9.30564C0.024725 9.20472 0.00162531 9.09622 8.2724e-05 8.98633C-0.00145986 8.87645 0.018585 8.76734 0.0590726 8.66523C0.0995602 8.56312 0.159698 8.47001 0.236052 8.39122C0.312406 8.31243 0.40348 8.24949 0.504076 8.20601C0.604672 8.16253 0.71282 8.13936 0.822343 8.13781C0.931866 8.13626 1.04062 8.15637 1.1424 8.19699C1.24417 8.23761 1.33698 8.29795 1.41552 8.37455L7.06365 13.8745L20.1873 1.10792C20.3459 0.953209 20.5592 0.868051 20.7804 0.871177C21.0016 0.874302 21.2125 0.965456 21.3667 1.12459C21.5209 1.28371 21.6058 1.49778 21.6027 1.7197C21.5996 1.94162 21.5087 2.1532 21.3501 2.30791L7.64508 15.6412C7.48903 15.7921 7.28038 15.8758 7.06365 15.8745Z" fill="black"/>
+                                                    </svg>
+                                                </div>
+                                            {%- else -%}
+                                                <div class="hb_benefits__tick--icon-cross">
+                                                    
+                                                </div>
+                                            {% endif %}
+                                                          {% if block.settings.row_7_stairic %}
+                                             <span class="stairic">*</span>
+                                           {% endif %}
+                                        </div>
+                                        <div class="hb_benefits__block--tick-parent hb_benefits__table-box">
+                                            {% if block.settings.row_8_tick %}
+                                                <div class="hb_benefits__tick--icon">
+                                                    <svg width="22" height="16" viewBox="0 0 22 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                        <path d="M7.06365 15.8745C6.84692 15.8758 6.63827 15.7921 6.48223 15.6412L0.252664 9.57455C0.174129 9.49794 0.111401 9.40657 0.0680629 9.30564C0.024725 9.20472 0.00162531 9.09622 8.2724e-05 8.98633C-0.00145986 8.87645 0.018585 8.76734 0.0590726 8.66523C0.0995602 8.56312 0.159698 8.47001 0.236052 8.39122C0.312406 8.31243 0.40348 8.24949 0.504076 8.20601C0.604672 8.16253 0.71282 8.13936 0.822343 8.13781C0.931866 8.13626 1.04062 8.15637 1.1424 8.19699C1.24417 8.23761 1.33698 8.29795 1.41552 8.37455L7.06365 13.8745L20.1873 1.10792C20.3459 0.953209 20.5592 0.868051 20.7804 0.871177C21.0016 0.874302 21.2125 0.965456 21.3667 1.12459C21.5209 1.28371 21.6058 1.49778 21.6027 1.7197C21.5996 1.94162 21.5087 2.1532 21.3501 2.30791L7.64508 15.6412C7.48903 15.7921 7.28038 15.8758 7.06365 15.8745Z" fill="black"/>
+                                                    </svg>
+                                                </div>
+                                            {%- else -%}
+                                                <div class="hb_benefits__tick--icon-cross">
+                                                    
+                                                </div>
+                                            {% endif %}
+                                                          {% if block.settings.row_8_stairic %}
+                                             <span class="stairic">*</span>
+                                           {% endif %}
+                                        </div>
+                                        <div class="hb_benefits__block--tick-parent hb_benefits__table-box">
+                                            {% if block.settings.row_9_tick %}
+                                                <div class="hb_benefits__tick--icon">
+                                                    <svg width="22" height="16" viewBox="0 0 22 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                        <path d="M7.06365 15.8745C6.84692 15.8758 6.63827 15.7921 6.48223 15.6412L0.252664 9.57455C0.174129 9.49794 0.111401 9.40657 0.0680629 9.30564C0.024725 9.20472 0.00162531 9.09622 8.2724e-05 8.98633C-0.00145986 8.87645 0.018585 8.76734 0.0590726 8.66523C0.0995602 8.56312 0.159698 8.47001 0.236052 8.39122C0.312406 8.31243 0.40348 8.24949 0.504076 8.20601C0.604672 8.16253 0.71282 8.13936 0.822343 8.13781C0.931866 8.13626 1.04062 8.15637 1.1424 8.19699C1.24417 8.23761 1.33698 8.29795 1.41552 8.37455L7.06365 13.8745L20.1873 1.10792C20.3459 0.953209 20.5592 0.868051 20.7804 0.871177C21.0016 0.874302 21.2125 0.965456 21.3667 1.12459C21.5209 1.28371 21.6058 1.49778 21.6027 1.7197C21.5996 1.94162 21.5087 2.1532 21.3501 2.30791L7.64508 15.6412C7.48903 15.7921 7.28038 15.8758 7.06365 15.8745Z" fill="black"/>
+                                                    </svg>
+                                                </div>
+                                            {%- else -%}
+                                                <div class="hb_benefits__tick--icon-cross">
+                                                    
+                                                </div>
+                                            {% endif %}
+                                                          {% if block.settings.row_9_stairic %}
+                                             <span class="stairic">*</span>
+                                           {% endif %}
+                                        </div>
+                                        <div class="hb_benefits__block--tick-parent hb_benefits__table-box">
+                                            {% if block.settings.row_10_tick %}
+                                                <div class="hb_benefits__tick--icon">
+                                                    <svg width="22" height="16" viewBox="0 0 22 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                        <path d="M7.06365 15.8745C6.84692 15.8758 6.63827 15.7921 6.48223 15.6412L0.252664 9.57455C0.174129 9.49794 0.111401 9.40657 0.0680629 9.30564C0.024725 9.20472 0.00162531 9.09622 8.2724e-05 8.98633C-0.00145986 8.87645 0.018585 8.76734 0.0590726 8.66523C0.0995602 8.56312 0.159698 8.47001 0.236052 8.39122C0.312406 8.31243 0.40348 8.24949 0.504076 8.20601C0.604672 8.16253 0.71282 8.13936 0.822343 8.13781C0.931866 8.13626 1.04062 8.15637 1.1424 8.19699C1.24417 8.23761 1.33698 8.29795 1.41552 8.37455L7.06365 13.8745L20.1873 1.10792C20.3459 0.953209 20.5592 0.868051 20.7804 0.871177C21.0016 0.874302 21.2125 0.965456 21.3667 1.12459C21.5209 1.28371 21.6058 1.49778 21.6027 1.7197C21.5996 1.94162 21.5087 2.1532 21.3501 2.30791L7.64508 15.6412C7.48903 15.7921 7.28038 15.8758 7.06365 15.8745Z" fill="black"/>
+                                                    </svg>
+                                                </div>
+                                            {%- else -%}
+                                                <div class="hb_benefits__tick--icon-cross">
+                                                    
+                                                </div>
+                                            {% endif %}
+                                                          {% if block.settings.row_10_stairic %}
+                                             <span class="stairic">*</span>
+                                           {% endif %}
+                                        </div>
+                                        <div class="hb_benefits__block--tick-parent hb_benefits__table-box">
+                                            {% if block.settings.row_11_tick %}
+                                                <div class="hb_benefits__tick--icon">
+                                                    <svg width="22" height="16" viewBox="0 0 22 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                        <path d="M7.06365 15.8745C6.84692 15.8758 6.63827 15.7921 6.48223 15.6412L0.252664 9.57455C0.174129 9.49794 0.111401 9.40657 0.0680629 9.30564C0.024725 9.20472 0.00162531 9.09622 8.2724e-05 8.98633C-0.00145986 8.87645 0.018585 8.76734 0.0590726 8.66523C0.0995602 8.56312 0.159698 8.47001 0.236052 8.39122C0.312406 8.31243 0.40348 8.24949 0.504076 8.20601C0.604672 8.16253 0.71282 8.13936 0.822343 8.13781C0.931866 8.13626 1.04062 8.15637 1.1424 8.19699C1.24417 8.23761 1.33698 8.29795 1.41552 8.37455L7.06365 13.8745L20.1873 1.10792C20.3459 0.953209 20.5592 0.868051 20.7804 0.871177C21.0016 0.874302 21.2125 0.965456 21.3667 1.12459C21.5209 1.28371 21.6058 1.49778 21.6027 1.7197C21.5996 1.94162 21.5087 2.1532 21.3501 2.30791L7.64508 15.6412C7.48903 15.7921 7.28038 15.8758 7.06365 15.8745Z" fill="black"/>
+                                                    </svg>
+                                                </div>
+                                            {%- else -%}
+                                                <div class="hb_benefits__tick--icon-cross">
+                                                    
+                                                </div>
+                                            {% endif %}
+                                                          {% if block.settings.row_11_stairic %}
+                                             <span class="stairic">*</span>
+                                           {% endif %}
+                                        </div>
+                                        <div class="hb_benefits__block--tick-parent hb_benefits__table-box">
+                                            {% if block.settings.row_12_tick %}
+                                                <div class="hb_benefits__tick--icon">
+                                                    <svg width="22" height="16" viewBox="0 0 22 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                        <path d="M7.06365 15.8745C6.84692 15.8758 6.63827 15.7921 6.48223 15.6412L0.252664 9.57455C0.174129 9.49794 0.111401 9.40657 0.0680629 9.30564C0.024725 9.20472 0.00162531 9.09622 8.2724e-05 8.98633C-0.00145986 8.87645 0.018585 8.76734 0.0590726 8.66523C0.0995602 8.56312 0.159698 8.47001 0.236052 8.39122C0.312406 8.31243 0.40348 8.24949 0.504076 8.20601C0.604672 8.16253 0.71282 8.13936 0.822343 8.13781C0.931866 8.13626 1.04062 8.15637 1.1424 8.19699C1.24417 8.23761 1.33698 8.29795 1.41552 8.37455L7.06365 13.8745L20.1873 1.10792C20.3459 0.953209 20.5592 0.868051 20.7804 0.871177C21.0016 0.874302 21.2125 0.965456 21.3667 1.12459C21.5209 1.28371 21.6058 1.49778 21.6027 1.7197C21.5996 1.94162 21.5087 2.1532 21.3501 2.30791L7.64508 15.6412C7.48903 15.7921 7.28038 15.8758 7.06365 15.8745Z" fill="black"/>
+                                                    </svg>
+                                                </div>
+                                            {%- else -%}
+                                                <div class="hb_benefits__tick--icon-cross">
+                                                    
+                                                </div>
+                                            {% endif %}
+                                                          {% if block.settings.row_12_stairic %}
+                                             <span class="stairic">*</span>
+                                           {% endif %}
+                                        </div>
+                                        <div class="hb_benefits__block--tick-parent hb_benefits__table-box">
+                                            {% if block.settings.row_13_tick %}
+                                                <div class="hb_benefits__tick--icon">
+                                                    <svg width="22" height="16" viewBox="0 0 22 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                        <path d="M7.06365 15.8745C6.84692 15.8758 6.63827 15.7921 6.48223 15.6412L0.252664 9.57455C0.174129 9.49794 0.111401 9.40657 0.0680629 9.30564C0.024725 9.20472 0.00162531 9.09622 8.2724e-05 8.98633C-0.00145986 8.87645 0.018585 8.76734 0.0590726 8.66523C0.0995602 8.56312 0.159698 8.47001 0.236052 8.39122C0.312406 8.31243 0.40348 8.24949 0.504076 8.20601C0.604672 8.16253 0.71282 8.13936 0.822343 8.13781C0.931866 8.13626 1.04062 8.15637 1.1424 8.19699C1.24417 8.23761 1.33698 8.29795 1.41552 8.37455L7.06365 13.8745L20.1873 1.10792C20.3459 0.953209 20.5592 0.868051 20.7804 0.871177C21.0016 0.874302 21.2125 0.965456 21.3667 1.12459C21.5209 1.28371 21.6058 1.49778 21.6027 1.7197C21.5996 1.94162 21.5087 2.1532 21.3501 2.30791L7.64508 15.6412C7.48903 15.7921 7.28038 15.8758 7.06365 15.8745Z" fill="black"/>
+                                                    </svg>
+                                                </div>
+                                            {%- else -%}
+                                                <div class="hb_benefits__tick--icon-cross">
+                                                    
+                                                </div>
+                                            {% endif %}
+                                                          {% if block.settings.row_13_stairic %}
+                                             <span class="stairic">*</span>
+                                           {% endif %}
+                                        </div>
+                                        <div class="hb_benefits__block--tick-parent hb_benefits__table-box">
+                                            {% if block.settings.row_14_tick %}
+                                                <div class="hb_benefits__tick--icon">
+                                                    <svg width="22" height="16" viewBox="0 0 22 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                        <path d="M7.06365 15.8745C6.84692 15.8758 6.63827 15.7921 6.48223 15.6412L0.252664 9.57455C0.174129 9.49794 0.111401 9.40657 0.0680629 9.30564C0.024725 9.20472 0.00162531 9.09622 8.2724e-05 8.98633C-0.00145986 8.87645 0.018585 8.76734 0.0590726 8.66523C0.0995602 8.56312 0.159698 8.47001 0.236052 8.39122C0.312406 8.31243 0.40348 8.24949 0.504076 8.20601C0.604672 8.16253 0.71282 8.13936 0.822343 8.13781C0.931866 8.13626 1.04062 8.15637 1.1424 8.19699C1.24417 8.23761 1.33698 8.29795 1.41552 8.37455L7.06365 13.8745L20.1873 1.10792C20.3459 0.953209 20.5592 0.868051 20.7804 0.871177C21.0016 0.874302 21.2125 0.965456 21.3667 1.12459C21.5209 1.28371 21.6058 1.49778 21.6027 1.7197C21.5996 1.94162 21.5087 2.1532 21.3501 2.30791L7.64508 15.6412C7.48903 15.7921 7.28038 15.8758 7.06365 15.8745Z" fill="black"/>
+                                                    </svg>
+                                                </div>
+                                            {%- else -%}
+                                                <div class="hb_benefits__tick--icon-cross">
+                                                    
+                                                </div>
+                                            {% endif %}
+                                                          {% if block.settings.row_14_stairic %}
+                                             <span class="stairic">*</span>
+                                           {% endif %}
+                                        </div>
+                                        <div class="hb_benefits__block--tick-parent hb_benefits__table-box">
+                                            {% if block.settings.row_15_tick %}
+                                                <div class="hb_benefits__tick--icon">
+                                                    <svg width="22" height="16" viewBox="0 0 22 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                        <path d="M7.06365 15.8745C6.84692 15.8758 6.63827 15.7921 6.48223 15.6412L0.252664 9.57455C0.174129 9.49794 0.111401 9.40657 0.0680629 9.30564C0.024725 9.20472 0.00162531 9.09622 8.2724e-05 8.98633C-0.00145986 8.87645 0.018585 8.76734 0.0590726 8.66523C0.0995602 8.56312 0.159698 8.47001 0.236052 8.39122C0.312406 8.31243 0.40348 8.24949 0.504076 8.20601C0.604672 8.16253 0.71282 8.13936 0.822343 8.13781C0.931866 8.13626 1.04062 8.15637 1.1424 8.19699C1.24417 8.23761 1.33698 8.29795 1.41552 8.37455L7.06365 13.8745L20.1873 1.10792C20.3459 0.953209 20.5592 0.868051 20.7804 0.871177C21.0016 0.874302 21.2125 0.965456 21.3667 1.12459C21.5209 1.28371 21.6058 1.49778 21.6027 1.7197C21.5996 1.94162 21.5087 2.1532 21.3501 2.30791L7.64508 15.6412C7.48903 15.7921 7.28038 15.8758 7.06365 15.8745Z" fill="black"/>
+                                                    </svg>
+                                                </div>
+                                            {%- else -%}
+                                                <div class="hb_benefits__tick--icon-cross">
+                                                    
+                                                </div>
+                                            {% endif %}
+                                                          {% if block.settings.row_15_stairic %}
+                                             <span class="stairic">*</span>
+                                           {% endif %}
+                                        </div>
+                                        <div class="hb_benefits__block--tick-parent hb_benefits__table-box">
+                                            {% if block.settings.row_16_tick %}
+                                                <div class="hb_benefits__tick--icon">
+                                                    <svg width="22" height="16" viewBox="0 0 22 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                        <path d="M7.06365 15.8745C6.84692 15.8758 6.63827 15.7921 6.48223 15.6412L0.252664 9.57455C0.174129 9.49794 0.111401 9.40657 0.0680629 9.30564C0.024725 9.20472 0.00162531 9.09622 8.2724e-05 8.98633C-0.00145986 8.87645 0.018585 8.76734 0.0590726 8.66523C0.0995602 8.56312 0.159698 8.47001 0.236052 8.39122C0.312406 8.31243 0.40348 8.24949 0.504076 8.20601C0.604672 8.16253 0.71282 8.13936 0.822343 8.13781C0.931866 8.13626 1.04062 8.15637 1.1424 8.19699C1.24417 8.23761 1.33698 8.29795 1.41552 8.37455L7.06365 13.8745L20.1873 1.10792C20.3459 0.953209 20.5592 0.868051 20.7804 0.871177C21.0016 0.874302 21.2125 0.965456 21.3667 1.12459C21.5209 1.28371 21.6058 1.49778 21.6027 1.7197C21.5996 1.94162 21.5087 2.1532 21.3501 2.30791L7.64508 15.6412C7.48903 15.7921 7.28038 15.8758 7.06365 15.8745Z" fill="black"/>
+                                                    </svg>
+                                                </div>
+                                            {%- else -%}
+                                                <div class="hb_benefits__tick--icon-cross">
+                                                    
+                                                </div>
+                                            {% endif %}
+                                                          {% if block.settings.row_16_stairic %}
+                                             <span class="stairic">*</span>
+                                           {% endif %}
+                                        </div>
+                                    </div>
+                                    {% if block.settings.btn_text != blank %}
+                                        <a href="{{ block.settings.btn_url }}" class="hb_benefits__block_btn">{{ block.settings.btn_text }}</a>
+                                    {% endif %}
+                                </div>
+                            {% endif %}
+                        {% endfor %}
+                    </div>
+                                  {% if section.settings.mob_text != blank %}
+                        <p class="hb_benefits__table--alpha-mob-text">
+                            {{ section.settings.mob_text }}
+                        </p>
+                    {% endif %}                         
+                </div>
+            </div>
+            <div class="hb_benefits__tabel--pagination-btn-wrap">
+                <div class="hb_benefits__swiper--btn hb_benefits___prev_icon " js-benefits-btn-prev>
+                    <svg width="7" height="14" viewBox="0 0 7 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M6.3 14C6.09 14 5.95 13.9222 5.81 13.7667L0.21 7.54444C0.0700001 7.38889 0 7.15556 0 7C0 6.76667 0.0700001 6.61111 0.21 6.45556L5.81 0.233333C6.09 -0.0777778 6.51 -0.0777778 6.79 0.233333C7.07 0.544444 7.07 1.01111 6.79 1.32222L1.68 7L6.79 12.6778C7.07 12.9889 7.07 13.4556 6.79 13.7667C6.65 13.9222 6.51 14 6.3 14Z" fill="#008D9D"/>
+                    </svg>
+                </div>
+                <div class="swiper-pagination " js-benefits-pagination></div> 
+                <div class="hb_benefits__swiper--btn hb_benefits___next_icon" js-benefits-btn-next>
+                    <svg width="7" height="14" viewBox="0 0 7 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M0.700001 14C0.910001 14 1.05 13.9222 1.19 13.7667L6.79 7.54444C6.93 7.38889 7 7.15556 7 7C7 6.76667 6.93 6.61111 6.79 6.45556L1.19 0.233333C0.91 -0.0777778 0.49 -0.0777778 0.21 0.233333C-0.0699997 0.544444 -0.0699997 1.01111 0.21 1.32222L5.32 7L0.21 12.6778C-0.0699997 12.9889 -0.0699997 13.4556 0.21 13.7667C0.35 13.9222 0.490001 14 0.700001 14Z" fill="#008D9D"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
+<script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    if(document.documentElement.clientWidth < 992 ) {
+            let swiper = new Swiper("[js-benefits-swiper]", {
+            slidesPerView: 1,
+            watchSlidesProgress: true,
+            draggable: true,
+            autoHeight: false,
+            watchOverflow: true,
+            navigation: {
+                nextEl: "[js-benefits-btn-next].hb_benefits___next_icon",
+                prevEl: "[js-benefits-btn-prev].hb_benefits___prev_icon",
+            },
+            mousewheel: {
+                forceToAxis: true,
+            },
+            pagination: { 
+                el: "[js-benefits-pagination]",
+                clickable: true,
+            },
+            breakpoints: {
+                0: {
+                    slidesPerView: 1,
+                    spaceBetween: 8,
+                }, 
+                360:{
+                    slidesPerView: 1.1428,
+                    spaceBetween: 8,
+                },
+                768: { 
+                    slidesPerView: 2,
+                    spaceBetween: 10,
+                },
+            },
+            autoplay: false,  
+            loop: true,
+            });
+        }
+    });
+</script>
+{% schema %}
+  {
+    "name": "Benefits section",
+    "settings": [
+      {
+        "type": "html",
+        "id": "title",
+        "label": "Title"
+      },
+      {
+        "type": "color",
+        "id": "highlighted_word_color",
+        "label": "Highlighted Word Color",
+        "default": "#008d9d"
+      },
+      {
+        "type": "richtext",
+        "id": "description",
+        "label": "Description"  
+      },
+      {
+        "type": "text",
+        "id": "mob_text",
+        "label": "Text on (Mob)",
+        "default":"*Antiallery and immune modulating effects"
+      },
+      {
+        "type": "text",
+        "id": "row_1_label",
+        "label": "Row 1 Label"
+      },
+      {
+        "type": "text",
+        "id": "row_2_label",
+        "label": "Row 2 Label"
+      },
+      {
+        "type": "text",
+        "id": "row_3_label",
+        "label": "Row 3 Label"
+      },
+      {
+        "type": "text",
+        "id": "row_4_label",
+        "label": "Row 4 Label"
+      },
+      {
+        "type": "text",
+        "id": "row_5_label",
+        "label": "Row 5 Label"
+      },
+      {
+        "type": "text",
+        "id": "row_6_label",
+        "label": "Row 6 Label"
+      },
+      {
+        "type": "text",
+        "id": "row_7_label",
+        "label": "Row 7 Label"
+      },
+      {
+        "type": "text",
+        "id": "row_8_label",
+        "label": "Row 8 Label"
+      },
+      {
+        "type": "text",
+        "id": "row_9_label",
+        "label": "Row 9 Label"
+      },
+      {
+        "type": "text",
+        "id": "row_10_label",
+        "label": "Row 10 Label"
+      },
+      {
+        "type": "text",
+        "id": "row_11_label",
+        "label": "Row 11 Label"
+      },
+      {
+        "type": "text",
+        "id": "row_12_label",
+        "label": "Row 12 Label"
+      },
+      {
+        "type": "text",
+        "id": "row_13_label",
+        "label": "Row 13 Label"
+      },
+      {
+        "type": "text",
+        "id": "row_14_label",
+        "label": "Row 14 Label"
+      },
+      {
+        "type": "text",
+        "id": "row_15_label",
+        "label": "Row 15 Label"
+      },
+      {
+        "type": "text",
+        "id": "row_16_label",
+        "label": "Row 16 Label"
+      }
+    ],
+    "blocks": [
+      {
+        "name": "Block",
+        "type": "block",
+        "settings": [
+           {
+             "type": "text",
+             "id": "tick_header",
+             "label": "Label"
+           },
+           {
+             "type": "checkbox",
+             "id": "row_1_tick",
+             "label": "Row 1 (Correct or Incorrect)",
+             "default": true
+           },
+           {
+             "type": "checkbox",
+             "id": "row_1_stairic",
+             "label": "Row 1 (Stairic)",
+             "default": false
+           },
+           {
+             "type": "checkbox",
+             "id": "row_2_tick",
+             "label": "Row 2 (Correct or Incorrect)",
+             "default": true
+           },
+           {
+             "type": "checkbox",
+             "id": "row_2_stairic",
+             "label": "Row 2 (Stairic)",
+             "default": false
+           },
+           {
+             "type": "checkbox",
+             "id": "row_3_tick",
+             "label": "Row 3 (Correct or Incorrect)",
+             "default": true
+           },
+           {
+             "type": "checkbox",
+             "id": "row_3_stairic",
+             "label": "Row 3 (Stairic)",
+             "default": false
+           },
+           {
+             "type": "checkbox",
+             "id": "row_4_tick",
+             "label": "Row 4 (Correct or Incorrect)",
+             "default": true
+           },
+           {
+             "type": "checkbox",
+             "id": "row_4_stairic",
+             "label": "Row 4 (Stairic)",
+             "default": false
+           },
+           {
+             "type": "checkbox",
+             "id": "row_5_tick",
+             "label": "Row 5 (Correct or Incorrect)",
+             "default": true
+           },
+           {
+             "type": "checkbox",
+             "id": "row_5_stairic",
+             "label": "Row 5 (Stairic)",
+             "default": false
+           },
+           {
+             "type": "checkbox",
+             "id": "row_6_tick",
+             "label": "Row 6 (Correct or Incorrect)",
+             "default": true
+           },
+           {
+             "type": "checkbox",
+             "id": "row_6_stairic",
+             "label": "Row 6 (Stairic)",
+             "default": false
+           },
+           {
+             "type": "checkbox",
+             "id": "row_7_tick",
+             "label": "Row 7 (Correct or Incorrect)",
+             "default": true
+           },
+           {
+             "type": "checkbox",
+             "id": "row_7_stairic",
+             "label": "Row 7 (Stairic)",
+             "default": false
+           },
+           {
+             "type": "checkbox",
+             "id": "row_8_tick",
+             "label": "Row 8 (Correct or Incorrect)",
+             "default": true
+           },
+           {
+             "type": "checkbox",
+             "id": "row_8_stairic",
+             "label": "Row 8 (Stairic)",
+             "default": false
+           },
+           {
+             "type": "checkbox",
+             "id": "row_9_tick",
+             "label": "Row 9 (Correct or Incorrect)",
+             "default": true
+           },
+           {
+             "type": "checkbox",
+             "id": "row_9_stairic",
+             "label": "Row 9 (Stairic)",
+             "default": false
+           },
+           {
+             "type": "checkbox",
+             "id": "row_10_tick",
+             "label": "Row 10 (Correct or Incorrect)",
+             "default": true
+           },
+           {
+             "type": "checkbox",
+             "id": "row_10_stairic",
+             "label": "Row 10 (Stairic)",
+             "default": false
+           },
+           {
+             "type": "checkbox",
+             "id": "row_11_tick",
+             "label": "Row 11 (Correct or Incorrect)",
+             "default": true
+           },
+           {
+             "type": "checkbox",
+             "id": "row_11_stairic",
+             "label": "Row 11 (Stairic)",
+             "default": false
+           },
+           {
+             "type": "checkbox",
+             "id": "row_12_tick",
+             "label": "Row 12 (Correct or Incorrect)",
+             "default": true
+           },
+           {
+             "type": "checkbox",
+             "id": "row_12_stairic",
+             "label": "Row 12 (Stairic)",
+             "default": false
+           },
+           {
+             "type": "checkbox",
+             "id": "row_13_tick",
+             "label": "Row 13 (Correct or Incorrect)",
+             "default": true
+           },
+           {
+             "type": "checkbox",
+             "id": "row_13_stairic",
+             "label": "Row 13 (Stairic)",
+             "default": false
+           },
+           {
+             "type": "checkbox",
+             "id": "row_14_tick",
+             "label": "Row 14 (Correct or Incorrect)",
+             "default": true
+           },
+           {
+             "type": "checkbox",
+             "id": "row_14_stairic",
+             "label": "Row 14 (Stairic)",
+             "default": false
+           },
+           {
+             "type": "checkbox",
+             "id": "row_15_tick",
+             "label": "Row 15 (Correct or Incorrect)",
+             "default": true
+           },
+           {
+             "type": "checkbox",
+             "id": "row_15_stairic",
+             "label": "Row 15 (Stairic)",
+             "default": false
+           },
+           {
+             "type": "checkbox",
+             "id": "row_16_tick",
+             "label": "Row 16 (Correct or Incorrect)",
+             "default": true
+           },
+           {
+             "type": "checkbox",
+             "id": "row_16_stairic",
+             "label": "Row 16 (Stairic)",
+             "default": false
+           },
+           {
+             "type": "text",
+             "id": "btn_text",
+             "label": "Button text"
+           },
+           {
+             "type": "url",
+             "id": "btn_url",
+             "label": "Button Url"
+           }
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Benefits section"
+      }
+    ]
+  }
+{% endschema %}

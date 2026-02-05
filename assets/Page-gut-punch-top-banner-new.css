@@ -1,0 +1,39 @@
+.Page_gut_page_top_banner_desktop_image_new {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+   padding-bottom: calc(100vh - 98px);
+}
+.Page_gut_page_top_banner_new video,
+.Page_gut_page_top_banner_desktop_image {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+  
+@media (min-width: 748px){
+.Page_gut_page_top_banner_mobile_image_new{
+    display: none;
+}  
+} 
+  
+@media (max-width: 749px){
+.Page_gut_page_top_banner_desktop_image_new{
+    display: none;
+} 
+.Page_gut_page_top_banner_mobile_image_new {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    padding-bottom: calc(100vh - 91px);
+}
+.Page_gut_page_top_banner_mobile_image {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+} 

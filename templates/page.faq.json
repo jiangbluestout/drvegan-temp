@@ -1,0 +1,932 @@
+{
+  "sections": {
+    "template": {
+      "type": "template-page",
+      "settings": {
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "background": "#ffffff"
+      }
+    },
+    "1657801632f034c6ff": {
+      "type": "faq",
+      "blocks": {
+        "d4aba83c-ecb7-41ff-80e6-5a3cb1d7d330": {
+          "type": "question",
+          "settings": {
+            "title": "Who are DR.VEGAN®?",
+            "answer": "<p>Founded in 2020, ​DR.VEGAN® is a UK-based supplement brand on a mission to simplify nutrition and supplements by offering high-quality, award-winning, plant-based products without any nasty additives. At DR.VEGAN® we care about your health and the planet, whatever your diet. Our expert nutritionists and our free <a href=\"https:\/\/drvegan.com\/pages\/cf\" target=\"_blank\">online Diet Profile<\/a> help you understand your diet, showing you the nutrients it provides, how it supports your body, and where it doesn't. We believe everyone should have access to free expert nutrition advice and supplements with scientifically studied ingredients that work.Discover our range of award-winning probiotics, vitamins and supplements (link)<\/p><p>Discover our <a href=\"https:\/\/drvegan.com\/collections\/all\">vegan probiotics, vitamins and supplements<\/a>.<\/p>"
+          }
+        },
+        "d8548ba9-687c-4b98-9fd2-081fdb841144": {
+          "type": "question",
+          "settings": {
+            "title": "How do you redeem your 'Refer a friend' code?",
+            "answer": "<p>To redeem your Refer a Friend code simply log in to your account. You will need to be an existing customer. Your friends will receive £10 off their first order. Your friend will receive their code via email, when they have used it in the discount code box at checkout, you will receive your code as a reward.<\/p>"
+          }
+        },
+        "e109cfd0-5434-4a1d-8c63-0264725d124b": {
+          "type": "question",
+          "settings": {
+            "title": "What is the DR.VEGAN® diet profile?",
+            "answer": "<p>Your health starts with a varied, healthy and balanced diet, so we make it easy to understand your diet, how it supports you and and where it doesn't, with our free, <a href=\"https:\/\/drvegan.com\/pages\/cf\">online Diet Profile<\/a>.<\/p><p>Our nutritionists and technical wizards created the Diet Profile - <a href=\"https:\/\/drvegan.com\/pages\/diet-profile\">a triage for nutrition<\/a> - and our clever algorithm will show you the essential nutrients your diet and your body need.<\/p><p>Every diet creates its own nutritional needs, and we all have different health goals. Not everyone has the time for a consultation with a nutritionist, or to read lots of articles about what you should and shouldn’t be eating.<\/p><p>Our Diet Profile makes it easier for you to see what your diet is giving you, and just as importantly, what it isn’t. Create your <a href=\"https:\/\/drvegan.com\/pages\/cf\">Diet Profile now<\/a>.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "f78d6ef6-380d-4b67-9598-f3f4a342f68b": {
+          "type": "question",
+          "settings": {
+            "title": "What is so special about the DR.VEGAN Daily Multi-Vitamin?",
+            "answer": "<p>Our <a href=\"https:\/\/drvegan.com\/products\/daily-multi-vitamin\">award-winning vegan Daily Multi-Vitamin<\/a> is not only the most comprehensive Multivitamin for those <a href=\"https:\/\/drvegan.com\/blogs\/articles\/7-benefits-of-a-plant-based-diet\">on a plant-based diet<\/a>, it is the most comprehensive multivitamin formula - period.<\/p><p>Our Daily Multi is rich in 24 essential nutrients your body needs to function at its best, from healthy energy, immunity, digestion and mental performance to glowing skin, stronger nails and hair <em>every day.<\/em><\/p><p>Our <a href=\"https:\/\/drvegan.com\/products\/daily-multi-vitamin\">Daily Multi-Vitamin<\/a> contains optimal levels of essential nutrients for all your health goals, and includes those missing in so many diets, including B Vitamins, Vitamin B12, Vitamin D, Vitamin K2, Magnesium, Spirulina, Selenium, Choline, Iron and Zinc, and many more!<\/p><p>Discover our <a href=\"https:\/\/drvegan.com\/products\/vegan-daily-multivitamin\">Daily Multivitamin<\/a>.<\/p><p>Have a question about creating your diet profile? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "cbb3d1fd-3e9e-4322-a4a1-afeb1d454229": {
+          "type": "question",
+          "disabled": true,
+          "settings": {
+            "title": "Are DR.VEGAN supplements certified by the Vegan Society?",
+            "answer": "<p>All DR.VEGAN supplements are 100% vegan and certified by The Vegan Society.<\/p><p>However we go further than the Vegan Society. The Vegan Society approve supplements as vegan even if they contain <a href=\"https:\/\/drvegan.com\/blogs\/articles\/check-your-labels-for-these-ingredients?_pos=1&_sid=667db481d&_ss=r\">Palm Oil and other nasty ingredients<\/a> which are either unnecessary, can cause harmful side effects, or do harm to our planet such as deforestation.<\/p><p>Discover more in:<\/p><p><a href=\"https:\/\/drvegan.com\/blogs\/articles\/check-your-labels-for-these-ingredients?_pos=1&_sid=667db481d&_ss=r\">Nasty ingredients in supplements to look out for.<\/a><\/p><p><a href=\"https:\/\/drvegan.com\/blogs\/articles\/animal-ingredients-in-supplements-what-you-need-to-know?_pos=1&_sid=c16839b59&_ss=r\">Animal ingredients in supplement to avoid<\/a>.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "9550f3f6-714c-4c2c-8cbc-faaa58adf10c": {
+          "type": "question",
+          "settings": {
+            "title": "Are DR.VEGAN® supplements allergen-free?",
+            "answer": "<p>Yes, <a href=\"https:\/\/drvegan.com\/collections\/all\">DR.VEGAN supplements<\/a> are free of allergens including:<\/p><p>•  Wheat, Gluten, Milk, Dairy, Lactose, Soya<\/p><p>•  Sugar, Starch<\/p><p>•  Celery<\/p><p>•  Crustacean – such as prawns, crabs and lobsters<\/p><p>•  Gluten and cereals containing gluten – including wheat (such as spelt, Khorasan), rye, barley, and oats<\/p><p>•  Eggs<\/p><p>•  Fish<\/p><p>•  Lupin<\/p><p>•  Molluscs – such as mussels and oysters<\/p><p>•  MustardTree nuts – including almonds, hazelnuts, walnuts, brazil nuts, cashew, pecans, pistachios, and macadamia nuts<\/p><p>•  Nuts and Peanuts<\/p><p>•  Sesame seeds<\/p><p>•  Soybeans<\/p><p>•  Sulphur dioxide and sulphites <\/p><p>•  Non-GMO<\/p><p>•  And free of any artificial preservatives, flavours, colourings and sweeteners.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "178beba1-76cb-479e-8cda-128df4d761a9": {
+          "type": "question",
+          "settings": {
+            "title": "Are DR.VEGAN® supplements gluten-free?",
+            "answer": "<p>Yes. All DR.VEGAN supplements are Gluten-free.<\/p>"
+          }
+        },
+        "f11c6c44-68f6-4132-98fe-a8b0fed39644": {
+          "type": "question",
+          "settings": {
+            "title": "Are DR.VEGAN® supplements non-GMO?",
+            "answer": "<p>Yes, all DR.VEGAN supplements are non-GMO.<\/p>"
+          }
+        },
+        "def38a51-b198-4ca0-be9c-2dd460eadd2b": {
+          "type": "question",
+          "settings": {
+            "title": "When will I notice the difference?",
+            "answer": "<p>All our bodies and diets are unique and the time it takes for you to feel the full benefits of our supplements can vary according to many factors including gender, weight, age, diet, hormones, exercise, stress, existing health conditions, existing nutrient deficiencies, and many other factors.<\/p><p>If your diet is low in essential nutrients, the <a href=\"https:\/\/drvegan.com\/products\/daily-multi-vitamin\">DR.VEGAN Daily Multivitamin<\/a> is the most comprehensive formula to support for your healthy energy, immunity, brain health, digestion to your bones, muscles, glowing skin and much more. <\/p><p>Our range of plant-based supplements include formulas to address specific health goals including:<\/p><p><a href=\"https:\/\/drvegan.com\/products\/debloat-detox\">Debloat & Detox<\/a>: For bloating and to naturally detoxifies your liver.<\/p><p><a href=\"https:\/\/drvegan.com\/products\/menofriend\">MenoFriend®<\/a>: To support common signs of menopause.<\/p><p><a href=\"https:\/\/drvegan.com\/products\/gut-works\">Gut Works®<\/a>: Pre & probiotic for digestion and gut health and for <a href=\"https:\/\/drvegan.com\/blogs\/articles\/best-probiotics-for-ibs\">symptoms of IBS<\/a>.<\/p><p><a href=\"https:\/\/drvegan.com\/products\/vegan-nights-relax-sleep\">Vegan Nights®<\/a>: Clinically studied ingredients to help you relax and provide complete sleep.<\/p><p><a href=\"https:\/\/drvegan.com\/products\/vegan-minds\">Brain Fuel®<\/a>: Your go-to daily multi-vitamin for your brain and for healthy ageing, including BacoMind®, clinically shown to improve memory recall and retention.<\/p><p><a href=\"https:\/\/drvegan.com\/products\/pms-hero\">PMS Hero®<\/a>: Premenstrual support for common signs of your monthly period including bloating, cramps and breast tenderness.<\/p><p>Discover all our range of <a href=\"https:\/\/drvegan.com\/collections\/all\">vegan vitamins, supplements and probiotics<\/a>.<\/p><p>If your diet is low in foods containing <a href=\"https:\/\/drvegan.com\/products\/vegan-vitamin-b12-2000ug\">Vitamin B12<\/a>, <a href=\"https:\/\/drvegan.com\/products\/vegan-vitamin-d-2500iu\">Vitamin D<\/a>, <a href=\"https:\/\/drvegan.com\/products\/vegan-magnesium-400mg\">Magnesium<\/a>, <a href=\"https:\/\/drvegan.com\/products\/vegan-iron-18mg-vitamin-c-80mg\">Iron<\/a>, or <a href=\"https:\/\/drvegan.com\/products\/vegan-choline-600mg\">Choline<\/a>, you may want to consider our individual supplements to plug particular nutrient deficiencies in your diet.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "d1a74764-48c6-4035-8bf8-847dc01bc738": {
+          "type": "question",
+          "settings": {
+            "title": "Where do I find nutrition advice?",
+            "answer": "<p>You've come to the right place! Our expert nutritionists provide tips and advice for all diets and health goals.<\/p><p>Discover <a href=\"https:\/\/drvegan.com\/blogs\/articles\">all blogs, tips and advice here<\/a>.<\/p><p>Or visit a particular section you're interested in:<\/p><p><a href=\"https:\/\/drvegan.com\/blogs\/articles\/tagged\/womens-health\">Women's Health<\/a><\/p><p><a href=\"https:\/\/drvegan.com\/blogs\/articles\/tagged\/stress-sleep\">Stress & Sleep<\/a><\/p><p><a href=\"https:\/\/drvegan.com\/blogs\/articles\/tagged\/digestion\">Digestion<\/a><\/p><p><a href=\"https:\/\/drvegan.com\/blogs\/articles\/tagged\/immunity\">Immunity<\/a><\/p><p><a href=\"https:\/\/drvegan.com\/blogs\/articles\/tagged\/bones-muscles\">Bones & Muscles<\/a><\/p><p><a href=\"https:\/\/drvegan.com\/blogs\/articles\/tagged\/hair-44-skin-44-nails\">Hair, Skin & Nails<\/a><\/p><p><a href=\"https:\/\/drvegan.com\/blogs\/articles\/tagged\/brain-memory\">Brain & Memory<\/a><\/p><p><a href=\"https:\/\/drvegan.com\/blogs\/articles\/tagged\/energy\">Energy & Fighting Fatigue<\/a><\/p><p><a href=\"https:\/\/drvegan.com\/blogs\/articles\/tagged\/heart\">Heart Health<\/a><\/p><p>And much more <a href=\"https:\/\/drvegan.com\/blogs\/articles\">here<\/a>.<\/p><p>Learn more about our <a href=\"https:\/\/drvegan.com\/pages\/about\">expert nutritionists<\/a>.<\/p>"
+          }
+        },
+        "question_6YAtW3": {
+          "type": "question",
+          "settings": {
+            "title": "Can I break the capsule open if I can't swallow it?",
+            "answer": "<p>Yes, one of the great advantages of our capsules is that you can break them open and add them to your food and drink, and it doesn’t affect the efficacy of your supplements.  The supplements in our range that we don’t advise this for are our pre and probiotic, Gut Works®, Skin Saviour®, HeartPro®, pH Hero®, Women's ProMulti, Men's ProMulti and GastroAid which are better taken on an empty stomach up to 20 minutes before or after a hot meal. <\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "d4aba83c-ecb7-41ff-80e6-5a3cb1d7d330",
+        "d8548ba9-687c-4b98-9fd2-081fdb841144",
+        "e109cfd0-5434-4a1d-8c63-0264725d124b",
+        "f78d6ef6-380d-4b67-9598-f3f4a342f68b",
+        "cbb3d1fd-3e9e-4322-a4a1-afeb1d454229",
+        "9550f3f6-714c-4c2c-8cbc-faaa58adf10c",
+        "178beba1-76cb-479e-8cda-128df4d761a9",
+        "f11c6c44-68f6-4132-98fe-a8b0fed39644",
+        "def38a51-b198-4ca0-be9c-2dd460eadd2b",
+        "d1a74764-48c6-4035-8bf8-847dc01bc738",
+        "question_6YAtW3"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "About DR.VEGAN®"
+      }
+    },
+    "faq_ArNptp": {
+      "type": "faq",
+      "blocks": {
+        "question_wh6GFB": {
+          "type": "question",
+          "settings": {
+            "title": "Do I have to be over 45 to taking Men’s ProMulti?",
+            "answer": "<p>While <a href=\"https:\/\/drvegan.com\/products\/mens-promulti\" target=\"_blank\" title=\"https:\/\/drvegan.com\/products\/mens-promulti\">Men’s ProMulti<\/a> is specially formulated for men over the<br\/>age of 45, it can be taken by men of all ages. Supporting a healthy prostate, heart<br\/>and cognitive function are important for men at any age, and while this is even<br\/>more the case among men as they get older, nutrient deficiencies among younger<br\/>men can mean they’re not supporting the optimal health of these vital<br\/>functions. <\/p>"
+          }
+        },
+        "question_f4GbJU": {
+          "type": "question",
+          "settings": {
+            "title": "SHOULD I TAKE PMS HERO® and PERIMENOFRIEND® TOGETHER IF I STILL HAVE PERIODS?",
+            "answer": "<p>We don't recommend taking <a href=\"\/products\/pms-hero\" target=\"_blank\" title=\"PMS Hero®\">PMS Hero®<\/a> and <a href=\"\/products\/perimenofriend\" target=\"_blank\" title=\"PeriMenoFriend®\">PeriMenoFriend®<\/a> together, because many of the nutrients are similar and provide additive doses, which isn’t necessary. <\/p><p>If your periods are still relatively regular, and you're experiencing heightened signs of PMS, we recommend PMS Hero®. If your periods are relatively irregular, and you're experiencing heightened signs of PMS alongside signs of perimenopause, we recommend taking PeriMenoFriend®. If you're not sure if you're starting menopause, read our excellent blog: '<a href=\"https:\/\/drvegan.com\/blogs\/articles\/how-to-know-if-you-re-starting-menopause\" target=\"_blank\" title=\"how do I know if I'm starting menopause\">How to know if you're starting menopause?<\/a>'. <\/p><p>If you're experiencing PMS signs, you may also want to pair PeriMenoFriend® with <a href=\"https:\/\/drvegan.com\/products\/magnesium\">magnesium<\/a> for abdominal cramps and sleep. If you're experiencing heightened anxiety and need additional support for managing stress, you can take our <a href=\"https:\/\/drvegan.com\/products\/ashwagandha-ksm-66\">Ashwagandha KSM-66®<\/a> or <a href=\"https:\/\/drvegan.com\/products\/stay-calm\">Stay Calm®<\/a> alongside PeriMenoFriend®.<\/p>"
+          }
+        },
+        "question_NUjhEH": {
+          "type": "question",
+          "settings": {
+            "title": "Should I switch to PeriMenoFriend® if I'm already taking MenoFriend®?",
+            "answer": "<p><a href=\"\/products\/menofriend\" target=\"_blank\" title=\"MenoFriend®\">MenoFriend®<\/a> works in the same way as <a href=\"\/products\/perimenofriend\" target=\"_blank\" title=\"PeriMenoFriend®\">PeriMenoFriend®<\/a>, with both regulating your hormones naturally to support signs of menopause. PeriMenoFriend® includes additional botanicals and different dosages that address the greater fluctuations and variability in hormones during perimenopause, and which in turn can lead to often exaggerated or heightened signs. If you are already taking MenoFriend® and you're happy with the results, you can continue to take it. However, if you are still experiencing periods and feel like MenoFriend® is not giving you sufficient support, we recommend taking PeriMenoFriend®. <\/p>"
+          }
+        },
+        "question_qEM3q4": {
+          "type": "question",
+          "settings": {
+            "title": "HOW DO I KNOW IF I SHOULD TAKE PERIMENOFRIEND® OR MENOFRIEND®?",
+            "answer": "<p>Perimenopause is the first stage of menopause that can begin 4-10 years before menopause. Menopause is when a woman has gone for a full 12 months without a menstrual cycle, so if you're still having periods, even if irregular, you are in perimenopause. Hormone fluctuations can be more dramatic and pronounced during perimenopause, which can lead to heightened symptoms, and <a href=\"https:\/\/drvegan.com\/products\/perimenofriend\" target=\"_blank\" title=\"https:\/\/drvegan.com\/products\/perimenofriend\">PeriMenoFriend®<\/a> is specially formulated to naturally regulate the hormone fluctuations during perimenopause. Learn more in <a href=\"https:\/\/drvegan.com\/blogs\/articles\/how-to-know-if-you-re-starting-menopause\" title=\"How to know if you are starting menopause\">\"How do I know if I'm starting menopause\"<\/a>.<\/p>"
+          }
+        },
+        "question_iWznh7": {
+          "type": "question",
+          "settings": {
+            "title": "WHAT IS THE DIFFERENCE BETWEEN PERIMENOFRIEND® AND MENOFRIEND®?",
+            "answer": "<p><a href=\"\/products\/perimenofriend\" target=\"_blank\" title=\"PeriMenoFriend®\">PeriMenoFriend®<\/a> is formulated for women going through perimenopause, which can begin 4-10 years before menopause. It is very normal to still have periods, even if they are irregular, through perimenopause. The symptoms of perimenopause are very similar to those experienced during menopause, however, there are some common notable differences. During perimenopause, research shows you're more likely to experience PMS symptoms, including breast tenderness, cramps, irritability and mood swings. In addition, some of the common symptoms of menopause are likely to be heightened during perimenopause, including hot flushes, night sweats, poor sleep or insomnia, fatigue, joint aches and weight gain. <\/p><p>PeriMenoFriend® is formulated specially to combat and relieve the heightened symptoms of menopause and PMS during perimenopause. <a href=\"\/products\/menofriend\" title=\"MenoFriend®\">MenoFriend®<\/a> the symptoms is loved by over 40,000 women and is the award-winning formula to relieve and stay on top of symptoms of menopause, and can also be taken through post-menopause.<\/p>"
+          }
+        },
+        "question_fNXiyL": {
+          "type": "question",
+          "settings": {
+            "title": "CAN I TAKE PERIMENOFRIEND® and MENOFRIEND® TOGETHER?",
+            "answer": "<p>It’s not recommended to take <a href=\"\/products\/perimenofriend\" target=\"_blank\" title=\"PeriMenoFriend®\">PeriMenoFriend®<\/a> and <a href=\"\/products\/menofriend\" target=\"_blank\" title=\"MenoFriend®\">MenoFriend®<\/a> at the same time. The formulas are designed to be a transition from one to the other.<\/p>"
+          }
+        },
+        "question_acwtJ3": {
+          "type": "question",
+          "settings": {
+            "title": "Can I take PeriMenoFriend® with the mini pill?",
+            "answer": "<p>We do not recommend taking <a href=\"\/products\/perimenofriend\" target=\"_blank\" title=\"PeriMenoFriend®\">PeriMenoFriend®<\/a> and the mini pill, due to the interactions between the natural ingredients in PeriMenoFriend®, which may affect the efficacy of the mini pill.<\/p>"
+          }
+        },
+        "question_je8YaP": {
+          "type": "question",
+          "settings": {
+            "title": "Can I take PeriMenoFriend® with the combined pill?",
+            "answer": "<p>We do not recommend taking <a href=\"\/products\/perimenofriend\" target=\"_blank\" title=\"PeriMenoFriend®\">PeriMenoFriend®<\/a> with the combined pill (containing oestrogen and progesterone) due to interactions between the natural ingredients in PeriMenoFriend® which may affect the contraceptive pill.<\/p>"
+          }
+        },
+        "question_yMhGi4": {
+          "type": "question",
+          "settings": {
+            "title": "CAN I TAKE PERIMENOFRIEND® WITH HRT?",
+            "answer": "<p>Yes. While <a href=\"\/products\/perimenofriend\" target=\"_blank\" title=\"PeriMenoFriend®\">PeriMenoFriend®<\/a> is specially formulated to relieve symptoms of perimenopause, it can also be taken alongside HRT to relieve symptoms of perimenopause where HRT doesn't and is commonly done so. This includes HRT medications, patches or gels. <\/p>"
+          }
+        },
+        "question_zfmGdg": {
+          "type": "question",
+          "settings": {
+            "title": "Can I take MenoFriend® with the mini pill?",
+            "answer": "<p><a href=\"\/products\/menofriend\" target=\"_blank\" title=\"MenoFriend®\">MenoFriend® <\/a>can be taken alongside the mini pill (progesterone only) and if done so, it is generally recommended to take MenoFriend® at a different time of day to the mini pill, but this can depend on the type of progesterone. As such, please get in touch with our customer services team at <a href=\"mailto:team@drvegan.com\" target=\"_blank\">team@drvegan.com <\/a>if you are considering taking MenoFriend® alongside the mini pill. <\/p>"
+          }
+        },
+        "question_GTyehK": {
+          "type": "question",
+          "settings": {
+            "title": "Can I take MenoFriend® with the combined pill?",
+            "answer": "<p>We do not recommend taking <a href=\"\/products\/menofriend\" target=\"_blank\" title=\"MenoFriend®\">MenoFriend®<\/a> with the combined pill (containing oestrogen and progesterone) due to interactions between the natural ingredients in MenoFriend® which may affect the contraceptive pill.<\/p>"
+          }
+        },
+        "question_mDiatt": {
+          "type": "question",
+          "settings": {
+            "title": "Can I take MenoFriend® with HRT?",
+            "answer": "<p>Yes. While <a href=\"\/products\/menofriend\" target=\"_blank\" title=\"MenoFriend®\">MenoFriend®<\/a> is the best-selling natural supplement to relieve symptoms of menopause, it can also be taken alongside HRT to relieve symptoms of menopause where HRT doesn't, and is commonly done so. This includes HRT medications, patches or gels. <\/p><p>You may enjoy '<a href=\"https:\/\/drvegan.com\/blogs\/articles\/menofriend%C2%AE-hrt-how-they-compare-in-relieving-menopause-symptoms\" title=\"is menofriend better than HRT\">MenoFriend® & HRT: How they compare in relieving menopause symptoms<\/a>'.<\/p>"
+          }
+        },
+        "question_kqryAh": {
+          "type": "question",
+          "settings": {
+            "title": "Can I take Curcumin & Turmeric with other products containing Turmeric?",
+            "answer": "<p>Yes, absolutely. Our team of expert nutritionists are there to provide further advice, should you need it. You can email them at any time at <strong>team@drvegan.com.<\/strong><\/p>"
+          }
+        },
+        "question_jEYpfe": {
+          "type": "question",
+          "settings": {
+            "title": "HOW LONG CAN YOU TAKE ASHWAGANDHA KSM-66® FOR?",
+            "answer": "<p>It is generally advisable to take a break after 4-6 months. For long-term relief from stress and anxiety, try <a href=\"https:\/\/drvegan.com\/products\/stay-calm\" target=\"_blank\">Stay Calm®<\/a>. Stay Calm® has been specially formulated to be your daily partner to manage the pressure of daily life, and brings natural calm, balance, energy and focus.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_wh6GFB",
+        "question_f4GbJU",
+        "question_NUjhEH",
+        "question_qEM3q4",
+        "question_iWznh7",
+        "question_fNXiyL",
+        "question_acwtJ3",
+        "question_je8YaP",
+        "question_yMhGi4",
+        "question_zfmGdg",
+        "question_GTyehK",
+        "question_mDiatt",
+        "question_kqryAh",
+        "question_jEYpfe"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "DR.VEGAN® Formulas"
+      }
+    },
+    "1657801682d1b9d162": {
+      "type": "faq",
+      "blocks": {
+        "74701457-2424-408e-a355-e1d9268d2180": {
+          "type": "question",
+          "disabled": true,
+          "settings": {
+            "title": "How does the diet profile work?",
+            "answer": "<p>Supplements should 'supplement' your diet, not replace it, so we believe it is important everyone understands their diet, what it provides them and what it doesn’t.<\/p><p>Our unique, <a href=\"https:\/\/drvegan.com\/pages\/cf\">free online Diet Profile<\/a> simplifies your diet and the nutrients it provides. Our <a href=\"https:\/\/drvegan.com\/pages\/about\">team of expert nutritionists<\/a> and naturopaths created a unique algorithm that takes your answers to a few questions to identify the nutrients you’re most likely to get in your diet, and those you’re not, and suggests the supplements your body may need.<\/p><p>If you haven’t already, try our free online <a href=\"https:\/\/drvegan.com\/pages\/diet-profile\">Diet Profile<\/a> now - it only takes 3 minutes.<\/p><p>Have a question about creating your diet profile? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "108d2d54-53d1-4144-9935-242d72742b73": {
+          "type": "question",
+          "disabled": true,
+          "settings": {
+            "title": "Where can I find out what foods provide which nutrients?",
+            "answer": "<p>We’ve created a helpful section – <a href=\"https:\/\/drvegan.com\/pages\/foods-2\">Foods<\/a> – on all the major food groups and the nutrients they provide, and which foods within them are the best sources.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "1a617e48-19c7-4763-8f1d-21bbe864b876": {
+          "type": "question",
+          "settings": {
+            "title": "What are NRVs?",
+            "answer": "<p>NRVs stands for Nutrient Reference Values (NRV). The NRV is a recommended daily nutrient target based on an average individual. The NRV can vary by gender, weight, and life-stage and believe it or not, they also vary by country. Some countries recommend higher levels of nutrients than others. For nutrients where the data is insufficient, experts make an estimate based on what they believe are typical intakes for healthy individuals.<\/p><p>Read more in '<a href=\"https:\/\/drvegan.com\/blogs\/articles\/what-are-nrvs-and-are-they-important?_pos=1&_sid=0bc06843b&_ss=r\">What are NRVs and are they important<\/a>'.<\/p><p>Have a question about NRVs? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "9e592e46-fd8d-448c-9cd2-1a357f1cb986": {
+          "type": "question",
+          "settings": {
+            "title": "What are RDA and RDI?",
+            "answer": "<p>RDAs are the Recommended Dietary Allowance (RDA), and RDIs are Recommended Daily Intake. They both mean the same and apply to vitamins and minerals and have been established by scientific research. They are intended as guidelines to inform you of how much of a specific nutrient your body may need on a daily basis.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "cef176a9-dea9-4371-8bb7-b9517a6b81a0": {
+          "type": "question",
+          "settings": {
+            "title": "Can you take too many supplements?",
+            "answer": "<p>Most vitamin and mineral supplements are water soluble, which means they’re easily absorbed by the body, and just as easily disposed of by your body through urine - just as if you were receiving the nutrients via food and drink. However you can have too much of some nutrients, which is why it is important to re-evaluate supplements you’re taking if your diet changes. That’s why we created our Virtual Nutritionist, a simple and easy way to see what nutrients your diet will be providing you with.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "74701457-2424-408e-a355-e1d9268d2180",
+        "108d2d54-53d1-4144-9935-242d72742b73",
+        "1a617e48-19c7-4763-8f1d-21bbe864b876",
+        "9e592e46-fd8d-448c-9cd2-1a357f1cb986",
+        "cef176a9-dea9-4371-8bb7-b9517a6b81a0"
+      ],
+      "settings": {
+        "title": "Understanding supplements"
+      }
+    },
+    "image_full_width_iCxqez": {
+      "type": "image-full-width",
+      "disabled": true,
+      "settings": {
+        "image": "shopify:\/\/shop_images\/fruit.jpg",
+        "title": "",
+        "description": "",
+        "button": "",
+        "link": "",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "text": "",
+        "button_text": "",
+        "background": "",
+        "button_background": ""
+      }
+    },
+    "16578023277ebbeb82": {
+      "type": "faq",
+      "blocks": {
+        "question_HqALDR": {
+          "type": "question",
+          "settings": {
+            "title": "Where can I find out what foods provide which nutrients?",
+            "answer": "<p>We’ve created a helpful section – <a href=\"https:\/\/drvegan.com\/pages\/foods-2\">Foods<\/a> – on all the major food groups and the nutrients they provide, and which foods within them are the best sources.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "98157fe6-8458-4ebb-a117-b823a74d6f57": {
+          "type": "question",
+          "settings": {
+            "title": "How do I see what foods provide which nutrients",
+            "answer": "<p>The Diet Profile is the first place to start. However we’ve also created a helpful section on <a href=\"https:\/\/drvegan.com\/pages\/foods-2\">Foods<\/a> which gives you information on all the major food groups and the nutrients they provide, and the foods within them are the best sources.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "f1824f87-964c-496a-9152-f45be1d45009": {
+          "type": "question",
+          "settings": {
+            "title": "What are legumes?",
+            "answer": "<p>Legumes are an edible seed that grows in a pod. Beans, peas and lentils, baked beans, kidney beans, chickpeas, black-eyed peas and red, green, yellow or brown lentils are all legumes.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "44d2b0a9-67b6-45d5-abdb-185cd09f1e25": {
+          "type": "question",
+          "settings": {
+            "title": "Why are legumes good for you?",
+            "answer": "<p>Legumes are rich in fibre and protein, folate (the natural form of Folic Acid), Iron and Magnesium, essential nutrients for your energy, digestion, heart and immunity.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "f237795d-bae8-4cba-8a47-87ef822653d5": {
+          "type": "question",
+          "settings": {
+            "title": "What is the best way to eat legumes?",
+            "answer": "<p>Legumes contain anti-nutrients which can interfere with the digestion and absorption of other nutrients. For example, phytate is an antioxidant in legumes that impairs the absorption of Iron, Zinc and Calcium from other foods in your meal. However soaking, sprouting and fermenting legumes reduces the phytate content, improving their nutrient value to your body. Fortunately, legumes are often bought in cans, and have been soaked and cooked so they’re in an optimal form for a salad or to heat up. A typical portion of beans, peas or lentils (approximately 80g) counts towards your 5-A-Day.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "7aede354-a0b7-4fb1-9c20-9b615a6b6c16": {
+          "type": "question",
+          "settings": {
+            "title": "What benefits do fruit and vegetables have?",
+            "answer": "<p>Fruit and vegetables help protect against heart disease, reduce the risk of some cancers and type 2 diabetes, and help you maintain a healthy weight. These are all good reasons why we should eat our five portions a day of fruit and veg.<\/p><p>Fruit and vegetables contain nutrients that help you feel and function well, including Vitamin C for your body to form new tissue, Vitamin A for normal vision, skin and your immune system, and Folate for creating red blood cells. They are also a great source of fibre which keeps your gut healthy and helps prevent constipation and other digestion issues.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "cb9d8a28-cfa6-44b5-b3fe-7bf9dc81127a": {
+          "type": "question",
+          "settings": {
+            "title": "What is the best way to cook vegetables to retain their nutrients?",
+            "answer": "<p>Nutrients in vegetables are easily destroyed during preparation when boiling, so try to steam, microwave, or roast your vegetables to retain more essential vitamins and minerals. Different types and colours of fruit and veg contain different combinations of nutrients and good plant compounds such as phytonutrients (natural chemicals), so it is important to have a variety in your diet.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "27809485-74b6-4c5e-a94f-ecd483374412": {
+          "type": "question",
+          "settings": {
+            "title": "What are grains?",
+            "answer": "<p>Grains are the seeds of cereal plants such as wheat, barley, oats and rice, and form the basis of foods like breads, pasta, cereals and tortilla. The wholegrain is made up of three parts – the fibre-rich outer layer (the bran), a nutrient-packed inner layer (the germ), and a central starchy part (the endosperm). Wholegrains contain up to 75% more nutrients than refined grain (more common) which has had the bran and endosperm removed that contain so much of the goodness.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "e806d8f0-70f3-44fd-8db8-0cc4d973547e": {
+          "type": "question",
+          "settings": {
+            "title": "Why are grains good for you?",
+            "answer": "<p>Grains are high in carbohydrates that provide your body with energy. They are low in fat, contain useful protein and important nutrients including B-vitamins that help the body use the energy from other foods.<\/p><p>The biggest benefit of wholegrains is the high fibre content which keeps your digestive system functioning well and can help lower your chances of developing diabetes, heart disease, and several cancers. Wholegrains also include B-vitamins, antioxidants such as Selenium and Vitamin E, and the minerals Copper and Magnesium which support your brain, skin, heart and energy.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "04ad196f-c66d-4c16-a001-2ed4f19861c6": {
+          "type": "question",
+          "settings": {
+            "title": "What is protein?",
+            "answer": "<p>Protein is found in every single cell in your body – it’s in your DNA! Proteins are made up of long chains of amino acids. There are about 20 different amino acids found in plant and animal proteins, eight of which are essential and which our bodies can’t make, so you need them in your diet.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "281405f3-ac82-4a7c-a53b-97b5533b594b": {
+          "type": "question",
+          "settings": {
+            "title": "How do I get protein in my diet?",
+            "answer": "<p>Protein from animal sources (meat, fish, eggs, milk and cheese) contain all the essential amino acids, and some plant foods (soya products, quinoa, buckwheat, chia seeds and hemp seeds) also contain all the essential amino acids. Other useful sources of plant protein include nuts, seeds, pulses, mycoprotein, and seitan (wheat protein).<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "b64eadfa-493b-4167-9af0-f67849241027": {
+          "type": "question",
+          "settings": {
+            "title": "Why is protein important in your diet?",
+            "answer": "<p>Protein is not just an essential component of your muscles and vital for growth and repair of your body, it has a major role in controlling your appetite, supporting your immune system, making hormones, carrying oxygen and maintaining a healthy kidney function. It also serves as a source of energy when there is not enough from other sources.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "c4eebfe5-5d45-4345-b1b3-72bbaf9ca816": {
+          "type": "question",
+          "settings": {
+            "title": "Can I gain all the protein I need on a vegan diet?",
+            "answer": "<p>In short, yes. If you’re on a vegan diet, you can obtain all the protein you need from plant sources. The key is to include a variety of plant proteins, so the combinations provide all the essential amino acids. If you’re particularly active, exercising or leading a busy life, a protein supplement can be a convenient way to ensure you are getting enough protein to meet your needs.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "5135a416-f8b3-44f2-9e87-73faa94bbcc9": {
+          "type": "question",
+          "settings": {
+            "title": "What nutrients do dairy foods contain?",
+            "answer": "<p>Dairy foods (milk, yogurt and cheese) are great sources of protein and essential nutrients such as Calcium, Iodine, Vitamin B2 and Vitamin B12. The Calcium in dairy foods is particularly useful as our bodies can easily absorb it.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "c64060a9-0b12-4af1-9aa6-1670c8342c4d": {
+          "type": "question",
+          "settings": {
+            "title": "Are there any benefits of eating dairy foods?",
+            "answer": "<p>Although dairy contains some saturated fat (linked with raised cholesterol), some studies show dairy foods are associated with a reduced risk of heart disease and stroke and type 2 diabetes due to their high calcium content which binds to the saturated fat and prevents your body from absorbing it. Unsweetened and calcium-fortified dairy alternatives like soya milks, yogurts and cheeses are good alternatives to dairy as the protein content is often similar.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "fefdcf8e-b01d-4f3b-bfdc-f97425971331": {
+          "type": "question",
+          "settings": {
+            "title": "Are eggs good for you?",
+            "answer": "<p>Eggs contain nutrients which are important in our diet, such as Vitamins D, A, B2, B12, Folate, Iodine and Choline, as well as being a source of protein. Protein can be easily sourced from plants and is essential for our bodies to grow and repair.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "55f84135-c184-4b45-920a-1245866721d2": {
+          "type": "question",
+          "settings": {
+            "title": "Which is better – the egg white or egg yolk?",
+            "answer": "<p>If you do eat egg, while egg whites are higher in protein than the yolks, the yolks are more nutrient dense and contain most of the vitamins and minerals.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "2b2661dc-ae4d-4301-9269-cbdef4bd2ccf": {
+          "type": "question",
+          "settings": {
+            "title": "Is there a limit on the number of eggs we should eat each day?",
+            "answer": "<p>Although eggs contain some cholesterol, it is the amount of saturated fat in our diet that increases our blood cholesterol levels rather than the cholesterol we get from eating eggs. There is no recommended limit to the amount of eggs you should eat, so long as you include them as part of a healthy balanced diet.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "e11e8654-33df-4679-a115-cdee17c97b39": {
+          "type": "question",
+          "settings": {
+            "title": "What are the benefits of eating fish?",
+            "answer": "<p>Fish are a great source of essential vitamins and minerals such as Iodine, Selenium and Vitamin D, Protein, and healthy fats (known as omega-3 fatty acids). Oil-rich fish, such as mackerel, salmon, trout, herring, sardines and pilchards are particularly high in long-chain omega-3 fatty acids. There is lots of evidence that these fatty acids benefit your heart health, brain function (concentration, memory and mood) and your eye health.<\/p><p>Different types of fish and shellfish provide different types and levels of key nutrients, so eating a variety is not only important for us but also helps communities sustain fish stocks.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "5a1b508b-cb0e-46e5-83ee-f6faa8110971": {
+          "type": "question",
+          "settings": {
+            "title": "Does how you cook fish affect the nutritional benefits?",
+            "answer": "<p>Try to grill, bake or steam your fish – it is healthier than frying which can increase the fat content, especially with batter. Poaching fish can lower some water-soluble vitamins (such as the B-vitamins), but the omega-3 fatty acid content is generally not affected by cooking.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "3c718ec6-91e8-489b-b64a-0195786d7463": {
+          "type": "question",
+          "settings": {
+            "title": "What vitamins and minerals do meats contain?",
+            "answer": "<p>Meats such as beef, lamb, pork and chicken are all rich in high-quality protein which is essential for growth and repair in the body. Meats also contain lots of nutrients including Iron, Zinc, Selenium, Vitamin D and Vitamin B12, benefiting a range of your body’s functions including your cognitive health, energy, immunity, skin and bones.<\/p><p>Some of these nutrients are more easily absorbed by the body from meat than from non-meat food sources, so those eating a vegetarian or vegan diet should ensure they include adequate plant sources of these nutrients and may require supplements because alternative sources don’t provide our bodies with sufficient levels.<\/p><p>Some meats can be higher in fat, especially saturated fat (which can raise cholesterol levels), so try to choose lean cuts of red meat, chicken without the skin, and trim off any visible fat, all of which can greatly reduce the saturated fat. Processed meats such as bacon, ham, salami and some sausages are likely to increase your risk of bowel cancer, so try to limit your consumption of these.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "58bdaa57-0b73-4834-a761-96491a51e92e": {
+          "type": "question",
+          "settings": {
+            "title": "What are healthy fats?",
+            "answer": "<p>The two main types of fat are saturated and unsaturated. Saturated fats are found in meat, butter, lard, cheese, coconut oil and palm oil. They are generally considered to be less healthy as they can raise blood cholesterol levels and increase risk of heart disease.<\/p><p>Unsaturated fats are considered ‘healthy fats’ and include monounsaturated and polyunsaturated fats that are found in plant foods such as nuts and seeds, olives and avocados. There’s plenty of evidence that swapping saturated fats for unsaturated fat can lower your chances of heart disease.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "b7953cb7-ebdd-406c-af2d-6d44d668a219": {
+          "type": "question",
+          "settings": {
+            "title": "Why are healthy fats good for you?",
+            "answer": "<p>Including some fats in the diet is vital as they form part of every cell membrane in the body, they are found within brain tissue, bone marrow and help cushion the eye socket. Fat provides us with energy, helps the body absorb fat-soluble vitamins (Vitamins A, D, E and K) and provides the essential fatty acids that cannot be made by the body. Having too much fat, or the wrong types of fat can be unhealthy.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "2f40922b-5f92-4031-ba51-3caa90933e9c": {
+          "type": "question",
+          "settings": {
+            "title": "What are Omega-3 fats?",
+            "answer": "<p>Omega-3s are a type of polyunsaturated fat referred to as essential fatty acids. The best sources of these are oily fish such as mackerel, salmon and trout as they contain the long-chain omega-3 fatty acids called EPA (eicosapentaenoic acid) and DHA (docosahexaenoic acid).<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "243e83c4-de25-4646-a0f7-eca0536a4a24": {
+          "type": "question",
+          "settings": {
+            "title": "Why is Omega-3 good for you?",
+            "answer": "<p>Omega-3 fats are particularly beneficial for heart health, brain function and eye health. The best sources are oily fish such as mackerel, salmon and trout. Plant sources of the short-chain omega-3s known as ALA (alpha linolenic acid) include flax, hemp, chia and pumpkin seeds, walnuts and rapeseed oil. These foods can help maintain normal cholesterol levels. The body can convert ALA into EPA and DHA fatty acids, but the process is not very efficient as less than 10% is converted. An omega-3 supplement containing EPA and DHA can be beneficial for vegetarians, vegans or those who don’t eat any oily fish.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_HqALDR",
+        "98157fe6-8458-4ebb-a117-b823a74d6f57",
+        "f1824f87-964c-496a-9152-f45be1d45009",
+        "44d2b0a9-67b6-45d5-abdb-185cd09f1e25",
+        "f237795d-bae8-4cba-8a47-87ef822653d5",
+        "7aede354-a0b7-4fb1-9c20-9b615a6b6c16",
+        "cb9d8a28-cfa6-44b5-b3fe-7bf9dc81127a",
+        "27809485-74b6-4c5e-a94f-ecd483374412",
+        "e806d8f0-70f3-44fd-8db8-0cc4d973547e",
+        "04ad196f-c66d-4c16-a001-2ed4f19861c6",
+        "281405f3-ac82-4a7c-a53b-97b5533b594b",
+        "b64eadfa-493b-4167-9af0-f67849241027",
+        "c4eebfe5-5d45-4345-b1b3-72bbaf9ca816",
+        "5135a416-f8b3-44f2-9e87-73faa94bbcc9",
+        "c64060a9-0b12-4af1-9aa6-1670c8342c4d",
+        "fefdcf8e-b01d-4f3b-bfdc-f97425971331",
+        "55f84135-c184-4b45-920a-1245866721d2",
+        "2b2661dc-ae4d-4301-9269-cbdef4bd2ccf",
+        "e11e8654-33df-4679-a115-cdee17c97b39",
+        "5a1b508b-cb0e-46e5-83ee-f6faa8110971",
+        "3c718ec6-91e8-489b-b64a-0195786d7463",
+        "58bdaa57-0b73-4834-a761-96491a51e92e",
+        "b7953cb7-ebdd-406c-af2d-6d44d668a219",
+        "2f40922b-5f92-4031-ba51-3caa90933e9c",
+        "243e83c4-de25-4646-a0f7-eca0536a4a24"
+      ],
+      "settings": {
+        "title": "Food nutrition"
+      }
+    },
+    "165780304030dde1a1": {
+      "type": "faq",
+      "blocks": {
+        "89ffd246-6374-4822-a347-2bb39b93e588": {
+          "type": "question",
+          "settings": {
+            "title": "Where can I find out what vitamins and supplements do?",
+            "answer": "<p>We’ve created a helpful section on <a href=\"\/pages\/vitamins-minerals\" title=\"Vitamins & Minerals\">Vitamins & Minerals<\/a> which gives you information on all the essential vitamins and minerals your body needs, how they support each part of your body, and the best foods providing these nutrients.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "034b31c1-ccbb-4434-9538-eb08addfa342": {
+          "type": "question",
+          "settings": {
+            "title": "What are B Vitamins?",
+            "answer": "<p>B vitamins include vitamins B1, B2, B3, B5 and B6 which are all required for releasing energy from food. Low levels of B vitamins can lead to feeling tired, depressed or irritable.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "98281e62-38bd-493c-a059-529aefbc083a": {
+          "type": "question",
+          "settings": {
+            "title": "What are the best sources of B vitamins?",
+            "answer": "<p>Pork, chicken, turkey, lamb and beef contain B vitamins, and plant foods that contain B vitamins include whole grains, bread, fortified cereals, soya beans, nuts, and some fruits and vegetables. B vitamins are water soluble and the body lacks the ability to store them, so any surplus intake your body doesn’t use is excreted in the urine.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "8c185341-0ef9-41b1-8f65-79ee0c104afe": {
+          "type": "question",
+          "settings": {
+            "title": "What is vitamin B12?",
+            "answer": "<p>Vitamin B12 is found in almost all foods of animal origin so is one of the most common nutrient deficiencies among vegans. Green plants do not provide Vitamin B12 and although it can be synthesized by some algae and bacteria, the bioavailability of such forms is disputed.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "443517e8-2217-4d8f-a5aa-bdb7729b80dd": {
+          "type": "question",
+          "settings": {
+            "title": "Why is vitamin B12 important?",
+            "answer": "<p>Vitamin B12 is essential for growth and division of your body’s cells and the forming of red blood cells in your body. It helps keep your nervous system healthy and plays an important role in releasing energy from your food. A deficiency of B12 can cause tiredness, fatigue, and anaemia, and is a particular risk for vegans. The Vegan Society recommends those on a vegan diet take a B12 supplement, such as our Vegan Vitamin B12, or include B12 fortified non-dairy milk alternatives, fortified breakfast cereal or yeast extract in your diet.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "b2f4d4bd-2443-4e3f-b115-ce0509e73058": {
+          "type": "question",
+          "settings": {
+            "title": "What is vitamin D?",
+            "answer": "<p>Vitamin D isn’t actually a vitamin, it is a hormone which is made in the skin when exposed to UVB sunlight, which gives it the name ‘The Sunshine Vitamin’. The <a href=\"https:\/\/www.gov.uk\/government\/news\/phe-publishes-new-advice-on-vitamin-d\">UK Government<\/a> recommends adults should take a daily Vitamin D supplement (in particular over the winter months) because it helps your body absorb calcium and phosphate from your diet, both of which are essential for healthy bones. It also benefits the heart and immune system and studies show it can help maintain a balanced mood.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "20e7ccfb-d8da-49f5-bc02-6dc824d49088": {
+          "type": "question",
+          "settings": {
+            "title": "What are the best sources of vitamin D?",
+            "answer": "<p>Vitamin D is only found in a small number of foods, mainly of animal origin, such as oily fish, meat and egg yolks. Some foods such as breakfast cereals and plant milk alternatives may be fortified with Vitamin D, and some mushrooms are grown under UV light to enhance their Vitamin D content.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "79daebe7-80a7-405c-b759-971339afcfcd": {
+          "type": "question",
+          "settings": {
+            "title": "What is the best type of Vitamin D?",
+            "answer": "<p>The most effective source of Vitamin D is D3 from plant sources such as green algae, or animal sources such as lanolin or sheep’s wool. D2 is an alternative source from plants such as mushrooms grown in UV light, but it is less effective at increasing vitamin D levels in the blood. DR.VEGAN Vitamin D is D3 from green algae, the more effective form. Vitamin D is fat-soluble so absorption is improved when you take it with food containing some healthy fats.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "dc585552-00c7-47c9-a0f5-5925473aa3ef": {
+          "type": "question",
+          "settings": {
+            "title": "Why is vitamin C good for you?",
+            "answer": "<p>Vitamin C has a huge range of benefits including protecting cells and supporting the immune system, keeping skin, blood vessels and bones healthy and helping any wounds to heal.  Vitamin C also improves your body’s Iron intake from plant foods which is especially important for those who don’t eat meat because Iron from plants is much harder for the body to absorb. As a result DR.VEGAN Vegan Iron (18mg) contains 80mg of Vitamin C and is more effective than many other Iron supplements.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "6fe28d96-f6c0-47d3-9b67-15006e782f62": {
+          "type": "question",
+          "settings": {
+            "title": "What are the best sources of vitamin C?",
+            "answer": "<p>The best food sources of Vitamin C are fruits and veg, particularly citrus fruits, berries, peppers and dark green leafy vegetables. It is water-soluble so you need to include these foods in your diet each day as the body can’t store it. Vitamin C is also one of the most unstable vitamins and easily destroyed during cooking, so raw, fresh fruits and vegetables are the best source, and when cooking, use only a small amount of water.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "4c7136a4-1b53-43a7-9b8d-f5640eae0660": {
+          "type": "question",
+          "settings": {
+            "title": "What is vitamin K?",
+            "answer": "<p>Vitamin K is a less well-known vitamin but plays an important role in your heart health and bone health, and normal blood clotting. There are two forms: Vitamin K1 (phylloquinone) found in plant foods and Vitamin K2 (menaquinone) found in animal and fermented foods, which is generally more easily absorbed by your body. DR.VEGAN Daily Multivitamin contains the daily recommended level of vegan Vitamin K2.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "f6da5acc-e8a1-40dc-8464-48baf431476a": {
+          "type": "question",
+          "settings": {
+            "title": "What foods contain vitamin K?",
+            "answer": "<p>The best dietary sources are green leafy vegetables such as green cabbage, broccoli, Brussels sprouts and spinach, while tea also contains vitamin K. It is a fat-soluble vitamin, so any Vitamin K your body doesn’t need immediately is stored in the liver for future use. Some Vitamin K can be made by bacteria in the large intestine, and there is evidence that long-term use of antibiotics may contribute to lower levels of Vitamin K.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "51c3644d-4f83-4e63-a475-06db2fb43c57": {
+          "type": "question",
+          "settings": {
+            "title": "Why is vitamin A good for us?",
+            "answer": "<p>Vitamin A is essential for supporting good vision, especially in dim light. Yes, eating carrots can help you see in the dark! Vitamin A also supports your immune function and maintains healthy skin and mucus membranes such as the lining of the nose and urinary tract.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "96802b7b-cda3-4221-98fe-1ce4c9fce269": {
+          "type": "question",
+          "settings": {
+            "title": "What foods contain vitamin A?",
+            "answer": "<p>Vitamin A is found in foods of animal origin such as dairy, eggs and liver. However, it is also available from plant sources in the form of beta-carotene which the body converts into Vitamin A. The main sources of beta-carotene are yellow, red and green leafy vegetables such as carrots, squash, sweet potatoes, red peppers, spinach and kale. Yellow fruits such as mango, apricots and papaya are also good sources. Generally the more intense the colour of the fruit or vegetable, the more beta-carotene it will contain.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "5e6260d9-4bee-4e76-989f-78f3f8f6fdcb": {
+          "type": "question",
+          "settings": {
+            "title": "Why do we need Iron?",
+            "answer": "<p>Iron is required by your body for making haemoglobin, the oxygen-carrying protein in red blood cells, so it is essential for a healthy immune system and maintaining your energy levels.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "8a8c5449-c371-4b2e-a394-c5b80e8cf993": {
+          "type": "question",
+          "settings": {
+            "title": "What are the symptoms of iron deficiency?",
+            "answer": "<p>Iron deficiency is a common cause of anaemia and feeling low on energy and is quite common for women with heavy periods. Tea and coffee hinder iron absorption so it’s best to avoid these with meals, or leave at least 30 minutes before or after a meal before you drink your brew.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "fe36258b-5640-4096-967c-0faa47b44ad5": {
+          "type": "question",
+          "settings": {
+            "title": "What is the difference between iron from meat and iron from plants?",
+            "answer": "<p>There are two sources of iron: haem iron found in foods of animal origin and non-haem iron found in plants. It is well known the most readily available food source of iron is red meat.  Useful plant sources include beans, chickpeas and lentils; green leafy vegetables such as spinach, kale and watercress; dried apricots and nuts and seeds such as sesame (and tahini paste), pumpkin seeds and cashew nuts. Iron absorption from plant foods can be as little as 2-5%. However, including a source of Vitamin C with your meals can improve Iron absorption by 10x. This is why DR.VEGAN Iron (18mg) contains 80mg of Vitamin C.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "f54eb0c2-47ab-495f-9c93-8b44c0157fca": {
+          "type": "question",
+          "settings": {
+            "title": "Why do we need Iodine?",
+            "answer": "<p>Iodine is needed for the production of thyroid hormones which maintain your body’s metabolic rate. Iodine is especially important during pregnancy as it is essential for the baby’s brain development.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "2488044b-a975-43de-8c9d-1b1db82d5fbd": {
+          "type": "question",
+          "settings": {
+            "title": "What foods contain Iodine?",
+            "answer": "<p>Most of the Iodine in the world is found in the oceans, so seafoods are a rich source, particularly white fish such as haddock and cod. Cow’s milk is also a major source of Iodine.  Seaweed is a very concentrated source of Iodine so eating it more than once a week is not recommended, especially during pregnancy as too much Iodine can cause issues with your thyroid (involved in making hormones involved in metabolism and growth, and for the development of a baby’s brain during pregnancy).<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "c6762a60-0869-458e-b9bc-bdd8ccb66027": {
+          "type": "question",
+          "settings": {
+            "title": "Why is Zinc important?",
+            "answer": "<p>Zinc is required for the normal function of your immune and reproductive systems. It is involved in various metabolic pathways and is essential for cell division and growth and repair of body tissue.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "64299019-3bda-486d-aa41-99f77c3bd2a7": {
+          "type": "question",
+          "settings": {
+            "title": "What foods contain Zinc?",
+            "answer": "<p>Zinc is found in many foods and is most easily absorbed from meat. It is also found in shellfish, dairy foods and whole grains, beans, lentils, nuts, seeds and eggs. Phytates (antioxidants) found in plant foods such as whole grains and legumes can reduce the body’s absorption of Zinc, so it’s important for vegetarians and vegans to eat a variety of plant foods to get adequate levels from their diet. DR.VEGAN Daily Multivitamin contains the recommended daily level of Zinc.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "df9ce09a-f810-40a5-b458-461341da35d1": {
+          "type": "question",
+          "settings": {
+            "title": "Why do we need Calcium?",
+            "answer": "<p>Calcium is crucial for strong bones and teeth. It is also vital for nerve transmission, blood clotting, muscle functions and helping your body digest food.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "12c1f1f2-4d96-4359-a644-c0c2cc030ad9": {
+          "type": "question",
+          "settings": {
+            "title": "What foods contain Calcium?",
+            "answer": "<p>Milk, cheese and other dairy products provide about half of the calcium in a typical diet, so if you don’t consume dairy products it is difficult to get adequate Calcium. Plant-milk alternatives and yogurts with added calcium can be helpful, and tofu can be a source if it is set using calcium chloride (E509) or calcium sulphate (E516), so check the label.<\/p><p>Small fish with small edible bones such as sardines, beans, chickpeas, sesame seeds, tahini (sesame paste), dried figs and almonds are useful sources of Calcium. Green leafy vegetables kale, spinach and broccoli contain good amounts of Calcium, however Calcium in these foods is bound to a compound called oxalate which limits its absorption. Bread is also an important source because most bread flour (not wholemeal) is fortified with calcium by law in the UK and many countries.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "e2fc5b2c-8ed3-405f-a5a0-db2f56d121b0": {
+          "type": "question",
+          "settings": {
+            "title": "What is Magnesium?",
+            "answer": "<p>Magnesium is a ‘Superhero’ of minerals. It is an essential nutrient in all human tissues, particularly in your bones and is involved in obtaining energy from food, muscle and nerve function, and blood clotting.<\/p><p>Although deficiency in Magnesium is rare, it is quite common for people to have too low levels. Your body uses more Magnesium when you’re stressed as it helps to soothe the nervous system, which is why it is often taken for managing stress and improving sleep.  DR.VEGAN Magnesium contains the optimal level in the most bio-available form for your body.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "2f9b9cf2-b381-4e0b-8abe-29449597a5d2": {
+          "type": "question",
+          "settings": {
+            "title": "What foods contain Magnesium?",
+            "answer": "<p>Magnesium can be found in a range of foods including wholegrain cereals, nuts, legumes, dairy foods, meat and fish. Chlorophyll (the green pigment in plants) contains Magnesium so green leafy vegetables are a useful source.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "800a80dc-4866-4605-b9a0-b5ce9a36cb60": {
+          "type": "question",
+          "settings": {
+            "title": "What is Choline?",
+            "answer": "<p>Choline is a less commonly known nutrient but is essential for maintaining a healthy liver.  Choline produces a substance required for removing cholesterol from your liver and can help prevent conditions such as fatty liver disease. Alcohol can increase the body’s requirement for Choline, and a high alcohol intake can increase your risk of choline deficiency. Choline is also beneficial for heart health and is important during pregnancy as it is a key nutrient for developing babies.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "df8ed055-15df-4d77-abcd-df032dfec382": {
+          "type": "question",
+          "settings": {
+            "title": "What are the best sources of Choline?",
+            "answer": "<p>Eggs, milk, meat and fish are the main dietary sources of Choline. It is also found in plants, foods with soya products, quinoa and broccoli, some of the best plant sources.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "cf1ab10d-2523-425a-9305-c1355eeab18d": {
+          "type": "question",
+          "settings": {
+            "title": "What is Spirulina?",
+            "answer": "<p>Spirulina is a blue-green algae packed with nutrients such as protein, B-vitamins, Copper and Iron. It also contains Vitamin B12 but not in a form that is absorbed easily. It can be available in supplement form and has been used in some food products such as snack bars and smoothies.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "a414fa78-8f89-43ae-822a-d668f910b7af": {
+          "type": "question",
+          "settings": {
+            "title": "Why is Spirulina good for you?",
+            "answer": "<p>Spirulina contains many antioxidants that help protect the body’s cells from damage. It is also thought to help reduce blood pressure and lower blood sugar levels, although scientific studies are ongoing to fully confirm this.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "961bad93-d69a-449f-84ef-6eca868be1bb": {
+          "type": "question",
+          "settings": {
+            "title": "What is Turmeric?",
+            "answer": "<p>Turmeric has been used as a medicinal herb for thousands of years. Turmeric contains more than 300 bioactive compounds, including the most active compound, Curcumin. Curcumin is a powerful antioxidant that helps protect your body’s cells from damage and reduce inflammation. Chronic inflammation plays a role in many Western diseases such as heart disease, cancer, obesity, Alzheimer’s and arthritis. It is the curcuminoids which are responsible for Turmeric’s yellow colour.<\/p><p>Using Turmeric along with oil and black pepper increases its effectiveness because curcumin is fat soluble and the compound contained in black pepper, piperine, improves absorption.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "9b315304-c81a-4028-8ca5-1c837ee50288": {
+          "type": "question",
+          "settings": {
+            "title": "What is Ashwagandha?",
+            "answer": "<p>Ashwagandha is best known for its ability to help reduce stress and anxiety, and in helping promote a feeling of calm and wellbeing. It has been used as a medicinal herb for 3000 years. A small shrub with yellow flowers found in India and North Africa, extracts of the Ashwagandha plant’s roots and leaves has benefits for our brain function, reducing symptoms of depression, helping with sleep problems, boosting fertility in men, reducing blood sugar in people with diabetes and reducing inflammation.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "89ffd246-6374-4822-a347-2bb39b93e588",
+        "034b31c1-ccbb-4434-9538-eb08addfa342",
+        "98281e62-38bd-493c-a059-529aefbc083a",
+        "8c185341-0ef9-41b1-8f65-79ee0c104afe",
+        "443517e8-2217-4d8f-a5aa-bdb7729b80dd",
+        "b2f4d4bd-2443-4e3f-b115-ce0509e73058",
+        "20e7ccfb-d8da-49f5-bc02-6dc824d49088",
+        "79daebe7-80a7-405c-b759-971339afcfcd",
+        "dc585552-00c7-47c9-a0f5-5925473aa3ef",
+        "6fe28d96-f6c0-47d3-9b67-15006e782f62",
+        "4c7136a4-1b53-43a7-9b8d-f5640eae0660",
+        "f6da5acc-e8a1-40dc-8464-48baf431476a",
+        "51c3644d-4f83-4e63-a475-06db2fb43c57",
+        "96802b7b-cda3-4221-98fe-1ce4c9fce269",
+        "5e6260d9-4bee-4e76-989f-78f3f8f6fdcb",
+        "8a8c5449-c371-4b2e-a394-c5b80e8cf993",
+        "fe36258b-5640-4096-967c-0faa47b44ad5",
+        "f54eb0c2-47ab-495f-9c93-8b44c0157fca",
+        "2488044b-a975-43de-8c9d-1b1db82d5fbd",
+        "c6762a60-0869-458e-b9bc-bdd8ccb66027",
+        "64299019-3bda-486d-aa41-99f77c3bd2a7",
+        "df9ce09a-f810-40a5-b458-461341da35d1",
+        "12c1f1f2-4d96-4359-a644-c0c2cc030ad9",
+        "e2fc5b2c-8ed3-405f-a5a0-db2f56d121b0",
+        "2f9b9cf2-b381-4e0b-8abe-29449597a5d2",
+        "800a80dc-4866-4605-b9a0-b5ce9a36cb60",
+        "df8ed055-15df-4d77-abcd-df032dfec382",
+        "cf1ab10d-2523-425a-9305-c1355eeab18d",
+        "a414fa78-8f89-43ae-822a-d668f910b7af",
+        "961bad93-d69a-449f-84ef-6eca868be1bb",
+        "9b315304-c81a-4028-8ca5-1c837ee50288"
+      ],
+      "settings": {
+        "title": "Vitamins & Minerals"
+      }
+    },
+    "1657867233edd0f2d4": {
+      "type": "faq",
+      "blocks": {
+        "53ceeadf-4586-45ea-a081-1765c7ef9c09": {
+          "type": "question",
+          "settings": {
+            "title": "Where can I find out what vitamins and supplements support my health and lifestyle?",
+            "answer": "<p>We’ve created a helpful section on your <a href=\"\/pages\/health-goals\" title=\"Your Health Goals\">Health Goals<\/a> which gives you information on all the main health goals, the best nutrients to support them, and the best foods to provide these nutrients.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "4ec71d72-2dc7-4639-98d1-d00b19a1d229": {
+          "type": "question",
+          "settings": {
+            "title": "What foods support my immunity?",
+            "answer": "<p>The immune system is one of the most complex systems in the body, made up of a network of cells, molecules, tissues and organs all working together to protect the body.<\/p><p>There are many nutrients involved with the normal functioning of the immune system. For example, vitamin A, from dairy foods, dark green leafy vegetables and orange-coloured fruit and vegetables helps support white blood cells identify pathogens (nasty bacteria that cause disease). Vitamin C found in citrus fruits, berries, green vegetables and peppers, help immune cells attack pathogens and maintain healthy skin, which acts as a barrier to infection.<\/p><p>Other important nutrients for a healthy immune system include Vitamin B6 and B12, Vitamin D, Folate, Iron, Selenium and Zinc. As we age our immune system becomes less efficient, so having a varied and nutritious diet is even more important.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "3e7c6995-1543-4736-a121-7fdaa2433d72": {
+          "type": "question",
+          "settings": {
+            "title": "What foods provide energy?",
+            "answer": "<p>Energy comes from the carbohydrates, fats and proteins in the food and drinks we consume. To maintain a healthy weight, you need to balance the amount of energy (or calories) from your diet with the amount of energy you use through physical activity.<\/p><p>Fat contains 9 calories per gram which is more than twice as many calories per gram than protein (which has 4 calories per gram) and carbohydrate (which has 3.75 calories per gram). Alcohol also contains calories – 7 calories per gram but these are referred to as ‘empty calories’ as they have no nutritional value.<\/p><p>The main energy source for the body and brain is carbohydrate which is broken down into glucose (sugar) before being absorbed into your blood. Starchy carbohydrate foods such as bread, beans, pasta, potatoes and oats provide a steady, slow release of energy (glucose) into the blood as well as nutrients such as B-vitamins that help to release energy from food.<\/p><p>Your body can also use protein as an energy source but it prefers not to as the process of breaking it down for energy is so inefficient. A small amount of fat is needed by the body to get essential fatty acids (omega-3s) and to help the body absorb fat-soluble vitamins such as Vitamins A, D, E and K. Any energy not used by the body is converted into body fat.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "b6fedc4b-dbb7-4258-8639-b80b55c5e010": {
+          "type": "question",
+          "settings": {
+            "title": "What foods support digestion and metabolism?",
+            "answer": "<p>Having enough fibre in your diet is important for a healthy digestive system and preventing constipation. For adults, at least 30g of fibre a day is recommended. Fibre-providing foods include wholegrains, potatoes, beans and pulses, vegetables, fruits, nuts and seeds.<\/p><p>Nerves and hormones help control the digestive process and so a variety of vitamins and minerals are required for the digestive system to function. B-vitamins help breakdown food so that the body can use it for energy and Calcium is required to make some of the digestive enzymes (which help the digestive process).<\/p><p>Keeping active and well hydrated can help the digestive process. It’s also useful to include a wide variety of plant foods in your diet as this will provide a variety of fibres and nutrients to feed the beneficial bacteria in your gut.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "ed642cce-dde7-407b-a0b1-f5d02ddc0cb7": {
+          "type": "question",
+          "settings": {
+            "title": "What are the best foods for the brain?",
+            "answer": "<p>The brain relies on a steady supply of energy (in the form of glucose), ideally from foods such as wholegrains, beans, nuts, seeds, fruits and vegetables that are digested slowly to provide a steady supply of glucose to the brain.<\/p><p>Many nutrients are essential for normal brain function. About 60% of the brain is made of fat, and half of that fat is omega-3 fatty acids, so dietary sources of these beneficial fats, such as oily fish, are vital for the brain.<\/p><p>The B-vitamins, Vitamin C and the minerals: Calcium, Copper, Magnesium, Iodine, Potassium and Zinc all have important roles in the normal function of the brain and nervous system.<\/p><p>Keeping well hydrated is important as evidence shows that even slight dehydration may affect your brain function and mood. Aim to drink 1.5 to 2 litres of fluid a day.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "69e71d59-6045-414a-b5bd-cef8f1a39caa": {
+          "type": "question",
+          "settings": {
+            "title": "What foods support a healthy heart?",
+            "answer": "<p>A heart healthy diet is one that is high in fibre from wholegrains and fruits and vegetables, low in salt and low in fat, particularly saturated fats (from fatty cuts of meat, butter, biscuits and pastries).<\/p><p>Unsaturated fats from oily fish, nuts and seeds, and healthy oils such as olive oil and rapeseed oil are useful to include in the diet to help increase levels of good cholesterol and to help the body absorb fat-soluble vitamins.<\/p><p>The heart needs a variety of minerals and vitamins to function well. For example, Magnesium is vital for the heart to beat as it helps the heart muscle to contract. Potassium helps the body maintain a normal blood pressure and Vitamin K is needed for normal blood clotting.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "ca32866f-baae-4bc1-b683-ca346d3f280c": {
+          "type": "question",
+          "settings": {
+            "title": "What vitamins and minerals support healthy skin, nails and hair?",
+            "answer": "<p>Several vitamins and minerals are important in skin health. Vitamin C has an important role in wound healing and is needed to make collagen (which provides structure to the skin).  Inadequate intakes of some of the B-vitamins can result in the skin becoming red, scaling or discoloured.<\/p><p>Zinc is important for maintaining healthy skin, hair and nails with foods such as meat, shellfish and nuts, being useful sources. Selenium, which is found in fish, meat and nuts (in particular Brazil nuts) is a powerful antioxidant that helps maintain healthy hair and nails.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "557cd86f-527a-4fc8-b848-c572f197b29d": {
+          "type": "question",
+          "settings": {
+            "title": "What are the best foods and nutrients for strong bones?",
+            "answer": "<p>Bone is made up of a protein matrix that is strengthened with minerals such as Calcium and Phosphorus. Bone mass increases until we reach our early 20s. From the age of about 40 years, bone mass gradually decreases.<\/p><p>There are several nutrients that play a role in maintaining healthy bones including Protein, Vitamin C, Vitamin K, Magnesium, Manganese and Zinc. Of particular importance is Calcium, which is needed to help strengthen your bones and vitamin D to help the body absorb Calcium.<\/p><p>Milk and dairy foods are the best sources of Calcium. Vegans, or individuals who exclude dairy foods, should take particular care that their diet contains adequate Calcium as well as vitamin D.<\/p><p>Osteoporosis (thinning of the bones due to calcium loss) is most common in older adults, particularly women after the menopause. Smoking and a high alcohol intake increase the rate of bone loss and being underweight increases the risk of osteoporosis.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "ddbf76f7-f647-4268-bb02-00142ef9f237": {
+          "type": "question",
+          "settings": {
+            "title": "What are the best foods and nutrients for muscles?",
+            "answer": "<p>Muscles help you to control your movement, breathing, heartbeat and digestion. Regular exercise and a healthy diet are important to maintain your muscles, especially as you get older.<\/p><p>Muscle loss is a natural symptom of ageing that starts in your 30s. From the age of 40 years, muscle mass decreases by approximately 8% every decade, increasing to 15% per decade over the age of 70 years.<\/p><p>Protein is particularly important for building and maintaining muscle. Spacing protein intake throughout the day helps optimise the benefit to muscle mass. Including some protein foods (such as meat, fish, soya products, eggs, dairy foods or legumes) at each meal will benefit your muscles.<\/p><p>Vitamin D, Calcium, Magnesium and Potassium are also important for normal muscle function.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "b0aa6d4e-37da-40ac-8916-a50f2680b3bf": {
+          "type": "question",
+          "settings": {
+            "title": "What foods support my liver function?",
+            "answer": "<p>The liver is involved in around 500 different reactions in the body. These include filtering and cleaning the blood, fighting infections, producing bile which helps digest fats and getting rid of waste substances from the body.<\/p><p>Choline helps to maintain normal liver function. The main dietary sources of choline are eggs, milk, meat and fish. Vegans should take particular care to ensure they include some plant sources of choline such as broccoli and Brussels sprouts, soya products and quinoa.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "3f10915b-1535-4fa2-85f4-31832cc67a2c": {
+          "type": "question",
+          "settings": {
+            "title": "What foods support my eye health?",
+            "answer": "<p>Your eyes need a variety of nutrients to function properly. Vitamin A is key for good vision, especially in dim light. Vitamin A is found in animal foods such as eggs, and dairy products. However, the body can convert beta-carotene found in many fruits and vegetables into vitamin A, so eating carrots, apricots, squash and leafy green vegetables can benefit your eye health. Zinc also helps with night-vision and may help prevent cataracts forming.<\/p><p>Omega-3 fatty acids help form the structure of the retina in your eye. Not getting enough omega-3 fatty acids can lead to problems with vision. Oily fish, such as salmon, trout and mackerel are the best dietary sources of the essential omega-3 fatty acids. There are also plant sources of omega-3 such as flaxseeds, chia seeds, pumpkin seeds and walnuts that the body can convert into the beneficial omega-3s to benefit eye health.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "53ceeadf-4586-45ea-a081-1765c7ef9c09",
+        "4ec71d72-2dc7-4639-98d1-d00b19a1d229",
+        "3e7c6995-1543-4736-a121-7fdaa2433d72",
+        "b6fedc4b-dbb7-4258-8639-b80b55c5e010",
+        "ed642cce-dde7-407b-a0b1-f5d02ddc0cb7",
+        "69e71d59-6045-414a-b5bd-cef8f1a39caa",
+        "ca32866f-baae-4bc1-b683-ca346d3f280c",
+        "557cd86f-527a-4fc8-b848-c572f197b29d",
+        "ddbf76f7-f647-4268-bb02-00142ef9f237",
+        "b0aa6d4e-37da-40ac-8916-a50f2680b3bf",
+        "3f10915b-1535-4fa2-85f4-31832cc67a2c"
+      ],
+      "settings": {
+        "title": "Health & Lifestyle"
+      }
+    },
+    "1657867501342a641e": {
+      "type": "faq",
+      "blocks": {
+        "9a140c64-734f-43c9-8eed-6a52ef1d2457": {
+          "type": "question",
+          "settings": {
+            "title": "How much is delivery?",
+            "answer": "<p>All UK orders over £15 are sent FREE via Royal Mail. We also offer Express Delivery via courier as an option. <br\/><br\/>Orders under £15 carry a £2.99 delivery charge.<br\/><br\/>DR.VEGAN® supplements are packaged in planet-friendly compostable pouches which arrive through your letterbox.<br\/><br\/>Have a question about delivery?<a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "4fc83f94-2cd0-4ab8-8ef3-da85ba32eaca": {
+          "type": "question",
+          "settings": {
+            "title": "When will I receive my order?",
+            "answer": "<p>Our subscription service ensures you’ll never run out of your essential vitamins and they will arrive through your letterbox each month. You can change, delay, pause or cancel your delivery at any time.<\/p><p>Our orders are sent Royal Mail 48 hour tracked and arrive within 3-5 working days.<\/p><p>In periods where we experience exceptionally high demand, deliveries may take longer.<\/p><p>International deliveries vary according to the country of order and can take up to 10 working days to be delivered. <\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "56725538-a7e1-4c31-84f0-8e8abbc3823d": {
+          "type": "question",
+          "settings": {
+            "title": "Can I cancel or amend my order?",
+            "answer": "<p>Our flexible subscription service means you can pause, reschedule or cancel your order at any time before it is processed and shipped. We process subscription orders 4 days before your scheduled delivery date to ensure you never run out.<\/p><p>For first time or one-off orders, once your order is placed, unfortunately it can’t be amended or cancelled. This includes changing your delivery address or payment method, or changing products.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "e6c8f2c9-156f-43cb-8cdf-1ad4415c0c64": {
+          "type": "question",
+          "settings": {
+            "title": "Can I return my order?",
+            "answer": "<p>Yes. We accept returns for any unopened pouches and DR.VEGAN pill tins within 14 days of delivery for a refund.<\/p><p>Read our <a href=\"https:\/\/drvegan.com\/pages\/returns-policy\">Returns Policy<\/a> for more information.<\/p><p>Have a question on returns? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "9a140c64-734f-43c9-8eed-6a52ef1d2457",
+        "4fc83f94-2cd0-4ab8-8ef3-da85ba32eaca",
+        "56725538-a7e1-4c31-84f0-8e8abbc3823d",
+        "e6c8f2c9-156f-43cb-8cdf-1ad4415c0c64"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "Order & Delivery"
+      }
+    }
+  },
+  "order": [
+    "template",
+    "1657801632f034c6ff",
+    "faq_ArNptp",
+    "1657801682d1b9d162",
+    "image_full_width_iCxqez",
+    "16578023277ebbeb82",
+    "165780304030dde1a1",
+    "1657867233edd0f2d4",
+    "1657867501342a641e"
+  ]
+}

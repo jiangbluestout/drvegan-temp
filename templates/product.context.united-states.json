@@ -1,0 +1,14 @@
+{
+  "parent": "product.json",
+  "context": {
+    "market": "united-states"
+  },
+  "sections": {},
+  "order": [
+    "template",
+    "research",
+    "advantages",
+    "product-upsells",
+    "faq"
+  ]
+}

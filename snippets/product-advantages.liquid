@@ -1,0 +1,21 @@
+<section class="grid lg:grid-cols-3 isolate">
+  {%- for advantage in advantages limit: 2 -%}
+    <dl class="{% if forloop.first %}max-lg:pt-12 lg:-me-32{% elsif forloop.last %}lg:-ms-32 max-lg:my-12{% endif %} lg:grid lg:grid-rows-4 max-lg:space-y-4 lg:gap-4 justify-center {% if forloop.first %}order-1{% else %}order-2 lg:text-right{% endif %}">
+      <dt>
+        <h2 class="{% if forloop.first %}lg:pe-36{% elsif forloop.last %}lg:ps-36{% endif %}">
+          {{ advantage.title | replace: '®', '<sup>®</sup>' }}
+        </h2>
+      </dt>
+      {%- for content in advantage.contents.value limit: 3 -%}
+        <dd class="text-lg border-t border-gray-300 py-2 {% if forloop.parentloop.first %}lg:pe-36{% else %}lg:ps-36{% endif %}">
+          {{ content | replace: '®', '<sup>®</sup>' }}
+        </dd>
+      {%- endfor -%}
+    </dl>
+  {%- endfor -%}
+  {{
+    image
+    | image_url: width: 2028
+    | image_tag: loading: 'lazy', alt: product.title, class: 'lg:order-1 z-10 w-2/3 max-lg:mx-auto lg:w-full'
+  }}
+</section>

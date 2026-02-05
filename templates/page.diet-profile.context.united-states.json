@@ -1,0 +1,7 @@
+{
+  "parent": "page.diet-profile.json",
+  "context": {
+    "market": "united-states"
+  },
+  "sections": {}
+}

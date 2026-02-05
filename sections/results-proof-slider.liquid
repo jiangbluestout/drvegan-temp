@@ -1,0 +1,404 @@
+{{ 'results-proof-slider.css' | asset_url | stylesheet_tag: preload: true }}
+
+{%- liquid
+
+  assign items = blank
+  assign items_source = 'blocks'
+
+  if section.settings.results_metaobject_list != blank
+    assign items = section.settings.results_metaobject_list
+    assign items_source = 'metaobject'
+  endif
+
+  assign thumb_count = 0
+  if items_source == 'metaobject'
+    assign thumb_count = items.size
+  else
+    assign thumb_count = section.blocks.size
+  endif
+-%}
+
+{% if thumb_count > 0 %}
+<section class="rp-wrap" data-rp style="
+    margin-top: {{ section.settings.mar_top }}px;
+    margin-bottom: {{ section.settings.mar_bottom }}px;
+    padding-top: {{ section.settings.pad_top }}px;
+    padding-bottom: {{ section.settings.pad_bottom }}px;
+    ">
+  <div class="rp-inner page-width">
+    {% if section.settings.heading != blank %}
+      <div class="rp-heading">
+        {{ section.settings.heading }}
+      </div>
+    {% endif %}
+    {% if section.settings.subheading != blank %}
+      <div class="rp-sub">{{ section.settings.subheading }}</div>
+    {% endif %}
+    {% if section.settings.third_heading != blank %}
+      <div class="rp-sub">{{ section.settings.third_heading }}</div>
+    {% endif %}
+
+    <!-- Thumbnails Swiper -->
+    <div class="rp-thumbs">
+      <div class="swiper rp-thumbs-swiper" data-rp-thumbs>
+        <div class="swiper-wrapper">
+
+          {% if items_source == 'metaobject' %}
+            {% for it in items %}
+              {%- assign before = it.before_image.value -%}
+              {%- assign after  = it.after_image.value  -%}
+              <div class="swiper-slide">
+                <button
+                  type="button"
+                  class="rp-thumb"
+                  data-rp-select="{{ forloop.index0 }}"
+                  aria-label="Select result {{ forloop.index }}"
+                >
+                  {% if after != blank %}
+                    <img src="{{ after | image_url: width: 140 }}" width="60" height="60" loading="lazy" alt="">
+                  {% elsif before != blank %}
+                    <img src="{{ before | image_url: width: 140 }}" width="60" height="60" loading="lazy" alt="">
+                  {% endif %}
+                </button>
+              </div>
+            {% endfor %}
+          {% else %}
+            {% for block in section.blocks %}
+              {% if block.type == 'result' %}
+                {%- assign before = block.settings.before_image -%}
+                {%- assign after  = block.settings.after_image  -%}
+                <div class="swiper-slide" {{ block.shopify_attributes }}>
+                  <button
+                    type="button"
+                    class="rp-thumb"
+                    data-rp-select="{{ forloop.index0 }}"
+                    aria-label="Select result {{ forloop.index }}"
+                  >
+                    {% if after != blank %}
+                      <img src="{{ after | image_url: width: 140 }}" width="60" height="60" loading="lazy" alt="">
+                    {% elsif before != blank %}
+                      <img src="{{ before | image_url: width: 140 }}" width="60" height="60" loading="lazy" alt="">
+                    {% endif %}
+                  </button>
+                </div>
+              {% endif %}
+            {% endfor %}
+          {% endif %}
+
+        </div>
+
+        {% if section.settings.show_arrows and thumb_count > 7 %}
+          <div class="rp-nav">
+            <button class="rp-prev" type="button" aria-label="Previous">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" width="24" height="24" class="size-5 pointer-events-none text-gray-700">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5 8.25 12l7.5-7.5"></path>
+              </svg>
+            </button>
+            <button class="rp-next" type="button" aria-label="Next">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" width="24" height="24" class="size-5 pointer-events-none text-gray-700">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5"></path>
+              </svg>
+            </button>
+          </div>
+        {% endif %}
+      </div>
+    </div>
+
+    <div class="rp-main" data-rp-main>
+
+      {% if items_source == 'metaobject' %}
+        {% for it in items %}
+          {%- assign before = it.before_image.value -%}
+          {%- assign after  = it.after_image.value  -%}
+
+          <div class="rp-panel {% if forloop.first %}is-active{% endif %}" data-rp-panel="{{ forloop.index0 }}">
+            <div class="rp-compare" data-rp-compare>
+              <div class="rp-compare-media">
+                {% if before != blank %}
+                  <img class="rp-img rp-img--before" src="{{ before | image_url: width: 1600 }}" loading="lazy" alt="Before">
+                {% endif %}
+
+                {% if after != blank %}
+                  <div class="rp-after" data-rp-after>
+                    <img class="rp-img rp-img--after" src="{{ after | image_url: width: 1600 }}" loading="lazy" alt="After">
+                  </div>
+                {% endif %}
+
+                <span class="rp-label rp-label--left">{{ it.before_label.value | default: 'Before' }}</span>
+                <span class="rp-label rp-label--right">{{ it.after_label.value | default: 'After' }}</span>
+
+                <div class="rp-handle" data-rp-handle aria-hidden="true">
+                  <span>=</span>
+                </div>
+              </div>
+
+              <input class="rp-range" data-rp-range type="range" min="0" max="100" value="50" aria-label="Before and after slider">
+            </div>
+
+            <div class="rp-quote">
+              <svg width="24" height="18" viewBox="0 0 24 18" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="flex-shrink-0 text-gray-300 size-4 mx-auto">
+                <path d="M0 18h8.7v-5.555c-.024-3.906 1.113-6.841 2.892-9.68L6.452 0C3.188 2.644-.026 7.86 0 12.469V18zm12.408 0h8.7v-5.555C21.083 8.539 22.22 5.604 24 2.765L18.859 0c-3.263 2.644-6.476 7.86-6.451 12.469V18z" fill="currentColor"></path>
+              </svg>
+              <div class="rp-quote-details">
+                {% if it.quote.value != blank %}
+                  <p class="rp-quote-text">{{ it.quote.value }}</p>
+                {% endif %}
+                {% if it.customer_name.value != blank %}
+                  <p class="rp-quote-name">{{ it.customer_name.value }}</p>
+                {% endif %}
+              </div>
+            </div>
+          </div>
+        {% endfor %}
+
+      {% else %}
+        {% for block in section.blocks %}
+          {% if block.type == 'result' %}
+            {%- assign before = block.settings.before_image -%}
+            {%- assign after  = block.settings.after_image  -%}
+
+            <div class="rp-panel {% if forloop.first %}is-active{% endif %}" data-rp-panel="{{ forloop.index0 }}" {{ block.shopify_attributes }}>
+              <div class="rp-compare" data-rp-compare>
+                <div class="rp-compare-media">
+                  {% if before != blank %}
+                    <img class="rp-img rp-img--before" src="{{ before | image_url: width: 1600 }}" loading="lazy" alt="Before">
+                  {% endif %}
+
+                  {% if after != blank %}
+                    <div class="rp-after" data-rp-after>
+                      <img class="rp-img rp-img--after" src="{{ after | image_url: width: 1600 }}" loading="lazy" alt="After">
+                    </div>
+                  {% endif %}
+
+                  <span class="rp-label rp-label--left">{{ block.settings.before_label | default: 'Before' }}</span>
+                  <span class="rp-label rp-label--right">{{ block.settings.after_label | default: 'After' }}</span>
+
+                  <div class="rp-handle" data-rp-handle aria-hidden="true">
+                    <span>=</span>
+                  </div>
+                </div>
+
+                <input class="rp-range" data-rp-range type="range" min="0" max="100" value="50" aria-label="Before and after slider">
+              </div>
+
+              <div class="rp-quote">
+                <svg width="24" height="18" viewBox="0 0 24 18" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="flex-shrink-0 text-gray-300 size-4 mx-auto">
+                  <path d="M0 18h8.7v-5.555c-.024-3.906 1.113-6.841 2.892-9.68L6.452 0C3.188 2.644-.026 7.86 0 12.469V18zm12.408 0h8.7v-5.555C21.083 8.539 22.22 5.604 24 2.765L18.859 0c-3.263 2.644-6.476 7.86-6.451 12.469V18z" fill="currentColor"></path>
+                </svg>
+                <div class="rp-quote-details">
+                  {% if block.settings.quote != blank %}
+                    <p class="rp-quote-text">{{ block.settings.quote }}</p>
+                  {% endif %}
+                  {% if block.settings.customer_name != blank %}
+                    <p class="rp-quote-name">{{ block.settings.customer_name }}</p>
+                  {% endif %}
+                </div>
+              </div>
+            </div>
+          {% endif %}
+        {% endfor %}
+      {% endif %}
+
+    </div>
+
+  </div>
+</section>
+
+<script>
+  (() => {
+    const roots = document.querySelectorAll('[data-rp]');
+    if (!roots.length) return;
+
+    roots.forEach((root) => {
+      const thumbWrap = root.querySelector('[data-rp-thumbs]');
+      const thumbButtons = Array.from(root.querySelectorAll('.rp-thumb'));
+      const panels = Array.from(root.querySelectorAll('[data-rp-panel]'));
+
+      let thumbsSwiper = null;
+
+      function setActive(index, { animateOnce = false } = {}) {
+        thumbButtons.forEach((b, i) => b.classList.toggle('is-active', i === index));
+        panels.forEach((p) => p.classList.toggle('is-active', Number(p.dataset.rpPanel) === index));
+
+        if (thumbsSwiper && typeof thumbsSwiper.slideTo === 'function') {
+          thumbsSwiper.slideTo(index);
+        }
+
+        const activePanel = panels.find(p => p.classList.contains('is-active'));
+        if (!activePanel) return;
+
+        initCompare(activePanel, { animateOnce });
+      }
+
+      function initCompare(panel, { animateOnce }) {
+        const compare = panel.querySelector('[data-rp-compare]');
+        if (!compare) return;
+
+        const range = compare.querySelector('[data-rp-range]');
+        const after = compare.querySelector('[data-rp-after]');
+        const handle = compare.querySelector('[data-rp-handle]');
+        if (!range || !after || !handle) return;
+
+        const beforeLabel = compare.querySelector('.rp-label--left');
+        const afterLabel  = compare.querySelector('.rp-label--right');
+
+        const apply = (val) => {
+          val = Number(val);
+          handle.style.left = val + '%';
+          after.style.clipPath = `inset(0 0 0 ${val}%)`;
+          after.style.webkitClipPath = `inset(0 0 0 ${val}%)`;
+
+          const atBefore = val >= 100;
+          const atAfter  = val <= 0;
+
+          if (beforeLabel) {
+            beforeLabel.style.opacity = atAfter ? '0' : '1';
+            beforeLabel.style.pointerEvents = atAfter ? 'none' : '';
+          }
+
+          if (afterLabel) {
+            afterLabel.style.opacity = atBefore ? '0' : '1';
+            afterLabel.style.pointerEvents = atBefore ? 'none' : '';
+          }
+        };
+
+        if (compare.dataset.bound !== "1") {
+          compare.dataset.bound = "1";
+          range.addEventListener('input', (e) => apply(e.target.value));
+        }
+
+        range.value = 50;
+        apply(50);
+
+        if (animateOnce) runAutoOnce(range, after, handle);
+      }
+
+      function runAutoOnce(range, after, handle) {
+        if (root.dataset.autoran === "1") return;
+        root.dataset.autoran = "1";
+
+        range.disabled = true;
+
+        const steps = [
+          { to: 0, dur: 450 },
+          { to: 100, dur: 900 },
+          { to: 50, dur: 450 }
+        ];
+
+        let i = 0;
+        const run = () => {
+          const from = Number(range.value);
+          const target = steps[i].to;
+          const dur = steps[i].dur;
+
+          const start = performance.now();
+          const tick = (t) => {
+            const p = Math.min(1, (t - start) / dur);
+            const val = Math.round(from + (target - from) * p);
+
+            handle.style.left = val + '%';
+            after.style.clipPath = `inset(0 0 0 ${val}%)`;
+            after.style.webkitClipPath = `inset(0 0 0 ${val}%)`;
+
+            if (p < 1) requestAnimationFrame(tick);
+            else {
+              i++;
+              if (i < steps.length) run();
+              else range.disabled = false;
+            }
+          };
+          requestAnimationFrame(tick);
+        };
+
+        setTimeout(run, 250);
+      }
+
+      // Swiper init
+      if (window.Swiper && thumbWrap) {
+        thumbsSwiper = new Swiper(thumbWrap, {
+          slidesPerView: 5,
+          spaceBetween: 14,
+          freeMode: false,
+          watchSlidesProgress: true,
+          slideToClickedSlide: true,
+          navigation: {
+            nextEl: root.querySelector('.rp-next'),
+            prevEl: root.querySelector('.rp-prev')
+          },
+          breakpoints: {
+            0:   { slidesPerView: 4 },
+            750: { slidesPerView: 7 }
+          },
+          on: {
+            init(sw) {
+              setActive(0, { animateOnce: false });
+            },
+            slideChange(sw) {
+              const idx = sw.realIndex ?? sw.activeIndex;
+              setActive(idx, { animateOnce: false });
+            }
+          }
+        });
+
+        setTimeout(() => {
+          thumbsSwiper.update();
+          const prev = root.querySelector('.rp-prev');
+          const next = root.querySelector('.rp-next');
+          prev && prev.classList.remove('swiper-button-lock');
+          next && next.classList.remove('swiper-button-lock');
+        }, 200);
+      }
+
+      thumbButtons.forEach((btn) => {
+        btn.addEventListener('click', (e) => {
+          e.preventDefault();
+          setActive(Number(btn.dataset.rpSelect), { animateOnce: false });
+        });
+      });
+
+      setActive(0, { animateOnce: false });
+    });
+  })();
+</script>
+
+{% endif %}
+
+{% schema %}
+{
+  "name": "Results proof slider",
+  "settings": [
+    {
+      "type": "metaobject_list",
+      "id": "results_metaobject_list",
+      "label": "Select results (metaobject list)",
+      "metaobject_type": "results_proof"
+    },
+    { "type": "richtext", "id": "heading", "label": "Heading" },
+    { "type": "richtext", "id": "subheading", "label": "Subheading", "default": "<p><em>The proof is in the results</em></p>" },
+    { "type": "richtext", "id": "third_heading", "label": "Third heading" },
+    { "type": "checkbox", "id": "show_arrows", "label": "Show arrows", "default": true },
+    { "type": "header", "content": "Spacing" },
+    { "type": "range", "id": "mar_top", "label": "Margin top", "min": 0, "max": 120, "step": 2, "default": 0 },
+    { "type": "range", "id": "mar_bottom", "label": "Margin bottom", "min": 0, "max": 120, "step": 2, "default": 0 },
+    { "type": "range", "id": "pad_top", "label": "Padding top", "min": 0, "max": 120, "step": 2, "default": 0 },
+    { "type": "range", "id": "pad_bottom", "label": "Padding bottom", "min": 0, "max": 120, "step": 2, "default": 0 }
+  ],
+  "blocks": [
+    {
+      "type": "result",
+      "name": "Result",
+      "settings": [
+        { "type": "image_picker", "id": "before_image", "label": "Before image" },
+        { "type": "image_picker", "id": "after_image", "label": "After image" },
+        { "type": "text", "id": "before_label", "label": "Before label", "default": "Before" },
+        { "type": "text", "id": "after_label", "label": "After label", "default": "After" },
+        { "type": "textarea", "id": "quote", "label": "Quote" },
+        { "type": "text", "id": "customer_name", "label": "Customer name" }
+      ]
+    }
+  ],
+  "presets": [
+    { "name": "Results proof slider" }
+  ]
+}
+{% endschema %}

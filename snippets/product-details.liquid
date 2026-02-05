@@ -1,0 +1,92 @@
+{% liquid
+  assign nutrition = nutrition
+  assign description = description
+  assign ingredients = ingredients
+%}
+<div class="p-4 sticky top-0 inset-x-0 w-full bg-white z-10 border-b">
+  <div class="flex items-start justify-between">
+    <h3 class="text-lg font-medium">Product details</h3>
+    <div class="-mr-2 h-7 flex items-center">
+      <button
+        data-product-modal
+        type="button"
+        class="bg-white hover:bg-gray-50 p-2 rounded-full text-gray-700 focus:outline-none focus:ring-2 focus:ring-teal"
+      >
+        {% render 'icon-x', classes: 'size-5' %}
+      </button>
+    </div>
+  </div>
+</div>
+<section class="px-4 divide-y divide-gray-200">
+  {% if nutrition != blank %}
+    {% assign nutrition_text = nutrition | json %}
+    <details open class="group">
+      <summary class="cursor-pointer list-none relative py-4 w-full font-medium after:absolute after:size-5 after:right-0 after:top-1/2 after:-translate-y-1/2 group-open:after:rotate-180">
+        Nutrition
+      </summary>
+      <div class="inline-block min-w-full py-2 align-middle spacy-y-4">
+        {% for table in nutrition %}
+          <table class="min-w-full divide-y divide-gray-300 nutrition-table">
+            <thead>
+              <tr class="grid grid-cols-4 gap-2 ">
+                {% for column in table.columns %}
+                  <th
+                    class="
+                      {% if forloop.first %}col-span-2{% else %}{% if table.columns.size == 2 %}col-span-2{% else %}col-span-1{% endif %}{% endif %}
+                      py-2.5 sm:pl-4 sm:pr-3 font-medium md:pl-0 max-sm:text-sm uppercase text-left
+                    "
+                  >
+                    {{ column | replace: '®', '<sup>&reg;</sup>' }}
+                  </th>
+                {% endfor %}
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-200">
+              {% for row in table.data %}
+                <tr class="grid grid-cols-4 gap-2">
+                  {% for cell in row %}
+                    <td
+                      class="
+                        {% if forloop.first %}col-span-2 font-medium{% else %}{% if table.columns.size == 2 %}col-span-2{% else %}col-span-1{% endif %}{% endif %}
+                        py-2.5 pr-2 sm:pl-4 sm:pr-3 md:pl-0 max-sm:text-sm
+                      "
+                    >
+                      {{ cell | replace: '®', '<sup>&reg;</sup>' }}
+                    </td>
+                  {% endfor %}
+                </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+          <ul class="list-none !ml-0 mb-6 text-sm">
+            <li>* NRV - Nutrient Reference Value</li>
+            <li>** No NRV Established</li>
+            {% if nutrition_text contains '***' %}
+              <li>*** At time of manufacture</li>
+            {% endif %}
+          </ul>
+        {% endfor %}
+      </div>
+    </details>
+  {% endif %}
+  {% if description != blank %}
+    <details class="group">
+      <summary class="cursor-pointer list-none relative py-4 text-base text-left w-full font-medium text-gray-900 after:absolute after:size-5 after:right-0 after:top-1/2 after:-translate-y-1/2 group-open:after:rotate-180">
+        Description
+      </summary>
+      <div class="py-3.5 font-light space-y-4 content">
+        {{ description | replace: '®', '<sup>&reg;</sup>' | newline_to_br }}
+      </div>
+    </details>
+  {% endif %}
+  {% if ingredients != blank %}
+    <details class="group">
+      <summary class="cursor-pointer list-none relative py-4 text-base text-left w-full font-medium text-gray-900 after:absolute after:size-5 after:right-0 after:top-1/2 after:-translate-y-1/2 group-open:after:rotate-180">
+        Ingredients
+      </summary>
+      <div class="py-3.5 font-light space-y-4 content">
+        {{ ingredients | replace: '®', '<sup>&reg;</sup>' | newline_to_br }}
+      </div>
+    </details>
+  {% endif %}
+</section>

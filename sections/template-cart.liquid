@@ -1,0 +1,53 @@
+{% liquid
+  assign title = 'cart.message.title' | t
+  assign description = 'cart.message.description' | t
+  assign continue_shopping_url = section.settings.continue_shopping_url
+%}
+
+<div class="max-w-3xl mx-auto py-6 lg:py-12 max-sm:px-4 max-lg:px-6 space-y-4">
+  <h2 class="h2 text-gray-900 text-center">Basket</h2>
+  {% render 'cart-item-list', title: title, description: description %}
+  <div class="p-4 bg-white max-lg:border-t max-lg:fixed max-lg:z-10 max-lg:inset-x-0 max-lg:bottom-0">
+    <div class="flex justify-between text-base font-medium text-gray-900">
+      <p class="font-medium">Subtotal</p>
+      <p id="cart-subtotal" class="font-medium">{{ cart.items_subtotal_price | money }}</p>
+    </div>
+    <p class="flex items-center gap-1.5 my-2">
+      {% render 'icon-information-circle', classes: 'size-5 text-gray-500 shrink-0' %}
+      <span class="text-gray-500">Shipping and taxes calculated at checkout.</span>
+    </p>
+    <div class="flex items-center gap-1">
+      {% form 'cart', cart, class: 'flex-1' %}
+        <button type="submit" name="checkout" class="button-primary">Checkout</button>
+      {% endform %}
+      <p class="text-sm text-center px-3 py-2">
+        <span class="text-gray-500 pr-1.5">or</span>
+        {{ 'Continue shopping' | link_to: continue_shopping_url, class: "text-teal font-medium after:content-['_→']" }}
+      </p>
+    </div>
+  </div>
+  {% render 'cart-upsells' %}
+</div>
+
+{% schema %}
+{
+  "name": "Cart template",
+  "settings": [
+    {
+      "type": "product_list",
+      "id": "product_list",
+      "label": "Products",
+      "limit": 12
+    },
+    {
+      "type": "header",
+      "content": "Cart message"
+    },
+    {
+      "type": "url",
+      "id": "continue_shopping_url",
+      "label": "Continue shopping URL"
+    }
+  ]
+}
+{% endschema %}

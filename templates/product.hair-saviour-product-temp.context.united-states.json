@@ -1,0 +1,12 @@
+{
+  "parent": "product.hair-saviour-product-temp.json",
+  "context": {
+    "market": "united-states"
+  },
+  "sections": {
+    "template": {
+      "settings": {},
+      "blocks": {}
+    }
+  }
+}

@@ -1,0 +1,442 @@
+{
+  "sections": {
+    "template": {
+      "type": "template-product",
+      "blocks": {
+        "title_PDK4mi": {
+          "type": "title",
+          "settings": {
+            "show_dosage": true
+          }
+        },
+        "prescription_hg6CDr": {
+          "type": "prescription",
+          "settings": {}
+        },
+        "rating": {
+          "type": "rating",
+          "settings": {}
+        },
+        "benefits_ex6eBL": {
+          "type": "benefits",
+          "settings": {}
+        },
+        "description_iEbFzB": {
+          "type": "description",
+          "settings": {}
+        },
+        "highlights_wefrfn": {
+          "type": "highlights",
+          "settings": {}
+        },
+        "product_form_EQgwGz": {
+          "type": "product-form",
+          "settings": {
+            "bundles_button_text": "View bundles including this product"
+          }
+        },
+        "subscription_benefits_ixCnXB": {
+          "type": "subscription-benefits",
+          "settings": {
+            "heading": "Benefits of subscribing",
+            "image_1": "shopify:\/\/shop_images\/change_delivery.png",
+            "title_1": "Change the delivery frequency",
+            "image_2": "shopify:\/\/shop_images\/pause_subscription.png",
+            "title_2": "Delay or pause at any time",
+            "image_3": "shopify:\/\/shop_images\/cancel_anytime.png",
+            "title_3": "Cancel at any time"
+          }
+        },
+        "tabs_twxJmB": {
+          "type": "tabs",
+          "settings": {}
+        },
+        "modal_WbQqbT": {
+          "type": "modal",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "title_PDK4mi",
+        "prescription_hg6CDr",
+        "rating",
+        "benefits_ex6eBL",
+        "description_iEbFzB",
+        "highlights_wefrfn",
+        "product_form_EQgwGz",
+        "subscription_benefits_ixCnXB",
+        "tabs_twxJmB",
+        "modal_WbQqbT"
+      ],
+      "settings": {
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 16
+      }
+    },
+    "index_nutrient_amount_new_tqbFeD": {
+      "type": "Index-nutrient-amount-new",
+      "settings": {
+        "bg-color": "#f9fafb"
+      }
+    },
+    "reviews": {
+      "type": "product-reviews",
+      "settings": {
+        "title": "Read customer reviews",
+        "button": "Read all reviews",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 16,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 16,
+        "background": "#ffffff"
+      }
+    },
+    "custom_html_dTp7MP": {
+      "type": "custom-html",
+      "settings": {
+        "custom_html": "<style>\n  .svg-wrapper {\n    display: flex;\n    justify-content: center; \n    align-items: center; \n    height: 100%; \n  }\n\n  .svg-container {\n    width: 200px; \n    height: auto; \n  }\n\n  @media (max-width: 768px) { \n    .svg-container {\n      width: 250px; \n    }\n  }\n\n  @media (min-width: 769px) { \n    .svg-container {\n      width: 300px; \n    }\n  }\n<\/style>\n\n<div class=\"svg-wrapper\">\n  <a href=\"https:\/\/uk.trustpilot.com\/review\/drvegan.com\" target=\"_blank\" rel=\"noopener noreferrer\">\n    <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0358\/4501\/3642\/files\/tp.svg?v=1734465238\" class=\"svg-container\" alt=\"Trustpilot Review\">\n  <\/a>\n<\/div>",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "product-features": {
+      "type": "product-features",
+      "settings": {
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 16,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "background_color": "#ffffff"
+      }
+    },
+    "research": {
+      "type": "product-research",
+      "settings": {
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32
+      }
+    },
+    "stats_XBUdWJ": {
+      "type": "stats",
+      "blocks": {
+        "block_xeNPgA": {
+          "type": "block",
+          "settings": {
+            "stat": "",
+            "description": ""
+          }
+        },
+        "block_gmpWhQ": {
+          "type": "block",
+          "settings": {
+            "stat": "",
+            "description": ""
+          }
+        },
+        "block_gjmzUc": {
+          "type": "block",
+          "settings": {
+            "stat": "",
+            "description": ""
+          }
+        }
+      },
+      "block_order": [
+        "block_xeNPgA",
+        "block_gmpWhQ",
+        "block_gjmzUc"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "content": "",
+        "button": "",
+        "link": "",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "background": "#f9fafc"
+      }
+    },
+    "rich_text_GJ3iNF": {
+      "type": "rich-text",
+      "settings": {
+        "title": "Are you going through perimenopause?",
+        "content": "<p>We recommend <a href=\"https:\/\/drvegan.com\/products\/perimenofriend\" title=\"best perimenopause supplement\">PeriMenoFriend®<\/a>, to help regulate hormones during perimenopause.<\/p>",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "background": "#ffffff"
+      }
+    },
+    "advantages": {
+      "type": "product-advantages",
+      "settings": {
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32
+      }
+    },
+    "media_logos_FmnerT": {
+      "type": "media-logos",
+      "blocks": {
+        "logo_DHMg4F": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/stylist_media_logos.png",
+            "content": "\"The women’s health range has taken the UK by storm.\""
+          }
+        },
+        "logo_6f9DMW": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/mirror_media_logos.png",
+            "content": "“I finally found a menopause supplement that helps with my hot flushes and brain fog.''"
+          }
+        },
+        "logo_AWDEXY": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/bella_media_logos.png",
+            "content": "\"Best supplements we've come across.\""
+          }
+        },
+        "logo_MwQ4ce": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/mail_online_media_logos.png",
+            "content": "\"Fairly priced — especially when considering the quality of the ingredients.\""
+          }
+        }
+      },
+      "block_order": [
+        "logo_DHMg4F",
+        "logo_6f9DMW",
+        "logo_AWDEXY",
+        "logo_MwQ4ce"
+      ],
+      "settings": {
+        "title": "",
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 48,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 40,
+        "background_color": "#f9fafb"
+      }
+    },
+    "ingredients-slider": {
+      "type": "content-slider",
+      "blocks": {
+        "slide_rHGGLJ": {
+          "type": "slide",
+          "repeater": "{{ product.metafields.product_metafields.ingredients_slider.value }}",
+          "settings": {
+            "image": "{{ block.repeater.image.value }}",
+            "title": "{{ block.repeater.title.value }}",
+            "description": "{{ block.repeater.description | metafield_tag }}",
+            "url": "{{ block.repeater.url.value }}"
+          }
+        }
+      },
+      "block_order": [
+        "slide_rHGGLJ"
+      ],
+      "settings": {
+        "title": "Effective ingredients",
+        "text_alignment": "text-center",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "background": "#ffffff"
+      }
+    },
+    "timeline": {
+      "type": "product-timeline",
+      "settings": {
+        "title": "What to look forward to",
+        "padding_top": 48,
+        "padding_bottom": 48
+      }
+    },
+    "incentives_y6JjWf": {
+      "type": "incentives",
+      "blocks": {
+        "block_DEm8B6": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/cancel_anytime.png",
+            "title": "Cancel at any time",
+            "content": "With no fee, all online in your account. No ties, no contracts."
+          }
+        },
+        "block_PeKPNW": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/change_delivery.png",
+            "title": "Change the delivery frequency",
+            "content": "Select a frequency that suits you, between 28-90 days."
+          }
+        },
+        "block_wzgTQN": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/pause_subscription.png",
+            "title": "Delay or pause at any time",
+            "content": "If you need to, we understand you may want a break."
+          }
+        }
+      },
+      "block_order": [
+        "block_DEm8B6",
+        "block_PeKPNW",
+        "block_wzgTQN"
+      ],
+      "settings": {
+        "title": "Subscribe and save 15%",
+        "content": "When you subscribe to any DR.VEGAN® supplement, you're in complete control.",
+        "button": "Learn more",
+        "link": "https:\/\/drvegan.com\/pages\/dr-vegan-subscriptions",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "background": "#ffffff"
+      }
+    },
+    "product-upsells": {
+      "type": "product-upsells",
+      "settings": {
+        "title": "Frequently paired with...",
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16
+      }
+    },
+    "faq": {
+      "type": "product-faq",
+      "blocks": {
+        "faq_8iJNmj": {
+          "type": "faq",
+          "repeater": "{{ product.metafields.product_metafields.faq.value }}",
+          "settings": {
+            "question": "{{ block.repeater.question.value }}",
+            "answer": "{{ block.repeater.answer | metafield_tag }}"
+          }
+        }
+      },
+      "block_order": [
+        "faq_8iJNmj"
+      ],
+      "settings": {
+        "title": "Questions? We have answers:"
+      }
+    },
+    "call-to-action-AshwSs": {
+      "type": "product-call-to-action",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/page_blocks_diet_profile_new_aug_24.jpg",
+        "image_mobile": "shopify:\/\/shop_images\/page_blocks_mobile_aug_24.jpg",
+        "title": "<br>NOT SURE WHAT YOUR DIET IS MISSING?",
+        "description": "Discover the nutrients your body needs and what it may be missing with our free Diet Profile.",
+        "button": "Create your free Diet Profile",
+        "link": "shopify:\/\/pages\/virtual-nutritionist",
+        "text_alignment": "left",
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 16,
+        "text_color": "#ffffff",
+        "button_color": "#ffffff",
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "text_color_mobile": "#ffffff",
+        "button_color_mobile": "#ffffff"
+      }
+    },
+    "call-to-action-8iJNmj": {
+      "type": "product-call-to-action",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/page_blocks_sustainability_new_aug_24.jpg",
+        "image_mobile": "shopify:\/\/shop_images\/page_blocks_mobile_sustainablity_aug_24.jpg",
+        "title": "PLANET POSITIVE",
+        "description": "<strong>\"Sustainable packaging too which is important as most places use too much plastic!\"<\/strong><p> - Jakob, DR.VEGAN® customer.<\/p><p>\n<br>It's easy to make the right choice and help protect our planet. Our customers have already helped save over 20 tonnes of plastic waste.<\/p>",
+        "button": "",
+        "link": "",
+        "text_alignment": "right",
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 16,
+        "text_color": "#ffffff",
+        "button_color": "#ffffff",
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "text_color_mobile": "#ffffff",
+        "button_color_mobile": "#ffffff"
+      }
+    },
+    "articles-slider": {
+      "type": "content-slider",
+      "blocks": {
+        "slide_fHnFTD": {
+          "type": "slide",
+          "repeater": "{{ product.metafields.product_metafields.articles_slider.value }}",
+          "settings": {
+            "image": "{{ block.repeater.image.value }}",
+            "title": "{{ block.repeater.title.value }}",
+            "description": "{{ block.repeater.description | metafield_tag }}",
+            "url": "{{ block.repeater.url.value }}"
+          }
+        }
+      },
+      "block_order": [
+        "slide_fHnFTD"
+      ],
+      "settings": {
+        "title": "Hear from our expert nutritionists",
+        "text_alignment": "text-center",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "background": "#ffffff"
+      }
+    },
+    "logo-clouds": {
+      "type": "logo-clouds",
+      "disabled": true,
+      "settings": {
+        "title": "As seen in..."
+      }
+    }
+  },
+  "order": [
+    "template",
+    "index_nutrient_amount_new_tqbFeD",
+    "reviews",
+    "custom_html_dTp7MP",
+    "product-features",
+    "research",
+    "stats_XBUdWJ",
+    "rich_text_GJ3iNF",
+    "advantages",
+    "media_logos_FmnerT",
+    "ingredients-slider",
+    "timeline",
+    "incentives_y6JjWf",
+    "product-upsells",
+    "faq",
+    "call-to-action-AshwSs",
+    "call-to-action-8iJNmj",
+    "articles-slider",
+    "logo-clouds"
+  ]
+}

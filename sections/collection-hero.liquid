@@ -1,0 +1,175 @@
+{% comment %}
+<div
+  style="--background-color: {{ section.settings.background_color }}"
+  class="grid items-center place-items-start py-12 overflow-hidden bg-[var(--background-color)]"
+>
+  <div class="text-balance col-[1] row-[1] text-black max-xl:px-4 max-w-6xl 2xl:max-w-7xl  mx-auto w-full">
+    <div class="space-y-3 max-w-5xl mx-auto text-center">
+      <h1 class="h-hero *:has-[strong]:bg-teal *:has-[strong]:text-white *:has-[strong]:font-bold *:has-[strong]:px-2">
+        {{-
+          collection.metafields.collection_metafields_custom.hero_section_title
+          | default: collection.title
+          | replace_first: '@', '<strong>'
+          | replace_last: '@', '</strong>'
+        -}}
+      </h1>
+      <p>
+        {{
+          collection.metafields.collection_metafields.hero_description
+          | default: collection.description
+          | replace: '®', '<sup>&reg;</sup>'
+        }}
+      </p>
+    </div>
+  </div>
+</div>
+{% endcomment %}
+
+<div
+  style="--background-color: {{ section.settings.background_color }}"
+  class="grid items-center place-items-start py-12 overflow-hidden bg-[var(--background-color)]"
+>
+  <div class="text-balance col-[1] row-[1] text-black max-xl:px-4 max-w-6xl 2xl:max-w-7xl  mx-auto w-full">
+    <div class="space-y-3 max-w-5xl mx-auto text-center">
+      <h1 class="h-hero *:has-[strong]:bg-teal *:has-[strong]:text-white *:has-[strong]:font-bold *:has-[strong]:px-2">
+        {{-
+          collection.metafields.collection_metafields_custom.hero_section_title
+          | default: collection.title
+          | replace_first: '@', '<strong>'
+          | replace_last: '@', '</strong>'
+        -}}
+      </h1>
+      <div class="collection_description_mobile">
+        
+        {% assign collection_description_strip = collection.description | strip_html | replace: '&nbsp;', ' ' | strip %}
+        {% assign collection_description_words = collection_description_strip | split: ' ' %}
+        {% assign collection_description_words_count = collection_description_words.size %}
+
+        {% assign collection_metafield_description_strip = collection.metafields.collection_metafields.hero_description.value | strip_html | replace: '&nbsp;', ' ' | strip %}
+        {% assign collection_metafield_description_words = collection_metafield_description_strip | split: ' ' %}
+        {% assign collection_metafield_description_words_count = collection_metafield_description_words.size %}
+
+        {% if collection_description_words_count > 10 or collection_metafield_description_words_count > 10 %}
+        <div class="collection-description-short">
+       <span class="truncate"> {{ collection.metafields.collection_metafields.hero_description
+          | default: collection.description | truncatewords : '10', "..."
+          | replace: '®', '<sup>&reg;</sup>' }}
+        </span>
+         <a class="readmore" href="#">Read More</a>
+        </div>
+        <div class="collection-description-full" style="display:none;">
+        {{ 
+          collection.metafields.collection_metafields.hero_description
+          | default: collection.description
+          | replace: '®', '<sup>&reg;</sup>' 
+        }}
+        <br><a class="readless" href="#">Read Less</a>
+        </div>
+        {% else %}
+          {{ 
+            collection.metafields.collection_metafields.hero_description 
+            | default: collection.description 
+            | replace: '®', '<sup>&reg;</sup>'
+          }}
+      {% endif %}
+
+        {% comment %}
+          
+      {% if collection.metafields.collection_metafields.hero_description.value.size > 90 or collection.description.size > 90 %}
+        <div class="collection-description-short">
+       <span class="truncate"> {{ collection.metafields.collection_metafields.hero_description
+          | default: collection.description | truncatewords : 8
+          | replace: '®', '<sup>&reg;</sup>' }}
+        </span>
+         <a class="readmore" href="#">Read More</a>
+        </div>
+        <div class="collection-description-full" style="display:none;">
+        {{ 
+          collection.metafields.collection_metafields.hero_description
+          | default: collection.description
+          | replace: '®', '<sup>&reg;</sup>' 
+        }}
+        <br><a class="readless" href="#">Read Less</a>
+        </div>
+        {% else %}
+          {{ 
+            collection.metafields.collection_metafields.hero_description
+            | default: collection.description
+            | replace: '®', '<sup>&reg;</sup>'
+          }}
+      {% endif %}
+        {% endcomment %}
+      
+      </div>
+      
+        
+      <div class="collection_description_desktop">
+        {{
+          collection.metafields.collection_metafields.hero_description
+          | default: collection.description
+          | replace: '®', '<sup>&reg;</sup>'
+        }}
+      </div>
+      
+      
+    </div>
+  </div>
+</div>
+
+<style>
+  .readmore, .readless { text-decoration: underline; display: inline-block; }
+  .truncate{ display: -webkit-box; -webkit-line-clamp: 3; overflow: hidden; -webkit-box-orient: vertical; white-space: unset; }
+  @media (min-width: 750px){
+    .collection_description_mobile { display: none; }
+  }
+  @media (max-width: 749px){
+    .collection-description-full br { display: none; }
+    .collection_description_desktop, .collection_description_desktop + p { display: none; } 
+  }
+</style>
+
+<script>
+  // Read More
+  var readMoreBtn = document.querySelector('.readmore');
+  var readLessBtn = document.querySelector('.readless');
+  var descriptionFull = document.querySelector('.collection-description-full');
+  var descriptionShort = document.querySelector('.collection-description-short');
+
+  if (readMoreBtn) {
+    readMoreBtn.onclick = function (event) {
+      event.preventDefault();
+      if (descriptionFull) descriptionFull.style.display = 'block';
+      if (descriptionShort) descriptionShort.style.display = 'none';
+    };
+  }
+
+  if (readLessBtn) {
+    readLessBtn.onclick = function (event) {
+      event.preventDefault();
+      if (descriptionFull) descriptionFull.style.display = 'none';
+      if (descriptionShort) descriptionShort.style.display = 'block';
+    };
+  }
+</script>
+
+
+{% schema %}
+{
+  "name": "Collection hero",
+  "tag": "section",
+  "settings": [
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background colour",
+      "default": "#f9fafb"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Collection hero",
+      "settings": {}
+    }
+  ]
+}
+{% endschema %}

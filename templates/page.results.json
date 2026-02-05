@@ -1,0 +1,277 @@
+{
+  "sections": {
+    "result_heading_fiJGKT": {
+      "type": "result-heading",
+      "settings": {
+        "custom_ID": "result-heading",
+        "heading": "nutrition check up summary",
+        "sub_heading": "We discussed your health and wellbeing, diet and lifestyle. <br>Your diet and lifestyle are the starting points for optimal health. Below are our diet and lifestyle tips and supplements to consider."
+      }
+    },
+    "result_tab_section_G7wxne": {
+      "type": "result-tab-section",
+      "blocks": {
+        "result_tab_HjQU4W": {
+          "type": "result-tab",
+          "settings": {
+            "result_tab": "Diet Summary",
+            "result_section_ID": "#result-summary"
+          }
+        },
+        "result_tab_hepGJT": {
+          "type": "result-tab",
+          "settings": {
+            "result_tab": "Diet and lifestyle tips",
+            "result_section_ID": "#result-help"
+          }
+        },
+        "result_tab_EYBmB7": {
+          "type": "result-tab",
+          "settings": {
+            "result_tab": "Product recommendations",
+            "result_section_ID": "#result-recommendations"
+          }
+        },
+        "result_tab_pyJN9b": {
+          "type": "result-tab",
+          "settings": {
+            "result_tab": "Recommended articles",
+            "result_section_ID": "#result-recommended-readings"
+          }
+        },
+        "result_tab_kwYN7z": {
+          "type": "result-tab",
+          "settings": {
+            "result_tab": "Recipes to try",
+            "result_section_ID": "#recipes-to-try"
+          }
+        }
+      },
+      "block_order": [
+        "result_tab_HjQU4W",
+        "result_tab_hepGJT",
+        "result_tab_EYBmB7",
+        "result_tab_pyJN9b",
+        "result_tab_kwYN7z"
+      ],
+      "name": "Result Tab Section",
+      "settings": {
+        "custom_class": "",
+        "bg_color": "#ffffff"
+      }
+    },
+    "result_summary_4KHbcx": {
+      "type": "result-summary",
+      "settings": {
+        "custom_ID": "result-summary",
+        "heading": "Summary of your current diet",
+        "sub_heading": "Based on our chat, this is what your current diet looks like:",
+        "color": "#173f72"
+      }
+    },
+    "result_help_qh6TKA": {
+      "type": "result-help",
+      "settings": {
+        "custom_ID": "result-help",
+        "heading": "How to help your body and mind",
+        "sub_heading": "Swipe through our diet and lifestyle tips below for your health goals.",
+        "bg_color": "#eaf8f9"
+      }
+    },
+    "result_nutrients_94rbz9": {
+      "type": "result-nutrients",
+      "disabled": true,
+      "settings": {
+        "custom_ID": "result-nutrient",
+        "heading": "Your diet's nutrients vs what your body needs",
+        "sub_heading": "Your current diet provides the following nutrients, but your body needs",
+        "color": "#173f72"
+      }
+    },
+    "practitioner_recommendations_WUeqEA": {
+      "type": "practitioner-recommendations",
+      "settings": {
+        "custom_ID": "result-recommendations",
+        "heading": "Practitioner Recommendations",
+        "sub_heading": "Based on what you've told us about you and your diet, our nutritionists recommend you consider the following            from our award-winning range of effective, naturally sourced and plant-based supplements.",
+        "middle_text": "Get <span class=\"font-medium text-teal\">15% off<\/span> your order with code\n            <span class=\"font-medium\">NUTRITION15<\/span>",
+        "btn_text": "Add all to basket"
+      }
+    },
+    "result_articles_P8W3pq": {
+      "type": "result-articles",
+      "settings": {
+        "custom_ID": "result-recommended-readings",
+        "heading": "Recommended readings",
+        "sub_heading": "These articles will help provide insights into how you can better support your body.",
+        "blog": "articles",
+        "limit": 50,
+        "button_text": "Discover more",
+        "button_link": "shopify:\/\/blogs\/articles"
+      }
+    },
+    "result_articles_HL4ph9": {
+      "type": "result-articles",
+      "settings": {
+        "custom_ID": "",
+        "heading": "Recommended recipes",
+        "sub_heading": "Nutritious meals can be delicious! Explore some recipes that will help you meet your health goals.",
+        "blog": "recipes",
+        "limit": 50,
+        "button_text": "Discover more",
+        "button_link": "shopify:\/\/blogs\/recipes"
+      }
+    },
+    "template": {
+      "type": "template-page-results",
+      "disabled": true,
+      "settings": {
+        "wave": "shopify:\/\/shop_images\/wave.png"
+      }
+    },
+    "content_slider_yEHDCh": {
+      "type": "content-slider",
+      "blocks": {
+        "slide_QqWkUH": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/nutty_french_toast_recipe_images.jpg",
+            "title": "Quick breakfast recipes",
+            "description": "",
+            "url": "https:\/\/drvegan.com\/blogs\/recipes\/tagged\/breakfast"
+          }
+        },
+        "slide_P9EpYd": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/jackfruit_bowl_recipe_images.jpg",
+            "title": "East lunch recipes",
+            "description": "",
+            "url": "https:\/\/drvegan.com\/blogs\/recipes\/tagged\/lunch"
+          }
+        },
+        "slide_Ah7FYJ": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/veggie_lasagna_recipe_images.jpg",
+            "title": "Yummy dinner recipes",
+            "description": "",
+            "url": "https:\/\/drvegan.com\/blogs\/recipes\/tagged\/dinner"
+          }
+        },
+        "slide_pgD4mx": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/new_recipes_cookie_dough.png",
+            "title": "Delicious desserts recipes",
+            "description": "",
+            "url": "https:\/\/drvegan.com\/blogs\/recipes\/tagged\/desserts"
+          }
+        }
+      },
+      "block_order": [
+        "slide_QqWkUH",
+        "slide_P9EpYd",
+        "slide_Ah7FYJ",
+        "slide_pgD4mx"
+      ],
+      "settings": {
+        "custom_ID": "recipes-to-try",
+        "title": "Recipes to try",
+        "text_alignment": "text-center",
+        "desktop_padding_top": 40,
+        "desktop_padding_bottom": 40,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "background": "#ffffff"
+      }
+    },
+    "incentives_Pi7xUq": {
+      "type": "incentives",
+      "blocks": {
+        "block_hPYVhT": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/cancel_anytime.png",
+            "title": "Cancel at any time",
+            "content": "With no fee, all online in your account. No ties, no contracts."
+          }
+        },
+        "block_JJa7HP": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/change_delivery.png",
+            "title": "Change the delivery frequency",
+            "content": "Select a frequency that suits you, between 28-90 days."
+          }
+        },
+        "block_PfGyVQ": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/pause_subscription.png",
+            "title": "Delay or pause at any time",
+            "content": "If you need to, we understand\nyou may want a break."
+          }
+        }
+      },
+      "block_order": [
+        "block_hPYVhT",
+        "block_JJa7HP",
+        "block_PfGyVQ"
+      ],
+      "settings": {
+        "title": "Subscribe and save 15%",
+        "content": "When you subscribe to any DR.VEGAN® supplement, you're in complete control.",
+        "button": "Learn more",
+        "link": "https:\/\/drvegan.com\/pages\/dr-vegan-subscriptions",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 112,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_margin_top": 16,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "custom_html_b864aF": {
+      "type": "custom-html",
+      "disabled": true,
+      "settings": {
+        "custom_html": "<!-- TrustBox widget - Carousel -->\n<div class=\"result-trustpolot-wrapper max-w-6xl mx-auto trustpilot-widget\" data-locale=\"en-GB\" data-template-id=\"53aa8912dec7e10d38f59f36\" data-businessunit-id=\"5eac057295915b000184274f\" data-style-height=\"140px\" data-style-width=\"100%\" data-stars=\"4,5\" data-review-languages=\"en\">\n  <a href=\"https:\/\/uk.trustpilot.com\/review\/drvegan.com\" target=\"_blank\" rel=\"noopener\">Trustpilot<\/a>\n<\/div>\n<!-- End TrustBox widget -->",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 40,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 16,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 16,
+        "background": "#ffffff"
+      }
+    }
+  },
+  "order": [
+    "result_heading_fiJGKT",
+    "result_tab_section_G7wxne",
+    "result_summary_4KHbcx",
+    "result_help_qh6TKA",
+    "result_nutrients_94rbz9",
+    "practitioner_recommendations_WUeqEA",
+    "result_articles_P8W3pq",
+    "result_articles_HL4ph9",
+    "template",
+    "content_slider_yEHDCh",
+    "incentives_Pi7xUq",
+    "custom_html_b864aF"
+  ]
+}

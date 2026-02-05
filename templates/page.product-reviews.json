@@ -1,0 +1,11 @@
+{
+  "sections": {
+    "template": {
+      "type": "template-page-product-reviews",
+      "settings": {}
+    }
+  },
+  "order": [
+    "template"
+  ]
+}

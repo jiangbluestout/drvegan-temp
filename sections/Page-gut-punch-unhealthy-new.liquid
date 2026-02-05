@@ -1,0 +1,278 @@
+{{ 'Page-gut-punch-unhealthy-new.css' | asset_url | stylesheet_tag }}
+<style>
+  .Page_gut_punch_unhealthy_card_new .Page_gut_page_rich_text_inner_heading_new h2 span {
+    color: {{ section.settings.highlighted_word_color }} !important;
+  }
+  .id-{{ section.id }} .btn_text {
+    background-color: {{ section.settings.background_color}} !important;
+    color: {{ section.settings.text_color}} !important;
+  }
+
+  .Page_gut_punch_unhealthy_card_new .btn-bottom {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+}
+  .Page_gut_punch_unhealthy_card_new  .btn_text {
+    border: 1px solid #E5E7EB;
+    border-radius: 2px;
+    font-size: 14px;
+    font-weight: 400 !important;
+    text-transform: capitalize;
+    line-height: 1;
+    letter-spacing: -0.35px;
+    color: #374151;
+    padding: 9px 21px 9px 23px;
+}
+  @media screen and (max-width: 767px) {
+    .Page_gut_punch_unhealthy_card_new .btn-bottom {
+        margin-top: 30px;
+    }
+  }
+</style>
+<div class="Page_gut_punch_unhealthy_card_new id-{{ section.id }}">
+  <div class="page-width">
+    <div class="Page_gut_punch_unhealthy_card_inner_new">
+      <div class="Page_gut_punch_unhealthy_card_inne___container">
+        <div class="Page_gut_punch_unhealthy_card_inner_title_new">
+          {% if section.settings.description != blank or section.settings.heading != blank %}
+            <div
+              style="
+                --desktop-padding-top: {{ section.settings.desktop_padding_top | append: 'px' }};
+                --desktop-padding-bottom: {{ section.settings.desktop_padding_bottom | append: 'px' }};
+                --mobile-padding-top: {{ section.settings.mobile_padding_top | append: 'px' }};
+                --mobile-padding-bottom: {{ section.settings.mobile_padding_bottom | append: 'px' }};
+                --background: {{ section.settings.background }}
+              "
+              class="Page_gut_page_rich_text_new {{ section.settings.class-name }} pb-[var(--mobile-padding-bottom)] pt-[var(--mobile-padding-top)] md:pb-[var(--desktop-padding-bottom)] md:pt-[var(--desktop-padding-top)]">
+              <div class="Page_gut_page_rich_text_inner_new">
+                <div class="page-width">
+                  <div class="Page_gut_page_rich_text_inner_details_new">
+                    {% if section.settings.heading != blank %}
+                      <div class="Page_gut_page_rich_text_inner_heading_new">
+                        <h2>{{ section.settings.heading }}</h2>
+                      </div>
+                    {% endif %} 
+            
+                    {% if section.settings.description != blank %}
+                      <div class="Page_gut_page_rich_text_inner_description_new">
+                        {{ section.settings.description }}
+                      </div>
+                    {% endif %}  
+                  </div>
+                </div>
+              </div>
+            </div>
+          {% endif %} 
+        </div>
+        <div class="Page_gut_punch_unhealthy_card_inner_cards_new">
+          <div class="Page_gut_punch_unhealthy_card_inner_cards_main_new">
+            {% for block in section.blocks %}
+              {% if block.settings.image != blank or block.settings.title != blank %}
+                  <div class="Page_gut_punch_unhealthy_container" js-mob-click>
+                    <div class="Page_gut_punch_unhealthy_container_inner">
+                      <div class="Page_gut_punch_unhealthy_card_inner_cards_main_details_new Page_gut_punch_unhealthy_card">
+                        <div class="card__face card__face--front Page_gut_punch_unhealthy_card_inner_cards_main_details_flex_new">
+                          {% if block.settings.image != blank %}
+                             <div class="Page_gut_punch_unhealthy_card_inner_cards_image">
+                               <img src="{{ block.settings.image | img_url: 'master' }}">
+                             </div>
+                          {% endif %} 
+                          {% if block.settings.title != blank %}
+                             <div class="Page_gut_punch_unhealthy_card_inner-title-icon-wrap">
+                              <div class="Page_gut_punch_unhealthy_container_icon custom-outer-rotate-icon">
+                                <svg width="32" height="29" viewBox="0 0 32 29" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                  <path fill-rule="evenodd" clip-rule="evenodd" d="M0 14.4939C0 8.50019 4.9027 3.60142 10.9012 3.60142H21.7165V0.407782C21.7165 0.107152 22.0595 -0.144111 22.3865 0.0955333L28.9257 4.54852C29.167 4.71263 29.1568 5.06409 28.9199 5.2224L22.3532 9.69249C22.0814 9.87693 21.718 9.67797 21.718 9.35845V8.96487H21.7151V6.16481H10.9013C6.31865 6.16481 2.56572 9.91622 2.56572 14.4952L0 14.4939ZM9.69898 28.1793V25.3865H20.5202C26.5187 25.3865 31.4214 20.4877 31.4214 14.4925L28.856 14.494C28.856 19.073 25.1016 22.8244 20.5204 22.8244L9.69916 22.823V19.6293C9.69916 19.333 9.36195 19.0862 9.04074 19.3229L2.50009 23.7759C2.2748 23.9298 2.25881 24.2725 2.51027 24.441L9.07287 28.91C9.34031 29.0916 9.69788 28.8955 9.69788 28.5818V28.181H9.69933L9.69898 28.1793Z" fill="#008D9D"></path>
+                                  </svg>                              
+                              </div>
+                              <div class="Page_gut_punch_unhealthy_card_inner_cards_title">
+                                 <h2>{{ block.settings.title }}</h2>
+                               </div>
+                             </div>
+                          {% endif %}
+                         </div>
+                     </div>
+                     {%- if block.settings.description != blank -%}
+                        <div class="Page_gut_punch_unhealthy_card_inner_cards_main_details_new Page_gut_punch_unhealthy_card card__face--back">
+                          <div class="card__face card__face--front Page_gut_punch_unhealthy_card_inner_cards_main_details_flex_new">
+    
+                              <h3 class="Page_gut_punch_unhealthy_card_inner_cards_title">
+                                {{ block.settings.description }}
+                              </h3>
+                              <div class="Page_gut_punch_unhealthy_container_icon">
+                                <svg width="32" height="29" viewBox="0 0 32 29" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                  <path fill-rule="evenodd" clip-rule="evenodd" d="M0 14.4939C0 8.50019 4.9027 3.60142 10.9012 3.60142H21.7165V0.407782C21.7165 0.107152 22.0595 -0.144111 22.3865 0.0955333L28.9257 4.54852C29.167 4.71263 29.1568 5.06409 28.9199 5.2224L22.3532 9.69249C22.0814 9.87693 21.718 9.67797 21.718 9.35845V8.96487H21.7151V6.16481H10.9013C6.31865 6.16481 2.56572 9.91622 2.56572 14.4952L0 14.4939ZM9.69898 28.1793V25.3865H20.5202C26.5187 25.3865 31.4214 20.4877 31.4214 14.4925L28.856 14.494C28.856 19.073 25.1016 22.8244 20.5204 22.8244L9.69916 22.823V19.6293C9.69916 19.333 9.36195 19.0862 9.04074 19.3229L2.50009 23.7759C2.2748 23.9298 2.25881 24.2725 2.51027 24.441L9.07287 28.91C9.34031 29.0916 9.69788 28.8955 9.69788 28.5818V28.181H9.69933L9.69898 28.1793Z" fill="#008D9D"/>
+                                  </svg>                              
+                              </div>
+                          </div>
+                        </div>
+                     {%- endif -%}
+                    </div>
+                  </div>
+              {% endif %} 
+            {% endfor %}
+          </div>
+          {%- if section.settings.btn_text != blank -%}
+            <div class="btn-bottom">
+                <a href="{{ section.settings.btn_link }}" class="btn_text">{{ section.settings.btn_text }}</a>
+              </div>
+          {%- endif -%}
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  if (window.innerWidth < 768) {
+    document.addEventListener("DOMContentLoaded", function () {
+      // Select all elements with the class `Page_gut_punch_unhealthy_container`
+      const containers = document.querySelectorAll("[js-mob-click]");
+
+      containers.forEach(container => {
+        container.addEventListener("click", function (event) {
+          // Prevent event bubbling
+          event.stopPropagation();
+
+          // Remove `active` class from all other containers
+          containers.forEach(item => {
+            if (item !== container) {
+              item.classList.remove("active");
+            }
+          });
+
+          // Toggle `active` class on the clicked container
+          container.classList.toggle("active");
+        });
+      });
+
+      // Remove `active` class when clicking outside any container
+      document.addEventListener("click", function () {
+        containers.forEach(container => {
+          container.classList.remove("active");
+        });
+      });
+    });
+  }
+</script>
+
+
+{% schema %}
+  {
+    "name": "Gut Punch Unhealthy Card",
+    "settings": [
+     {
+        "type": "text",
+        "id": "class-name",
+        "label": "Class Name"
+      },
+      {
+        "type": "html",
+        "id": "heading",
+        "label": "Heading"
+      },
+      {
+        "type": "color",
+        "id": "highlighted_word_color",
+        "label": "Highlighted Word Color",
+        "default": "#008d9d"
+      },
+      {
+        "type": "richtext",
+        "id": "description",
+        "label": "Description"
+      },
+     {
+        "type": "text",
+        "id": "btn_text",
+        "label": "Button Text"
+      },
+      {
+        "type": "url",
+        "id": "btn_link",
+        "label": "Button Link"
+      },
+      {
+        "type": "color",
+        "id": "background_color",
+        "label": "Button Background color",
+        "default": "#FFFFFF"
+      },
+      {
+        "type": "color",
+        "id": "text_color",
+        "label": "Button Text color",
+        "default": "#374151"
+      },
+      {
+      "type": "range",
+      "id": "desktop_padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "label": "Desktop padding top",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "desktop_padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "label": "Desktop padding bottom",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "label": "Mobile padding top",
+      "default": 32
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "label": "Mobile padding bottom",
+      "default": 32
+    }
+    ],
+    "blocks": [
+    {
+      "name": "Add Card",
+      "type": "Add-Card",
+      "settings": [
+      {
+        "type": "image_picker",
+        "id": "image",
+        "label": "Card Image"
+      },
+      {
+        "type": "text",
+        "id": "title",
+        "label": "Card Title"
+      },
+      {
+        "type": "richtext",
+        "id": "description",
+        "label": "Card Description"
+      },
+      ]
+    }
+  ],
+    "presets": [
+      {
+        "name": "Gut Punch Unhealthy Card"
+      }
+    ]
+  }
+{% endschema %}

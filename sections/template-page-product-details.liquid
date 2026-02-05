@@ -1,0 +1,330 @@
+{% liquid
+  assign product = page.metafields.page_metafields.product_reference.value
+  assign what_to_expect = product.metafields.product_metafields.what_to_expect.value
+  assign product_details = product.metafields.product_metafields.product_details.value
+  assign heading_paragraph = product.metafields.product_metafields.learn_more_heading_paragraph
+  assign mixed_reference = page.metafields.page_metafields.mixed_reference.value
+  if mixed_reference
+    capture slides
+      for item in mixed_reference
+        echo forloop.length
+        break
+      endfor
+    endcapture
+    assign slides = slides | times: 1 | minus: 1
+  endif
+%}
+<header class="content mx-auto max-w-6xl space-y-4 py-4 max-lg:px-6 max-sm:px-4 lg:py-12 xl:space-y-12 2xl:max-w-7xl">
+  <h1 class="text-center">
+    {{ page.title | replace: '&reg;', '<sup>&reg;</sup>' | replace: '®', '<sup>&reg;</sup>' }}
+  </h1>
+  <p class="text-center">
+    {{
+      heading_paragraph
+      | default: page.content
+      | replace: '&reg;', '<sup>&reg;</sup>'
+      | replace: '®', '<sup>&reg;</sup>'
+    }}
+  </p>
+</header>
+<nav class="sticky top-[var(--header-group-height)] z-20 bg-white max-lg:inset-x-0 max-lg:-mx-[50vw] max-lg:w-screen">
+  <div class="relative mx-auto max-w-6xl overflow-auto 2xl:max-w-7xl">
+    <div class="border-b border-gray-200">
+      <div class="scrollbar-hidden -mb-px flex w-full space-x-4 overflow-x-auto max-sm:px-4 xl:space-x-8">
+        {% for item in product_details %}
+          {% unless item.system.type == 'call_to_action'
+            or item.system.type == 'what_to_expect'
+            or item.system.type == 'content_slide'
+          %}
+            <a
+              href="#{{ item.title | handleize }}"
+              class="whitespace-nowrap border-b-2 border-transparent px-1 py-4 text-sm font-medium text-gray-500 target:border-teal hover:border-gray-300 hover:text-gray-700"
+            >
+              {{- item.title | replace: '&reg;', '<sup>&reg;</sup>' | replace: '®', '<sup>&reg;</sup>' -}}
+            </a>
+          {% endunless %}
+          {% if forloop.index == 2 and what_to_expect %}
+            <a
+              href="#what-to-expect"
+              class="whitespace-nowrap border-b-2 border-transparent px-1 py-4 text-sm font-medium text-gray-500 target:border-teal hover:border-gray-300 hover:text-gray-700"
+            >
+              {{ 'What to expect?' }}
+            </a>
+          {% endif %}
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</nav>
+{% for item in product_details %}
+  {% if forloop.index == 3 and what_to_expect %}
+    {% render 'product-what-to-expect', timeline: what_to_expect, class: 'py-6' %}
+  {% endif %}
+  {% case item.system.type %}
+    {% when 'call_to_action' %}
+      {%- capture background_color -%}
+        {%- case item.background_colour -%}
+          {%- when 'Grey' -%} bg-gray-50
+          {%- when 'Teal' -%} bg-teal
+          {%- when 'Navy' -%} bg-navy
+          {%- when 'Green' -%} bg-green
+          {%- when 'Orange'-%} bg-orange
+          {%- when 'Red' -%} bg-red
+        {%- endcase -%}
+      {%- endcapture -%}
+      <div
+        id="{{ item.title | handleize }}"
+        class="{% if background_color %}{{ background_color }} {% endif %}py-6 scroll-mt-[143px] text-center"
+      >
+        <div class="mx-auto max-w-6xl max-lg:px-6 max-sm:px-4 2xl:max-w-7xl">
+          <h2 class="h-hero mb-2">{{ item.title | replace: '®', '<sup>&reg;</sup>' }}</h2>
+          <p class="mb-4">{{ item.description | replace: '®', '<sup>&reg;</sup>' }}</p>
+          {{
+            item.button_text
+            | replace: '®', '<sup>&reg;</sup>'
+            | link_to: item.button_url,
+              class: 'max-w-xs mx-auto block border-gray-700 text-gray-700 hover:bg-gray-50 border px-4 py-2 text-sm font-medium shadow-sm focus:outline-none focus:ring-2 focus:ring-teal focus:ring-offset-2 focus:ring-offset-white'
+          }}
+        </div>
+      </div>
+    {% when 'highlight' %}
+      {% liquid
+        assign highlight_background_brightness = section.settings.highlight_background | color_brightness
+      %}
+      <article
+        style="--background-color: {{ section.settings.highlight_background }}"
+        id="{{ item.title | handleize }}"
+        class="mx-auto max-w-6xl scroll-mt-[143px] py-6 2xl:max-w-7xl"
+      >
+        <div class="mx-auto w-max rounded-t-full bg-[var(--background-color)] px-8 pt-2 lg:pt-1 {% if highlight_background_brightness > 186 %}text-black{% else %}text-white{% endif %}">
+          {% render 'icon-summary', class: 'w-16 h-16 lg:w-24 lg:h-24 mt-4 -mb-4 lg:mt-8 lg:-mb-8' %}
+        </div>
+        <div
+          class="content space-y-4 bg-[var(--background-color)] px-4 py-6 text-center sm:px-6 lg:px-8 lg:py-12"
+        >
+          <h2 class="text-balance text-center">{{ item.title | replace: '®', '<sup>&reg;</sup>' }}</h2>
+          {{ item.description | metafield_tag | replace: '®', '<sup>&reg;</sup>' }}
+        </div>
+      </article>
+    {% when 'how_it_works' %}
+      <article
+        id="{{ item.title | handleize }}"
+        class="mx-auto max-w-6xl scroll-mt-[143px] py-6 max-lg:px-6 max-sm:px-4 2xl:max-w-7xl"
+      >
+        <h2 class="mb-6 text-center">{{ item.title | replace: '®', '<sup>&reg;</sup>' }}</h2>
+        <div class="content text-center">
+          {{ item.description | metafield_tag | replace: '®', '<sup>&reg;</sup>' }}
+        </div>
+        <div class="divide-y divide-gray-300">
+          {% for slot in item.effects.value %}
+            <div class="py-6">
+              <details class="group">
+                <summary class="relative cursor-pointer list-none text-base font-medium text-gray-900 after:absolute after:right-0 after:h-6 after:w-6 group-open:after:rotate-180 max-lg:pe-8 after:max-lg:top-0 lg:text-lg after:lg:top-1/2 after:lg:-translate-y-1/2">
+                  {{ slot.title | replace: '®', '<sup>&reg;</sup>' }}
+                </summary>
+                <div class="content mt-2 space-y-4 text-black">
+                  {{ slot.description | metafield_tag | replace: '®', '<sup>&reg;</sup>' }}
+                </div>
+              </details>
+            </div>
+          {% endfor %}
+        </div>
+      </article>
+    {% when 'how_to_take' %}
+      <article
+        id="{{ item.title | handleize }}"
+        class="list-style-leaf content mx-auto max-w-4xl scroll-mt-[143px] py-6 max-lg:px-6 max-sm:px-4"
+      >
+        <h2 class="mb-6 text-center">{{ item.title }}</h2>
+        {{ item.description | metafield_tag | replace: '®', '<sup>&reg;</sup>' }}
+      </article>
+      <article>
+        {% render 'product-features' %}
+      </article>
+  {% endcase %}
+{% endfor %}
+
+{% assign count = 0 %}
+{% for item in product_details %}
+  {% if item.system.type == 'content_slide' %}
+    {% assign count = count | plus: 1 %}
+  {% endif %}
+{% endfor %}
+{% liquid
+  case count
+    when 1
+      assign data_track_action_classes = '!hidden'
+    when 2
+      assign data_track_action_classes = 'sm:!hidden'
+    when 3
+      assign data_track_action_classes = 'lg:!hidden'
+    when 4
+      assign data_track_action_classes = 'xl:!hidden'
+  endcase
+%}
+{% if count > 0 %}
+  {% assign slider_background_brightness = section.settings.slider_background | color_brightness %}
+  <article
+    style="
+      --desktop-padding-top: {{ section.settings.slider_desktop_pt | append: 'px' }};
+      --desktop-padding-bottom: {{ section.settings.slider_desktop_pb | append: 'px' }};
+      --mobile-padding-top: {{ section.settings.slider_mobile_pt | append: 'px' }};
+      --mobile-padding-bottom: {{ section.settings.slider_mobile_pb | append: 'px' }};
+      --background-color: {{ section.settings.slider_background }};
+    "
+    class="group bg-[var(--background-color)] pb-[var(--mobile-padding-bottom)] pt-[var(--mobile-padding-top)] lg:pb-[var(--desktop-padding-bottom)] lg:pt-[var(--desktop-padding-top)]"
+  >
+    <content-slider class="mx-auto block max-w-6xl space-y-4 2xl:max-w-7xl {% if slider_background_brightness > 186 %}text-black{% else %}text-white{% endif %}">
+      
+      <div class="relative">
+
+        {% if section.settings.slider_title != blank %}
+        <h2 class="max-lg:px-6 max-lg:!pe-24 max-md:px-4 md:text-center">
+          {{ section.settings.slider_title | replace: '®', '<sup>®</sup>' }}
+        </h2>
+      {% endif %}<div class="{{ data_track_action_classes }} absolute right-0 top-1/2 mx-auto flex w-fit -translate-y-1/2 items-center gap-1.5 max-xl:right-4 xl:gap-4">
+        <button
+          data-track-action="prev"
+          class="p-2 opacity-100 transition-all focus-visible:outline-none disabled:opacity-50"
+        >
+          {% render 'icon-chevron-left', classes: 'size-6 pointer-events-none text-gray-700' %}
+        </button>
+        <button
+          data-track-action="next"
+          class="p-2 opacity-100 transition-all focus-visible:outline-none disabled:opacity-50"
+        >
+          {% render 'icon-chevron-right', classes: 'size-6 pointer-events-none text-gray-700' %}
+        </button>
+        </div>
+  </div>
+        <div
+          data-track
+          class="scrollbar-hidden mx-auto grid max-w-6xl snap-x snap-mandatory auto-cols-[minmax(calc(100%_-_1rem),_1fr)] grid-flow-col gap-4 overflow-x-scroll max-lg:scroll-ps-6 max-lg:px-6 max-md:scroll-ps-4 max-md:px-4 xl:auto-cols-[minmax(calc((100%_-_3rem)/4),_1fr)] 2xl:max-w-7xl {% if count < 4 %} ing_pdp_wrap {% endif %}"
+        >
+          {% for item in product_details %}
+            {% if item.system.type != 'content_slide' %}
+              {% continue %}
+            {% endif %}
+            {% if item.system.type == 'content_slide' %}
+              {% liquid
+                assign title = item.title | replace: '®', '<sup>&reg;</sup>'
+                assign description = item.description | metafield_tag | replace: '®', '<sup>&reg;</sup>'
+                assign link = item.url
+              %}
+              <div class="flex snap-start flex-col {% if count < 4 %} custom__product__ing {% endif %}">
+                {% if link %}<a href="{{ link }}">{% endif %}
+                {{
+                  item.image
+                  | image_url: width: 640
+                  | image_tag: class: 'aspect-square object-center object-cover w-full'
+                }}
+                {% if link %}</a>{% endif %}
+                <div class="flex-1 space-y-3 p-4 {{ section.settings.slider_ta }}">
+                  {% if link %}
+                    {{ title | link_to: link, class: 'h4' }}
+                  {% else %}
+                    <h4 class="">{{ title }}</h4>
+                  {% endif %}
+                  <div class="content">{{ description }}</div>
+                </div>
+              </div>
+            {% endif %}
+          {% endfor %}
+        </div>
+    </content-slider>
+  </article>
+{% endif %}
+
+{% schema %}
+{
+  "name": "Product details template",
+  "tag": "section",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Highlight"
+    },
+    {
+      "type": "color",
+      "id": "highlight_background",
+      "label": "Background",
+      "default": "#EAF8F9"
+    },
+    {
+      "type": "header",
+      "content": "Content slider"
+    },
+    {
+      "type": "text",
+      "id": "slider_title",
+      "label": "Slider title"
+    },
+    {
+      "type": "select",
+      "id": "slider_ta",
+      "label": "Text alignment",
+      "options": [
+        {
+          "value": "text-left",
+          "label": "Left"
+        },
+        {
+          "value": "text-center",
+          "label": "Center"
+        },
+        {
+          "value": "text-right",
+          "label": "Right"
+        }
+      ],
+      "default": "text-center"
+    },
+    {
+      "type": "range",
+      "id": "slider_desktop_pt",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Desktop padding top",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "slider_desktop_pb",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Desktop padding bottom",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "slider_mobile_pt",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Mobile padding top",
+      "default": 32
+    },
+    {
+      "type": "range",
+      "id": "slider_mobile_pb",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Mobile padding bottom",
+      "default": 32
+    },
+    {
+      "type": "color",
+      "id": "slider_background",
+      "label": "Background",
+      "default": "#ffffff"
+    }
+  ]
+}
+{% endschema %}

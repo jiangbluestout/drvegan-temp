@@ -1,0 +1,37 @@
+{
+  "parent": "header-group.json",
+  "context": {
+    "market": "united-states"
+  },
+  "sections": {
+    "announcement-bar": {
+      "settings": {},
+      "blocks": {
+        "announcement_9x87T": {
+          "type": "announcement",
+          "disabled": true,
+          "settings": {
+            "text": "30% OFF SITEWIDE"
+          }
+        }
+      },
+      "block_order": [
+        "announcement_9F3z7Y",
+        "announcement_9x87T",
+        "announcement_ekrNBP",
+        "announcement_kAxhkG",
+        "announcement_zPTFkN"
+      ]
+    },
+    "main-navigation": {
+      "settings": {
+        "link": "shopify:\/\/products\/stay-calm-us"
+      },
+      "blocks": {}
+    }
+  },
+  "order": [
+    "announcement-bar",
+    "main-navigation"
+  ]
+}

@@ -1,0 +1,465 @@
+{
+  "sections": {
+    "image_full_width_8mrkBU": {
+      "type": "image-full-width",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/homepage_banner_desktop_virtual_nutritionist.jpg",
+        "mobile_image": "shopify:\/\/shop_images\/homepage_banner_mobile_virtual_nutritionist.jpg",
+        "title": "DR.VEGAN® Will see you now",
+        "description": "",
+        "button": "Try our Virtual Nutritionist",
+        "link": "https:\/\/drvegan.com\/pages\/cf",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "text": "#ffffff",
+        "button_text": "#ffffff",
+        "background": "",
+        "button_background": "#008d9d"
+      }
+    },
+    "product_call_to_action_9U7xey": {
+      "type": "product-call-to-action",
+      "disabled": true,
+      "settings": {
+        "image": "shopify:\/\/shop_images\/collections_diet_profile_banner_2_fb14f738-cfda-4330-8f3d-2ffbc6d6f6b6.jpg",
+        "title": "What's your Diet profile?",
+        "description": "",
+        "button": "",
+        "link": "",
+        "text_alignment": "left",
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 16,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "text_color": "#ffffff",
+        "button_color": "#ffffff",
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "text_color_mobile": "#ffffff",
+        "button_color_mobile": "#ffffff"
+      }
+    },
+    "rich_text_CTqazA": {
+      "type": "rich-text",
+      "settings": {
+        "title": "Meet the DR.VEGAN® Virtual Nutritionist - expert-led support made simple.",
+        "content": "<p>Struggling to focus or concentrate? Low on energy or feeling bloated? Suffering from anxiety? Or you may not be feeling 100%. You may be missing out on essential nutrients your body needs.<br\/><br\/>Our diet is <em>always<\/em> the first place to start for optimal health.<\/p><p>Our free Virtual Nutritionist will provide recommendations to support your health goals, without the guesswork. No appointments, no confusion - just clear guidance for better health.<\/p>",
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "rich_text_w4Bz7c": {
+      "type": "rich-text",
+      "name": "Rich text",
+      "settings": {
+        "title": "How to get expert-led, free nutritional advice",
+        "content": "",
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "custom_html_LkRqFX": {
+      "type": "custom-html",
+      "name": "Custom HTML",
+      "settings": {
+        "custom_html": "<meta charset=\"UTF-8\">\n  <title>3 Steps<\/title>\n  <style>\n    .steps-section {\n      padding: 4rem 1rem;\n      background-color: #fff;\n    }\n\n    .container {\n      max-width: 1200px;\n      margin: 0 auto;\n      padding: 0 1rem;\n    }\n\n    .steps-wrapper {\n      display: grid;\n      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));\n      gap: 2rem;\n    }\n\n    .step-card {\n      background: #fdfdfd;\n      border-radius: 16px;\n      padding: 2rem;\n      text-align: center;\n      box-shadow: 0 10px 25px rgba(0,0,0,0.07);\n      transition: transform 0.3s ease;\n    }\n\n    .step-card:hover {\n      transform: translateY(-5px);\n    }\n\n    .step-icon {\n      font-size: 2.5rem;\n      margin-bottom: 1rem;\n    }\n\n    .step-number {\n      font-size: 0.9rem;\n      font-weight: 600;\n      color: #888;\n      text-transform: uppercase;\n      letter-spacing: 1px;\n    }\n\n    .step-title {\n      font-size: 1.25rem;\n      font-weight: 700;\n      margin: 0.5rem 0;\n      color: #222;\n    }\n\n    .step-text {\n      font-size: 1rem;\n      color: #555;\n    }\n  <\/style>\n\n\n\n  <section class=\"steps-section\">\n    <div class=\"container\">\n      <div class=\"steps-wrapper\">\n\n        <div class=\"step-card\">\n          <div class=\"step-number\">Step 1<\/div>\n          <div class=\"step-title\">Getting started<\/div>\n          <p class=\"step-text\">Create an account or login to get started.<\/p>\n        <\/div>\n\n        <div class=\"step-card\">\n          <div class=\"step-number\">Step 2<\/div>\n          <div class=\"step-title\">Discuss your goals <\/div>\n          <p class=\"step-text\">Tell our Virtual Nutritionist about your health, habits, and goals. You'll receive tips along the way.<\/p>\n        <\/div>\n\n        <div class=\"step-card\">\n          <div class=\"step-number\">Step 3<\/div>\n          <div class=\"step-title\">Free expert advice<\/div>\n          <p class=\"step-text\">Receive expert-led nutrition advice to support your health journey.<\/p>\n        <\/div>\n\n      <\/div>\n    <\/div>\n  <\/section>",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "stats_BDjbNR": {
+      "type": "stats",
+      "blocks": {
+        "block_JrNWAw": {
+          "type": "block",
+          "settings": {
+            "stat": "1.",
+            "description": "Create an account or log in to get started."
+          }
+        },
+        "block_w6rk3W": {
+          "type": "block",
+          "settings": {
+            "stat": "2.",
+            "description": "Tell our Virtual Nutritionist about your health, habits, and goals. You'll receive tips along the way."
+          }
+        },
+        "block_b7zwDj": {
+          "type": "block",
+          "settings": {
+            "stat": "3.",
+            "description": "Receive expert-led nutrition advice to support your health journey."
+          }
+        }
+      },
+      "block_order": [
+        "block_JrNWAw",
+        "block_w6rk3W",
+        "block_b7zwDj"
+      ],
+      "disabled": true,
+      "name": "Stats",
+      "settings": {
+        "title": "How to get expert-led, free nutritional advice",
+        "content": "",
+        "button": "",
+        "link": "",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#f9fafb"
+      }
+    },
+    "rich_text_heqYcU": {
+      "type": "rich-text",
+      "name": "Rich text",
+      "settings": {
+        "title": "“Spot on and only takes a few mins to do.”",
+        "content": "<p>- Jasmine, DR.VEGAN® Customer.<\/p><h2>“A brilliant starting point for anyone looking to feel better, eat smarter, and make more informed choices - without the wait.” <\/h2><p>- Ella Kaur Maan, RN, RNTP, mBANT, CNHC<\/p>",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "image_with_text_qzXX8K": {
+      "type": "image-with-text",
+      "disabled": true,
+      "settings": {
+        "order": "image-first",
+        "image": "shopify:\/\/shop_images\/diet_profile_8a4672cc-433f-44d9-a1bf-4271d9777c0d.jpg",
+        "title": "How it works?",
+        "description": "<p><\/p><ol><li>Answer some simple questions about your diet and health goals.<\/li><li>Discover the nutrients and foods your body needs, what your body may be missing, how your diet compares to thousands of others, and personalised supplement recommendations tailored to your body's needs and health goals.<\/li><li>Get 15% off your first order to kickstart your health journey.<\/li><\/ol><p><\/p>",
+        "button": "Create your Diet Profile",
+        "link": "shopify:\/\/pages\/cf",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "text": "",
+        "background": "",
+        "accent": "#008d9d"
+      }
+    },
+    "1657700840ddffb1c4": {
+      "type": "image-with-text",
+      "disabled": true,
+      "settings": {
+        "order": "image-first",
+        "image": "shopify:\/\/shop_images\/diet_profile_8a4672cc-433f-44d9-a1bf-4271d9777c0d.jpg",
+        "title": "What's your diet profile?",
+        "description": "<p>Struggling to focus or concentrate? Low on energy or feeling bloated? Suffering from anxiety? Or you may not be feeling 100%. You may be missing out on essential nutrients your body needs. <br\/><br\/>Our diet is <em>always<\/em> the first place to start for optimal health. Our free online Diet Profile is the 'Triage for nutrition', showing you the essential nutrients your body needs for core health goals, and the foods that provide them. <br\/><br\/>Join over 40,000 people who've improved their diet and health by completing their Diet Profile. Create <a href=\"https:\/\/drvegan.com\/pages\/cf\" title=\"https:\/\/drvegan.com\/pages\/cf\">your FREE Diet Profile<\/a> today, discover the nutrients your body needs and what you may be missing, and how you compare to thousands of others. <\/p>",
+        "button": "Create your free diet profile",
+        "link": "shopify:\/\/pages\/cf",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "text": "",
+        "background": "",
+        "accent": "#008d9d"
+      }
+    },
+    "16577008973a332a5d": {
+      "type": "image-with-text",
+      "disabled": true,
+      "settings": {
+        "order": "text-first",
+        "image": "shopify:\/\/shop_images\/Alex_Gray_Uber_Energy_and_C_T_c205e648-806a-4e38-9170-c06a43b1e391.jpg",
+        "title": "Join over 40,000 people",
+        "description": "<p><strong>\"With the help of my diet profile it was easy and quick to choose and order the vitamins.\"<\/strong><br\/> - Lucia, DR.VEGAN® Customer.<\/p><p><strong>\"The diet profile is great to look at the way you eat and how you can improve your diet.\"<\/strong><br\/> - Catrina, DR.VEGAN® Customer. <\/p><p><strong>\"Spot on and only takes a few mins to do.\"<\/strong><br\/> - Jasmine, DR.VEGAN® Customer.<\/p><p><strong>\"Really like the Diet Profile on the website.\"<\/strong><br\/> - Will, DR.VEGAN® Customer.<br\/><\/p>",
+        "button": "Create your free Diet Profile",
+        "link": "shopify:\/\/pages\/cf",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "text": "",
+        "background": "",
+        "accent": "#008d9d"
+      }
+    },
+    "media_logos_Ek6q6B": {
+      "type": "media-logos",
+      "blocks": {
+        "logo_7fzVh9": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/closer_media_logos.png",
+            "content": "\"Noticed a real difference after a couple of weeks.\""
+          }
+        },
+        "logo_tjGigg": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/stylist_media_logos.png",
+            "content": "\"They are easily the most sustainable option on the market.”"
+          }
+        },
+        "logo_rJRi9b": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/mail_online_media_logos.png",
+            "content": "\"No one should have to compromise when it comes to their health.\""
+          }
+        },
+        "logo_ayxXX7": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/HFB_media_logos.png",
+            "content": "\"DR.VEGAN is pioneering a new way of healthy living for all.\""
+          }
+        }
+      },
+      "block_order": [
+        "logo_7fzVh9",
+        "logo_tjGigg",
+        "logo_rJRi9b",
+        "logo_ayxXX7"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 48,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background_color": "#ffffff"
+      }
+    },
+    "16577008674f8830f1": {
+      "type": "image-with-text",
+      "settings": {
+        "order": "image-first",
+        "image": "shopify:\/\/shop_images\/healthy_meal.jpg",
+        "title": "Why is a balanced diet important?",
+        "description": "<p>Your immune health needs more than <a href=\"https:\/\/drvegan.com\/pages\/vitamins-minerals#vitamin-c\" title=\"https:\/\/drvegan.com\/pages\/vitamins-minerals#vitamin-c\">Vitamin C<\/a> – it also needs <a href=\"https:\/\/drvegan.com\/blogs\/articles\/how-do-i-know-if-im-deficient-in-vitamin-d?_pos=2&_psq=vitamin%20d&_ss=e&_v=1.0\" title=\"https:\/\/drvegan.com\/blogs\/articles\/how-do-i-know-if-im-deficient-in-vitamin-d?_pos=2&_psq=vitamin%20d&_ss=e&_v=1.0\">Vitamin D<\/a> & <a href=\"https:\/\/drvegan.com\/pages\/vitamins-minerals#vitamin-a\" title=\"https:\/\/drvegan.com\/pages\/vitamins-minerals#vitamin-a\">Vitamin A<\/a>, <a href=\"https:\/\/drvegan.com\/blogs\/articles\/signs-of-zinc-deficiency?_pos=1&_psq=zinc&_ss=e&_v=1.0\" title=\"https:\/\/drvegan.com\/blogs\/articles\/signs-of-zinc-deficiency?_pos=1&_psq=zinc&_ss=e&_v=1.0\">Zinc<\/a> and <a href=\"https:\/\/drvegan.com\/blogs\/articles\/why-is-iron-so-important-particularly-for-women?_pos=1&_psq=iron&_ss=e&_v=1.0\" title=\"https:\/\/drvegan.com\/blogs\/articles\/why-is-iron-so-important-particularly-for-women?_pos=1&_psq=iron&_ss=e&_v=1.0\">Iron<\/a>, and more. <a href=\"https:\/\/drvegan.com\/pages\/vitamins-minerals#calcium\" title=\"https:\/\/drvegan.com\/pages\/vitamins-minerals#calcium\">Calcium<\/a> isn't the only nutrient important for bones - <a href=\"https:\/\/drvegan.com\/blogs\/articles\/magnesium-the-mineral-superhero?_pos=1&_psq=magne&_ss=e&_v=1.0\" title=\"https:\/\/drvegan.com\/blogs\/articles\/magnesium-the-mineral-superhero?_pos=1&_psq=magne&_ss=e&_v=1.0\">Magnesium<\/a>, Vitamin D & <a href=\"https:\/\/drvegan.com\/pages\/vitamins-minerals#vitamin-k\" title=\"https:\/\/drvegan.com\/pages\/vitamins-minerals#vitamin-k\">Vitamin K<\/a> are all also essential for healthy bones. <a href=\"https:\/\/drvegan.com\/blogs\/articles\/5-signs-you-may-be-low-in-vitamin-b12?_pos=1&_psq=b12&_ss=e&_v=1.0\" title=\"https:\/\/drvegan.com\/blogs\/articles\/5-signs-you-may-be-low-in-vitamin-b12?_pos=1&_psq=b12&_ss=e&_v=1.0\">Vitamin B12<\/a> isn't only vital for your energy, it's also necessary for optimal <a href=\"https:\/\/drvegan.com\/products\/brain-fuel?_pos=2&_psq=brai&_ss=e&_v=1.0\" title=\"https:\/\/drvegan.com\/products\/brain-fuel?_pos=2&_psq=brai&_ss=e&_v=1.0\">brain performance<\/a> and heart health. <br\/><br\/>These are just a few examples of why a <a href=\"https:\/\/drvegan.com\/blogs\/articles\/why-is-a-varied-diet-so-important?_pos=1&_psq=varied&_ss=e&_v=1.0\" target=\"_blank\" title=\"https:\/\/drvegan.com\/blogs\/articles\/why-is-a-varied-diet-so-important?_pos=1&_psq=varied&_ss=e&_v=1.0\">varied and balanced diet<\/a> is so important. Our expert nutritionists simplify your diet, the nutrients you're getting and what you're missing, why they're important, and recommend supplements your body actually needs.<\/p>",
+        "button": "Try our Virtual Nutritionist",
+        "link": "shopify:\/\/pages\/cf",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "text": "",
+        "background": "",
+        "accent": "#008d9d"
+      }
+    },
+    "1657700895e39510ec": {
+      "type": "image-with-text",
+      "disabled": true,
+      "settings": {
+        "order": "text-first",
+        "image": "shopify:\/\/shop_images\/customer_omega.jpg",
+        "title": "Plant-based, ethical supplements",
+        "description": "<p>Led by science, formulated by doctors, specialists, and <a href=\"https:\/\/drvegan.com\/pages\/about\" title=\"https:\/\/drvegan.com\/pages\/about\">expert nutritionists<\/a>, our plant-based supplements contain naturally sourced and clinically studied ingredients in their most bio-available and effective forms. All our ingredients are sourced from ethical and sustainable producers, there are zero nasty additives, and they're free of allergens and preservatives.<br\/><br\/>Our <a href=\"https:\/\/drvegan.com\/products\/daily-multi-vitamin\" title=\"https:\/\/drvegan.com\/products\/daily-multi-vitamin\">award-winning Daily Multi-Vitamin<\/a> is the go-to formula to cover all your bases. <a href=\"https:\/\/drvegan.com\/products\/gut-works\" title=\"https:\/\/drvegan.com\/products\/gut-works\">Gut Works®<\/a> is the most comprehensive pre and probiotic for digestive health, brain health and immune health, and <a href=\"https:\/\/drvegan.com\/blogs\/articles\/latest-gut-health-research-ibs-causes-and-symptoms?_pos=3&_psq=resea&_ss=e&_v=1.0\" title=\"https:\/\/drvegan.com\/blogs\/articles\/latest-gut-health-research-ibs-causes-and-symptoms?_pos=3&_psq=resea&_ss=e&_v=1.0\">3x more effective<\/a> than standard probiotics. <a href=\"https:\/\/drvegan.com\/products\/menofriend\" title=\"https:\/\/drvegan.com\/products\/menofriend\">MenoFriend®<\/a> is the UK's #1 natural alternative to HRT, and relieves symptoms for <a href=\"https:\/\/drvegan.com\/blogs\/articles\/shocking-effects-of-menopause?_pos=1&_psq=ment&_ss=e&_v=1.0\" title=\"https:\/\/drvegan.com\/blogs\/articles\/shocking-effects-of-menopause?_pos=1&_psq=ment&_ss=e&_v=1.0\">88% of customers<\/a>. Discover our full range and how they create a better you.<\/p>",
+        "button": "View our range",
+        "link": "shopify:\/\/collections\/all",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "text": "",
+        "background": "",
+        "accent": "#008d9d"
+      }
+    },
+    "faq_CGKYBh": {
+      "type": "faq",
+      "blocks": {
+        "question_EbWGV9": {
+          "type": "question",
+          "settings": {
+            "title": "Can you take too many supplements?",
+            "answer": "<p>Most vitamin and mineral supplements are water soluble, which means they’re easily absorbed by the body, and just as easily disposed of by your body through urine - just as if you were receiving the nutrients via food and drink. However you can have too much of some nutrients, which is why it is important to re-evaluate supplements you’re taking if your diet changes. That’s why we created our Virtual Nutritionist, a simple and easy way to see what nutrients your diet will be providing you with.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "question_CD4rH6": {
+          "type": "question",
+          "settings": {
+            "title": "Where can I find out what foods provide which nutrients?",
+            "answer": "<p>We’ve created a helpful section – <a href=\"https:\/\/drvegan.com\/pages\/foods-2\">Foods<\/a> – on all the major food groups and the nutrients they provide, and which foods within them are the best sources.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "question_36XzKR": {
+          "type": "question",
+          "settings": {
+            "title": "Where can I find out what vitamins and supplements do?",
+            "answer": "<p>We’ve created a helpful section on <a href=\"https:\/\/drvegan.com\/pages\/vitamins-minerals\" title=\"Vitamins & Minerals\">Vitamins & Minerals<\/a> which gives you information on all the essential vitamins and minerals your body needs, how they support each part of your body, and the best foods providing these nutrients.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_EbWGV9",
+        "question_CD4rH6",
+        "question_36XzKR"
+      ],
+      "name": "Q&A",
+      "settings": {
+        "title": "FAQ"
+      }
+    },
+    "quick_links_m9djr9": {
+      "type": "quick-links",
+      "blocks": {
+        "link_iQ7pzf": {
+          "type": "link",
+          "settings": {
+            "title": "",
+            "description": "",
+            "text_color": "#1d1d1b",
+            "button": "Questions about nutrition",
+            "link": "shopify:\/\/pages\/faq",
+            "button_color": "#ffffff",
+            "button_text_color": "#1d1d1b",
+            "background_type": "color",
+            "background": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "link_iQ7pzf"
+      ],
+      "name": "Quick links",
+      "settings": {
+        "shape": "rectangle",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0
+      }
+    }
+  },
+  "order": [
+    "image_full_width_8mrkBU",
+    "product_call_to_action_9U7xey",
+    "rich_text_CTqazA",
+    "rich_text_w4Bz7c",
+    "custom_html_LkRqFX",
+    "stats_BDjbNR",
+    "rich_text_heqYcU",
+    "image_with_text_qzXX8K",
+    "1657700840ddffb1c4",
+    "16577008973a332a5d",
+    "media_logos_Ek6q6B",
+    "16577008674f8830f1",
+    "1657700895e39510ec",
+    "faq_CGKYBh",
+    "quick_links_m9djr9"
+  ]
+}

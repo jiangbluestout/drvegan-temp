@@ -1,0 +1,17 @@
+<section class="divide-y-2 divide-gray-200">
+  <h2 class="h2 lg:text-center text-gray-900">{{ title | replace: '®', '<sup>®</sup>' }}</h2>
+  <dl class="mt-6 space-y-6 divide-y divide-gray-200 content">
+    {% for q in faq %}
+      <div class="pt-6">
+        <details class="group cursor-pointer">
+          <summary class="list-none max-lg:pe-8 relative after:absolute after:w-6 after:h-6 after:right-0 after:max-lg:top-0 after:lg:top-1/2 after:lg:-translate-y-1/2 group-open:after:rotate-180 text-base lg:text-lg uppercase font-medium text-gray-900">
+            {{ q.question | replace: '®', '<sup>&reg;</sup>' }}
+          </summary>
+          <div class="mt-2 space-y-4 text-black">
+            {{ q.answer | metafield_tag | replace: '®', '<sup>&reg;</sup>' }}
+          </div>
+        </details>
+      </div>
+    {% endfor %}
+  </dl>
+</section>

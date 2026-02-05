@@ -1,0 +1,580 @@
+{
+  "sections": {
+    "17377217527a89eb05": {
+      "type": "apps",
+      "blocks": {
+        "revhope_countdown_timer_bar_app_block_GpEWhy": {
+          "type": "shopify:\/\/apps\/revhope-countdown-timer-bar\/blocks\/app-block\/ebb004f1-bc37-4e90-8960-e02292092449",
+          "disabled": true,
+          "settings": {
+            "blockId": "c5f9ca54-0411-47cf-8a62-c55c6b099312"
+          }
+        }
+      },
+      "block_order": [
+        "revhope_countdown_timer_bar_app_block_GpEWhy"
+      ],
+      "settings": {}
+    },
+    "template": {
+      "type": "template-product",
+      "blocks": {
+        "title_PDK4mi": {
+          "type": "title",
+          "settings": {
+            "show_dosage": true
+          }
+        },
+        "prescription_hg6CDr": {
+          "type": "prescription",
+          "settings": {}
+        },
+        "rating": {
+          "type": "rating",
+          "settings": {}
+        },
+        "benefits_ex6eBL": {
+          "type": "benefits",
+          "settings": {}
+        },
+        "description_iEbFzB": {
+          "type": "description",
+          "settings": {}
+        },
+        "product_form_EQgwGz": {
+          "type": "product-form",
+          "settings": {
+            "bundles_button_text": "Bundle & Save"
+          }
+        },
+        "highlights_wefrfn": {
+          "type": "highlights",
+          "settings": {}
+        },
+        "tabs_twxJmB": {
+          "type": "tabs",
+          "settings": {}
+        },
+        "modal_WbQqbT": {
+          "type": "modal",
+          "settings": {}
+        },
+        "subscription_benefits_ixCnXB": {
+          "type": "subscription-benefits",
+          "disabled": true,
+          "settings": {
+            "heading": "Benefits of subscribing",
+            "image_1": "shopify:\/\/shop_images\/change_delivery.png",
+            "title_1": "Change the delivery frequency",
+            "image_2": "shopify:\/\/shop_images\/pause_subscription.png",
+            "title_2": "Delay or pause at any time",
+            "image_3": "shopify:\/\/shop_images\/cancel_anytime.png",
+            "title_3": "Cancel at any time",
+            "title_4": ""
+          }
+        },
+        "product_expert_block_gbQKFq": {
+          "type": "product_expert_block",
+          "disabled": true,
+          "settings": {
+            "expert_block": ""
+          }
+        }
+      },
+      "block_order": [
+        "title_PDK4mi",
+        "prescription_hg6CDr",
+        "rating",
+        "benefits_ex6eBL",
+        "description_iEbFzB",
+        "product_form_EQgwGz",
+        "highlights_wefrfn",
+        "tabs_twxJmB",
+        "modal_WbQqbT",
+        "subscription_benefits_ixCnXB",
+        "product_expert_block_gbQKFq"
+      ],
+      "settings": {
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 16
+      }
+    },
+    "index_nutrient_amount_new_4FG7EE": {
+      "type": "Index-nutrient-amount-new",
+      "settings": {
+        "bg-color": "#f9fafb"
+      }
+    },
+    "clean_zero_nasties_LjxVJE": {
+      "type": "clean-zero-nasties",
+      "name": "Clean \/ Zero Nasties",
+      "settings": {
+        "cz_metaobject": "{{ product.metafields.custom.clean_block.value }}",
+        "heading": "",
+        "subheading": "",
+        "font_size_desktop": 40,
+        "font_size_mobile": 35,
+        "mar_top": 0,
+        "mar_bottom": 0,
+        "pad_top": 50,
+        "pad_bottom": 50
+      }
+    },
+    "product_reviews_v2_cmxHVM": {
+      "type": "product-reviews-v2",
+      "name": "Product Reviews V2",
+      "settings": {
+        "use_metafield": true,
+        "enable_quotes": true,
+        "title": "The proof is in the praise",
+        "font_size_desktop": 40,
+        "font_size_mobile": 35,
+        "sub_heading": "Trusted and recommended by customers",
+        "third_heading": "",
+        "button": "",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "background": "#ffffff"
+      }
+    },
+    "product_cta_v2_Xzn8tp": {
+      "type": "product-cta-v2",
+      "disabled": true,
+      "name": "Product CTA v2",
+      "settings": {
+        "cta_metaobject_list": "{{ product.metafields.custom.product_cta_v2.value }}",
+        "text_alignment": "right",
+        "font_size_desktop": 45,
+        "font_size_mobile": 24,
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 16,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "text_color": "#ffffff",
+        "button_color": "#ffffff",
+        "text_vertical_alignment_mobile": "bottom",
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "text_color_mobile": "#ffffff",
+        "button_color_mobile": "#ffffff"
+      }
+    },
+    "research": {
+      "type": "product-research",
+      "settings": {
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_padding_left": 32,
+        "desktop_padding_right": 32,
+        "mobile_padding_left": 32,
+        "mobile_padding_right": 32
+      }
+    },
+    "advantages": {
+      "type": "product-advantages",
+      "settings": {
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32
+      }
+    },
+    "media_logos": {
+      "type": "media-logos",
+      "blocks": {
+        "logo_iR6kaL": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/bella_media_logos.png",
+            "content": "\"Best supplements we've come across.\""
+          }
+        },
+        "logo_kymUPx": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/stylist_media_logos.png",
+            "content": "\"DR.VEGAN are progressive and nutritionally astounding.\""
+          }
+        },
+        "logo_687ekQ": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/the_gaurdian_media_logos.png",
+            "content": "\"DR.VEGAN is pioneering sustainable wellness, providing the quality you deserve.\""
+          }
+        },
+        "logo_z9T9DF": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/mail_online_media_logos.png",
+            "content": "\"Dr Vegan puts its consumers first. And we love to see it.\""
+          }
+        }
+      },
+      "block_order": [
+        "logo_iR6kaL",
+        "logo_kymUPx",
+        "logo_687ekQ",
+        "logo_z9T9DF"
+      ],
+      "settings": {
+        "title": "",
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 40,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background_color": "#f9fafb"
+      }
+    },
+    "content_slider_v2_76rA4h": {
+      "type": "content-slider-v2",
+      "blocks": {
+        "slide_6fdKYm": {
+          "type": "slide",
+          "repeater": "{{ product.metafields.product_metafields.ingredients_slider.value }}",
+          "settings": {
+            "image": "{{ block.repeater.image.value }}",
+            "title": "{{ block.repeater.title.value }}",
+            "description": "{{ block.repeater.description | metafield_tag }}",
+            "url": "{{ block.repeater.url.value }}"
+          }
+        }
+      },
+      "block_order": [
+        "slide_6fdKYm"
+      ],
+      "name": "Content slider v2",
+      "settings": {
+        "custom_ID": "",
+        "title": "Effective ingredients",
+        "font_size_desktop": 40,
+        "font_size_mobile": 35,
+        "sub_heading": "",
+        "third_heading": "",
+        "text_alignment": "text-center",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "product-upsells": {
+      "type": "product-upsells",
+      "settings": {
+        "title": "Frequently paired with...",
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16
+      }
+    },
+    "faq": {
+      "type": "product-faq",
+      "blocks": {
+        "faq_8iJNmj": {
+          "type": "faq",
+          "repeater": "{{ product.metafields.product_metafields.faq.value }}",
+          "settings": {
+            "question": "{{ block.repeater.question.value }}",
+            "answer": "{{ block.repeater.answer | metafield_tag }}"
+          }
+        }
+      },
+      "block_order": [
+        "faq_8iJNmj"
+      ],
+      "settings": {
+        "title": "Questions? We have answers:"
+      }
+    },
+    "article_content_slider_UKKNUq": {
+      "type": "article-content-slider",
+      "blocks": {
+        "slide_pjrnz6": {
+          "type": "slide",
+          "repeater": "{{ product.metafields.product_metafields.articles_slider.value }}",
+          "settings": {
+            "image": "{{ block.repeater.image.value }}",
+            "title": "{{ block.repeater.title.value }}",
+            "description": "{{ block.repeater.description | metafield_tag }}",
+            "url": "{{ block.repeater.url.value }}"
+          }
+        }
+      },
+      "block_order": [
+        "slide_pjrnz6"
+      ],
+      "name": "Article Content slider",
+      "settings": {
+        "custom_ID": "",
+        "title": "<h2>Expert nutrition,<br\/>simplified<\/h2>",
+        "sub_heading": "",
+        "third_heading": "",
+        "text_alignment": "text-center",
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "background": "#ffffff"
+      }
+    },
+    "results_proof_slider_brzyTx": {
+      "type": "results-proof-slider",
+      "name": "Results proof slider",
+      "settings": {
+        "results_metaobject_list": "{{ product.metafields.custom.results_proof_before_after.value }}",
+        "heading": "",
+        "subheading": "<p><em>The proof is in the results<\/em><\/p>",
+        "third_heading": "",
+        "show_arrows": true,
+        "mar_top": 0,
+        "mar_bottom": 0,
+        "pad_top": 0,
+        "pad_bottom": 0
+      }
+    },
+    "bundle_breakdown_BGWcy6": {
+      "type": "bundle-breakdown",
+      "disabled": true,
+      "name": "Bundle breakdown",
+      "settings": {
+        "heading": "<h2>Powerful pairings<\/h2>",
+        "subheading": "<h3>Formulated to work in synergy so you can feel the difference<\/h3>",
+        "third_heading": "",
+        "font_size_desktop": 40,
+        "font_size_mobile": 35,
+        "show_plus_fallback": true,
+        "max_width": 1200,
+        "mar_top": 0,
+        "mar_bottom": 0,
+        "pad_top": 0,
+        "pad_bottom": 0
+      }
+    },
+    "practitioner_quote_block_aALkLq": {
+      "type": "practitioner-quote-block",
+      "name": "Practitioner Quote Block",
+      "settings": {
+        "practitioner_metaobject": "{{ product.metafields.custom.practitioner_quote_block.value }}"
+      }
+    },
+    "founder_quote_block_VamM6W": {
+      "type": "founder-quote-block",
+      "name": "Founder Quote Block",
+      "settings": {
+        "founder_metaobject": "{{ product.metafields.custom.founder_quote_block.value }}"
+      }
+    },
+    "product_comparison_table_3UVLXr": {
+      "type": "product-comparison-table",
+      "name": "Product comparison table",
+      "settings": {
+        "main_background_color": "#f2ebe4",
+        "font_size_desktop": 34,
+        "font_size_mobile": 34,
+        "main_heading_size": "h2",
+        "mar_top": 0,
+        "mar_bottom": 0,
+        "pad_top": 0,
+        "pad_bottom": 0
+      }
+    },
+    "benefits_block_new_1_wY6fdW": {
+      "type": "benefits-block-new-1",
+      "disabled": true,
+      "name": "New Benefits Block 1",
+      "settings": {
+        "benefits_metaobject": "",
+        "heading": "",
+        "font_size_desktop": 40,
+        "font_size_mobile": 35,
+        "mar_top": 0,
+        "mar_bottom": 0,
+        "pad_top": 0,
+        "pad_bottom": 0
+      }
+    },
+    "new_research_block_1_x4R6EG": {
+      "type": "new-research-block-1",
+      "disabled": true,
+      "name": "New research block 1",
+      "settings": {
+        "research_metaobject": "{{ product.metafields.custom.new_research_block_1.value }}",
+        "heading": "",
+        "subheading": "",
+        "disclaimer": "",
+        "bg_type": "gradient",
+        "bg_color": "#1f3156",
+        "bg_gradient": "linear-gradient(180deg,#173F72 0%,#1B2A46 100%)",
+        "section_radius": 16,
+        "card_bg": "rgba(255,255,255,0.08)",
+        "card_radius": 22,
+        "heading_size_desktop": 40,
+        "heading_size_mobile": 35,
+        "subheading_size_desktop": 28,
+        "subheading_size_mobile": 20,
+        "text_color": "#ffffff",
+        "muted_text_color": "#dde6ff",
+        "grid_gap": 28,
+        "card_padding": 32,
+        "stat_size_desktop": 72,
+        "stat_size_mobile": 56,
+        "mar_top": 10,
+        "mar_bottom": 30,
+        "pad_top": 50,
+        "pad_bottom": 50
+      }
+    },
+    "pill_callout_block_3ratc7": {
+      "type": "pill-callout-block",
+      "blocks": {
+        "tooltip_nAJqwP": {
+          "type": "tooltip",
+          "settings": {
+            "title": "{{ metaobjects.pill_callout[\"2-in-1-superior-formula-kpm\"].tooltip_1_title.value }}",
+            "text": "<p>{{ metaobjects.pill_callout[\"2-in-1-superior-formula-kpm\"].tooltip_1_text | metafield_tag }}<\/p>",
+            "align": "center",
+            "x": 36,
+            "y": 25,
+            "x_mobile": 50,
+            "y_mobile": 10,
+            "default_open": false
+          }
+        },
+        "tooltip_Pf3xRJ": {
+          "type": "tooltip",
+          "settings": {
+            "title": "{{ metaobjects.pill_callout[\"2-in-1-superior-formula-mpm\"].tooltip_2_title.value }}",
+            "text": "<p>{{ metaobjects.pill_callout[\"2-in-1-superior-formula-mpm\"].tooltip_2_text | metafield_tag }}<\/p>",
+            "align": "center",
+            "x": 64,
+            "y": 80,
+            "x_mobile": 50,
+            "y_mobile": 90,
+            "default_open": false
+          }
+        }
+      },
+      "block_order": [
+        "tooltip_nAJqwP",
+        "tooltip_Pf3xRJ"
+      ],
+      "disabled": true,
+      "name": "Pill callout block",
+      "settings": {
+        "heading": "2 in 1 superior formula",
+        "heading_size": "medium",
+        "image_desktop": "shopify:\/\/shop_images\/capsule_3.png",
+        "image_mobile": "shopify:\/\/shop_images\/image46_1.png",
+        "radius": 40,
+        "max_width": 1280,
+        "close_others": true,
+        "mar_top": 0,
+        "mar_bottom": 0,
+        "pad_top": 0,
+        "pad_bottom": 0
+      }
+    },
+    "172486017491217c26": {
+      "type": "apps",
+      "settings": {}
+    },
+    "17248608738effb4df": {
+      "type": "apps",
+      "disabled": true,
+      "settings": {}
+    },
+    "benefits_block_new_2_R7ycwg": {
+      "type": "benefits-block-new-2",
+      "name": "Benefits block new 2",
+      "settings": {
+        "benefits_metaobject": "{{ product.metafields.custom.benefits_block_new_2.value }}",
+        "heading": "<h2>Discover our well-rounded benefits<\/h2>",
+        "subheading": "Award-winning, advanced support for men.",
+        "font_size_desktop": 40,
+        "font_size_mobile": 35,
+        "intro_text": "{{ metaobjects.benefit_dropdown_item[\"vitamin-tin\"].intro_text.value }}",
+        "mar_top": 0,
+        "mar_bottom": 0,
+        "pad_top": 0,
+        "pad_bottom": 0
+      }
+    },
+    "new_research_block_2_RaEjLX": {
+      "type": "new-research-block-2",
+      "disabled": true,
+      "name": "New research block 2",
+      "settings": {
+        "items_metaobject": "{{ product.metafields.custom.new_research_block_2_items.value }}",
+        "font_size_desktop": 40,
+        "font_size_mobile": 35,
+        "title": "Discover our well-rounded benefits Discover our well-rounded benefits",
+        "sub_title": "",
+        "enable_border": true,
+        "enable_shadow": true,
+        "enable_quotes": true,
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 16,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    }
+  },
+  "order": [
+    "17377217527a89eb05",
+    "template",
+    "index_nutrient_amount_new_4FG7EE",
+    "clean_zero_nasties_LjxVJE",
+    "product_reviews_v2_cmxHVM",
+    "product_cta_v2_Xzn8tp",
+    "research",
+    "advantages",
+    "media_logos",
+    "content_slider_v2_76rA4h",
+    "product-upsells",
+    "faq",
+    "article_content_slider_UKKNUq",
+    "results_proof_slider_brzyTx",
+    "bundle_breakdown_BGWcy6",
+    "practitioner_quote_block_aALkLq",
+    "founder_quote_block_VamM6W",
+    "product_comparison_table_3UVLXr",
+    "benefits_block_new_1_wY6fdW",
+    "new_research_block_1_x4R6EG",
+    "pill_callout_block_3ratc7",
+    "172486017491217c26",
+    "17248608738effb4df",
+    "benefits_block_new_2_R7ycwg",
+    "new_research_block_2_RaEjLX"
+  ]
+}

@@ -1,0 +1,59 @@
+<product-card-upsell class="flex items-center gap-2.5 py-3">
+  {% if show_product_image %}
+    <a href="{{ product.url }}" class="relative" tabindex="-1">
+      {{
+        product.featured_image
+        | image_url: width: 150
+        | image_tag: alt: product.title, class: 'size-14 object-contain', loading: 'lazy'
+      }}
+    </a>
+  {% endif %}
+  <div class="flex flex-col">
+    <a href="{{ product.url | within: collection }}" tabindex="-1">
+      <h4 class="text-balance no-underline">
+        {{ product.title | replace: '®', '<sup>®</sup>' }}
+      </h4>
+    </a>
+
+    <div class="flex items-stretch gap-1.5 pt-1.5">
+      {% render 'rating', stars: stars, classes: 'size-3 text-teal' %}
+      <span class="text-sm leading-none">
+        {{- product.metafields.product_metafields.testimonials.value.count | default: 0 | prepend: '(' | append: ')' -}}
+      </span>
+    </div>
+  </div>
+  <div class="ml-auto flex flex-col items-end gap-1.5">
+    {% form 'product', product %}
+      <input
+        class="hidden"
+        type="text"
+        name="id"
+        value="{{ product.selected_or_first_available_variant.id }}"
+      >
+      <input class="hidden" type="text" name="quantity" value="1">
+      <input
+        class="hidden"
+        type="text"
+        name="sections"
+        value="cart-item-count,cart-subtotal,cart-item-list,cart-upsells"
+      >
+      {% if product.available == true %}
+        <button class="product-card-button group ml-auto">
+          {% render 'icon-shopping-bag', classes: 'shrink-0 size-5 text-gray-700 group-enabled:block hidden' %}
+          <span class="hidden pr-1 text-sm font-medium group-enabled:block">Add</span>
+          <svg
+            class="hidden size-5 animate-spin text-teal group-disabled:block"
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+          >
+            <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+          </svg>
+          <span class="hidden pr-1 text-sm font-medium group-disabled:block">Adding...</span>
+        </button>
+      {% else %}
+        <span class="rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-sm font-medium">Sold out</span>
+      {% endif %}
+    {% endform %}
+  </div>
+</product-card-upsell>

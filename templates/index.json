@@ -1,0 +1,1085 @@
+{
+  "sections": {
+    "hero_slider_h7xVnH": {
+      "type": "hero-slider",
+      "blocks": {
+        "slide_NXtw9A": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "image": "shopify:\/\/shop_images\/DRV101_-_Homepage_banner_Multi_s_Desktop.jpg",
+            "mobile_image": "shopify:\/\/shop_images\/DRV101_-_Homepage_banner_Multi_s_Mobile.jpg",
+            "title": "Up to 30% off multivitamins",
+            "description": "<strong>Use code MYMULTI at checkout<\/strong>",
+            "button": "SHOP NOW",
+            "link": "https:\/\/www.drvegan.com\/collections\/sale",
+            "button1": "",
+            "trustpilot-desktop-one-line": "shopify:\/\/shop_images\/Trustpilot_homepage_image_desktop.png",
+            "trustpilot-mobile": "shopify:\/\/shop_images\/Trustpilot_mobile_homepage_image_black.png",
+            "rate-excellent-text": "",
+            "color": "#ffffff",
+            "link1": "",
+            "slide_color": "#1f3156",
+            "button_color": "#ffffff",
+            "button_background": "#1f3156",
+            "button_color1": "#ffffff",
+            "button_background1": "#1f3156",
+            "mobile_slide_color": "#1f3156",
+            "mobile_button_color": "#ffffff",
+            "mobile_button_background": "#173f72",
+            "mobile_button_color1": "#ffffff",
+            "mobile_button_background1": "#173f72"
+          }
+        },
+        "slide_X7dgKw": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Sara_Cox_banner_desktop_brand.jpg",
+            "mobile_image": "shopify:\/\/shop_images\/Sara_Cox_banner_mobile_brand.jpg",
+            "title": "\"I trust dr.vegan\"",
+            "description": "<strong>Sara Cox<\/strong>",
+            "button": "SHOP SARA'S ESSENTIALS",
+            "link": "https:\/\/shop.drvegan.com\/sara-cox-staples",
+            "button1": "",
+            "rate-excellent-text": "",
+            "color": "#ffffff",
+            "link1": "shopify:\/\/products\/vitamin-d",
+            "slide_color": "#ffffff",
+            "button_color": "#ffffff",
+            "button_background": "#008d9d",
+            "button_color1": "",
+            "button_background1": "",
+            "mobile_slide_color": "#ffffff",
+            "mobile_button_color": "#ffffff",
+            "mobile_button_background": "#008d9d",
+            "mobile_button_color1": "",
+            "mobile_button_background1": ""
+          }
+        },
+        "slide_733TAa": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Sara_Cox_banner_desktop_WPM.jpg",
+            "mobile_image": "shopify:\/\/shop_images\/Sara_Cox_banner_mobile_WPM.jpg",
+            "title": "\"No better women's multivitamin\"",
+            "description": "<strong>Sara Cox<\/strong>",
+            "button": "SHOP NOW",
+            "link": "shopify:\/\/products\/womens-promulti",
+            "button1": "",
+            "rate-excellent-text": "",
+            "color": "#ffffff",
+            "link1": "shopify:\/\/products\/womens-promulti",
+            "slide_color": "#1d1d1b",
+            "button_color": "#ffffff",
+            "button_background": "#008d9d",
+            "button_color1": "",
+            "button_background1": "",
+            "mobile_slide_color": "#ffffff",
+            "mobile_button_color": "#ffffff",
+            "mobile_button_background": "#008d9d",
+            "mobile_button_color1": "",
+            "mobile_button_background1": ""
+          }
+        },
+        "slide_CUKJCy": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Sara_Cox_banner_desktop_GW.jpg",
+            "mobile_image": "shopify:\/\/shop_images\/Sara_Cox_banner_mobile_gw.jpg",
+            "title": "\"My gut has never been better\"",
+            "description": "<strong>Sara Cox<\/strong>",
+            "button": "SHOP NOW",
+            "link": "shopify:\/\/products\/gut-works",
+            "button1": "",
+            "rate-excellent-text": "",
+            "color": "#ffffff",
+            "link1": "shopify:\/\/products\/womens-promulti",
+            "slide_color": "#ffffff",
+            "button_color": "#ffffff",
+            "button_background": "#008d9d",
+            "button_color1": "",
+            "button_background1": "",
+            "mobile_slide_color": "#ffffff",
+            "mobile_button_color": "#ffffff",
+            "mobile_button_background": "#008d9d",
+            "mobile_button_color1": "",
+            "mobile_button_background1": ""
+          }
+        },
+        "slide_BrVN9U": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Sara_Cox_banner_desktop_HS.jpg",
+            "mobile_image": "shopify:\/\/shop_images\/Sara_Cox_banner_mobile_HS.jpg",
+            "title": "\"My saviour, quite literally, is Hair Saviour\"",
+            "description": "<strong>Sara Cox<\/strong>",
+            "button": "SHOP NOW",
+            "link": "shopify:\/\/products\/hair-saviour",
+            "button1": "",
+            "rate-excellent-text": "",
+            "color": "#ffffff",
+            "link1": "shopify:\/\/products\/womens-promulti",
+            "slide_color": "#1d1d1b",
+            "button_color": "#ffffff",
+            "button_background": "#008d9d",
+            "button_color1": "",
+            "button_background1": "",
+            "mobile_slide_color": "#ffffff",
+            "mobile_button_color": "#ffffff",
+            "mobile_button_background": "#008d9d",
+            "mobile_button_color1": "",
+            "mobile_button_background1": ""
+          }
+        },
+        "slide_xHVxbq": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "image": "shopify:\/\/shop_images\/homepage_banner_desktop_virtual_nutritionist_2.jpg",
+            "mobile_image": "shopify:\/\/shop_images\/homepage_banner_mobile_diet_profile_2.jpg",
+            "title": "<strong>Skip the guesswork <\/strong>",
+            "description": "<b><strong>Let our Virtual Nutritionist guide you.<\/strong><\/b>",
+            "button": "Chat to our Virtual Nutritionist",
+            "link": "https:\/\/drvegan.com\/pages\/cf",
+            "button1": "",
+            "rate-excellent-text": "",
+            "color": "#ffffff",
+            "link1": "shopify:\/\/pages\/virtual-nutritionist",
+            "slide_color": "#ffffff",
+            "button_color": "#000000",
+            "button_background": "#ffffff",
+            "button_color1": "",
+            "button_background1": "",
+            "mobile_slide_color": "",
+            "mobile_button_color": "",
+            "mobile_button_background": "",
+            "mobile_button_color1": "",
+            "mobile_button_background1": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_NXtw9A",
+        "slide_X7dgKw",
+        "slide_733TAa",
+        "slide_CUKJCy",
+        "slide_BrVN9U",
+        "slide_xHVxbq"
+      ],
+      "settings": {}
+    },
+    "1761069620f865994b": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_ec1911f_Biwigj": {
+          "type": "ai_gen_block_ec1911f",
+          "settings": {
+            "background_color": "#ffffff",
+            "section_padding_top_desktop": 25,
+            "section_padding_bottom_desktop": 25,
+            "section_padding_top_mobile": 25,
+            "section_padding_bottom_mobile": 25,
+            "scroll_speed_desktop": 35,
+            "scroll_speed_mobile": 35,
+            "logo_1": "shopify:\/\/shop_images\/the_independent_media_logos.png",
+            "logo_1_height_desktop": 35,
+            "logo_1_height_mobile": 35,
+            "logo_1_spacing_left_desktop": 100,
+            "logo_1_spacing_right_desktop": 100,
+            "logo_1_spacing_left_mobile": 10,
+            "logo_1_spacing_right_mobile": 20,
+            "logo_2": "shopify:\/\/shop_images\/retailer_logos_wholefoods.png",
+            "logo_2_height_desktop": 40,
+            "logo_2_height_mobile": 40,
+            "logo_2_spacing_left_desktop": 80,
+            "logo_2_spacing_right_desktop": 80,
+            "logo_2_spacing_left_mobile": 10,
+            "logo_2_spacing_right_mobile": 10,
+            "logo_3": "shopify:\/\/shop_images\/waitrose-logo-black-and-white.png",
+            "logo_3_height_desktop": 35,
+            "logo_3_height_mobile": 35,
+            "logo_3_spacing_left_desktop": 80,
+            "logo_3_spacing_right_desktop": 80,
+            "logo_3_spacing_left_mobile": 10,
+            "logo_3_spacing_right_mobile": 10,
+            "logo_4": "shopify:\/\/shop_images\/retailer_logos_holland_and_barrett.png",
+            "logo_4_height_desktop": 35,
+            "logo_4_height_mobile": 35,
+            "logo_4_spacing_left_desktop": 45,
+            "logo_4_spacing_right_desktop": 45,
+            "logo_4_spacing_left_mobile": 10,
+            "logo_4_spacing_right_mobile": 0,
+            "logo_5": "shopify:\/\/shop_images\/the_gaurdian_media_logos.png",
+            "logo_5_height_desktop": 35,
+            "logo_5_height_mobile": 35,
+            "logo_5_spacing_left_desktop": 45,
+            "logo_5_spacing_right_desktop": 45,
+            "logo_5_spacing_left_mobile": 0,
+            "logo_5_spacing_right_mobile": 10,
+            "logo_6_height_desktop": 35,
+            "logo_6_height_mobile": 35,
+            "logo_6_spacing_left_desktop": 65,
+            "logo_6_spacing_right_desktop": 65,
+            "logo_6_spacing_left_mobile": 10,
+            "logo_6_spacing_right_mobile": 10,
+            "logo_7": "shopify:\/\/shop_images\/womens_healthpng.png",
+            "logo_7_height_desktop": 35,
+            "logo_7_height_mobile": 35,
+            "logo_7_spacing_left_desktop": 55,
+            "logo_7_spacing_right_desktop": 55,
+            "logo_7_spacing_left_mobile": 10,
+            "logo_7_spacing_right_mobile": 30,
+            "logo_8_height_desktop": 60,
+            "logo_8_height_mobile": 40,
+            "logo_8_spacing_left_desktop": 30,
+            "logo_8_spacing_right_desktop": 30,
+            "logo_8_spacing_left_mobile": 20,
+            "logo_8_spacing_right_mobile": 20,
+            "logo_9_height_desktop": 60,
+            "logo_9_height_mobile": 40,
+            "logo_9_spacing_left_desktop": 30,
+            "logo_9_spacing_right_desktop": 30,
+            "logo_9_spacing_left_mobile": 20,
+            "logo_9_spacing_right_mobile": 20,
+            "logo_10_height_desktop": 60,
+            "logo_10_height_mobile": 40,
+            "logo_10_spacing_left_desktop": 30,
+            "logo_10_spacing_right_desktop": 30,
+            "logo_10_spacing_left_mobile": 20,
+            "logo_10_spacing_right_mobile": 20
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_ec1911f_Biwigj"
+      ],
+      "settings": {}
+    },
+    "17635443384ac41787": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_7e6bd00_LdiQp8": {
+          "type": "ai_gen_block_7e6bd00",
+          "settings": {
+            "banner_image_desktop": "shopify:\/\/shop_images\/black_friday_banner_desktop.jpg",
+            "banner_image_mobile": "shopify:\/\/shop_images\/black_friday_mobile.jpg",
+            "small_text": "Up to",
+            "large_text": "50% Off",
+            "rotating_text_1": "Everything",
+            "rotating_text_2": "Women's Health",
+            "rotating_text_3": "Gut Health",
+            "rotating_text_4": "Men's Health",
+            "rotating_text_5": "Stress & Sleep",
+            "rotating_text_6": "Beauty",
+            "subline": "",
+            "rotation_speed": 2000,
+            "small_text_spacing": 8,
+            "rotating_text_spacing": 15,
+            "subline_spacing": 50,
+            "button_spacing": 20,
+            "button_text": "Shop Now",
+            "button_link": "shopify:\/\/collections\/all",
+            "button_font_size": 16,
+            "button_font_weight": "600",
+            "button_padding_vertical": 14,
+            "button_padding_horizontal": 32,
+            "button_border_radius": 4,
+            "button_border_width": 0,
+            "button_bg_color": "#ffffff",
+            "button_text_color": "#1d1d1b",
+            "button_border_color": "#ffffff",
+            "button_hover_bg_color": "#008d9d",
+            "button_hover_text_color": "#ffffff",
+            "button_hover_border_color": "#008d9d",
+            "text_color": "#ffffff",
+            "small_text_size": 24,
+            "small_text_weight": "400",
+            "large_text_size": 96,
+            "large_text_weight": "900",
+            "rotating_text_size": 72,
+            "rotating_text_weight": "600",
+            "subline_size": 18,
+            "subline_weight": "400",
+            "background_color": "#000000"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_7e6bd00_LdiQp8"
+      ],
+      "disabled": true,
+      "settings": {}
+    },
+    "172494226395d68945": {
+      "type": "apps",
+      "settings": {}
+    },
+    "incentives_36xYkC": {
+      "type": "incentives",
+      "blocks": {
+        "block_temVqT": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/the_drv_diff-01.png",
+            "title": "Scientifically studied ingredients",
+            "content": ""
+          }
+        },
+        "block_KD8E9N": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/the_drv_diff-02.png",
+            "title": "Zero additives",
+            "content": ""
+          }
+        },
+        "block_ahp7PN": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/the_drv_diff-03.png",
+            "title": "Sustainable & planet-friendly packaging",
+            "content": ""
+          }
+        },
+        "block_yqQTrA": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/the_drv_diff-04.png",
+            "title": "Free expert nutritionist advice",
+            "content": ""
+          }
+        }
+      },
+      "block_order": [
+        "block_temVqT",
+        "block_KD8E9N",
+        "block_ahp7PN",
+        "block_yqQTrA"
+      ],
+      "settings": {
+        "title": "The DR.VEGAN® difference",
+        "content": "Supplements developed by practitioners with highest quality ingredients at optimal dosages that work.",
+        "button": "",
+        "link": "",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 0,
+        "desktop_margin_top": 16,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_bottom": 40,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 16,
+        "background": "#ffffff"
+      }
+    },
+    "custom_liquid_6nMc66": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "custom_css": [],
+      "name": "Custom Liquid",
+      "settings": {
+        "custom_liquid": "<script src=\"https:\/\/widget.reviews.io\/carousel-inline-iframeless\/dist.js?_t=2025090108\"><\/script>\n<link rel=\"stylesheet\" href=\"https:\/\/assets.reviews.io\/css\/widgets\/carousel-widget.css?_t=2025090108\">\n<link rel=\"stylesheet\" href=\"https:\/\/assets.reviews.io\/iconfont\/reviewsio-icons\/style.css?_t=2025090108\">\n\n<div id=\"reviewsio-carousel-widget\"><\/div>\n\n<style>\n  \/* Default padding for mobile *\/\n  #reviewsio-carousel-widget {\n    padding-left: 16px;\n    padding-right: 16px;\n    padding-bottom: 20px;\n    max-width: 1920px;\n    margin: 0 auto;\n  }\n\n  \/* Larger padding for desktop *\/\n  @media (min-width: 1024px) {\n    #reviewsio-carousel-widget {\n      padding-left: 60px;\n      padding-right: 60px;\n    }\n  }\n<\/style>\n\n<script>\nnew carouselInlineWidget('reviewsio-carousel-widget',{\n  store: 'www.drvegan.com',\n  sku: '',\n  lang: 'en',\n  carousel_type: 'default',\n  styles_carousel: 'CarouselWidget--sideHeader',\n\n  \/*Widget settings:*\/\n  options:{\n    general:{\n      review_type: 'company, product',\n      min_reviews: '1',\n      max_reviews: '20',\n      address_format: 'CITY, COUNTRY',\n      enable_auto_scroll: 10000,\n    },\n    header:{\n      enable_overall_stars: true,\n      rating_decimal_places: 1,\n    },\n    reviews: {\n      enable_customer_name: true,\n      enable_customer_location: false,\n      enable_verified_badge: true,\n      enable_subscriber_badge: true,\n      enable_recommends_badge: true,\n      enable_photos: false,\n      enable_videos: true,\n      enable_review_date: true,\n      disable_same_customer: true,\n      min_review_percent: 4,\n      third_party_source: true,\n      hide_empty_reviews: true,\n      enable_product_name: true,\n      tags: \"5-star-for-homepage-carousel\",\n      branch: \"\",\n      enable_branch_name: false,\n    },\n    popups: {\n      enable_review_popups:  true,\n      enable_helpful_buttons: true,\n      enable_helpful_count: true,\n      enable_share_buttons: true,\n    },\n  },\n  translations: {\n    verified_customer:  \"Verified Customer\",\n  },\n  styles:{\n    '--base-font-size': '16px',\n    '--base-maxwidth':'100%',\n    '--reviewsio-logo-style':'var(--logo-normal)',\n    '--common-star-color':'#173f72',\n    '--common-star-disabled-color':' rgba(0,0,0,0.25)',\n    '--medium-star-size':' 22px',\n    '--small-star-size':'19px',\n    '--x-small-star-size':'16px',\n    '--x-small-star-display':'inline-flex',\n    '--header-order':'1',\n    '--header-width':'160px',\n    '--header-bg-start-color':'transparent',\n    '--header-bg-end-color':'transparent',\n    '--header-gradient-direction':'135deg',\n    '--header-padding':'0.5em',\n    '--header-border-width':'0px',\n    '--header-border-color':'rgba(0,0,0,0.1)',\n    '--header-border-radius':'0px',\n    '--header-shadow-size':'0px',\n    '--header-shadow-color':'rgba(0, 0, 0, 0.1)',\n    '--header-star-color':'inherit',\n    '--header-disabled-star-color':'inherit',\n    '--header-heading-text-color':'inherit',\n    '--header-heading-font-size':'inherit',\n    '--header-heading-font-weight':'inherit',\n    '--header-heading-line-height':'inherit',\n    '--header-heading-text-transform':'inherit',\n    '--header-subheading-text-color':'inherit',\n    '--header-subheading-font-size':'inherit',\n    '--header-subheading-font-weight':'inherit',\n    '--header-subheading-line-height':'inherit',\n    '--header-subheading-text-transform':'inherit',\n    '--item-maximum-columns':'5',\n    '--item-background-start-color':'transparent',\n    '--item-background-end-color':'transparent',\n    '--item-gradient-direction':'135deg',\n    '--item-padding':'0.5em',\n    '--item-border-width':'0px',\n    '--item-border-color':'rgba(0,0,0,0.1)',\n    '--item-border-radius':'0px',\n    '--item-shadow-size':'0px',\n    '--item-shadow-color':'rgba(0,0,0,0.1)',\n    '--heading-text-color':' #0E1311',\n    '--heading-text-font-weight':' 600',\n    '--heading-text-font-family':' inherit',\n    '--heading-text-line-height':' 1.4',\n    '--heading-text-letter-spacing':'0',\n    '--heading-text-transform':'none',\n    '--body-text-color':' #0E1311',\n    '--body-text-font-weight':'400',\n    '--body-text-font-family':' inherit',\n    '--body-text-line-height':' 1.4',\n    '--body-text-letter-spacing':'0',\n    '--body-text-transform':'none',\n    '--scroll-button-icon-color':'#0E1311',\n    '--scroll-button-icon-size':'24px',\n    '--scroll-button-bg-color':'transparent',\n    '--scroll-button-border-width':'0px',\n    '--scroll-button-border-color':'rgba(0,0,0,0.1)',\n    '--scroll-button-border-radius':'60px',\n    '--scroll-button-shadow-size':'0px',\n    '--scroll-button-shadow-color':'rgba(0,0,0,0.1)',\n    '--scroll-button-horizontal-position':'0px',\n    '--scroll-button-vertical-position':'0px',\n    '--badge-icon-color':'#173f72',\n    '--badge-icon-font-size':'15px',\n    '--badge-text-color':'#0E1311',\n    '--badge-text-font-size':'inherit',\n    '--badge-text-letter-spacing':'inherit',\n    '--badge-text-transform':'inherit',\n    '--author-font-size':'inherit',\n    '--author-font-weight':'inherit',\n    '--author-text-transform':'inherit',\n    '--photo-video-thumbnail-size':'60px',\n    '--photo-video-thumbnail-border-radius':'0px',\n    '--popup-backdrop-color':'rgba(0,0,0,0.75)',\n    '--popup-color':'#ffffff',\n    '--popup-star-color':'inherit',\n    '--popup-disabled-star-color':'inherit',\n    '--popup-heading-text-color':'inherit',\n    '--popup-body-text-color':'inherit',\n    '--popup-badge-icon-color':'inherit',\n    '--popup-badge-icon-font-size':'19px',\n    '--popup-badge-text-color':'inherit',\n    '--popup-badge-text-font-size':'14px',\n    '--popup-border-width':'0px',\n    '--popup-border-color':'rgba(0,0,0,0.1)',\n    '--popup-border-radius':'0px',\n    '--popup-shadow-size':'0px',\n    '--popup-shadow-color':'rgba(0,0,0,0.1)',\n    '--popup-icon-color':'#0E1311',\n    '--tooltip-bg-color':'#0E1311',\n    '--tooltip-text-color':'#ffffff',\n  },\n});\n<\/script>",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "rich_text_DihEPc": {
+      "type": "rich-text",
+      "settings": {
+        "title": "Meet our bestsellers",
+        "content": "",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "featured_collections_bceFKL": {
+      "type": "featured-collections",
+      "name": "Featured collections",
+      "settings": {
+        "collection_list": [
+          "best-sellers",
+          "womenshealth",
+          "gut-health-1",
+          "probiotics",
+          "multivitamins"
+        ],
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 16,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0
+      }
+    },
+    "product_features_6DGerV": {
+      "type": "product-features",
+      "name": "Product features",
+      "settings": {
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 16,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background_color": "#f9fafb"
+      }
+    },
+    "clean_zero_nasties_F8qpmM": {
+      "type": "clean-zero-nasties",
+      "blocks": {
+        "icon_QQ4zjq": {
+          "type": "icon",
+          "settings": {
+            "title": ""
+          }
+        }
+      },
+      "block_order": [
+        "icon_QQ4zjq"
+      ],
+      "disabled": true,
+      "name": "Clean \/ Zero Nasties",
+      "settings": {
+        "cz_metaobject": "",
+        "heading": "",
+        "subheading": "",
+        "font_size_desktop": 40,
+        "font_size_mobile": 35,
+        "mar_top": 0,
+        "mar_bottom": 0,
+        "pad_top": 0,
+        "pad_bottom": 0
+      }
+    },
+    "quick_links_zxkFqU": {
+      "type": "quick-links",
+      "blocks": {
+        "link_bFAm3K": {
+          "type": "link",
+          "settings": {
+            "title": "Scientifically proven supplements",
+            "description": "Made in the UK and formulated by nutritionists, our supplements contain uniquely comprehensive formulas of the most bioavailable nutrients and botanicals for optimal health, with clinically studied and tested ingredients and zero additives.",
+            "text_color": "#1d1d1b",
+            "button": "Our story",
+            "link": "shopify:\/\/pages\/our-story",
+            "button_color": "#173f72",
+            "button_text_color": "#ffffff",
+            "background_type": "color",
+            "background": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "link_bFAm3K"
+      ],
+      "name": "Quick links",
+      "settings": {
+        "shape": "rectangle",
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 16,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 16
+      }
+    },
+    "media_logos_c9UDXU": {
+      "type": "media-logos",
+      "blocks": {
+        "logo_iR6kaL": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/the_standard_media_logos_81d8b3e9-8cc0-40b9-8bcb-4b5ed8c694af.png",
+            "content": "\"Dr Vegan in my opinion is one of the best brands around.\""
+          }
+        },
+        "logo_kymUPx": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/stylist_media_logos.png",
+            "content": "\"DR.VEGAN are progressive and nutritionally astounding.\""
+          }
+        },
+        "logo_687ekQ": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/the_gaurdian_media_logos.png",
+            "content": "\"DR.VEGAN is pioneering sustainable wellness, providing the quality you deserve.\""
+          }
+        },
+        "logo_z9T9DF": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/mail_online_media_logos.png",
+            "content": "\"Only the best quality ingredients being used.\""
+          }
+        }
+      },
+      "block_order": [
+        "logo_iR6kaL",
+        "logo_kymUPx",
+        "logo_687ekQ",
+        "logo_z9T9DF"
+      ],
+      "settings": {
+        "title": "",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 48,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 64,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background_color": "#ffffff"
+      }
+    },
+    "experts_recommendations_VxgnaY": {
+      "type": "experts-recommendations",
+      "blocks": {
+        "slide_BdyQrw": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/sarah.png",
+            "comment": "As I’ve gotten older, I’ve noticed my bones just aren’t as strong as they used to be. That's why I love OsteoFriend® paired with Protein & Creatine Superblend. You can feel good knowing you’re giving your body the support it needs from the inside out.",
+            "name": "Sarah Parish",
+            "position": ""
+          }
+        },
+        "slide_JD4dAQ": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/james_before_after.jpg",
+            "comment": "I was a bit sceptical at the start, but after 3 months, I really noticed an improvement in thickness and general appearance. Have been taking it for well over a year now and would definitely recommend!",
+            "name": "James",
+            "position": ""
+          }
+        },
+        "recommendation_GxkdUj": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "image": "shopify:\/\/shop_images\/hair_saviour_before___after_square.jpg",
+            "comment": "I've only been taking it for 5 weeks and I can see a difference already! My hair is in much better condition, my nails have grown, my eyebrows have grown as have my eyelashes. I am so impressed.",
+            "name": "Lisa",
+            "position": ""
+          }
+        },
+        "recommendation_fA4TpM": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "image": "shopify:\/\/shop_images\/customer_omega.jpg",
+            "comment": "DR.VEGAN Omega 3 is the best, it's great for my brain health and keeping my joints nice and healthy.",
+            "name": "George Gregan",
+            "position": ""
+          }
+        },
+        "slide_XLdbmQ": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/george.jpg",
+            "comment": "I take Men’s ProMulti and I feel really good on it. One of the key pieces is gut health; you notice that you're feeling better, not feeling bloated, and I notice it when I don't take it.",
+            "name": "George Gregan",
+            "position": ""
+          }
+        },
+        "recommendation_DXVDwq": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "image": "shopify:\/\/shop_images\/customer_menofriend.jpg",
+            "comment": "I've been taking DR.VEGAN MenoFriend for a year now and I can honestly say it has made a huge difference.",
+            "name": "Alison",
+            "position": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_BdyQrw",
+        "slide_JD4dAQ",
+        "recommendation_GxkdUj",
+        "recommendation_fA4TpM",
+        "slide_XLdbmQ",
+        "recommendation_DXVDwq"
+      ],
+      "settings": {
+        "title": "Join over 170,000 customers who see and feel the difference",
+        "text_alignment": "text-center",
+        "desktop_padding_top": 24,
+        "desktop_padding_bottom": 24,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 16,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "product_call_to_action_b8QKRj": {
+      "type": "product-call-to-action",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/page_blocks_virtual_nutritionist.jpg",
+        "image_mobile": "shopify:\/\/shop_images\/page_blocks_mobile_virtual_nutritionist.jpg",
+        "title": "Tired of confusing health advice?",
+        "description": "Let our Virtual Nutritionist simplify it.",
+        "button": "Try now",
+        "link": "https:\/\/drvegan.com\/pages\/cf",
+        "text_alignment": "right",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 56,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "text_color": "#173f72",
+        "button_color": "#ffffff",
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "text_color_mobile": "#173f72",
+        "button_color_mobile": "#ffffff"
+      }
+    },
+    "media_logos_Ra8LpA": {
+      "type": "media-logos",
+      "blocks": {
+        "logo_ykmyxw": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/vegan_choice_award.png",
+            "content": ""
+          }
+        },
+        "logo_ewC7nT": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/janey_awards.png",
+            "content": ""
+          }
+        },
+        "logo_jeUfcU": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/wellness_from_within_awards.png",
+            "content": ""
+          }
+        },
+        "logo_c8f7nj": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/nourish_awards.png",
+            "content": ""
+          }
+        }
+      },
+      "block_order": [
+        "logo_ykmyxw",
+        "logo_ewC7nT",
+        "logo_jeUfcU",
+        "logo_c8f7nj"
+      ],
+      "settings": {
+        "title": "Award-winning supplements developed by practitioners",
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 48,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background_color": "#ffffff"
+      }
+    },
+    "incentives_Uw7bdJ": {
+      "type": "incentives",
+      "blocks": {
+        "block_mcitXF": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/cancel_anytime.png",
+            "title": "Cancel at any time",
+            "content": ""
+          }
+        },
+        "block_hp6xka": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/change_delivery.png",
+            "title": "Change the delivery frequency",
+            "content": ""
+          }
+        },
+        "block_cMGMLc": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/pause_subscription.png",
+            "title": "Delay or pause at any time",
+            "content": ""
+          }
+        }
+      },
+      "block_order": [
+        "block_mcitXF",
+        "block_hp6xka",
+        "block_cMGMLc"
+      ],
+      "settings": {
+        "title": "Consistency is key, subscribe and save more",
+        "content": "\"Subscription service is really impressive with good communication and deliveries always being on time, with a little extra time usually so you never run out.\" - David",
+        "button": "Learn more",
+        "link": "shopify:\/\/pages\/dr-vegan-subscriptions",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_margin_top": 16,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#f9fafc"
+      }
+    },
+    "quick_links_JDrFrd": {
+      "type": "quick-links",
+      "blocks": {
+        "link_heQdqg": {
+          "type": "link",
+          "settings": {
+            "title": "Menopause Hub",
+            "description": "Tips and expert advice to support you through the menopause.",
+            "text_color": "#173f72",
+            "button": "Discover now",
+            "link": "shopify:\/\/pages\/menopause-hub",
+            "button_color": "#173f72",
+            "button_text_color": "#ffffff",
+            "background_type": "color",
+            "background": "#f7faff"
+          }
+        },
+        "link_yBezDC": {
+          "type": "link",
+          "settings": {
+            "title": "Gut Hub",
+            "description": "Tips and expert advice to support your gut health.",
+            "text_color": "#173f72",
+            "button": "Discover now",
+            "link": "shopify:\/\/pages\/gut-punch",
+            "button_color": "#173f72",
+            "button_text_color": "#ffffff",
+            "background_type": "color",
+            "background": "#f7faff"
+          }
+        }
+      },
+      "block_order": [
+        "link_heQdqg",
+        "link_yBezDC"
+      ],
+      "settings": {
+        "shape": "rectangle",
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 16,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 16
+      }
+    },
+    "product_call_to_action_LPfLfe": {
+      "type": "product-call-to-action",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/homepage_banner_desktop_dprac_9c176e96-fbdd-4904-8851-83adce57d6f5.jpg",
+        "image_mobile": "shopify:\/\/shop_images\/homepage_banner_mobile_prac_ee18558b-dc54-4a5d-9bdd-a5c92f722597.jpg",
+        "title": "DR.VEGAN® for Professionals",
+        "description": "<b>A space dedicated to help professionals learn, assist in clinics, and provide practical help and support with clients from a diverse range of backgrounds.<\/b>",
+        "button": "Explore now",
+        "link": "https:\/\/professionals.drvegan.com\/",
+        "text_alignment": "right",
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 16,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "text_color": "#ffffff",
+        "button_color": "#ffffff",
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "text_color_mobile": "#ffffff",
+        "button_color_mobile": "#ffffff"
+      }
+    },
+    "image_with_text_d7FfrT": {
+      "type": "image-with-text",
+      "settings": {
+        "order": "text-first",
+        "image": "shopify:\/\/shop_images\/RAF_ac67e57c-5239-4382-9379-a03a847cc125.jpg",
+        "title": "Refer a friend & earn",
+        "description": "<p>Send your friends a £10 off code to use on their first purchase with us. We'll give you a £10 credit to your account for every new friend you introduce to us!<\/p>",
+        "button": "Learn more",
+        "link": "shopify:\/\/pages\/refer-a-friend",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_padding_left": 16,
+        "desktop_padding_right": 16,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "text": "#000000",
+        "background": "rgba(0,0,0,0)",
+        "accent": "#008d9d"
+      }
+    },
+    "product_call_to_action_JbmLjF": {
+      "type": "product-call-to-action",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/page_blocks_sustainability_new_aug_24.jpg",
+        "image_mobile": "shopify:\/\/shop_images\/page_blocks_mobile_sustainablity_aug_24.jpg",
+        "title": "Make a difference",
+        "description": "<strong>\"Sustainable packaging too which is important as most places use too much plastic!\"<\/strong><p> - Jakob, DR.VEGAN® customer.<\/p><p>\n<br>It's easy to make the right choice and help protect our planet. Our customers have already helped save over 20 tonnes of plastic waste.<\/p>",
+        "button": "",
+        "link": "",
+        "text_alignment": "right",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 8,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "text_color": "#ffffff",
+        "button_color": "#ffffff",
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "text_color_mobile": "#ffffff",
+        "button_color_mobile": "#ffffff"
+      }
+    },
+    "image_with_text_qdX7Bm": {
+      "type": "image-with-text",
+      "settings": {
+        "order": "text-first",
+        "image": "shopify:\/\/shop_images\/hlc_47f5f66f-6768-4a17-bbbd-92784f3fa730.jpg",
+        "title": "Healthy Living Community",
+        "description": "<p>Join our Healthy Living Community for free tips from leading nutritionists, Q&As, competitions, recipes and more!<\/p>",
+        "button": "Join Now",
+        "link": "https:\/\/www.facebook.com\/groups\/drvegan",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 48,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_padding_left": 16,
+        "desktop_padding_right": 16,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "text": "",
+        "background": "",
+        "accent": "#008d9d"
+      }
+    },
+    "rich_text_LyheGC": {
+      "type": "rich-text",
+      "settings": {
+        "title": "Uncompromising quality",
+        "content": "<p>Formulated by expert nutritionists, our supplements are made in the U.K. by specialist manufacturers certified by BRCGS, GMP, and US FDA. DR.VEGAN® is a member of the HFMA (Health Food Manufacturers Association) and Vegan Society, and selected formulas are certified by Informed Sport for use by professional athletes.<\/p>",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "media_logos_CNT4zB": {
+      "type": "media-logos",
+      "blocks": {
+        "logo_FDGBkF": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/VEGAN_LOGO.png",
+            "content": ""
+          }
+        },
+        "logo_rEEDze": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/GMP_LOGO.png",
+            "content": ""
+          }
+        },
+        "logo_iKPjNB": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/HFMA_Member_Crest_no_background.png",
+            "content": ""
+          }
+        }
+      },
+      "block_order": [
+        "logo_FDGBkF",
+        "logo_rEEDze",
+        "logo_iKPjNB"
+      ],
+      "settings": {
+        "title": "",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 48,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 40,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 48,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background_color": "#ffffff"
+      }
+    },
+    "custom_html_6CmTep": {
+      "type": "custom-html",
+      "disabled": true,
+      "name": "Custom HTML",
+      "settings": {
+        "custom_html": "<!-- Reviews Container -->\n<div class=\"reviews-container\">\n  <div id=\"reviewsio-carousel-widget\"><\/div>\n<\/div>\n\n<!-- Include Reviews.io scripts and styles -->\n<script src=\"https:\/\/widget.reviews.io\/carousel-inline-iframeless\/dist.js?_t=2025091707\"><\/script>\n<link rel=\"stylesheet\" href=\"https:\/\/assets.reviews.io\/css\/widgets\/carousel-widget.css?_t=2025091707\">\n<link rel=\"stylesheet\" href=\"https:\/\/assets.reviews.io\/iconfont\/reviewsio-icons\/style.css?_t=2025091707\">\n<div id=\"reviewsio-carousel-widget\"><\/div>\n<script src=\"https:\/\/widget.reviews.io\/carousel-inline-iframeless\/dist.js?_t=2025091707\"><\/script>\n<link rel=\"stylesheet\" href=\"https:\/\/assets.reviews.io\/css\/widgets\/carousel-widget.css?_t=2025091707\">\n<link rel=\"stylesheet\" href=\"https:\/\/assets.reviews.io\/iconfont\/reviewsio-icons\/style.css?_t=2025091707\">\n<div id=\"reviewsio-carousel-widget\"><\/div>\n<script>\n\nnew carouselInlineWidget('reviewsio-carousel-widget',{\n      \/*Your REVIEWS.io account ID:*\/\n      store: 'www.drvegan.com',\n      sku: '',\n      lang: 'en',\n      carousel_type: 'default',\n      styles_carousel: 'CarouselWidget--sideHeader',\n\n      \/*Widget settings:*\/\n      options:{\n        general:{\n          \/*What reviews should the widget display? Available options: company, product, third_party. You can choose one type or multiple separated by comma.*\/\n          review_type: 'company',\n          \/*Minimum number of reviews required for widget to be displayed*\/\n          min_reviews: '1',\n          \/*Maximum number of reviews to include in the carousel widget.*\/\n          max_reviews: '20',\n          address_format: 'CITY, COUNTRY',\n          \/*Carousel auto-scrolling speed. 3000 = 3 seconds. If you want to disable auto-scroll, set this value to false.*\/\n          enable_auto_scroll: 10000,\n        },\n        header:{\n          \/*Show overall rating stars*\/\n          enable_overall_stars: true,\n          rating_decimal_places: 2,\n        },\n        reviews: {\n          \/*Show customer name*\/\n          enable_customer_name: true,\n          \/*Show customer location*\/\n          enable_customer_location: true,\n          \/*Show \"verified review\" badge*\/\n          enable_verified_badge: true,\n          \/*Show \"verified subscriber\" badge*\/\n          enable_subscriber_badge: true,\n          \/*Show \"I recommend this product\" badge (Only for product reviews)*\/\n          enable_recommends_badge: true,\n          \/*Show photos attached to reviews*\/\n          enable_photos: false,\n          \/*Show videos attached to reviews*\/\n          enable_videos: true,\n          \/*Show when review was written*\/\n          enable_review_date: true,\n          \/*Hide reviews written by the same customer (This may occur when customer reviews multiple products)*\/\n          disable_same_customer: true,\n          \/*Minimum star rating*\/\n          min_review_percent: 4,\n          \/*Show 3rd party review source*\/\n          third_party_source: true,\n          \/*Hide reviews without comments (still shows if review has a photo)*\/\n          hide_empty_reviews: true,\n          \/*Show product name*\/\n          enable_product_name: true,\n          \/*Show only reviews which have specific tags (multiple semicolon separated tags allowed i.e tag1;tag2)*\/\n          tags: \"\",\n          \/*Show branch, only one input*\/\n          branch: \"\",\n          enable_branch_name: false,\n        },\n        popups: {\n          \/*Make review items clickable (When they are clicked, a popup appears with more information about a customer and review)*\/\n          enable_review_popups:  true,\n          \/*Show \"was this review helpful\" buttons*\/\n          enable_helpful_buttons: true,\n          \/*Show how many times review was upvoted as helpful*\/\n          enable_helpful_count: true,\n          \/*Show share buttons*\/\n          enable_share_buttons: true,\n        },\n    },\n    translations: {\n      verified_customer:  \"Verified Customer\",\n    },\n    styles:{\n      \/*Base font size is a reference size for all text elements. When base value gets changed, all TextHeading and TexBody elements get proportionally adjusted.*\/\n      '--base-font-size': '16px',\n      '--base-maxwidth':'100%',\n\n      \/*Logo styles:*\/\n      '--reviewsio-logo-style':'var(--logo-normal)',\n\n      \/*Star styles:*\/\n      '--common-star-color':'#173f72',\n      '--common-star-disabled-color':' rgba(0,0,0,0.25)',\n      '--medium-star-size':' 22px',\n      '--small-star-size':'19px', \/*Modal*\/\n      '--x-small-star-size':'16px',\n      '--x-small-star-display':'inline-flex',\n\n      \/*Header styles:*\/\n      '--header-order':'1',\n      '--header-width':'160px',\n      '--header-bg-start-color':'transparent',\n      '--header-bg-end-color':'transparent',\n      '--header-gradient-direction':'135deg',\n      '--header-padding':'0.5em',\n      '--header-border-width':'0px',\n      '--header-border-color':'rgba(0,0,0,0.1)',\n      '--header-border-radius':'0px',\n      '--header-shadow-size':'0px',\n      '--header-shadow-color':'rgba(0, 0, 0, 0.1)',\n\n      \/*Header content styles:*\/\n      '--header-star-color':'inherit',\n      '--header-disabled-star-color':'inherit',\n      '--header-heading-text-color':'inherit',\n      '--header-heading-font-size':'inherit',\n      '--header-heading-font-weight':'inherit',\n      '--header-heading-line-height':'inherit',\n      '--header-heading-text-transform':'inherit',\n      '--header-subheading-text-color':'inherit',\n      '--header-subheading-font-size':'inherit',\n      '--header-subheading-font-weight':'inherit',\n      '--header-subheading-line-height':'inherit',\n      '--header-subheading-text-transform':'inherit',\n\n      \/*Review item styles:*\/\n      '--item-maximum-columns':'5',\/*Must be 3 or larger*\/\n      '--item-background-start-color':'transparent',\n      '--item-background-end-color':'transparent',\n      '--item-gradient-direction':'135deg',\n      '--item-padding':'0.5em',\n      '--item-border-width':'0px',\n      '--item-border-color':'rgba(0,0,0,0.1)',\n      '--item-border-radius':'0px',\n      '--item-shadow-size':'0px',\n      '--item-shadow-color':'rgba(0,0,0,0.1)',\n\n      \/*Heading styles:*\/\n      '--heading-text-color':' #0E1311',\n      '--heading-text-font-weight':' 600',\n      '--heading-text-font-family':' inherit',\n      '--heading-text-line-height':' 1.4',\n      '--heading-text-letter-spacing':'0',\n      '--heading-text-transform':'none',\n\n      \/*Body text styles:*\/\n      '--body-text-color':' #0E1311',\n      '--body-text-font-weight':'400',\n      '--body-text-font-family':' inherit',\n      '--body-text-line-height':' 1.4',\n      '--body-text-letter-spacing':'0',\n      '--body-text-transform':'none',\n\n      \/*Scroll button styles:*\/\n      '--scroll-button-icon-color':'#0E1311',\n      '--scroll-button-icon-size':'24px',\n      '--scroll-button-bg-color':'transparent',\n\n      '--scroll-button-border-width':'0px',\n      '--scroll-button-border-color':'rgba(0,0,0,0.1)',\n\n      '--scroll-button-border-radius':'60px',\n      '--scroll-button-shadow-size':'0px',\n      '--scroll-button-shadow-color':'rgba(0,0,0,0.1)',\n      '--scroll-button-horizontal-position':'0px',\n      '--scroll-button-vertical-position':'0px',\n\n      \/*Badge styles:*\/\n      '--badge-icon-color':'#173F72',\n      '--badge-icon-font-size':'15px',\n      '--badge-text-color':'#0E1311',\n      '--badge-text-font-size':'inherit',\n      '--badge-text-letter-spacing':'inherit',\n      '--badge-text-transform':'inherit',\n\n      \/*Author styles:*\/\n      '--author-font-size':'inherit',\n      '--author-font-weight':'inherit',\n      '--author-text-transform':'inherit',\n\n      \/*Product photo or review photo styles:*\/\n      '--photo-video-thumbnail-size':'60px',\n      '--photo-video-thumbnail-border-radius':'0px',\n\n      \/*Popup styles:*\/\n      '--popup-backdrop-color':'rgba(0,0,0,0.75)',\n      '--popup-color':'#ffffff',\n      '--popup-star-color':'inherit',\n      '--popup-disabled-star-color':'inherit',\n      '--popup-heading-text-color':'inherit',\n      '--popup-body-text-color':'inherit',\n      '--popup-badge-icon-color':'inherit',\n      '--popup-badge-icon-font-size':'19px',\n      '--popup-badge-text-color':'inherit',\n      '--popup-badge-text-font-size':'14px',\n      '--popup-border-width':'0px',\n      '--popup-border-color':'rgba(0,0,0,0.1)',\n      '--popup-border-radius':'0px',\n      '--popup-shadow-size':'0px',\n      '--popup-shadow-color':'rgba(0,0,0,0.1)',\n      '--popup-icon-color':'#0E1311',\n\n      \/*Tooltip styles:*\/\n      '--tooltip-bg-color':'#0E1311',\n      '--tooltip-text-color':'#ffffff',\n    },\n});\n\n<\/script>\n\n\n\n<!-- Container Styling -->\n<style>\n  \/* Desktop *\/\n  .reviews-container {\n    max-width: 1280px;\n    margin: 0 auto;\n    padding: 0 40px;\n    box-sizing: border-box;\n  }\n\n  \/* Mobile *\/\n  @media (max-width: 768px) {\n    .reviews-container {\n      padding: 0 16px;\n    }\n  }\n<\/style>",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 16,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 16,
+        "background": "#ffffff"
+      }
+    },
+    "175672863853d85378": {
+      "type": "apps",
+      "settings": {}
+    }
+  },
+  "order": [
+    "hero_slider_h7xVnH",
+    "1761069620f865994b",
+    "17635443384ac41787",
+    "172494226395d68945",
+    "incentives_36xYkC",
+    "custom_liquid_6nMc66",
+    "rich_text_DihEPc",
+    "featured_collections_bceFKL",
+    "product_features_6DGerV",
+    "clean_zero_nasties_F8qpmM",
+    "quick_links_zxkFqU",
+    "media_logos_c9UDXU",
+    "experts_recommendations_VxgnaY",
+    "product_call_to_action_b8QKRj",
+    "media_logos_Ra8LpA",
+    "incentives_Uw7bdJ",
+    "quick_links_JDrFrd",
+    "product_call_to_action_LPfLfe",
+    "image_with_text_d7FfrT",
+    "product_call_to_action_JbmLjF",
+    "image_with_text_qdX7Bm",
+    "rich_text_LyheGC",
+    "media_logos_CNT4zB",
+    "custom_html_6CmTep",
+    "175672863853d85378"
+  ]
+}

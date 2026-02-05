@@ -1,0 +1,633 @@
+{
+  "sections": {
+    "1736510453eed2be89": {
+      "type": "apps",
+      "settings": {}
+    },
+    "template": {
+      "type": "template-product",
+      "blocks": {
+        "title_PDK4mi": {
+          "type": "title",
+          "settings": {
+            "show_dosage": true
+          }
+        },
+        "prescription_hg6CDr": {
+          "type": "prescription",
+          "settings": {}
+        },
+        "rating": {
+          "type": "rating",
+          "disabled": true,
+          "settings": {}
+        },
+        "custom_html_h76qEt": {
+          "type": "custom-html",
+          "settings": {
+            "html": "<!-- TrustBox widget - Product Mini MultiSource -->\n<div class=\"trustpilot-widget\" data-locale=\"en-GB\" data-template-id=\"577258fb31f02306e4e3aaf9\" data-businessunit-id=\"5eac057295915b000184274f\" data-style-height=\"24px\" data-style-width=\"100%\" data-sku=\"Meno-Friend-0012\" data-no-reviews=\"hide\" data-scroll-to-list=\"true\" data-style-alignment=\"left\">\n  <a href=\"https:\/\/uk.trustpilot.com\/review\/drvegan.com\" target=\"_blank\" rel=\"noopener\">Trustpilot<\/a>\n<\/div>\n<!-- End TrustBox widget -->"
+          }
+        },
+        "custom_html_dgrpfX": {
+          "type": "custom-html",
+          "settings": {
+            "html": "\"Can't believe these actually work for me, I will definitely be doing the repeat.\" - Caroline"
+          }
+        },
+        "custom_liquid_4nDeXB": {
+          "type": "custom-liquid",
+          "settings": {
+            "liquid": "<div data-id=\"{{ product.id }}\" class=\"wn_ecomm_embed_pdp_{{ product.id }} wn_ecomm_snippet pdp\"><\/div>"
+          }
+        },
+        "benefits_ex6eBL": {
+          "type": "benefits",
+          "settings": {}
+        },
+        "description_iEbFzB": {
+          "type": "description",
+          "settings": {}
+        },
+        "highlights_wefrfn": {
+          "type": "highlights",
+          "settings": {}
+        },
+        "product_form_EQgwGz": {
+          "type": "product-form",
+          "settings": {
+            "bundles_button_text": "I'm in a bundle! Upgrade now to start saving"
+          }
+        },
+        "subscription_benefits_ixCnXB": {
+          "type": "subscription-benefits",
+          "disabled": true,
+          "settings": {
+            "heading": "Benefits of subscribing",
+            "image_1": "shopify:\/\/shop_images\/change_delivery.png",
+            "title_1": "Change the delivery frequency",
+            "image_2": "shopify:\/\/shop_images\/pause_subscription.png",
+            "title_2": "Delay or pause at any time",
+            "image_3": "shopify:\/\/shop_images\/cancel_anytime.png",
+            "title_3": "Cancel at any time"
+          }
+        },
+        "custom_html_XftRhb": {
+          "type": "custom-html",
+          "settings": {
+            "html": "✅ Trusted by over 50,000 women • ✅ 100% vegan"
+          }
+        },
+        "tabs_twxJmB": {
+          "type": "tabs",
+          "settings": {}
+        },
+        "modal_WbQqbT": {
+          "type": "modal",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "title_PDK4mi",
+        "prescription_hg6CDr",
+        "rating",
+        "custom_html_h76qEt",
+        "custom_html_dgrpfX",
+        "custom_liquid_4nDeXB",
+        "benefits_ex6eBL",
+        "description_iEbFzB",
+        "highlights_wefrfn",
+        "product_form_EQgwGz",
+        "subscription_benefits_ixCnXB",
+        "custom_html_XftRhb",
+        "tabs_twxJmB",
+        "modal_WbQqbT"
+      ],
+      "settings": {
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 16
+      }
+    },
+    "product-features": {
+      "type": "product-features",
+      "settings": {
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 16,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background_color": "#ffffff"
+      }
+    },
+    "index_nutrient_amount_new_Cdwxd3": {
+      "type": "Index-nutrient-amount-new",
+      "settings": {
+        "bg-color": "#f9fafb"
+      }
+    },
+    "custom_html_gt3kL7": {
+      "type": "custom-html",
+      "settings": {
+        "custom_html": "<script type=\"text\/javascript\" src=\"https:\/\/testimonial.to\/js\/iframeResizer.min.js\"><\/script>\n<div style=\"display: flex; justify-content: center; align-items: center; height: 500px; width: 100%; margin: 0 auto;\">\n  <div style=\"padding-left: 20px; padding-right: 20px; width: 80%; max-width: 1280px;\">\n<iframe id=\"testimonialto-carousel-dr-vegan-tag-menofriend-light\" src=\"https:\/\/embed-v2.testimonial.to\/carousel\/all\/dr-vegan?theme=light&amp;autoplay=off&amp;showmore=off&amp;one-row=on&amp;same-height=off&amp;tag=menofriend&amp;arrowColor=9BA9B4&amp;column-scale=2.5\" frameborder=\"0\" scrolling=\"no\" width=\"100%\"><\/iframe>\n<script type=\"text\/javascript\">iFrameResize({log: false, checkOrigin: false}, '#testimonialto-carousel-dr-vegan-tag-menofriend-light');<\/script>\n<\/div>\n<\/div>",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 16,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 16,
+        "background": "#ffffff"
+      }
+    },
+    "reviews": {
+      "type": "product-reviews",
+      "disabled": true,
+      "settings": {
+        "title": "Read customer reviews",
+        "button": "Read all reviews",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 16,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 16,
+        "background": "#ffffff"
+      }
+    },
+    "custom_html_db39Jc": {
+      "type": "custom-html",
+      "disabled": true,
+      "settings": {
+        "custom_html": "<style>\n  .trustpilot-container {\n    padding-left: 70px;\n    padding-right: 70px;\n    margin: 0 auto;\n    max-width: 1280px;\n  }\n\n  @media (max-width: 768px) {\n    .trustpilot-container {\n      padding-left: 10px;\n      padding-right: 10px;\n    }\n  }\n<\/style>\n\n<div class=\"trustpilot-container\">\n<!-- TrustBox widget - Product Reviews Carousel -->\n<div class=\"trustpilot-widget\" data-locale=\"en-GB\" data-template-id=\"60f537b5b0f1639de1fe048c\" data-businessunit-id=\"5eac057295915b000184274f\" data-style-height=\"140px\" data-style-width=\"100%\" data-sku=\"Meno-Friend-0012\" data-review-languages=\"en\" data-no-reviews=\"hide\">\n  <a href=\"https:\/\/uk.trustpilot.com\/review\/drvegan.com\" target=\"_blank\" rel=\"noopener\">Trustpilot<\/a>\n<\/div>\n<!-- End TrustBox widget -->\n<\/div>",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 16,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 16,
+        "background": "#ffffff"
+      }
+    },
+    "custom_html_hVT3NR": {
+      "type": "custom-html",
+      "disabled": true,
+      "settings": {
+        "custom_html": "<style>\n  .svg-wrapper {\n    display: flex;\n    justify-content: center; \n    align-items: center; \n    height: 100%; \n  }\n\n  .svg-container {\n    width: 200px; \n    height: auto; \n  }\n\n  @media (max-width: 768px) { \n    .svg-container {\n      width: 250px; \n    }\n  }\n\n  @media (min-width: 769px) { \n    .svg-container {\n      width: 300px; \n    }\n  }\n<\/style>\n\n<div class=\"svg-wrapper\">\n  <a href=\"https:\/\/uk.trustpilot.com\/review\/drvegan.com\" target=\"_blank\" rel=\"noopener noreferrer\">\n    <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0358\/4501\/3642\/files\/tp.svg?v=1734465238\" class=\"svg-container\" alt=\"Trustpilot Review\">\n  <\/a>\n<\/div>",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 16,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 16,
+        "background": "#ffffff"
+      }
+    },
+    "research": {
+      "type": "product-research",
+      "settings": {
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32
+      }
+    },
+    "rich_text_GJ3iNF": {
+      "type": "rich-text",
+      "settings": {
+        "title": "Are you going through perimenopause?",
+        "content": "<p>We recommend <a href=\"https:\/\/drvegan.com\/products\/perimenofriend\" title=\"best perimenopause supplement\">PeriMenoFriend®<\/a>, to help regulate hormones during perimenopause.<\/p>",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "advantages": {
+      "type": "product-advantages",
+      "settings": {
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32
+      }
+    },
+    "media_logos_FmnerT": {
+      "type": "media-logos",
+      "blocks": {
+        "logo_DHMg4F": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/stylist_media_logos.png",
+            "content": "\"The women’s health range has taken the UK by storm.\""
+          }
+        },
+        "logo_6f9DMW": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/mirror_media_logos.png",
+            "content": "“I finally found a menopause supplement that helps with my hot flushes and brain fog.''"
+          }
+        },
+        "logo_AWDEXY": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/bella_media_logos.png",
+            "content": "\"Best supplements we've come across.\""
+          }
+        },
+        "logo_MwQ4ce": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/mail_online_media_logos.png",
+            "content": "\"Fairly priced — especially when considering the quality of the ingredients.\""
+          }
+        }
+      },
+      "block_order": [
+        "logo_DHMg4F",
+        "logo_6f9DMW",
+        "logo_AWDEXY",
+        "logo_MwQ4ce"
+      ],
+      "settings": {
+        "title": "",
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 48,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 40,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 64,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 48,
+        "background_color": "#f9fafb"
+      }
+    },
+    "faq": {
+      "type": "product-faq",
+      "blocks": {
+        "faq_8iJNmj": {
+          "type": "faq",
+          "repeater": "{{ product.metafields.product_metafields.faq.value }}",
+          "settings": {
+            "question": "{{ block.repeater.question.value }}",
+            "answer": "{{ block.repeater.answer | metafield_tag }}"
+          }
+        }
+      },
+      "block_order": [
+        "faq_8iJNmj"
+      ],
+      "settings": {
+        "title": "Questions? We have answers:"
+      }
+    },
+    "quick_links_KQwnec": {
+      "type": "quick-links",
+      "blocks": {
+        "link_7hKbNX": {
+          "type": "link",
+          "settings": {
+            "title": "Menopause Hub",
+            "description": "Tips and expert advice to support you through the menopause.",
+            "text_color": "#581e7a",
+            "button": "Discover now",
+            "link": "shopify:\/\/pages\/menopause-hub",
+            "button_color": "#581e7a",
+            "button_text_color": "#ffffff",
+            "background_type": "color",
+            "background": "#f7f2fc"
+          }
+        }
+      },
+      "block_order": [
+        "link_7hKbNX"
+      ],
+      "settings": {
+        "shape": "rectangle",
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 16,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 16
+      }
+    },
+    "ingredients-slider": {
+      "type": "content-slider",
+      "blocks": {
+        "slide_rHGGLJ": {
+          "type": "slide",
+          "repeater": "{{ product.metafields.product_metafields.ingredients_slider.value }}",
+          "settings": {
+            "image": "{{ block.repeater.image.value }}",
+            "title": "{{ block.repeater.title.value }}",
+            "description": "{{ block.repeater.description | metafield_tag }}",
+            "url": "{{ block.repeater.url.value }}"
+          }
+        }
+      },
+      "block_order": [
+        "slide_rHGGLJ"
+      ],
+      "settings": {
+        "title": "Effective ingredients",
+        "text_alignment": "text-center",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "background": "#ffffff"
+      }
+    },
+    "timeline": {
+      "type": "product-timeline",
+      "settings": {
+        "title": "What to look forward to",
+        "padding_top": 48,
+        "padding_bottom": 48
+      }
+    },
+    "incentives_y6JjWf": {
+      "type": "incentives",
+      "blocks": {
+        "block_DEm8B6": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/cancel_anytime.png",
+            "title": "Cancel at any time",
+            "content": "With no fee, all online in your account. No ties, no contracts."
+          }
+        },
+        "block_PeKPNW": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/change_delivery.png",
+            "title": "Change the delivery frequency",
+            "content": "Select a frequency that suits you, between 28-90 days."
+          }
+        },
+        "block_wzgTQN": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/pause_subscription.png",
+            "title": "Delay or pause at any time",
+            "content": "If you need to, we understand you may want a break."
+          }
+        }
+      },
+      "block_order": [
+        "block_DEm8B6",
+        "block_PeKPNW",
+        "block_wzgTQN"
+      ],
+      "settings": {
+        "title": "Subscribe and save 15%",
+        "content": "When you subscribe to any DR.VEGAN® supplement, you're in complete control.",
+        "button": "Learn more",
+        "link": "https:\/\/drvegan.com\/pages\/dr-vegan-subscriptions",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_margin_top": 16,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "rich_text_qCXbwz": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "content": "<p><em>*<\/em><a href=\"https:\/\/drvegan.com\/blogs\/articles\/8-severe-symptoms-of-menopause-what-are-the-worst-symptoms\" target=\"_blank\" title=\"https:\/\/drvegan.com\/blogs\/articles\/8-severe-symptoms-of-menopause-what-are-the-worst-symptoms\"><em>Based on a UK survey<\/em><\/a><em> conducted by DR.VEGAN® of 996 customers, nationally representative, during January 2024. Of 996 customers who had taken MenoFriend®, 735 said it was effective. All customer survey findings reflect our own efforts and have not been influenced or verified by any external organisations or third-party entities.<\/em><\/p>",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "product-upsells": {
+      "type": "product-upsells",
+      "settings": {
+        "title": "Frequently paired with...",
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16
+      }
+    },
+    "call-to-action-AshwSs": {
+      "type": "product-call-to-action",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/page_blocks_diet_profile_new_aug_24.jpg",
+        "image_mobile": "shopify:\/\/shop_images\/page_blocks_mobile_aug_24.jpg",
+        "title": "<br>NOT SURE WHAT YOUR DIET IS MISSING?",
+        "description": "Discover the nutrients your body needs and what it may be missing with our free Diet Profile.",
+        "button": "Create your free Diet Profile",
+        "link": "shopify:\/\/pages\/virtual-nutritionist",
+        "text_alignment": "left",
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 16,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "text_color": "#ffffff",
+        "button_color": "#ffffff",
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "text_color_mobile": "#ffffff",
+        "button_color_mobile": "#ffffff"
+      }
+    },
+    "call-to-action-8iJNmj": {
+      "type": "product-call-to-action",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/page_blocks_sustainability_new_aug_24.jpg",
+        "image_mobile": "shopify:\/\/shop_images\/page_blocks_mobile_sustainablity_aug_24.jpg",
+        "title": "PLANET POSITIVE",
+        "description": "<strong>\"Sustainable packaging too which is important as most places use too much plastic!\"<\/strong><p> - Jakob, DR.VEGAN® customer.<\/p><p>\n<br>It's easy to make the right choice and help protect our planet. Our customers have already helped save over 20 tonnes of plastic waste.<\/p>",
+        "button": "",
+        "link": "",
+        "text_alignment": "right",
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 16,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "text_color": "#ffffff",
+        "button_color": "#ffffff",
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "text_color_mobile": "#ffffff",
+        "button_color_mobile": "#ffffff"
+      }
+    },
+    "articles-slider": {
+      "type": "content-slider",
+      "blocks": {
+        "slide_fHnFTD": {
+          "type": "slide",
+          "repeater": "{{ product.metafields.product_metafields.articles_slider.value }}",
+          "settings": {
+            "image": "{{ block.repeater.image.value }}",
+            "title": "{{ block.repeater.title.value }}",
+            "description": "{{ block.repeater.description | metafield_tag }}",
+            "url": "{{ block.repeater.url.value }}"
+          }
+        }
+      },
+      "block_order": [
+        "slide_fHnFTD"
+      ],
+      "settings": {
+        "title": "Hear from our expert nutritionists",
+        "text_alignment": "text-center",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "background": "#ffffff"
+      }
+    },
+    "logo-clouds": {
+      "type": "logo-clouds",
+      "disabled": true,
+      "settings": {
+        "title": "As seen in..."
+      }
+    },
+    "rich_text_3ekikz": {
+      "type": "rich-text",
+      "settings": {
+        "title": "Read customer reviews",
+        "content": "",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "custom_html_VacJnz": {
+      "type": "custom-html",
+      "settings": {
+        "custom_html": "<style>\n  .trustpilot-container {\n    padding-left: 70px;\n    padding-right: 70px;\n    margin: 0 auto;\n    max-width: 1280px;\n  }\n\n  @media (max-width: 430px) {\n    .trustpilot-container {\n      padding-left: 40px;\n      padding-right: 40px;\n    }\n\n<\/style>\n\n<div class=\"trustpilot-container\">\n<!-- TrustBox widget - Product Reviews MultiSource SEO -->\n<div class=\"trustpilot-widget\" data-locale=\"en-GB\" data-template-id=\"5763bccae0a06d08e809ecbb\" data-businessunit-id=\"5eac057295915b000184274f\" data-style-height=\"700px\" data-style-width=\"100%\" data-sku=\"Meno-Friend-0012\" data-name=\"meno\" data-review-languages=\"en\" data-no-reviews=\"hide\" data-fullwidth=\"true\">\n  <a href=\"https:\/\/uk.trustpilot.com\/review\/drvegan.com\" target=\"_blank\" rel=\"noopener\">Trustpilot<\/a>\n<\/div>\n<!-- End TrustBox widget -->\n<\/div>",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 16,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 16,
+        "background": "#ffffff"
+      }
+    }
+  },
+  "order": [
+    "1736510453eed2be89",
+    "template",
+    "product-features",
+    "index_nutrient_amount_new_Cdwxd3",
+    "custom_html_gt3kL7",
+    "reviews",
+    "custom_html_db39Jc",
+    "custom_html_hVT3NR",
+    "research",
+    "rich_text_GJ3iNF",
+    "advantages",
+    "media_logos_FmnerT",
+    "faq",
+    "quick_links_KQwnec",
+    "ingredients-slider",
+    "timeline",
+    "incentives_y6JjWf",
+    "rich_text_qCXbwz",
+    "product-upsells",
+    "call-to-action-AshwSs",
+    "call-to-action-8iJNmj",
+    "articles-slider",
+    "logo-clouds",
+    "rich_text_3ekikz",
+    "custom_html_VacJnz"
+  ]
+}

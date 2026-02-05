@@ -1,0 +1,152 @@
+{% liquid
+  assign title = section.settings.title | replace: '®', '<sup>&reg;</sup>'
+  assign button = section.settings.button | replace: '®', '<sup>&reg;</sup>'
+  assign background_brightness = section.settings.background | color_brightness
+  assign testimonials = product.metafields.product_metafields.testimonials.value
+  assign rating_classes = 'size-4'
+  if background_brightness > 186
+    assign rating_classes = rating_classes | append: ' text-teal'
+  else
+    assign rating_classes = rating_classes | append: ' text-gray-300'
+  endif
+%}
+
+{% if testimonials != blank %}
+  {% paginate testimonials by 50 %}
+    <div
+      style="
+        --desktop-padding-top: {{ section.settings.desktop_padding_top }}px;
+        --desktop-padding-bottom: {{ section.settings.desktop_padding_bottom }}px;
+        --mobile-padding-top: {{ section.settings.mobile_padding_top }}px;
+        --mobile-padding-bottom: {{ section.settings.mobile_padding_bottom }}px;
+        --background-color: {{ section.settings.background }};
+      "
+      class="bg-[var(--background-color)] pb-[var(--mobile-padding-bottom)] pt-[var(--mobile-padding-top)] lg:pb-[var(--desktop-padding-bottom)] lg:pt-[var(--desktop-padding-top)] {% if background_brightness > 186 %}text-black{% else %}text-white{% endif %}"
+    >
+      <content-slider class="mx-auto block max-w-6xl space-y-6 px-4 sm:max-xl:px-6 2xl:max-w-7xl">
+        
+        <div class="relative">
+          <h2 class="text-left lg:text-center">{{ title }}</h2>
+
+          <!-- Arrows -->
+          <div class="absolute right-0 top-1/2 flex -translate-y-1/2 items-center gap-3 max-xl:right-4 reviews-slider">
+            <button aria-label="Previous slide" data-track-action="prev"
+              class="p-2 opacity-100 transition-all focus-visible:outline-none disabled:opacity-50">
+              {% render 'icon-chevron-left', classes: 'size-6 pointer-events-none text-gray-700' %}
+            </button>
+
+            <button aria-label="Next slide" data-track-action="next"
+              class="p-2 opacity-100 transition-all focus-visible:outline-none disabled:opacity-50">
+              {% render 'icon-chevron-right', classes: 'size-6 pointer-events-none text-gray-700' %}
+            </button>
+          </div>
+        </div>
+
+        <!-- Slider Track -->
+        <div data-track
+          class="scrollbar-hidden mx-auto grid max-w-6xl snap-x snap-mandatory auto-cols-[minmax(calc(100%_-_1rem),_1fr)] 
+          grid-flow-col gap-4 overflow-x-scroll max-xl:scroll-ps-6 max-xl:px-6 max-md:scroll-ps-4 max-md:px-4
+          sm:auto-cols-[minmax(calc((100%_-_1rem)/2),_1fr)]
+          lg:max-xl:auto-cols-[minmax(calc((100%_-_2rem)/3),_1fr)]
+          xl:auto-cols-[minmax(calc((100%_-_3rem)/4),_1fr)]">
+
+          {% for testimonial in testimonials %}
+            {% assign stars = testimonial.rating | times: 1.0 %}
+
+            <!-- Slide Start -->
+            <blockquote class="snap-start flex flex-col items-center gap-3 text-center sm:max-w-[26rem]">
+              {% render 'icon-blockquote', classes: 'flex-shrink-0 text-gray-300 size-4 mx-auto' %}
+              
+              <p class="text-balance font-light">{{ testimonial.description }}</p>
+
+              {% render 'rating', stars: stars, classes: rating_classes %}
+
+              <cite class="block text-sm font-medium not-italic {% if background_brightness > 186 %}text-gray-700{% else %}text-gray-300{% endif %}">
+                {{ testimonial.author }}
+              </cite>
+            </blockquote>
+            <!-- Slide End -->
+
+          {% endfor %}
+        </div>
+      </content-slider>
+    </div>
+  {% endpaginate %}
+{% endif %}
+
+
+{% schema %}
+{
+  "name": "Product Reviews",
+  "tag": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "What our customers say"
+    },
+    {
+      "type": "text",
+      "id": "button",
+      "label": "Button"
+    },
+    {
+      "type": "header",
+      "content": "Styling"
+    },
+    {
+      "type": "range",
+      "id": "desktop_padding_top",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Desktop padding top",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "desktop_padding_bottom",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Desktop padding bottom",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_top",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Mobile padding top",
+      "default": 32
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_bottom",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Mobile padding bottom",
+      "default": 32
+    },
+    {
+      "type": "color",
+      "id": "background",
+      "label": "Background",
+      "default": "#ffffff"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product Reviews",
+      "settings": {}
+    }
+  ]
+}
+{% endschema %}

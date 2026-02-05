@@ -1,0 +1,130 @@
+<div class="gut-works-wrapper">
+  <div class="page-width">
+    <div class="gut-works-inner-wrapper">
+      
+      <!-- Left Block -->
+      <div class="gut-works-left-block">
+        <div class="gut-works-image">
+          {% if section.settings.desktop-image != blank %}
+          <div class="gut-works-desktop-image">
+            <img class="gut-works-desktop-img" src="{{ section.settings.desktop-image | img_url: 'master' }}" alt="Gut Works Desktop Image">
+          </div>
+          {% endif %}
+          
+          {% if section.settings.mobile-image != blank %}
+          <div class="gut-works-mobile-image">
+            <img class="gut-works-mobile-img" src="{{ section.settings.mobile-image | img_url: 'master' }}" alt="Gut Works Mobile Image">
+          </div>
+          {% endif %}
+        </div>
+      </div>
+      
+      <!-- Right Block -->
+      <div class="gut-works-right-block">
+        <div class="gut-works-content-wrapper">
+          <div class="gut-works-heading">
+            <h2>Gut Works for Complete Gut Health</h2>
+            <p class="gut-works-subheading">50bn CFU | 6 scientifically studied strains</p>
+          </div>
+          <div class="gut-works-description">
+            <p>Gut Works is the award-winning supplement for complete gut-health, providing the most effective support for a healthy gut microbiome. Gut Works includes 6 scientifically studied probiotic strains and prebiotics, with 50bn CFU.</p>
+          </div>
+          <div class="gut-works-item-list">
+            <div class="gut-works-item">
+              <p>Lactobacillus Acidophilus</p>
+            </div>
+            <div class="gut-works-item">
+              <p>Lactobacillus Rhamnosus</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Shop Button -->
+      <div class="gut-works-shop-button">
+        <a href="#" class="gut-works-button">Shop Now</a>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+{% schema %}
+{
+  "name": "Gut Works",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "desktop-image",
+      "label": "Desktop Image"
+    },
+    {
+      "type": "image_picker",
+      "id": "mobile-image",
+      "label": "Mobile Image"
+    },
+    {
+      "type": "text",
+      "id": "heading-text",
+      "label": "Heading"
+    },
+    {
+      "type": "text",
+      "id": "sub-heading",
+      "label": "Sub heading"
+    },
+    {
+      "type": "richtext",
+      "id": "description-text",
+      "label": "Description"
+    },
+    {
+      "type": "text",
+      "id": "button-title",
+      "label": "Button Title"
+    },
+    {
+      "type": "url",
+      "id": "button-url",
+      "label": "Button Url"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "work_item",
+      "name": "Work Item",
+      "settings": [
+        {
+          "type": "text",
+          "id": "work-text",
+          "label": "Work text"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Gut Works",
+      "settings": {
+      },
+      "blocks": []
+    }
+  ]
+}
+{% endschema %}
+
+<style>
+  
+@media (min-width: 748px){
+.gut-works-mobile-image{
+  display: none;
+}  
+} 
+  
+@media (max-width: 749px){
+.gut-works-desktop-image{
+  display: none;
+} 
+} 
+</style>

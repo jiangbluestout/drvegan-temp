@@ -1,0 +1,285 @@
+{{ 'impact-two-parts.css' | asset_url | stylesheet_tag }}
+
+{%- style -%}
+  .id-{{ section.id }} .heading span {
+    color: {{ section.settings.highlighted_word_color }} !important;
+  }
+  .id-{{ section.id }} {
+    padding-top: {{ section.settings.mobile_padding_top }}px;
+    padding-bottom: {{ section.settings.mobile_padding_bottom }}px;
+  }
+  .id-{{ section.id }} .btn_text {
+    background-color: {{ section.settings.background_color}} !important;
+    color: {{ section.settings.text_color}} !important;
+  }
+  @media screen and (min-width :768px) {
+    .id-{{ section.id }} {
+        padding-top: {{ section.settings.desktop_padding_top }}px;
+        padding-bottom: {{ section.settings.desktop_padding_bottom }}px;
+    }
+  }
+{%- endstyle -%}
+
+<div class="impact-two-parts id-{{ section.id }}">
+  <div class="page-width">
+    <div class="wrapper">
+      <div class="header-content">
+        {%- if section.settings.heading != blank -%}
+          <h2 class="heading">{{ section.settings.heading }}</h2>
+        {%- endif -%}
+        {%- if section.settings.description != blank -%}
+          <div class="description">{{ section.settings.description }}</div>
+        {%- endif -%}
+      </div>
+
+      <div class="food-impact-content">
+        <div class="food-column food-column-left">
+          <h3 class="sub-title">{{ section.settings.gut_nourishers_title }}</h3>
+          <div class="food-list">
+            {%- for block in section.blocks -%}
+              {%- if block.type == 'Add-Food' and block.settings.category == 'gut-nourishers' -%}
+                <div class="food-item" js-tab-header>
+                    {% if block.settings.food-image != blank %}
+                        <div class="food-item-image">
+                            <img src="{{ block.settings.food-image | image_url }}" alt="{{ block.settings.food-title }}">
+                        </div>
+                    {% endif %}
+                    <div class="left-content">
+                        <h3 class="food-title">{{ block.settings.food-title }}</h3>
+                        <div class="plus-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" id="Layer_1" version="1.1" viewBox="0 0 96 95.8">
+                            <path d="M48,89.9c-23.2,0-42-18.8-42-42S24.8,5.9,48,5.9s42,18.8,42,42-18.8,42-42,42ZM48,9.9c-21,0-38,17-38,38s17,38,38,38,38-17,38-38S69,9.9,48,9.9Z"/>
+                            <g>
+                              <path d="M48,66.9c-1.1,0-2-.9-2-2v-23c0-1.1.9-2,2-2s2,.9,2,2v23c0,1.1-.9,2-2,2Z"/>
+                              <g>
+                                <circle cx="48" cy="31.9" r="2"/>
+                                <path d="M48,34.9c-1.7,0-3-1.3-3-3s1.3-3,3-3,3,1.3,3,3-1.3,3-3,3ZM48,30.9c-.6,0-1,.4-1,1s.4,1,1,1,1-.4,1-1-.4-1-1-1Z"/>
+                              </g>
+                            </g>
+                          </svg>                           
+                        </div>
+                    </div>
+                </div>
+              {%- endif -%}
+            {%- endfor -%}
+          </div>
+        </div>
+        <div class="food-column food-column-right">
+          <h3 class="sub-title">{{ section.settings.gut_troublers_title }}</h3>
+          <div class="food-list">
+            {%- for block in section.blocks -%}
+              {%- if block.type == 'Add-Food' and block.settings.category == 'gut-troublers' -%}
+                <div class="food-item" js-tab-header>
+                  {% if block.settings.food-image != blank %}
+                    <div class="food-item-image">
+                        <img src="{{ block.settings.food-image | image_url }}" alt="{{ block.settings.food-title }}">
+                    </div>
+                  {% endif %}
+                  <div class="left-content">
+                    <h3 class="food-title">{{ block.settings.food-title }}</h3>
+                    <div class="plus-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" id="Layer_1" version="1.1" viewBox="0 0 96 95.8">
+                            <path d="M48,89.9c-23.2,0-42-18.8-42-42S24.8,5.9,48,5.9s42,18.8,42,42-18.8,42-42,42ZM48,9.9c-21,0-38,17-38,38s17,38,38,38,38-17,38-38S69,9.9,48,9.9Z"/>
+                            <g>
+                              <path d="M48,66.9c-1.1,0-2-.9-2-2v-23c0-1.1.9-2,2-2s2,.9,2,2v23c0,1.1-.9,2-2,2Z"/>
+                              <g>
+                                <circle cx="48" cy="31.9" r="2"/>
+                                <path d="M48,34.9c-1.7,0-3-1.3-3-3s1.3-3,3-3,3,1.3,3,3-1.3,3-3,3ZM48,30.9c-.6,0-1,.4-1,1s.4,1,1,1,1-.4,1-1-.4-1-1-1Z"/>
+                              </g>
+                            </g>
+                        </svg>                            
+                    </div>
+                    </div>
+                </div>
+              {%- endif -%}
+            {%- endfor -%}
+          </div>
+        </div>
+      </div>
+      {%- if section.settings.btn_text != blank -%}
+        <div class="btn-bottom">
+            <a href="{{ section.settings.btn_link }}" class="btn_text">{{ section.settings.btn_text }}</a>
+          </div>
+      {%- endif -%}
+      {%- for block in section.blocks -%}
+        <div class="overlay-content" js-overlay-content>
+            <div class="content-inner">
+                <div class="overlay-content__content--haader">
+                    {%- if block.settings.food-title != blank -%}
+                        <h4 class="overlay-content__title">{{ block.settings.food-title }}</h4>
+                        <div class="cross-icon" js-cross-icon>
+                            <svg width="25" height="25" viewBox="0 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M6.49268 6.49341L18.2829 18.2836" stroke="black" stroke-width="2"/>
+                                <path d="M6.49268 18.2837L18.2829 6.49351" stroke="black" stroke-width="2"/>
+                            </svg>                        
+                        </div>
+                    {%- endif -%}
+                </div>
+                {%- if block.settings.overlay_content != blank -%}
+                    <div class="overlay-content__content">{{ block.settings.overlay_content }}</div>
+                {%- endif -%}
+            </div>
+        </div>
+      {%- endfor -%}
+    </div>
+  </div>
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const tabHeaders = document.querySelectorAll('[js-tab-header]');
+        const overlayContents = document.querySelectorAll('[js-overlay-content]');
+      
+        tabHeaders.forEach((header, index) => {
+          header.addEventListener('click', () => {
+            overlayContents.forEach((content) => content.classList.remove('active'));
+            overlayContents[index].classList.add('active');
+          });
+        });
+      
+        overlayContents.forEach((overlay) => {
+          overlay.addEventListener('click', (event) => {
+            if (event.target === overlay || event.target.closest('[js-cross-icon]')) {
+              overlay.classList.remove('active');
+            }
+          });
+        });
+    });
+      
+      
+</script>
+
+{% schema %}
+{
+  "name": "Gut Punch Impact",
+  "settings": [
+    {
+      "type": "html",
+      "id": "heading",
+      "label": "Heading"
+    },
+    {
+      "type": "color",
+      "id": "highlighted_word_color",
+      "label": "Highlighted Word Color",
+      "default": "#008d9d"
+    },
+    {
+      "type": "richtext",
+      "id": "description",
+      "label": "Description"
+    },
+    {
+      "type": "text",
+      "id": "gut_nourishers_title",
+      "label": "Gut Nourishers Title",
+      "default": "Gut Nourishers"
+    },
+    {
+      "type": "text",
+      "id": "gut_troublers_title",
+      "label": "Gut Troublers Title",
+      "default": "Gut Troublers"
+    },
+    {
+      "type": "text",
+      "id": "btn_text",
+      "label": "Button Text"
+    },
+    {
+      "type": "url",
+      "id": "btn_link",
+      "label": "Button Link"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Button Background color",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Button Text color",
+      "default": "#374151"
+    },
+    {
+      "type": "range",
+      "id": "desktop_padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "label": "Desktop padding top",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "desktop_padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "label": "Desktop padding bottom",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "label": "Mobile padding top",
+      "default": 32
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "label": "Mobile padding bottom",
+      "default": 32
+    }
+  ],
+  "blocks": [
+    {
+      "name": "Add Food",
+      "type": "Add-Food",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "food-image",
+          "label": "Food Image"
+        },
+        {
+          "type": "text",
+          "id": "food-title",
+          "label": "Food Title"
+        },
+        {
+          "type": "select",
+          "id": "category",
+          "label": "Category",
+          "options": [
+            { "value": "gut-nourishers", "label": "Gut Nourishers" },
+            { "value": "gut-troublers", "label": "Gut Troublers" }
+          ]
+        },
+        {
+            "type": "richtext",
+            "id": "overlay_content",
+            "label": "Overlay Text"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Gut Punch Impact"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,49 @@
+<div class="">
+  <h2 class="lg:text-center mb-6">{{ block.settings.title }}</h2>
+  <div class="relative">
+    {% if slides > 2 %}
+      <button
+        ref="articles_prevSlideButton"
+        @click="scrollPrevSlideIntoView('articles')"
+        disabled
+        type="button"
+        class="max-xl:hidden disabled:invisible absolute -left-7 top-1/2 -translate-y-1/2 rounded-full border bg-white p-3 sm:p-4 ring-4 ring-offset-2 ring-offset-white ring-white"
+      >
+        {% render 'icon-arrow-long-left' %}
+        <span class="sr-only">Show previous slide</span>
+      </button>
+      <button
+        ref="articles_nextSlideButton"
+        @click="scrollNextSlideIntoView('articles')"
+        type="button"
+        class="disabled:invisible max-xl:hidden absolute -right-7 top-1/2 -translate-y-1/2 rounded-full border bg-white p-3 sm:p-4 ring-4 ring-offset-2 ring-offset-white ring-white"
+      >
+        {% render 'icon-arrow-long-right' %}
+        <span class="sr-only">Show next slide</span>
+      </button>
+    {% endif %}
+    <div
+      ref="articles"
+      class="flex gap-4 lg:gap-6 overflow-scroll scrollbar-hidden snap-x snap-mandatory max-lg:w-screen max-lg:-mx-[50vw] max-lg:inset-x-1/2 max-lg:relative max-lg:px-4"
+    >
+      <a
+        ref="articles_slide"
+        v-for="(slide, index) in articles_slides"
+        :href="slide.url"
+        class="w-full min-w-[352px] sm:w-[352px] lg:min-w-[calc(1168px_/_3)] snap-center"
+      >
+        <div class="flex flex-col overflow-hidden">
+          <div class="flex-shrink-0">
+            <img :src="slide.image" loading="lazy" class="aspect-square object-center object-cover w-full">
+          </div>
+          <div class="flex-1 bg-white py-6 flex flex-col justify-between">
+            <div class="flex-1 mt-2">
+              <p class="font-bold text-gray-900" v-html="slide.title"></p>
+              <p class="mt-3 text-gray-500 font-light" v-html="slide.description"></p>
+            </div>
+          </div>
+        </div>
+      </a>
+    </div>
+  </div>
+</div>

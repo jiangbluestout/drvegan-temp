@@ -1,0 +1,219 @@
+{{ 'Page-gut-punch-click-video.css' | asset_url | stylesheet_tag }}
+
+
+<script src="https://www.youtube.com/iframe_api"></script>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const swiperEl = document.querySelector('.my-video-swiper');
+    const slides = swiperEl.querySelectorAll('.swiper-slide');
+    const nextBtn = swiperEl.querySelector('.hb-swiper-slider-next-btn');
+    const prevBtn = swiperEl.querySelector('.hb-swiper-slider-prev-btn');
+
+    if (slides.length <= 1) {
+      nextBtn.style.display = 'none';
+      prevBtn.style.display = 'none';
+    }
+
+    const swiper = new Swiper('.my-video-swiper', {
+      loop: false,
+      slidesPerView: 1,
+      navigation: {
+        nextEl: ".hb-swiper-slider-next-btn",
+        prevEl: ".hb-swiper-slider-prev-btn",
+      },
+      allowTouchMove: true, // enables swiping (touch and mouse)
+  simulateTouch: true,  // enables mouse dragging
+  grabCursor: true,     // shows grab cursor on desktop
+  threshold: 10,        // minimum distance to trigger swipe
+      on: {
+        slideChange: function () {
+          pauseAllVideos();
+        }
+      },
+      init:(()=>{
+        console.log(123);
+      })
+    });
+
+
+    function pauseAllVideos() {
+      console.log(13);
+      // Pause YouTube iframes
+      const youtubeIframes = document.querySelectorAll('iframe.js-youtube');
+      youtubeIframes.forEach((iframe) => {
+        iframe.contentWindow.postMessage('{"event":"command","func":"pauseVideo","args":""}', '*');
+      });
+
+      // Pause all HTML5 videos
+      const html5Videos = document.querySelectorAll('video');
+      html5Videos.forEach((video) => {
+        video.pause();
+      });
+    }
+  });
+</script>
+
+{% if section.blocks.size > 0 %}
+<div class="Page_gut_page_click_video_new">
+  <div class="Page_gut_page_click_video_inner_new">
+    <div class="page-width">
+      <div class="Page_gut_page_click_video_inner_video_details_new">
+        <div class="Page_gut_page_click_video_video-wrapper">
+          <div class="my-video-swiper">
+            <div class="swiper-wrapper">
+
+              {% for block in section.blocks %}
+              {% assign video_url = block.settings.video_url %}
+              {% assign thumb_image = block.settings.thumb_image %}
+              {% assign description = block.settings.description %}
+
+              {%- if block.settings.video_url contains 'youtube.com' or block.settings.video_url contains 'youtu.be' -%}
+              {% comment %} {%- assign video_id = block.settings.video_url | split: 'v=' | last | split: '&' | first -%} {% endcomment %}
+              {% assign video_id = video_url | split: '/' | last | split: '?' | first %}
+              {%- else -%}
+              {%- assign video_id = block.settings.video_url.id -%}
+              {%- endif -%}
+
+              <div class="swiper-slide">
+                {% if video_url != blank %}
+                {% liquid
+                assign loop = ''
+                if block.settings.enable_video_looping
+                assign loop = '&loop=1&playlist=' | append: video_id
+                endif
+                %}
+                <div class="Page_gut_page_click_video_main_video" videoId="{{ video_id }}">
+                  <iframe src="https://www.youtube.com/embed/{{ video_id }}?enablejsapi=1{{ loop }}" class="js-youtube"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen
+                  title="{{ description | escape }}"
+                
+                  ></iframe>
+                </div>
+                {% elsif block.settings.video != blank %}
+                <div class="Page_gut_page_click_video_main_video">
+                  {{ block.settings.video | video_tag: controls: true, class: '', id: 'video-click-main' }}
+                </div>
+                {% endif %}
+
+                {% if thumb_image != blank and video_url == blank %}
+                <div id="video-poster">
+                  <img src="{{ thumb_image | img_url: 'master' }}">
+                  <span class="play-icon">
+                    <svg width="66" height="66" viewBox="0 0 66 66" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path id="Vector"
+                        d="M33 0C14.7675 0 0 14.7675 0 33C0 51.2325 14.7675 66 33 66C51.2325 66 66 51.2325 66 33C66 14.7675 51.2325 0 33 0ZM26.4 47.85V18.15L46.2 33L26.4 47.85Z"
+                        fill="black" />
+                    </svg>
+                  </span>
+                </div>
+                {% endif %}
+              </div>
+              {% endfor %}
+
+            </div>
+            <!-- Slider Controls -->
+            <div  class="hb-swiper-slider-btn cstm-swiper-btn-next hb-swiper-slider-next-btn" js-coverflow-next-btn>
+              <svg width="7" height="14" viewBox="0 0 7 14" fill="white" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M0.700001 14C0.910001 14 1.05 13.9222 1.19 13.7667L6.79 7.54444C6.93 7.38889 7 7.15556 7 7C7 6.76667 6.93 6.61111 6.79 6.45556L1.19 0.233333C0.91 -0.0777778 0.49 -0.0777778 0.21 0.233333C-0.0699997 0.544444 -0.0699997 1.01111 0.21 1.32222L5.32 7L0.21 12.6778C-0.0699997 12.9889 -0.0699997 13.4556 0.21 13.7667C0.35 13.9222 0.490001 14 0.700001 14Z"
+                  fill="#008D9D" />
+              </svg>
+            </div>
+            <div  class="hb-swiper-slider-btn cstm-swiper-btn-prev hb-swiper-slider-prev-btn" js-coverflow-prev-btn>
+              <svg width="7" height="14" viewBox="0 0 7 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path 
+                  d="M6.3 14C6.09 14 5.95 13.9222 5.81 13.7667L0.21 7.54444C0.0700001 7.38889 0 7.15556 0 7C0 6.76667 0.0700001 6.61111 0.21 6.45556L5.81 0.233333C6.09 -0.0777778 6.51 -0.0777778 6.79 0.233333C7.07 0.544444 7.07 1.01111 6.79 1.32222L1.68 7L6.79 12.6778C7.07 12.9889 7.07 13.4556 6.79 13.7667C6.65 13.9222 6.51 14 6.3 14Z"
+                  fill="#008D9D" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endif %}
+
+<style>
+     .cstm-swiper-btn-next {
+      right: -50px
+    }
+    .cstm-swiper-btn-prev {
+      left: -50px;
+    }
+@media (max-width: 768px) {
+    .cstm-swiper-btn-next {
+      right: 35% !important;
+      bottom: -90px !important;
+      top: unset !important;
+    }
+    .cstm-swiper-btn-prev {
+      left: 45% !important;
+      bottom: -90px !important;
+      top: unset !important;
+    }
+}
+@media (max-width: 749px) {
+    .cstm-swiper-btn-next {
+      right: 35% !important;
+      bottom: -70px !important;
+      top: unset !important;
+    }
+    .cstm-swiper-btn-prev {
+      left: 45% !important;
+      bottom: -70px !important;
+      top: unset !important;
+    }
+}
+  
+</style>
+
+{% schema %}
+{
+  "name": "Gut Punch Click Video",
+  "settings": [],
+  "blocks": [
+    {
+      "type": "video_block",
+      "name": "Video",
+      "settings": [
+        {
+        "type": "video",
+        "id": "video",
+        "label": "Shopify-hosted video"
+        },
+        {
+        "type": "url",
+        "id": "video_url",
+        "label": "YouTube or Vimeo URL"
+        },
+        {
+        "type": "checkbox",
+        "id": "enable_video_looping",
+        "label": "Enable video looping",
+        "default": false
+        },
+        {
+        "type": "image_picker",
+        "id": "thumb_image",
+        "label": "Thumbnail Image"
+        },
+        {
+        "type": "text",
+        "id": "description",
+        "label": "Description"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+    "name": "Gut Punch Click Video",
+    "blocks": []
+    }
+  ]
+}
+{% endschema %}

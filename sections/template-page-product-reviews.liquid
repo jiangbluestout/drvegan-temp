@@ -1,0 +1,52 @@
+{% liquid
+  assign product = page.metafields.page_metafields.product_reference.value
+  assign head = product.metafields.product_metafields.product_reviews_head.value
+  assign titles = product.metafields.product_metafields.product_reviews_titles.value
+  assign contents = product.metafields.product_metafields.product_reviews_content.value
+  assign media = product.metafields.product_metafields.product_reviews_media.value
+  assign anchor = '<a class="underline decoration-2 decoration-teal underline-offset-2"'
+%}
+
+<div class="bg-white">
+  <div class="mx-auto py-12 px-4 max-w-6xl 2xl:max-w-7xl  sm:px-6 lg:px-8 lg:py-24">
+    <div class="space-y-12 lg:grid lg:grid-cols-3 lg:gap-8 lg:space-y-0">
+      <div class="space-y-5 sm:space-y-4">
+        <h2 class="text-3xl font-extrabold tracking-tight sm:text-4xl">
+          {{ page.title | replace: '®', '<sup>®</sup>' }}
+        </h2>
+        <p class="text-lg text-gray-500">{{ head | replace: '®', '<sup>&reg;</sup>' }}</p>
+      </div>
+      <div class="lg:col-span-2">
+        <div
+          role="list"
+          class="space-y-12 sm:divide-y sm:divide-gray-200 sm:space-y-0 sm:-mt-8 lg:gap-x-8 lg:space-y-0"
+        >
+          {% for file in media %}
+            <div class="sm:py-8">
+              <div class="space-y-4 sm:grid sm:grid-cols-3 sm:items-start sm:gap-6 sm:space-y-0">
+                <div class="aspect-[3/2] sm:aspect-[3/4]">
+                  {{ file | image_url: width: 450 | image_tag: class: 'object-cover' }}
+                </div>
+                <div class="sm:col-span-2">
+                  <div class="space-y-4">
+                    <h3 class="h3">{{ titles[forloop.index0] | replace: '®', '<sup>&reg;</sup>' }}</h3>
+                    <div class="text-lg text-gray-500 space-y-2">
+                      {{ contents[forloop.index0] | replace: '<a', anchor | replace: '®', '<sup>&reg;</sup>' }}
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Product reviews template",
+  "settings": []
+}
+{% endschema %}

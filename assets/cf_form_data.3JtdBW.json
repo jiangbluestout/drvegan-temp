@@ -1,0 +1,6996 @@
+{
+  "form": {
+    "id": "3JtdBW",
+    "name": "Diet Profile",
+    "handle": "diet-profile-debug-copy",
+    "theme_id": "129112899722",
+    "settings": {
+      "locales": {
+        "back": "Previous",
+        "next": "Next",
+        "cancel": "Sign In",
+        "edit_link": "Edit account",
+        "fix_errors": "Please fix errors before continuing",
+        "is_invalid": "{{label}} is invalid",
+        "email_taken": "Email has already been taken",
+        "phone_taken": "Phone number has already been taken",
+        "server_error": "Could not save diet profile, please try again later",
+        "step_counter": "Step {{current}} of {{total}}",
+        "verify_email": "We've sent you an email to verify your email and create a password to view your Diet Profile results. Do check your junk or spam folder if you don’t see it.",
+        "not_available": "An error occurred while saving your diet profile, please try again in a few minutes.",
+        "create_account": "Complete",
+        "update_account": "Complete",
+        "recaptcha_error": "Challenge verification failed, please try again",
+        "creating_account": "Saving diet profile...",
+        "updating_account": "Updating diet profile...",
+        "invalid_email_domain": "Email contains an invalid domain name"
+      },
+      "readGuestData": false,
+      "whitelistedTags": "",
+      "submissionMethod": "register",
+      "markRequiredFields": false,
+      "displayCancelButton": false,
+      "redirectAfterSubmit": true,
+      "goBackAfterSubmission": false,
+      "accountApprovalRequired": false,
+      "cancelButtonRedirectUrl": "\/account\/login",
+      "emailVerificationRequired": true,
+      "postSubmissionRedirectUrl": "\/pages\/cf-results",
+      "showSuccessStepAfterSubmit": false,
+      "goBackAfterCancelButtonClick": false
+    },
+    "install_locations": [
+      "manual"
+    ],
+    "created_at": "2021-07-28T15:14:19Z",
+    "updated_at": "2022-09-28T11:09:26Z",
+    "revision_ids": [
+      "evTe4mR",
+      "evTe4YR",
+      "6XTx8b6",
+      "2ET5qOk",
+      "xMTLMaa",
+      "1wTxLLl",
+      "7kTorXR",
+      "boTpO1a",
+      "2ET54AX",
+      "Z6Tayq0",
+      "vbTdqLz",
+      "qYTYR6y",
+      "akT2dGo",
+      "znTVl8D",
+      "wDT5aYn",
+      "qYTYbxw",
+      "boT50wk",
+      "4aTXx5O",
+      "DRTrnlx",
+      "nRT1ReD",
+      "58TLvw6",
+      "OzTX03G",
+      "evT9a7v",
+      "PnTpby7",
+      "8oT5g7R",
+      "OzTXMpx",
+      "evTeOX7",
+      "7kTpw0r",
+      "AdTqYm4",
+      "2ETz1Xo",
+      "akTzOvm",
+      "Y9T7eDX",
+      "kdT5vnb",
+      "4aTRL3r",
+      "l5TpzGa",
+      "9pTnkg4",
+      "RxToLPK",
+      "MDTAPy6",
+      "evT9aOO",
+      "LbTorPG",
+      "gyTXdzK",
+      "xMTxB8N",
+      "wDTKBal",
+      "06Tp2PO",
+      "DRTr0re",
+      "znTV2Lb",
+      "rATyw57",
+      "rATywzL",
+      "06Tp9pl",
+      "nRT1BzA",
+      "8oTbde5",
+      "mLT0p5x",
+      "VNT3wOg",
+      "qYTzEl3",
+      "akTzOwz",
+      "58T7D9G",
+      "p4TZz4p",
+      "p4TZ6Pv",
+      "yzTgpmN",
+      "akTzOyp",
+      "Z6TrDxY",
+      "06Tp3OG",
+      "7kTpDEg",
+      "mLT0pmx",
+      "ErTAlZ7",
+      "NMTvxK6",
+      "MDTlw2l",
+      "qYTzE87",
+      "ErTAlgy"
+    ]
+  },
+  "revision": {
+    "id": "evTe4mR",
+    "created_at": "2022-09-28T11:17:02Z",
+    "updated_at": "2022-09-28T11:17:02Z",
+    "embed_version": "4.11.2",
+    "published_at": null,
+    "fields": [
+      {
+        "id": 154392,
+        "dataColumn": {
+          "key": "stress",
+          "label": "How would you describe your stress levels?",
+          "dataType": "text"
+        },
+        "parentId": null,
+        "position": 0,
+        "type": "radio",
+        "stepId": 117901,
+        "default": "",
+        "label": "How would you describe your stress levels?",
+        "placeholder": null,
+        "description": "",
+        "enum": [
+          {
+            "value": "Stress free",
+            "label": "Stress free"
+          },
+          {
+            "value": "Manageable",
+            "label": "Manageable"
+          },
+          {
+            "value": "High",
+            "label": "High"
+          },
+          {
+            "value": "Overwhelming",
+            "label": "Overwhelming"
+          }
+        ],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "end": 10,
+          "start": 1,
+          "enumType": "list",
+          "direction": "column",
+          "separateValues": false
+        },
+        "validations": [
+          {
+            "operator": "not_blank",
+            "comparand": "",
+            "errorMessage": "Please answer the question.",
+            "metadata": {
+              "hiddenInApp": true
+            }
+          }
+        ],
+        "sensitive": null,
+        "preset": null,
+        "autotag": false
+      },
+      {
+        "id": 430688,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 1,
+        "type": "html",
+        "stepId": 117901,
+        "default": "",
+        "label": "Progress",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "cssClass": ""
+        },
+        "settings": {
+          "content": "<progress\n  max=\"33\" \n  value=\"25\"\n>\n<\/progress>",
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 188103,
+        "dataColumn": {
+          "key": "weight",
+          "label": "How would you describe your weight for your age and height?",
+          "dataType": "text"
+        },
+        "parentId": null,
+        "position": 0,
+        "type": "radio",
+        "stepId": 118022,
+        "default": "",
+        "label": "How would you describe your weight for your age and height?",
+        "placeholder": null,
+        "description": "",
+        "enum": [
+          {
+            "value": "Significantly above average weight",
+            "label": "Significantly above average weight"
+          },
+          {
+            "value": "Slightly above average weight",
+            "label": "Slightly above average weight"
+          },
+          {
+            "value": "Average weight",
+            "label": "Average weight"
+          },
+          {
+            "value": "Slightly below average weight",
+            "label": "Slightly below average weight"
+          },
+          {
+            "value": "Significantly below average weight",
+            "label": "Significantly below average weight"
+          }
+        ],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "end": 10,
+          "start": 1,
+          "enumType": "list",
+          "direction": "column",
+          "separateValues": false
+        },
+        "validations": [
+          {
+            "operator": "not_blank",
+            "comparand": "",
+            "errorMessage": "Please answer the question.",
+            "metadata": {
+              "hiddenInApp": true
+            }
+          }
+        ],
+        "sensitive": null,
+        "preset": null,
+        "autotag": false
+      },
+      {
+        "id": 597412,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 1,
+        "type": "html",
+        "stepId": 118022,
+        "default": "",
+        "label": "Progress",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "cssClass": ""
+        },
+        "settings": {
+          "content": "<progress\n  max=\"33\" \n  value=\"5\"\n>\n<\/progress>",
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 567496,
+        "dataColumn": {
+          "key": "foodintolerances",
+          "label": "Do you have any food intolerances?",
+          "dataType": "list"
+        },
+        "parentId": null,
+        "position": 0,
+        "type": "checkbox_list",
+        "stepId": 127274,
+        "default": "",
+        "label": "Do you have any food intolerances?",
+        "placeholder": null,
+        "description": "",
+        "enum": [
+          {
+            "value": "No",
+            "label": "No"
+          },
+          {
+            "value": "Gluten",
+            "label": "Gluten"
+          },
+          {
+            "value": "Shellfish",
+            "label": "Shellfish"
+          },
+          {
+            "value": "Fish",
+            "label": "Fish"
+          },
+          {
+            "value": "Dairy",
+            "label": "Dairy"
+          },
+          {
+            "value": "Nuts",
+            "label": "Nuts"
+          },
+          {
+            "value": "Soy",
+            "label": "Soy"
+          },
+          {
+            "value": "Other",
+            "label": "Other"
+          }
+        ],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "end": 10,
+          "start": 1,
+          "enumType": "list",
+          "direction": "column",
+          "separateValues": false
+        },
+        "validations": [
+          {
+            "operator": "not_blank",
+            "comparand": "",
+            "errorMessage": "Please answer the question.",
+            "metadata": {
+              "hiddenInApp": true
+            }
+          }
+        ],
+        "sensitive": null,
+        "preset": null,
+        "autotag": false
+      },
+      {
+        "id": 811411,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 1,
+        "type": "html",
+        "stepId": 127274,
+        "default": "",
+        "label": "Progress",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "cssClass": ""
+        },
+        "settings": {
+          "content": "<progress\n  max=\"33\" \n  value=\"27\"\n>\n<\/progress>",
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 165074,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 0,
+        "type": "heading",
+        "stepId": 127607,
+        "default": "",
+        "label": "New heading field",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "alignment": "left"
+        },
+        "settings": {
+          "size": "3",
+          "content": "Do you eat meat substitutes?",
+          "hideLabel": true,
+          "fontWeight": "bold"
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 643727,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 1,
+        "type": "paragraph",
+        "stepId": 127607,
+        "default": "",
+        "label": "New paragraph field",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "content": "<p>For example soybeans, tofu, tempeh, seitan or mycoprotein<\/p>",
+          "fontSize": 18,
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 114155,
+        "dataColumn": {
+          "key": "meatsubstitutes",
+          "label": "Do you eat meat substitutes?",
+          "dataType": "text"
+        },
+        "parentId": null,
+        "position": 2,
+        "type": "radio",
+        "stepId": 127607,
+        "default": "",
+        "label": "Do you eat meat substitutes?",
+        "placeholder": null,
+        "description": "",
+        "enum": [
+          {
+            "value": "100",
+            "label": "1-2 portions every day"
+          },
+          {
+            "value": "70",
+            "label": "Generally one portion most days"
+          },
+          {
+            "value": "30",
+            "label": "I eat them occasionally"
+          },
+          {
+            "value": "0",
+            "label": "Rarely or none at all"
+          }
+        ],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "end": 10,
+          "start": 1,
+          "enumType": "list",
+          "direction": "column",
+          "hideLabel": true,
+          "separateValues": true
+        },
+        "validations": [
+          {
+            "operator": "not_blank",
+            "comparand": "",
+            "errorMessage": "Please answer the question.",
+            "metadata": {
+              "hiddenInApp": true
+            }
+          }
+        ],
+        "sensitive": null,
+        "preset": null,
+        "autotag": false
+      },
+      {
+        "id": 403227,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 3,
+        "type": "html",
+        "stepId": 127607,
+        "default": "",
+        "label": "Progress",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "cssClass": ""
+        },
+        "settings": {
+          "content": "<progress\n  max=\"33\" \n  value=\"19\"\n>\n<\/progress>",
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 454318,
+        "dataColumn": {
+          "key": "dairy",
+          "label": "Do you eat dairy products?",
+          "dataType": "text"
+        },
+        "parentId": null,
+        "position": 0,
+        "type": "radio",
+        "stepId": 133249,
+        "default": "",
+        "label": "Do you eat dairy products?",
+        "placeholder": null,
+        "description": "",
+        "enum": [
+          {
+            "value": "100",
+            "label": "3 or more portions every day"
+          },
+          {
+            "value": "70",
+            "label": "1-2 portions a day"
+          },
+          {
+            "value": "30",
+            "label": "Occasionally"
+          },
+          {
+            "value": "0",
+            "label": "Rarely or none at all"
+          }
+        ],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "end": 10,
+          "start": 1,
+          "enumType": "list",
+          "direction": "column",
+          "separateValues": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": false
+      },
+      {
+        "id": 140028,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 1,
+        "type": "html",
+        "stepId": 133249,
+        "default": "",
+        "label": "Progress",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "cssClass": ""
+        },
+        "settings": {
+          "content": "<progress\n  max=\"33\" \n  value=\"9\"\n>\n<\/progress>",
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 138103,
+        "dataColumn": {
+          "key": "first_name",
+          "label": "First name",
+          "dataType": "text"
+        },
+        "parentId": null,
+        "position": 0,
+        "type": "text",
+        "stepId": 137872,
+        "default": "",
+        "label": "What's your name?",
+        "placeholder": "Type your answer",
+        "description": "",
+        "enum": null,
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "hideLabel": false
+        },
+        "validations": [
+          {
+            "operator": "longer_than",
+            "comparand": 1,
+            "errorMessage": "Name cannot be blank and should be longer than 1 character.",
+            "metadata": {}
+          },
+          {
+            "operator": "not_blank",
+            "comparand": "",
+            "errorMessage": "Please answer the question.",
+            "metadata": {
+              "hiddenInApp": true
+            }
+          }
+        ],
+        "sensitive": null,
+        "preset": "first_name",
+        "autotag": null
+      },
+      {
+        "id": 222154,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 1,
+        "type": "html",
+        "stepId": 137872,
+        "default": "",
+        "label": "Progress",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "cssClass": ""
+        },
+        "settings": {
+          "content": "<progress\n  max=\"33\" \n  value=\"1\"\n>\n<\/progress>",
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 269210,
+        "dataColumn": {
+          "key": "are_you_trying_to_conceive",
+          "label": "Are you trying to conceive, pregnant or breastfeeding?",
+          "dataType": "list"
+        },
+        "parentId": null,
+        "position": 0,
+        "type": "checkbox_list",
+        "stepId": 150000,
+        "default": "",
+        "label": "Do any of the following apply to you?",
+        "placeholder": "",
+        "description": "",
+        "enum": [
+          {
+            "value": "Trying to conceive, pregnant or breastfeeding",
+            "label": "Trying to conceive, pregnant or breastfeeding"
+          },
+          {
+            "value": "I Suffer with regular PMS symptoms",
+            "label": "I Suffer with regular PMS symptoms"
+          },
+          {
+            "value": "None of the above",
+            "label": "None of the above"
+          }
+        ],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "end": 10,
+          "start": 1,
+          "enumType": "list",
+          "direction": "column",
+          "separateValues": false
+        },
+        "validations": [
+          {
+            "operator": "not_blank",
+            "comparand": "",
+            "errorMessage": "Must not be blank",
+            "metadata": {
+              "hiddenInApp": true
+            }
+          }
+        ],
+        "sensitive": null,
+        "preset": null,
+        "autotag": false
+      },
+      {
+        "id": 921569,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 1,
+        "type": "html",
+        "stepId": 150000,
+        "default": "",
+        "label": "Progress",
+        "placeholder": "",
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "hideLabel": true,
+          "content": "<progress\n  max=\"33\" \n  value=\"30\"\n>\n<\/progress>"
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 214471,
+        "dataColumn": {
+          "key": "medication",
+          "label": "Are you on any prescription medication? ",
+          "dataType": "text"
+        },
+        "parentId": null,
+        "position": 0,
+        "type": "radio",
+        "stepId": 152321,
+        "default": "",
+        "label": "Are you on any prescription medication? ",
+        "placeholder": null,
+        "description": "",
+        "enum": [
+          {
+            "value": "No",
+            "label": "No"
+          },
+          {
+            "value": "Yes",
+            "label": "Yes"
+          }
+        ],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "end": 10,
+          "start": 1,
+          "enumType": "list",
+          "direction": "column",
+          "separateValues": false
+        },
+        "validations": [
+          {
+            "operator": "not_blank",
+            "comparand": "",
+            "errorMessage": "Please answer the question.",
+            "metadata": {
+              "hiddenInApp": true
+            }
+          }
+        ],
+        "sensitive": null,
+        "preset": null,
+        "autotag": false
+      },
+      {
+        "id": 189100,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 1,
+        "type": "html",
+        "stepId": 152321,
+        "default": "",
+        "label": "Progress",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "cssClass": ""
+        },
+        "settings": {
+          "content": "<progress\n  max=\"33\" \n  value=\"31\"\n>\n<\/progress>",
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 941717,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 0,
+        "type": "heading",
+        "stepId": 159579,
+        "default": "",
+        "label": "New heading field",
+        "placeholder": "",
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "alignment": "center"
+        },
+        "settings": {
+          "size": 1,
+          "content": "Create your Diet Profile",
+          "hideLabel": true,
+          "fontWeight": "bold"
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 498259,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 1,
+        "type": "html",
+        "stepId": 159579,
+        "default": "",
+        "label": "Next Button Step 1",
+        "placeholder": "",
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "content": "<div class=\"step-1-next-wrapper\"><button id=\"step-1-next\" type=\"button\" class=\"cf-next-step cf-button btn button\"><span>Next<\/span><\/button><\/div>",
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 190024,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 2,
+        "type": "html",
+        "stepId": 159579,
+        "default": "",
+        "label": "New custom HTML field",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "content": "<div class=\"flex-center\" style=\"flex-direction: column\">\n  <h3>\n    If you already have an account with us, you need to <a style=\"text-decoration: underline\" href=\"\/account\/login\">sign in<\/a> first.\n  <\/h3>\n  <a class=\"signin\" href=\"\/account\/login\">Sign in<\/a>\n<\/div>",
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 313117,
+        "dataColumn": {
+          "key": "menopause",
+          "label": "Are you going through the peri-menopause or menopause?",
+          "dataType": "text"
+        },
+        "parentId": null,
+        "position": 0,
+        "type": "radio",
+        "stepId": 160803,
+        "default": "",
+        "label": "Are you going through the peri-menopause or menopause?",
+        "placeholder": null,
+        "description": "",
+        "enum": [
+          {
+            "value": "No",
+            "label": "No"
+          },
+          {
+            "value": "Yes",
+            "label": "Yes"
+          }
+        ],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "end": 10,
+          "start": 1,
+          "enumType": "list",
+          "direction": "column",
+          "separateValues": false
+        },
+        "validations": [
+          {
+            "operator": "not_blank",
+            "comparand": "",
+            "errorMessage": "Please answer the question.",
+            "metadata": {
+              "hiddenInApp": true
+            }
+          }
+        ],
+        "sensitive": null,
+        "preset": null,
+        "autotag": false
+      },
+      {
+        "id": 844839,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 1,
+        "type": "html",
+        "stepId": 160803,
+        "default": "",
+        "label": "Progress",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "cssClass": ""
+        },
+        "settings": {
+          "content": "<progress\n  max=\"33\" \n  value=\"29\"\n>\n<\/progress>",
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 290002,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 0,
+        "type": "heading",
+        "stepId": 167264,
+        "default": "",
+        "label": "New heading field",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "alignment": "left"
+        },
+        "settings": {
+          "size": "3",
+          "content": "Do you eat red meat?",
+          "hideLabel": true,
+          "fontWeight": "bold"
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 294187,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 1,
+        "type": "paragraph",
+        "stepId": 167264,
+        "default": "",
+        "label": "New paragraph field",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "content": "<p>Like beef, lamb or pork<\/p>",
+          "fontSize": 18,
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 741474,
+        "dataColumn": {
+          "key": "redmeat",
+          "label": "Do you eat red meat?",
+          "dataType": "text"
+        },
+        "parentId": null,
+        "position": 2,
+        "type": "radio",
+        "stepId": 167264,
+        "default": "",
+        "label": "Do you eat red meat?",
+        "placeholder": null,
+        "description": "",
+        "enum": [
+          {
+            "value": "100",
+            "label": "Most days"
+          },
+          {
+            "value": "70",
+            "label": "2-3 portions a week"
+          },
+          {
+            "value": "30",
+            "label": "Occasionally"
+          },
+          {
+            "value": "0",
+            "label": "Rarely or none at all"
+          }
+        ],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "end": 10,
+          "start": 1,
+          "enumType": "list",
+          "direction": "column",
+          "hideLabel": true,
+          "separateValues": true
+        },
+        "validations": [
+          {
+            "operator": "not_blank",
+            "comparand": "",
+            "errorMessage": "Please answer the question.",
+            "metadata": {
+              "hiddenInApp": true
+            }
+          }
+        ],
+        "sensitive": null,
+        "preset": null,
+        "autotag": false
+      },
+      {
+        "id": 138652,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 3,
+        "type": "html",
+        "stepId": 167264,
+        "default": "",
+        "label": "Progress",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "cssClass": ""
+        },
+        "settings": {
+          "content": "<progress\n  max=\"33\" \n  value=\"11\"\n>\n<\/progress>",
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 100960,
+        "dataColumn": {
+          "key": "eggs",
+          "label": "Do you eat eggs?",
+          "dataType": "text"
+        },
+        "parentId": null,
+        "position": 0,
+        "type": "radio",
+        "stepId": 175506,
+        "default": "",
+        "label": "Do you eat eggs?",
+        "placeholder": null,
+        "description": "",
+        "enum": [
+          {
+            "value": "100",
+            "label": "Most days"
+          },
+          {
+            "value": "70",
+            "label": "2 or more a week"
+          },
+          {
+            "value": "30",
+            "label": "Occasionally"
+          },
+          {
+            "value": "0",
+            "label": "Rarely or none at all"
+          }
+        ],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "end": 10,
+          "start": 1,
+          "enumType": "list",
+          "direction": "column",
+          "separateValues": true
+        },
+        "validations": [
+          {
+            "operator": "not_blank",
+            "comparand": "",
+            "errorMessage": "Please answer the question.",
+            "metadata": {
+              "hiddenInApp": true
+            }
+          }
+        ],
+        "sensitive": null,
+        "preset": null,
+        "autotag": false
+      },
+      {
+        "id": 122300,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 1,
+        "type": "html",
+        "stepId": 175506,
+        "default": "",
+        "label": "Progress",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "cssClass": ""
+        },
+        "settings": {
+          "content": "<progress\n  max=\"33\" \n  value=\"10\"\n>\n<\/progress>",
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 101265,
+        "dataColumn": {
+          "key": "fish",
+          "label": "Do you eat fish?",
+          "dataType": "text"
+        },
+        "parentId": null,
+        "position": 0,
+        "type": "radio",
+        "stepId": 180521,
+        "default": "",
+        "label": "Do you eat fish?",
+        "placeholder": null,
+        "description": "",
+        "enum": [
+          {
+            "value": "100",
+            "label": "Most days"
+          },
+          {
+            "value": "70",
+            "label": "2-3 portions a week"
+          },
+          {
+            "value": "30",
+            "label": "Occasionally"
+          },
+          {
+            "value": "0",
+            "label": "Rarely or none at all"
+          }
+        ],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "end": 10,
+          "start": 1,
+          "enumType": "list",
+          "direction": "column",
+          "separateValues": true
+        },
+        "validations": [
+          {
+            "operator": "not_blank",
+            "comparand": "",
+            "errorMessage": "Please answer the question.",
+            "metadata": {
+              "hiddenInApp": true
+            }
+          }
+        ],
+        "sensitive": null,
+        "preset": null,
+        "autotag": false
+      },
+      {
+        "id": 176604,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 1,
+        "type": "html",
+        "stepId": 180521,
+        "default": "",
+        "label": "Progress",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "cssClass": ""
+        },
+        "settings": {
+          "content": "<progress\n  max=\"33\" \n  value=\"13\"\n>\n<\/progress>",
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 155917,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 0,
+        "type": "heading",
+        "stepId": 185282,
+        "default": "",
+        "label": "New heading field",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "alignment": "left"
+        },
+        "settings": {
+          "size": "3",
+          "content": "Your Diet Profile is nearly ready.  ",
+          "hideLabel": true,
+          "fontWeight": "bold"
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 844804,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 1,
+        "type": "paragraph",
+        "stepId": 185282,
+        "default": "",
+        "label": "New paragraph field",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "cssClass": "mb-20"
+        },
+        "settings": {
+          "content": "<p>Add your email and we'll send your Diet Profile results to you.&nbsp; And you can get 20% off your first order - just add code PRO20.<\/p>\n<p>&nbsp;<\/p>\n<p><em>This discount is not valid across any bundles or gifts and in conjunction with any other offers.<\/em><\/p>",
+          "fontSize": 18,
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 163627,
+        "dataColumn": {
+          "key": "email",
+          "label": "Email address",
+          "dataType": "email"
+        },
+        "parentId": null,
+        "position": 2,
+        "type": "email",
+        "stepId": 185282,
+        "default": "",
+        "label": "Email address",
+        "placeholder": "Enter your email address",
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "hideLabel": true
+        },
+        "validations": [
+          {
+            "operator": "not_blank",
+            "comparand": "",
+            "errorMessage": "Please answer the question.",
+            "metadata": {
+              "hiddenInApp": true
+            }
+          }
+        ],
+        "sensitive": null,
+        "preset": "email_address",
+        "autotag": null
+      },
+      {
+        "id": 682028,
+        "dataColumn": {
+          "key": "accepts_marketing",
+          "label": "Accepts marketing",
+          "dataType": "boolean"
+        },
+        "parentId": null,
+        "position": 3,
+        "type": "checkbox",
+        "stepId": 185282,
+        "default": true,
+        "label": "Check this box to receive insights from our nutritionists",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "cssClass": "mt-1"
+        },
+        "settings": {},
+        "validations": [],
+        "sensitive": null,
+        "preset": "accepts_marketing",
+        "autotag": null
+      },
+      {
+        "id": 210448,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 4,
+        "type": "html",
+        "stepId": 185282,
+        "default": "",
+        "label": "Progress",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "cssClass": ""
+        },
+        "settings": {
+          "content": "<progress\n  max=\"33\" \n  value=\"33\"\n>\n<\/progress>",
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 207764,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 0,
+        "type": "heading",
+        "stepId": 189260,
+        "default": "",
+        "label": "New heading field",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "alignment": "center"
+        },
+        "settings": {
+          "size": "3",
+          "content": "If you are taking any prescription medication or under medical supervision, or you are unsure about what supplements you can take, please consult your GP or healthcare practitioner.",
+          "hideLabel": true,
+          "fontWeight": "bold"
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 909097,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 1,
+        "type": "html",
+        "stepId": 189260,
+        "default": "",
+        "label": "Progress",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "cssClass": ""
+        },
+        "settings": {
+          "content": "<progress\n  max=\"33\" \n  value=\"32\"\n>\n<\/progress>",
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 165349,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 0,
+        "type": "heading",
+        "stepId": 193034,
+        "default": "",
+        "label": "New heading field",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "alignment": "left"
+        },
+        "settings": {
+          "size": "3",
+          "content": "What gender are you?",
+          "hideLabel": true,
+          "fontWeight": "bold"
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 242586,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 1,
+        "type": "paragraph",
+        "stepId": 193034,
+        "default": "",
+        "label": "New paragraph field",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "content": "<p>Due to physiological and hormone differences, men and women need more of certain nutrients.<\/p>",
+          "fontSize": 18,
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 154081,
+        "dataColumn": {
+          "key": "gender",
+          "label": "What gender are you?",
+          "dataType": "text"
+        },
+        "parentId": null,
+        "position": 2,
+        "type": "radio",
+        "stepId": 193034,
+        "default": "",
+        "label": "What gender are you?",
+        "placeholder": null,
+        "description": "",
+        "enum": [
+          {
+            "value": "Female",
+            "label": "Female"
+          },
+          {
+            "value": "Male",
+            "label": "Male"
+          }
+        ],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "end": 10,
+          "start": 1,
+          "enumType": "list",
+          "direction": "column",
+          "hideLabel": true,
+          "separateValues": false
+        },
+        "validations": [
+          {
+            "operator": "not_blank",
+            "comparand": "",
+            "errorMessage": "Please answer the question.",
+            "metadata": {
+              "hiddenInApp": true
+            }
+          }
+        ],
+        "sensitive": null,
+        "preset": null,
+        "autotag": true
+      },
+      {
+        "id": 209296,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 3,
+        "type": "html",
+        "stepId": 193034,
+        "default": "",
+        "label": "Progress",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "cssClass": ""
+        },
+        "settings": {
+          "content": "<progress\n  max=\"33\" \n  value=\"3\"\n>\n<\/progress>",
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 100125,
+        "dataColumn": {
+          "key": "diet",
+          "label": "What best describes your diet?",
+          "dataType": "text"
+        },
+        "parentId": null,
+        "position": 0,
+        "type": "radio",
+        "stepId": 193087,
+        "default": "",
+        "label": "What best describes your diet?",
+        "placeholder": null,
+        "description": "",
+        "enum": [
+          {
+            "value": "Eat everything",
+            "label": "Eat everything"
+          },
+          {
+            "value": "Flexitarian - eat meat occasionally",
+            "label": "Flexitarian - eat meat occasionally"
+          },
+          {
+            "value": "Pescatarian - eat fish but not meat",
+            "label": "Pescatarian - eat fish but not meat"
+          },
+          {
+            "value": "Vegetarian",
+            "label": "Vegetarian"
+          },
+          {
+            "value": "Vegan",
+            "label": "Vegan"
+          },
+          {
+            "value": "Speciality",
+            "label": "Speciality"
+          }
+        ],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "end": 10,
+          "start": 1,
+          "enumType": "list",
+          "direction": "column",
+          "separateValues": false
+        },
+        "validations": [
+          {
+            "operator": "not_blank",
+            "comparand": "",
+            "errorMessage": "Please answer the question.",
+            "metadata": {
+              "hiddenInApp": true
+            }
+          }
+        ],
+        "sensitive": null,
+        "preset": null,
+        "autotag": false
+      },
+      {
+        "id": 364944,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 1,
+        "type": "html",
+        "stepId": 193087,
+        "default": "",
+        "label": "Progress",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "cssClass": ""
+        },
+        "settings": {
+          "content": "<progress\n  max=\"33\" \n  value=\"6\"\n>\n<\/progress>",
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 123585,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 0,
+        "type": "heading",
+        "stepId": 194031,
+        "default": "",
+        "label": "New heading field",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "alignment": "left"
+        },
+        "settings": {
+          "size": "3",
+          "content": "Do you eat white meat?",
+          "hideLabel": true,
+          "fontWeight": "bold"
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 158529,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 1,
+        "type": "paragraph",
+        "stepId": 194031,
+        "default": "",
+        "label": "New paragraph field",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "content": "<p>Like chicken or turkey<\/p>",
+          "fontSize": 18,
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 523962,
+        "dataColumn": {
+          "key": "whitemeat",
+          "label": "Do you eat white meat?",
+          "dataType": "text"
+        },
+        "parentId": null,
+        "position": 2,
+        "type": "radio",
+        "stepId": 194031,
+        "default": "",
+        "label": "Do you eat white meat?",
+        "placeholder": null,
+        "description": "",
+        "enum": [
+          {
+            "value": "100",
+            "label": "Most days"
+          },
+          {
+            "value": "70",
+            "label": "2-3 portions a week"
+          },
+          {
+            "value": "30",
+            "label": "Occasionally"
+          },
+          {
+            "value": "0",
+            "label": "Rarely or none at all"
+          }
+        ],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "end": 10,
+          "start": 1,
+          "enumType": "list",
+          "direction": "column",
+          "hideLabel": true,
+          "separateValues": true
+        },
+        "validations": [
+          {
+            "operator": "not_blank",
+            "comparand": "",
+            "errorMessage": "Please answer the question.",
+            "metadata": {
+              "hiddenInApp": true
+            }
+          }
+        ],
+        "sensitive": null,
+        "preset": null,
+        "autotag": false
+      },
+      {
+        "id": 200911,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 3,
+        "type": "html",
+        "stepId": 194031,
+        "default": "",
+        "label": "Progress",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "cssClass": ""
+        },
+        "settings": {
+          "content": "<progress\n  max=\"33\" \n  value=\"12\"\n>\n<\/progress>",
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 195342,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 0,
+        "type": "heading",
+        "stepId": 196767,
+        "default": "",
+        "label": "New heading field",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "alignment": "left"
+        },
+        "settings": {
+          "size": "3",
+          "content": "How often do you eat good sources of healthy fats?",
+          "hideLabel": true,
+          "fontWeight": "bold"
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 172173,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 1,
+        "type": "paragraph",
+        "stepId": 196767,
+        "default": "",
+        "label": "New paragraph field",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "content": "<p>For example avocado, seeds, olives, nuts, flaxseed, rapeseed and olive oils<\/p>",
+          "fontSize": 18,
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 567782,
+        "dataColumn": {
+          "key": "fats",
+          "label": "How often do you eat good sources of healthy fats?",
+          "dataType": "text"
+        },
+        "parentId": null,
+        "position": 2,
+        "type": "radio",
+        "stepId": 196767,
+        "default": "",
+        "label": "How often do you eat good sources of healthy fats?",
+        "placeholder": null,
+        "description": "",
+        "enum": [
+          {
+            "value": "100",
+            "label": "Love them - more than once a day"
+          },
+          {
+            "value": "70",
+            "label": "Generally once a day "
+          },
+          {
+            "value": "30",
+            "label": "Occasionally"
+          },
+          {
+            "value": "0",
+            "label": "Rarely or none at all"
+          }
+        ],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "end": 10,
+          "start": 1,
+          "enumType": "list",
+          "direction": "column",
+          "hideLabel": true,
+          "separateValues": true
+        },
+        "validations": [
+          {
+            "operator": "not_blank",
+            "comparand": "",
+            "errorMessage": "Please answer the question.",
+            "metadata": {
+              "hiddenInApp": true
+            }
+          }
+        ],
+        "sensitive": null,
+        "preset": null,
+        "autotag": false
+      },
+      {
+        "id": 176718,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 3,
+        "type": "html",
+        "stepId": 196767,
+        "default": "",
+        "label": "Progress",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "cssClass": ""
+        },
+        "settings": {
+          "content": "<progress\n  max=\"33\" \n  value=\"22\"\n>\n<\/progress>",
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 179869,
+        "dataColumn": {
+          "key": "energy",
+          "label": "How would you describe your energy levels?",
+          "dataType": "text"
+        },
+        "parentId": null,
+        "position": 0,
+        "type": "radio",
+        "stepId": 209150,
+        "default": "",
+        "label": "How would you describe your energy levels?",
+        "placeholder": null,
+        "description": "",
+        "enum": [
+          {
+            "value": "I'm full of energy",
+            "label": "I'm full of energy"
+          },
+          {
+            "value": "Occasionally feel a lack of energy",
+            "label": "Occasionally feel a lack of energy"
+          },
+          {
+            "value": "Often wish I had more energy",
+            "label": "Often wish I had more energy"
+          },
+          {
+            "value": "I'm always lacking in energy",
+            "label": "I'm always lacking in energy"
+          }
+        ],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "end": 10,
+          "start": 1,
+          "enumType": "list",
+          "direction": "column",
+          "hideLabel": false,
+          "separateValues": false
+        },
+        "validations": [
+          {
+            "operator": "not_blank",
+            "comparand": "",
+            "errorMessage": "Please answer the question.",
+            "metadata": {
+              "hiddenInApp": true
+            }
+          }
+        ],
+        "sensitive": null,
+        "preset": null,
+        "autotag": false
+      },
+      {
+        "id": 174853,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 1,
+        "type": "html",
+        "stepId": 209150,
+        "default": "",
+        "label": "Progress",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "cssClass": ""
+        },
+        "settings": {
+          "content": "<progress\n  max=\"33\" \n  value=\"24\"\n>\n<\/progress>",
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 205842,
+        "dataColumn": {
+          "key": "dayseco",
+          "label": "How many days a week do you try to eat a plant-based diet or go meat-free, if at all?",
+          "dataType": "text"
+        },
+        "parentId": null,
+        "position": 0,
+        "type": "radio",
+        "stepId": 326876,
+        "default": "",
+        "label": "How many days a week do you try to eat a plant-based diet or go meat-free, if at all?",
+        "placeholder": null,
+        "description": "",
+        "enum": [
+          {
+            "value": "Everyday",
+            "label": "Everyday"
+          },
+          {
+            "value": "5-6",
+            "label": "5-6"
+          },
+          {
+            "value": "3-4",
+            "label": "3-4"
+          },
+          {
+            "value": "1-2",
+            "label": "1-2"
+          },
+          {
+            "value": "None",
+            "label": "None"
+          }
+        ],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "end": 10,
+          "start": 1,
+          "enumType": "list",
+          "direction": "column",
+          "separateValues": false
+        },
+        "validations": [
+          {
+            "operator": "not_blank",
+            "comparand": "",
+            "errorMessage": "Please answer the question.",
+            "metadata": {
+              "hiddenInApp": true
+            }
+          }
+        ],
+        "sensitive": null,
+        "preset": null,
+        "autotag": false
+      },
+      {
+        "id": 140680,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 1,
+        "type": "html",
+        "stepId": 326876,
+        "default": "",
+        "label": "Progress",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "cssClass": ""
+        },
+        "settings": {
+          "content": "<progress\n  max=\"33\" \n  value=\"7\"\n>\n<\/progress>",
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 233388,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 0,
+        "type": "heading",
+        "stepId": 360681,
+        "default": "",
+        "label": "New heading field",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "alignment": "left"
+        },
+        "settings": {
+          "size": "3",
+          "content": "Do you eat shellfish?",
+          "hideLabel": true,
+          "fontWeight": "bold"
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 177249,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 1,
+        "type": "paragraph",
+        "stepId": 360681,
+        "default": "",
+        "label": "New paragraph field",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "content": "<p>Like prawns, mussels, scallops, langoustine and crab<\/p>",
+          "fontSize": 18,
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 137793,
+        "dataColumn": {
+          "key": "shellfish",
+          "label": "Do you eat shellfish?",
+          "dataType": "text"
+        },
+        "parentId": null,
+        "position": 2,
+        "type": "radio",
+        "stepId": 360681,
+        "default": "",
+        "label": "Do you eat shellfish?",
+        "placeholder": null,
+        "description": "",
+        "enum": [
+          {
+            "value": "100",
+            "label": "Most days"
+          },
+          {
+            "value": "70",
+            "label": "2-3 portions a week"
+          },
+          {
+            "value": "30",
+            "label": "Occasionally"
+          },
+          {
+            "value": "0",
+            "label": "Rarely or none at all"
+          }
+        ],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "end": 10,
+          "start": 1,
+          "enumType": "list",
+          "direction": "column",
+          "hideLabel": true,
+          "separateValues": true
+        },
+        "validations": [
+          {
+            "operator": "not_blank",
+            "comparand": "",
+            "errorMessage": "Please answer the question.",
+            "metadata": {
+              "hiddenInApp": true
+            }
+          }
+        ],
+        "sensitive": null,
+        "preset": null,
+        "autotag": false
+      },
+      {
+        "id": 266354,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 3,
+        "type": "html",
+        "stepId": 360681,
+        "default": "",
+        "label": "Progress",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "cssClass": ""
+        },
+        "settings": {
+          "content": "<progress\n  max=\"33\" \n  value=\"14\"\n>\n<\/progress>",
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 170421,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 0,
+        "type": "heading",
+        "stepId": 363792,
+        "default": "",
+        "label": "New heading field",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "alignment": "left"
+        },
+        "settings": {
+          "size": "3",
+          "content": "How often do you eat grains?",
+          "hideLabel": true,
+          "fontWeight": "bold"
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 846782,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 1,
+        "type": "paragraph",
+        "stepId": 363792,
+        "default": "",
+        "label": "New paragraph field",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "content": "<p>For example wholegrain bread, wheat, barley, rye, oats, rice, maize, millet and spelt<\/p>",
+          "fontSize": 18,
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 143962,
+        "dataColumn": {
+          "key": "grains",
+          "label": "How often do you eat grains?",
+          "dataType": "text"
+        },
+        "parentId": null,
+        "position": 2,
+        "type": "radio",
+        "stepId": 363792,
+        "default": "",
+        "label": "How often do you eat grains?",
+        "placeholder": null,
+        "description": "",
+        "enum": [
+          {
+            "value": "100",
+            "label": "A few portions every day"
+          },
+          {
+            "value": "70",
+            "label": "Usually one portion a day"
+          },
+          {
+            "value": "30",
+            "label": "Occasionally"
+          },
+          {
+            "value": "0",
+            "label": "Rarely or none at all"
+          }
+        ],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "end": 10,
+          "start": 1,
+          "enumType": "list",
+          "direction": "column",
+          "hideLabel": true,
+          "separateValues": true
+        },
+        "validations": [
+          {
+            "operator": "not_blank",
+            "comparand": "",
+            "errorMessage": "Please answer the question.",
+            "metadata": {
+              "hiddenInApp": true
+            }
+          }
+        ],
+        "sensitive": null,
+        "preset": null,
+        "autotag": false
+      },
+      {
+        "id": 143717,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 3,
+        "type": "html",
+        "stepId": 363792,
+        "default": "",
+        "label": "Progress",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "cssClass": ""
+        },
+        "settings": {
+          "content": "<progress\n  max=\"33\" \n  value=\"21\"\n>\n<\/progress>",
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 113741,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 0,
+        "type": "heading",
+        "stepId": 439087,
+        "default": "",
+        "label": "New heading field",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "alignment": "left"
+        },
+        "settings": {
+          "size": "3",
+          "content": "How often do you eat legumes and pseudograins?",
+          "hideLabel": true,
+          "fontWeight": "bold"
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 213319,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 1,
+        "type": "paragraph",
+        "stepId": 439087,
+        "default": "",
+        "label": "New paragraph field",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "content": "<p>Includes peas, beans, lentils, quinoa, chickpeas, soybeans and buck wheat<\/p>",
+          "fontSize": 18,
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 194474,
+        "dataColumn": {
+          "key": "legumes",
+          "label": "How often do you eat legumes and pseudograins?",
+          "dataType": "text"
+        },
+        "parentId": null,
+        "position": 2,
+        "type": "radio",
+        "stepId": 439087,
+        "default": "",
+        "label": "How often do you eat legumes and pseudograins?",
+        "placeholder": null,
+        "description": "",
+        "enum": [
+          {
+            "value": "100",
+            "label": "At least 2-3 portions a day"
+          },
+          {
+            "value": "70",
+            "label": "At least one portion a day"
+          },
+          {
+            "value": "30",
+            "label": "3-4 portions a week"
+          },
+          {
+            "value": "0",
+            "label": "Rarely or none at all"
+          }
+        ],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "end": 10,
+          "start": 1,
+          "enumType": "list",
+          "direction": "column",
+          "hideLabel": true,
+          "separateValues": true
+        },
+        "validations": [
+          {
+            "operator": "not_blank",
+            "comparand": "",
+            "errorMessage": "Please answer the question.",
+            "metadata": {
+              "hiddenInApp": true
+            }
+          }
+        ],
+        "sensitive": null,
+        "preset": null,
+        "autotag": false
+      },
+      {
+        "id": 147465,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 3,
+        "type": "html",
+        "stepId": 439087,
+        "default": "",
+        "label": "Progress",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "cssClass": ""
+        },
+        "settings": {
+          "content": "<progress\n  max=\"33\" \n  value=\"15\"\n>\n<\/progress>",
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 996215,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 0,
+        "type": "heading",
+        "stepId": 455900,
+        "default": "",
+        "label": "New heading field",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "alignment": "left"
+        },
+        "settings": {
+          "size": "3",
+          "content": "How often do you eat nuts and seeds?",
+          "hideLabel": true,
+          "fontWeight": "bold"
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 176047,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 1,
+        "type": "paragraph",
+        "stepId": 455900,
+        "default": "",
+        "label": "New paragraph field",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "content": "<p>Includes all nuts like peanuts, Brazil nuts, cashews, walnuts, pistachios, hazelnuts and seeds like pumpkin, sunflower and sesame<\/p>",
+          "fontSize": 18,
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 799059,
+        "dataColumn": {
+          "key": "nuts",
+          "label": "How often do you eat nuts and seeds?",
+          "dataType": "text"
+        },
+        "parentId": null,
+        "position": 2,
+        "type": "radio",
+        "stepId": 455900,
+        "default": "",
+        "label": "How often do you eat nuts and seeds?",
+        "placeholder": null,
+        "description": "",
+        "enum": [
+          {
+            "value": "100",
+            "label": "Everyday"
+          },
+          {
+            "value": "70",
+            "label": "3 or 4 times a week"
+          },
+          {
+            "value": "30",
+            "label": "Occasionally"
+          },
+          {
+            "value": "0",
+            "label": "Rarely or none at all"
+          }
+        ],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "end": 10,
+          "start": 1,
+          "enumType": "list",
+          "direction": "column",
+          "hideLabel": true,
+          "separateValues": true
+        },
+        "validations": [
+          {
+            "operator": "not_blank",
+            "comparand": "",
+            "errorMessage": "Please answer the question.",
+            "metadata": {
+              "hiddenInApp": true
+            }
+          }
+        ],
+        "sensitive": null,
+        "preset": null,
+        "autotag": false
+      },
+      {
+        "id": 173489,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 3,
+        "type": "html",
+        "stepId": 455900,
+        "default": "",
+        "label": "Progress",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "cssClass": ""
+        },
+        "settings": {
+          "content": "<progress\n  max=\"33\" \n  value=\"16\"\n>\n<\/progress>",
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 104004,
+        "dataColumn": {
+          "key": "lifestyle",
+          "label": "What is important to you about a plant-based diet or vegan lifestyle?",
+          "dataType": "list"
+        },
+        "parentId": null,
+        "position": 0,
+        "type": "checkbox_list",
+        "stepId": 489992,
+        "default": "",
+        "label": "What is important to you about a plant-based diet or vegan lifestyle?",
+        "placeholder": null,
+        "description": "",
+        "enum": [
+          {
+            "value": "I feel healthier",
+            "label": "I feel healthier"
+          },
+          {
+            "value": "I have more energy",
+            "label": "I have more energy"
+          },
+          {
+            "value": "Better for the environment",
+            "label": "Better for the environment"
+          },
+          {
+            "value": "Reduces animal farming",
+            "label": "Reduces animal farming"
+          },
+          {
+            "value": "All the above",
+            "label": "All the above"
+          }
+        ],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "end": 10,
+          "start": 1,
+          "enumType": "list",
+          "direction": "column",
+          "separateValues": false
+        },
+        "validations": [
+          {
+            "operator": "not_blank",
+            "comparand": "",
+            "errorMessage": "Please answer the question.",
+            "metadata": {
+              "hiddenInApp": true
+            }
+          }
+        ],
+        "sensitive": null,
+        "preset": null,
+        "autotag": false
+      },
+      {
+        "id": 165911,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 1,
+        "type": "html",
+        "stepId": 489992,
+        "default": "",
+        "label": "Progress",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "cssClass": ""
+        },
+        "settings": {
+          "content": "<progress\n  max=\"33\" \n  value=\"8\"\n>\n<\/progress>",
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 108435,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 0,
+        "type": "heading",
+        "stepId": 574377,
+        "default": "",
+        "label": "New heading field",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "alignment": "left"
+        },
+        "settings": {
+          "size": "3",
+          "content": "How often do you exercise each week?",
+          "hideLabel": true,
+          "fontWeight": "bold"
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 910097,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 1,
+        "type": "paragraph",
+        "stepId": 574377,
+        "default": "",
+        "label": "New paragraph field",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "content": "<p>The more you exercise, the more you need carbohydrates, proteins, B Vitamins and other nutrients to support your energy and help you recover<\/p>",
+          "fontSize": 18,
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 437340,
+        "dataColumn": {
+          "key": "exercise",
+          "label": "How often do you exercise each week?",
+          "dataType": "text"
+        },
+        "parentId": null,
+        "position": 2,
+        "type": "radio",
+        "stepId": 574377,
+        "default": "",
+        "label": "How often do you exercise each week?",
+        "placeholder": null,
+        "description": "",
+        "enum": [
+          {
+            "value": "None",
+            "label": "None"
+          },
+          {
+            "value": "1-2 hours a week",
+            "label": "1-2 hours a week"
+          },
+          {
+            "value": "2-5 hours a week",
+            "label": "2-5 hours a week"
+          },
+          {
+            "value": "5 hours or more",
+            "label": "5 hours or more"
+          }
+        ],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "end": 10,
+          "start": 1,
+          "enumType": "list",
+          "direction": "column",
+          "hideLabel": true,
+          "separateValues": false
+        },
+        "validations": [
+          {
+            "operator": "not_blank",
+            "comparand": "",
+            "errorMessage": "Please answer the question.",
+            "metadata": {
+              "hiddenInApp": true
+            }
+          }
+        ],
+        "sensitive": null,
+        "preset": null,
+        "autotag": false
+      },
+      {
+        "id": 417168,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 3,
+        "type": "html",
+        "stepId": 574377,
+        "default": "",
+        "label": "Progress",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "cssClass": ""
+        },
+        "settings": {
+          "content": "<progress\n  max=\"33\" \n  value=\"23\"\n>\n<\/progress>",
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 112310,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 0,
+        "type": "heading",
+        "stepId": 601246,
+        "default": "",
+        "label": "New heading field",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "alignment": "left"
+        },
+        "settings": {
+          "size": "3",
+          "content": "How much fruit do you eat?",
+          "hideLabel": true,
+          "fontWeight": "bold"
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 719878,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 1,
+        "type": "paragraph",
+        "stepId": 601246,
+        "default": "",
+        "label": "New paragraph field",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "content": "<p>For example apples, oranges, bananas, berries, mango, apricots, kiwi and passion fruits<\/p>",
+          "fontSize": 18,
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 863572,
+        "dataColumn": {
+          "key": "fruit",
+          "label": "How much fruit do you eat?",
+          "dataType": "text"
+        },
+        "parentId": null,
+        "position": 2,
+        "type": "radio",
+        "stepId": 601246,
+        "default": "",
+        "label": "How much fruit do you eat?",
+        "placeholder": null,
+        "description": "",
+        "enum": [
+          {
+            "value": "100",
+            "label": "At least 5 portions a day"
+          },
+          {
+            "value": "70",
+            "label": "Normally 2-3 portions a day"
+          },
+          {
+            "value": "30",
+            "label": "Probably 3-5 portions a week"
+          },
+          {
+            "value": "0",
+            "label": "Rarely or none at all"
+          }
+        ],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "end": 10,
+          "start": 1,
+          "enumType": "list",
+          "direction": "column",
+          "hideLabel": true,
+          "separateValues": true
+        },
+        "validations": [
+          {
+            "operator": "not_blank",
+            "comparand": "",
+            "errorMessage": "Please answer the question.",
+            "metadata": {
+              "hiddenInApp": true
+            }
+          }
+        ],
+        "sensitive": null,
+        "preset": null,
+        "autotag": false
+      },
+      {
+        "id": 975856,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 3,
+        "type": "html",
+        "stepId": 601246,
+        "default": "",
+        "label": "Progress",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "cssClass": ""
+        },
+        "settings": {
+          "content": "<progress\n  max=\"33\" \n  value=\"18\"\n>\n<\/progress>",
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 342475,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 0,
+        "type": "heading",
+        "stepId": 609867,
+        "default": "",
+        "label": "Account request sent heading",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "alignment": "center"
+        },
+        "settings": {
+          "size": 1,
+          "content": "Success!",
+          "hideLabel": true,
+          "fontWeight": "bold"
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 888248,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 1,
+        "type": "paragraph",
+        "stepId": 609867,
+        "default": "",
+        "label": "Reviewing submission explanation",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "content": "<p style=\"text-align: center;\">The form has been successfully submitted.<\/p>",
+          "fontSize": 14,
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 707154,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 2,
+        "type": "link",
+        "stepId": 609867,
+        "default": "",
+        "label": "Back to home link",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "alignment": "center"
+        },
+        "settings": {
+          "url": "\/",
+          "content": "Back to home",
+          "fontSize": 14,
+          "hideLabel": true,
+          "fontWeight": "normal",
+          "openInNewTab": false
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 515350,
+        "dataColumn": {
+          "key": "issues",
+          "label": "Do you have issues with any of the following:",
+          "dataType": "list"
+        },
+        "parentId": null,
+        "position": 0,
+        "type": "checkbox_list",
+        "stepId": 673219,
+        "default": "",
+        "label": "Do you have issues with any of the following:",
+        "placeholder": null,
+        "description": "",
+        "enum": [
+          {
+            "value": "None",
+            "label": "None"
+          },
+          {
+            "value": "Bloating or digestion problems",
+            "label": "Bloating or digestion problems"
+          },
+          {
+            "value": "Eye strain or fatigue",
+            "label": "Eye strain or fatigue"
+          },
+          {
+            "value": "Focus and concentration",
+            "label": "Focus and concentration"
+          },
+          {
+            "value": "High blood sugar",
+            "label": "High blood sugar"
+          },
+          {
+            "value": "IBS (Irritable Bowel Syndrome)",
+            "label": "IBS (Irritable Bowel Syndrome)"
+          },
+          {
+            "value": "Liver pain or fatty liver",
+            "label": "Liver pain or fatty liver"
+          },
+          {
+            "value": "Losing weight",
+            "label": "Losing weight"
+          },
+          {
+            "value": "Memory loss",
+            "label": "Memory loss"
+          },
+          {
+            "value": "Mood swings ",
+            "label": "Mood swings "
+          },
+          {
+            "value": "Poor skin or hair",
+            "label": "Poor skin or hair"
+          },
+          {
+            "value": "Regularly suffer coughs and colds",
+            "label": "Regularly suffer coughs and colds"
+          },
+          {
+            "value": "Anxiety",
+            "label": "Anxiety"
+          },
+          {
+            "value": "Muscle or joint aches",
+            "label": "Muscle or joint aches"
+          },
+          {
+            "value": "Hair Loss",
+            "label": "Hair Loss"
+          }
+        ],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "end": 10,
+          "start": 1,
+          "enumType": "list",
+          "direction": "column",
+          "separateValues": false
+        },
+        "validations": [
+          {
+            "operator": "not_blank",
+            "comparand": "",
+            "errorMessage": "Please answer the question.",
+            "metadata": {
+              "hiddenInApp": true
+            }
+          }
+        ],
+        "sensitive": null,
+        "preset": null,
+        "autotag": false
+      },
+      {
+        "id": 737141,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 1,
+        "type": "html",
+        "stepId": 673219,
+        "default": "",
+        "label": "Progress",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "cssClass": ""
+        },
+        "settings": {
+          "content": "<progress\n  max=\"33\" \n  value=\"28\"\n>\n<\/progress>",
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 296829,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 0,
+        "type": "heading",
+        "stepId": 722719,
+        "default": "",
+        "label": "New heading field",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "alignment": "left"
+        },
+        "settings": {
+          "size": "3",
+          "content": "How often do you eat vegetables?",
+          "hideLabel": true,
+          "fontWeight": "bold"
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 918552,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 1,
+        "type": "paragraph",
+        "stepId": 722719,
+        "default": "",
+        "label": "New paragraph field",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "content": "<p>For example lettuces, tomatoes, green beans, broccoli, sprouts, sweet potato, spinach, onions, kale, asparagus, peppers, carrots, beetroot, pak choi and squash<\/p>",
+          "fontSize": 18,
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 141854,
+        "dataColumn": {
+          "key": "vegetables",
+          "label": "How often do you eat vegetables?",
+          "dataType": "text"
+        },
+        "parentId": null,
+        "position": 2,
+        "type": "radio",
+        "stepId": 722719,
+        "default": "",
+        "label": "How often do you eat vegetables?",
+        "placeholder": null,
+        "description": "",
+        "enum": [
+          {
+            "value": "100",
+            "label": "At least 5 portions a day"
+          },
+          {
+            "value": "70",
+            "label": "A few every day"
+          },
+          {
+            "value": "30",
+            "label": "Most days but not all"
+          },
+          {
+            "value": "0",
+            "label": "Rarely or none at all"
+          }
+        ],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "end": 10,
+          "start": 1,
+          "enumType": "list",
+          "direction": "column",
+          "hideLabel": true,
+          "separateValues": true
+        },
+        "validations": [
+          {
+            "operator": "not_blank",
+            "comparand": "",
+            "errorMessage": "Please answer the question.",
+            "metadata": {
+              "hiddenInApp": true
+            }
+          }
+        ],
+        "sensitive": null,
+        "preset": null,
+        "autotag": false
+      },
+      {
+        "id": 177347,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 3,
+        "type": "html",
+        "stepId": 722719,
+        "default": "",
+        "label": "Progress",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "cssClass": ""
+        },
+        "settings": {
+          "content": "<progress\n  max=\"33\" \n  value=\"17\"\n>\n<\/progress>",
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 209586,
+        "dataColumn": {
+          "key": "sleep",
+          "label": "Do you experience any sleep issues",
+          "dataType": "text"
+        },
+        "parentId": null,
+        "position": 0,
+        "type": "radio",
+        "stepId": 753767,
+        "default": "",
+        "label": "Do you experience any sleep issues?",
+        "placeholder": null,
+        "description": "",
+        "enum": [
+          {
+            "value": "No issues",
+            "label": "No issues"
+          },
+          {
+            "value": "Occassionally struggle to sleep",
+            "label": "Occassionally struggle to sleep"
+          },
+          {
+            "value": "Often struggle to sleep",
+            "label": "Often struggle to sleep"
+          },
+          {
+            "value": "I'm an insomniac",
+            "label": "I'm an insomniac"
+          }
+        ],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "end": 10,
+          "start": 1,
+          "enumType": "list",
+          "direction": "column",
+          "separateValues": false
+        },
+        "validations": [
+          {
+            "operator": "not_blank",
+            "comparand": "",
+            "errorMessage": "Please answer the question.",
+            "metadata": {
+              "hiddenInApp": true
+            }
+          }
+        ],
+        "sensitive": null,
+        "preset": null,
+        "autotag": false
+      },
+      {
+        "id": 444457,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 1,
+        "type": "html",
+        "stepId": 753767,
+        "default": "",
+        "label": "Progress",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "cssClass": ""
+        },
+        "settings": {
+          "content": "<progress\n  max=\"33\" \n  value=\"26\"\n>\n<\/progress>",
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 176513,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 0,
+        "type": "heading",
+        "stepId": 813627,
+        "default": "",
+        "label": "New heading field",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "alignment": "left"
+        },
+        "settings": {
+          "size": "3",
+          "content": "Do you drink dairy substitutes?",
+          "hideLabel": true,
+          "fontWeight": "bold"
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 845549,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 1,
+        "type": "paragraph",
+        "stepId": 813627,
+        "default": "",
+        "label": "New paragraph field",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "content": "<p>Like milk and yoghurt made from oats, soy, almonds, cashews, coconut<\/p>",
+          "fontSize": 18,
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 361044,
+        "dataColumn": {
+          "key": "dairysubstitutes",
+          "label": "Do you drink dairy substitutes?",
+          "dataType": "text"
+        },
+        "parentId": null,
+        "position": 2,
+        "type": "radio",
+        "stepId": 813627,
+        "default": "",
+        "label": "Do you drink dairy substitutes?",
+        "placeholder": null,
+        "description": "",
+        "enum": [
+          {
+            "value": "100",
+            "label": "1-3 times a day"
+          },
+          {
+            "value": "70",
+            "label": "At least once a day"
+          },
+          {
+            "value": "30",
+            "label": "Occasionally"
+          },
+          {
+            "value": "0",
+            "label": "Rarely or none at all"
+          }
+        ],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "end": 10,
+          "start": 1,
+          "enumType": "list",
+          "direction": "column",
+          "hideLabel": true,
+          "separateValues": true
+        },
+        "validations": [
+          {
+            "operator": "not_blank",
+            "comparand": "",
+            "errorMessage": "Please answer the question.",
+            "metadata": {
+              "hiddenInApp": true
+            }
+          }
+        ],
+        "sensitive": null,
+        "preset": null,
+        "autotag": false
+      },
+      {
+        "id": 731379,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 3,
+        "type": "html",
+        "stepId": 813627,
+        "default": "",
+        "label": "Progress",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "cssClass": ""
+        },
+        "settings": {
+          "content": "<progress\n  max=\"33\" \n  value=\"20\"\n>\n<\/progress>",
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 107611,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 0,
+        "type": "heading",
+        "stepId": 874930,
+        "default": "",
+        "label": "New heading field",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "alignment": "center"
+        },
+        "settings": {
+          "size": "3",
+          "content": "Tell us about your diet, it only takes three minutes. We'll show you the nutrients your diet gives you, how they support your body, and the nutrients your body needs. We'll show you the results and email them to you.",
+          "hideLabel": true,
+          "fontWeight": "bold"
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 824684,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 1,
+        "type": "html",
+        "stepId": 874930,
+        "default": "",
+        "label": "Progress",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "cssClass": ""
+        },
+        "settings": {
+          "content": "<progress\n  max=\"33\" \n  value=\"2\"\n>\n<\/progress>",
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 142818,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 0,
+        "type": "heading",
+        "stepId": 888213,
+        "default": "",
+        "label": "New heading field",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "alignment": "left"
+        },
+        "settings": {
+          "size": "3",
+          "content": "How old are you?",
+          "hideLabel": true,
+          "fontWeight": "bold"
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 155434,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 1,
+        "type": "paragraph",
+        "stepId": 888213,
+        "default": "",
+        "label": "New paragraph field",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "cssClass": "mb-20"
+        },
+        "settings": {
+          "content": "<p>Age affects our ability to absorb some nutrients and creates additional demands on our bodies.<\/p>",
+          "fontSize": 18,
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 193212,
+        "dataColumn": {
+          "key": "age",
+          "label": "How old are you?",
+          "dataType": "integer"
+        },
+        "parentId": null,
+        "position": 2,
+        "type": "number",
+        "stepId": 888213,
+        "default": "",
+        "label": "How old are you?",
+        "placeholder": "Type your answer",
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12
+        },
+        "settings": {
+          "step": 1,
+          "hideLabel": true
+        },
+        "validations": [
+          {
+            "operator": "not_blank",
+            "comparand": "",
+            "errorMessage": "Please answer the question.",
+            "metadata": {
+              "hiddenInApp": true
+            }
+          },
+          {
+            "operator": "more_than_or_equal_to",
+            "comparand": 18,
+            "errorMessage": "Input value is invalid",
+            "metadata": {}
+          }
+        ],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      },
+      {
+        "id": 685957,
+        "dataColumn": null,
+        "parentId": null,
+        "position": 3,
+        "type": "html",
+        "stepId": 888213,
+        "default": "",
+        "label": "Progress",
+        "placeholder": null,
+        "description": "",
+        "enum": [],
+        "appearance": {
+          "width": 12,
+          "cssClass": ""
+        },
+        "settings": {
+          "content": "<progress\n  max=\"33\" \n  value=\"4\"\n>\n<\/progress>",
+          "hideLabel": true
+        },
+        "validations": [],
+        "sensitive": null,
+        "preset": null,
+        "autotag": null
+      }
+    ],
+    "steps": [
+      {
+        "id": 159579,
+        "title": "Check login",
+        "description": ""
+      },
+      {
+        "id": 137872,
+        "title": "Q1",
+        "description": ""
+      },
+      {
+        "id": 874930,
+        "title": "Intro",
+        "description": ""
+      },
+      {
+        "id": 193034,
+        "title": "Q2",
+        "description": ""
+      },
+      {
+        "id": 888213,
+        "title": "Q3",
+        "description": ""
+      },
+      {
+        "id": 118022,
+        "title": "Q4",
+        "description": ""
+      },
+      {
+        "id": 193087,
+        "title": "Q5",
+        "description": ""
+      },
+      {
+        "id": 326876,
+        "title": "Q6",
+        "description": ""
+      },
+      {
+        "id": 489992,
+        "title": "Q7",
+        "description": ""
+      },
+      {
+        "id": 133249,
+        "title": "Q8",
+        "description": ""
+      },
+      {
+        "id": 175506,
+        "title": "Q9",
+        "description": ""
+      },
+      {
+        "id": 167264,
+        "title": "Q10",
+        "description": ""
+      },
+      {
+        "id": 194031,
+        "title": "Q11",
+        "description": ""
+      },
+      {
+        "id": 180521,
+        "title": "Q12",
+        "description": ""
+      },
+      {
+        "id": 360681,
+        "title": "Q13",
+        "description": ""
+      },
+      {
+        "id": 439087,
+        "title": "Q14",
+        "description": ""
+      },
+      {
+        "id": 455900,
+        "title": "Q15",
+        "description": ""
+      },
+      {
+        "id": 722719,
+        "title": "Q16",
+        "description": ""
+      },
+      {
+        "id": 601246,
+        "title": "Q17",
+        "description": ""
+      },
+      {
+        "id": 127607,
+        "title": "Q18",
+        "description": ""
+      },
+      {
+        "id": 813627,
+        "title": "Q19",
+        "description": ""
+      },
+      {
+        "id": 363792,
+        "title": "Q20",
+        "description": ""
+      },
+      {
+        "id": 196767,
+        "title": "Q21",
+        "description": ""
+      },
+      {
+        "id": 574377,
+        "title": "Q22",
+        "description": ""
+      },
+      {
+        "id": 209150,
+        "title": "Q23",
+        "description": ""
+      },
+      {
+        "id": 117901,
+        "title": "Q24",
+        "description": ""
+      },
+      {
+        "id": 753767,
+        "title": "Q25",
+        "description": ""
+      },
+      {
+        "id": 127274,
+        "title": "Q26",
+        "description": ""
+      },
+      {
+        "id": 673219,
+        "title": "Q27",
+        "description": ""
+      },
+      {
+        "id": 160803,
+        "title": "Q28",
+        "description": ""
+      },
+      {
+        "id": 150000,
+        "title": "Q29",
+        "description": ""
+      },
+      {
+        "id": 152321,
+        "title": "Q30",
+        "description": ""
+      },
+      {
+        "id": 189260,
+        "title": "Medication Warning",
+        "description": ""
+      },
+      {
+        "id": 185282,
+        "title": "Submission",
+        "description": ""
+      },
+      {
+        "id": 609867,
+        "title": "Submission success",
+        "description": "",
+        "metadata": {
+          "isSuccessStep": true
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": 949287,
+        "title": "Check login",
+        "conditionChaining": "all",
+        "conditions": [
+          {
+            "operand": "customer",
+            "operator": "not_blank",
+            "metadata": {
+              "preset": "preset:customer_is_logged_in",
+              "column": {
+                "key": "id",
+                "label": "Customer ID",
+                "dataType": "integer"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 150241,
+            "effect": "hide_step",
+            "metadata": {
+              "stepId": 159579
+            }
+          },
+          {
+            "id": 634551,
+            "effect": "hide_field",
+            "metadata": {
+              "fieldId": 163627
+            }
+          },
+          {
+            "id": 172379,
+            "effect": "hide_field",
+            "metadata": {
+              "fieldId": 844804
+            }
+          },
+          {
+            "id": 692367,
+            "effect": "hide_field",
+            "metadata": {
+              "fieldId": 682028
+            }
+          }
+        ]
+      },
+      {
+        "id": 101888,
+        "title": "Show Q6",
+        "conditionChaining": "all",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "not_equals",
+            "metadata": {
+              "comparand": "Vegetarian",
+              "column": {
+                "key": "diet",
+                "label": "What best describes your diet?",
+                "dataType": "text"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "not_equals",
+            "metadata": {
+              "comparand": "Vegan",
+              "column": {
+                "id": "ekFxRa",
+                "key": "diet",
+                "label": "What best describes your diet?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:32:54.364Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "What best describes your diet?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "not_equals",
+            "metadata": {
+              "comparand": "Speciality",
+              "column": {
+                "id": "ekFxRa",
+                "key": "diet",
+                "label": "What best describes your diet?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:32:54.364Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "What best describes your diet?"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 185676,
+            "effect": "show_step",
+            "metadata": {
+              "stepId": 326876
+            }
+          }
+        ]
+      },
+      {
+        "id": 139044,
+        "title": "Show Q7",
+        "conditionChaining": "all",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "not_equals",
+            "metadata": {
+              "comparand": "Eat everything",
+              "column": {
+                "id": "ekFxRa",
+                "key": "diet",
+                "label": "What best describes your diet?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:32:54.364Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "What best describes your diet?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "not_equals",
+            "metadata": {
+              "comparand": "None",
+              "column": {
+                "id": "GNFjed",
+                "key": "dayseco",
+                "label": "How many days a week do you try to eat a plant-based diet or go meat-free, if at all?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:32:54.376Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "How many days a week do you try to eat a plant-based diet or go meat-free, if at all?"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 536578,
+            "effect": "clear_field_value",
+            "metadata": {
+              "columnKey": "lifestyle"
+            }
+          },
+          {
+            "id": 155424,
+            "effect": "show_step",
+            "metadata": {
+              "stepId": 489992
+            }
+          }
+        ]
+      },
+      {
+        "id": 278841,
+        "title": "Show Q8 & Q9",
+        "conditionChaining": "all",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "not_equals",
+            "metadata": {
+              "comparand": "Vegan",
+              "column": {
+                "id": "ekFxRa",
+                "key": "diet",
+                "label": "What best describes your diet?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:32:54.364Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "What best describes your diet?"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 150568,
+            "effect": "show_step",
+            "metadata": {
+              "stepId": 133249
+            }
+          },
+          {
+            "id": 139326,
+            "effect": "show_step",
+            "metadata": {
+              "stepId": 175506
+            }
+          }
+        ]
+      },
+      {
+        "id": 110415,
+        "title": "Show Q10 & Q11",
+        "conditionChaining": "all",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "not_equals",
+            "metadata": {
+              "comparand": "Pescatarian - eat fish but not meat",
+              "column": {
+                "id": "ekFxRa",
+                "key": "diet",
+                "label": "What best describes your diet?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:32:54.364Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "What best describes your diet?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "not_equals",
+            "metadata": {
+              "comparand": "Vegetarian",
+              "column": {
+                "id": "ekFxRa",
+                "key": "diet",
+                "label": "What best describes your diet?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:32:54.364Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "What best describes your diet?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "not_equals",
+            "metadata": {
+              "comparand": "Vegan",
+              "column": {
+                "id": "ekFxRa",
+                "key": "diet",
+                "label": "What best describes your diet?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:32:54.364Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "What best describes your diet?"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 142203,
+            "effect": "show_step",
+            "metadata": {
+              "stepId": 167264
+            }
+          },
+          {
+            "id": 718763,
+            "effect": "show_step",
+            "metadata": {
+              "stepId": 194031
+            }
+          }
+        ]
+      },
+      {
+        "id": 152704,
+        "title": "Show Q12 & Q13",
+        "conditionChaining": "all",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "not_equals",
+            "metadata": {
+              "comparand": "Vegetarian",
+              "column": {
+                "id": "ekFxRa",
+                "key": "diet",
+                "label": "What best describes your diet?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:32:54.364Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "What best describes your diet?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "not_equals",
+            "metadata": {
+              "comparand": "Vegan",
+              "column": {
+                "id": "ekFxRa",
+                "key": "diet",
+                "label": "What best describes your diet?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:32:54.364Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "What best describes your diet?"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 520725,
+            "effect": "show_step",
+            "metadata": {
+              "stepId": 180521
+            }
+          },
+          {
+            "id": 169051,
+            "effect": "show_step",
+            "metadata": {
+              "stepId": 360681
+            }
+          }
+        ]
+      },
+      {
+        "id": 469202,
+        "title": "Show Q28",
+        "conditionChaining": "all",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "Female",
+              "column": {
+                "id": "ryFDEj",
+                "key": "gender",
+                "label": "What gender are you?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:01:44.760Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "What gender are you?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "more_than_or_equal_to",
+            "metadata": {
+              "comparand": 40,
+              "column": {
+                "id": "xVFz9k",
+                "key": "age",
+                "label": "How old are you?",
+                "dataType": "integer",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:01:44.771Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "How old are you?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "less_than_or_equal_to",
+            "metadata": {
+              "comparand": 60,
+              "column": {
+                "id": "xVFz9k",
+                "key": "age",
+                "label": "How old are you?",
+                "dataType": "integer",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:01:44.771Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "How old are you?"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 472900,
+            "effect": "show_step",
+            "metadata": {
+              "stepId": 160803
+            }
+          }
+        ]
+      },
+      {
+        "id": 196072,
+        "title": "Show Q29",
+        "conditionChaining": "all",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "Female",
+              "column": {
+                "id": "ryFDEj",
+                "key": "gender",
+                "label": "What gender are you?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:01:44.760Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "What gender are you?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "less_than",
+            "metadata": {
+              "comparand": 45,
+              "column": {
+                "id": "xVFz9k",
+                "key": "age",
+                "label": "How old are you?",
+                "dataType": "integer",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:01:44.771Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "How old are you?"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 193281,
+            "effect": "show_step",
+            "metadata": {
+              "stepId": 150000
+            }
+          }
+        ]
+      },
+      {
+        "id": 438394,
+        "title": "Show Medication Warning",
+        "conditionChaining": "all",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "Yes",
+              "column": {
+                "id": "NqFdDa",
+                "key": "medication",
+                "label": "Are you on any prescription medication? ",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T14:32:41.741Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Are you on any prescription medication? "
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 831199,
+            "effect": "show_step",
+            "metadata": {
+              "stepId": 189260
+            }
+          }
+        ]
+      },
+      {
+        "id": 449981,
+        "title": "Clear Q6 #1",
+        "conditionChaining": "all",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "Vegetarian",
+              "column": {
+                "id": "ekFxRa",
+                "key": "diet",
+                "label": "What best describes your diet?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:32:54.364Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "What best describes your diet?"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 141334,
+            "effect": "clear_field_value",
+            "metadata": {
+              "columnKey": "dayseco"
+            }
+          }
+        ]
+      },
+      {
+        "id": 303728,
+        "title": "Clear Q6 #2",
+        "conditionChaining": "all",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "Vegan",
+              "column": {
+                "id": "ekFxRa",
+                "key": "diet",
+                "label": "What best describes your diet?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:32:54.364Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "What best describes your diet?"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 199570,
+            "effect": "clear_field_value",
+            "metadata": {
+              "columnKey": "dayseco"
+            }
+          }
+        ]
+      },
+      {
+        "id": 177398,
+        "title": "Clear Q6 #3",
+        "conditionChaining": "all",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "Speciality",
+              "column": {
+                "id": "ekFxRa",
+                "key": "diet",
+                "label": "What best describes your diet?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:32:54.364Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "What best describes your diet?"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 121739,
+            "effect": "clear_field_value",
+            "metadata": {
+              "columnKey": "dayseco"
+            }
+          }
+        ]
+      },
+      {
+        "id": 110028,
+        "title": "Clear Q8 & Q9",
+        "conditionChaining": "all",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "Vegan",
+              "column": {
+                "id": "ekFxRa",
+                "key": "diet",
+                "label": "What best describes your diet?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:32:54.364Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "What best describes your diet?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "not_blank",
+            "metadata": {
+              "column": {
+                "id": "qNFn5D",
+                "key": "dairy",
+                "label": "Do you eat dairy products?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:51:32.608Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you eat dairy products?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "not_blank",
+            "metadata": {
+              "column": {
+                "id": "72FKM8",
+                "key": "eggs",
+                "label": "Do you eat eggs?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:51:32.619Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you eat eggs?"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 793243,
+            "effect": "set_column_value",
+            "metadata": {
+              "columnKey": "dairy",
+              "value": "0"
+            }
+          },
+          {
+            "id": 160663,
+            "effect": "set_column_value",
+            "metadata": {
+              "columnKey": "eggs",
+              "value": "0"
+            }
+          }
+        ]
+      },
+      {
+        "id": 176204,
+        "title": "Clear Q10 & Q11 #1",
+        "conditionChaining": "all",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "Pescatarian - eat fish but not meat",
+              "column": {
+                "id": "ekFxRa",
+                "key": "diet",
+                "label": "What best describes your diet?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:32:54.364Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "What best describes your diet?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "not_blank",
+            "metadata": {
+              "column": {
+                "id": "37FMg0",
+                "key": "redmeat",
+                "label": "Do you eat red meat?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T13:01:58.249Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you eat red meat?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "not_blank",
+            "metadata": {
+              "column": {
+                "id": "ryFDEG",
+                "key": "whitemeat",
+                "label": "Do you eat white meat?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T13:01:58.303Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you eat white meat?"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 276429,
+            "effect": "set_column_value",
+            "metadata": {
+              "columnKey": "redmeat",
+              "value": "0"
+            }
+          },
+          {
+            "id": 396404,
+            "effect": "set_column_value",
+            "metadata": {
+              "columnKey": "whitemeat",
+              "value": "0"
+            }
+          }
+        ]
+      },
+      {
+        "id": 452736,
+        "title": "Clear Q10 & Q11 #2",
+        "conditionChaining": "all",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "Vegetarian",
+              "column": {
+                "id": "ekFxRa",
+                "key": "diet",
+                "label": "What best describes your diet?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:32:54.364Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "What best describes your diet?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "not_blank",
+            "metadata": {
+              "column": {
+                "id": "37FMg0",
+                "key": "redmeat",
+                "label": "Do you eat red meat?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T13:01:58.249Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you eat red meat?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "not_blank",
+            "metadata": {
+              "column": {
+                "id": "ryFDEG",
+                "key": "whitemeat",
+                "label": "Do you eat white meat?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T13:01:58.303Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you eat white meat?"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 213410,
+            "effect": "set_column_value",
+            "metadata": {
+              "columnKey": "redmeat",
+              "value": "0"
+            }
+          },
+          {
+            "id": 547372,
+            "effect": "set_column_value",
+            "metadata": {
+              "columnKey": "whitemeat",
+              "value": "0"
+            }
+          }
+        ]
+      },
+      {
+        "id": 698272,
+        "title": "Clear Q10 & Q11 #3",
+        "conditionChaining": "all",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "Vegan",
+              "column": {
+                "id": "ekFxRa",
+                "key": "diet",
+                "label": "What best describes your diet?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:32:54.364Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "What best describes your diet?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "not_blank",
+            "metadata": {
+              "column": {
+                "id": "37FMg0",
+                "key": "redmeat",
+                "label": "Do you eat red meat?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T13:01:58.249Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you eat red meat?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "not_blank",
+            "metadata": {
+              "column": {
+                "id": "ryFDEG",
+                "key": "whitemeat",
+                "label": "Do you eat white meat?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T13:01:58.303Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you eat white meat?"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 663902,
+            "effect": "set_column_value",
+            "metadata": {
+              "columnKey": "redmeat",
+              "value": "0"
+            }
+          },
+          {
+            "id": 939974,
+            "effect": "set_column_value",
+            "metadata": {
+              "columnKey": "whitemeat",
+              "value": "0"
+            }
+          }
+        ]
+      },
+      {
+        "id": 195381,
+        "title": "Clear Q12 & Q13 #1",
+        "conditionChaining": "all",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "Vegetarian",
+              "column": {
+                "id": "ekFxRa",
+                "key": "diet",
+                "label": "What best describes your diet?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:32:54.364Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "What best describes your diet?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "not_blank",
+            "metadata": {
+              "column": {
+                "id": "xVFz9n",
+                "key": "fish",
+                "label": "Do you eat fish?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T13:23:34.555Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you eat fish?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "not_blank",
+            "metadata": {
+              "column": {
+                "id": "2LFQxx",
+                "key": "shellfish",
+                "label": "Do you eat shellfish?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T13:23:34.614Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you eat shellfish?"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 949285,
+            "effect": "set_column_value",
+            "metadata": {
+              "columnKey": "fish",
+              "value": "0"
+            }
+          },
+          {
+            "id": 107545,
+            "effect": "set_column_value",
+            "metadata": {
+              "columnKey": "shellfish",
+              "value": "0"
+            }
+          }
+        ]
+      },
+      {
+        "id": 387355,
+        "title": "Clear Q12 & Q13 #2",
+        "conditionChaining": "all",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "Vegan",
+              "column": {
+                "id": "ekFxRa",
+                "key": "diet",
+                "label": "What best describes your diet?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:32:54.364Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "What best describes your diet?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "not_blank",
+            "metadata": {
+              "column": {
+                "id": "xVFz9n",
+                "key": "fish",
+                "label": "Do you eat fish?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T13:23:34.555Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you eat fish?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "not_blank",
+            "metadata": {
+              "column": {
+                "id": "2LFQxx",
+                "key": "shellfish",
+                "label": "Do you eat shellfish?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T13:23:34.614Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you eat shellfish?"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 260628,
+            "effect": "set_column_value",
+            "metadata": {
+              "columnKey": "fish",
+              "value": "0"
+            }
+          },
+          {
+            "id": 149120,
+            "effect": "set_column_value",
+            "metadata": {
+              "columnKey": "shellfish",
+              "value": "0"
+            }
+          }
+        ]
+      },
+      {
+        "id": 187766,
+        "title": "Daily Multi Tag 5044681343114",
+        "conditionChaining": "any",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "Slightly below average weight",
+              "column": {
+                "id": "kEFLBD",
+                "key": "weight",
+                "label": "How would you describe your weight for your age and height?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:32:54.344Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "How would you describe your weight for your age and height?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "Significantly below average weight",
+              "column": {
+                "id": "kEFLBD",
+                "key": "weight",
+                "label": "How would you describe your weight for your age and height?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:32:54.344Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "How would you describe your weight for your age and height?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "Pescatarian - eat fish but not meat",
+              "column": {
+                "id": "ekFxRa",
+                "key": "diet",
+                "label": "What best describes your diet?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:32:54.364Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "What best describes your diet?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "Vegetarian",
+              "column": {
+                "id": "ekFxRa",
+                "key": "diet",
+                "label": "What best describes your diet?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:32:54.364Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "What best describes your diet?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "Vegan",
+              "column": {
+                "id": "ekFxRa",
+                "key": "diet",
+                "label": "What best describes your diet?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:32:54.364Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "What best describes your diet?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "Speciality",
+              "column": {
+                "id": "ekFxRa",
+                "key": "diet",
+                "label": "What best describes your diet?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:32:54.364Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "What best describes your diet?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "matches_regex",
+            "metadata": {
+              "comparand": "^(?:[0-9]|[12][0-9]|3[00])$",
+              "column": {
+                "id": "EPFr5M",
+                "key": "fruit",
+                "label": "How much fruit do you eat?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T14:06:16.522Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "How much fruit do you eat?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "contains",
+            "metadata": {
+              "comparand": "Regularly suffer coughs and colds",
+              "column": {
+                "id": "BBFRxw",
+                "key": "issues",
+                "label": "Do you have issues with any of the following:",
+                "dataType": "list",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T14:06:16.532Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you have issues with any of the following:"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "contains",
+            "metadata": {
+              "comparand": "Poor skin or hair",
+              "column": {
+                "id": "BBFRxw",
+                "key": "issues",
+                "label": "Do you have issues with any of the following:",
+                "dataType": "list",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T14:06:16.532Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you have issues with any of the following:"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "contains",
+            "metadata": {
+              "comparand": "Losing weight",
+              "column": {
+                "id": "BBFRxw",
+                "key": "issues",
+                "label": "Do you have issues with any of the following:",
+                "dataType": "list",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T14:06:16.532Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you have issues with any of the following:"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 562545,
+            "effect": "tag_customer",
+            "metadata": {
+              "value": "5044681343114"
+            }
+          }
+        ]
+      },
+      {
+        "id": 140519,
+        "title": "Vitamin B12 Tag 5068844499082",
+        "conditionChaining": "any",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "Pescatarian - eat fish but not meat",
+              "column": {
+                "id": "ekFxRa",
+                "key": "diet",
+                "label": "What best describes your diet?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:32:54.364Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "What best describes your diet?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "Vegetarian",
+              "column": {
+                "id": "ekFxRa",
+                "key": "diet",
+                "label": "What best describes your diet?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:32:54.364Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "What best describes your diet?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "Vegan",
+              "column": {
+                "id": "ekFxRa",
+                "key": "diet",
+                "label": "What best describes your diet?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:32:54.364Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "What best describes your diet?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "Speciality",
+              "column": {
+                "id": "ekFxRa",
+                "key": "diet",
+                "label": "What best describes your diet?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:32:54.364Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "What best describes your diet?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "Everyday",
+              "column": {
+                "id": "GNFjed",
+                "key": "dayseco",
+                "label": "How many days a week do you try to eat a plant-based diet or go meat-free, if at all?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:32:54.376Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "How many days a week do you try to eat a plant-based diet or go meat-free, if at all?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "5-6",
+              "column": {
+                "id": "GNFjed",
+                "key": "dayseco",
+                "label": "How many days a week do you try to eat a plant-based diet or go meat-free, if at all?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:32:54.376Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "How many days a week do you try to eat a plant-based diet or go meat-free, if at all?"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 288463,
+            "effect": "tag_customer",
+            "metadata": {
+              "value": "5068844499082"
+            }
+          }
+        ]
+      },
+      {
+        "id": 195400,
+        "title": "Vitamin D3 Tag 5068850757770",
+        "conditionChaining": "any",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "0",
+              "column": {
+                "id": "qNFn5D",
+                "key": "dairy",
+                "label": "Do you eat dairy products?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:51:32.608Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you eat dairy products?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "0",
+              "column": {
+                "id": "xVFz9n",
+                "key": "fish",
+                "label": "Do you eat fish?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T13:23:34.555Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you eat fish?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "0",
+              "column": {
+                "id": "2LFQxx",
+                "key": "shellfish",
+                "label": "Do you eat shellfish?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T13:23:34.614Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you eat shellfish?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "0",
+              "column": {
+                "id": "vJF7mX",
+                "key": "nuts",
+                "label": "How often do you eat nuts and seeds?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T14:06:16.493Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "How often do you eat nuts and seeds?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "0",
+              "column": {
+                "id": "kEFLBm",
+                "key": "fats",
+                "label": "How often do you eat good sources of healthy fats?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T14:06:16.434Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "How often do you eat good sources of healthy fats?"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 432324,
+            "effect": "tag_customer",
+            "metadata": {
+              "value": "5068850757770"
+            }
+          }
+        ]
+      },
+      {
+        "id": 460894,
+        "title": "Ashwagandha Tag 5068854886538",
+        "conditionChaining": "all",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "High",
+              "column": {
+                "id": "gGFQ3Q",
+                "key": "stress",
+                "label": "How would you describe your stress levels?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T14:06:16.334Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "How would you describe your stress levels?"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 311699,
+            "effect": "tag_customer",
+            "metadata": {
+              "value": "5068854886538"
+            }
+          }
+        ]
+      },
+      {
+        "id": 135575,
+        "title": "Stay Calm Tag 5398878519434",
+        "conditionChaining": "all",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "Overwhelming",
+              "column": {
+                "id": "gGFQ3Q",
+                "key": "stress",
+                "label": "How would you describe your stress levels?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T14:06:16.334Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "How would you describe your stress levels?"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 112920,
+            "effect": "tag_customer",
+            "metadata": {
+              "value": "5398878519434"
+            }
+          }
+        ]
+      },
+      {
+        "id": 192131,
+        "title": "Screen Eyes Tag 5398879502474",
+        "conditionChaining": "all",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "contains",
+            "metadata": {
+              "comparand": "Eye strain or fatigue",
+              "column": {
+                "id": "BBFRxw",
+                "key": "issues",
+                "label": "Do you have issues with any of the following:",
+                "dataType": "list",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T14:06:16.532Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you have issues with any of the following:"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 502049,
+            "effect": "tag_customer",
+            "metadata": {
+              "value": "5398879502474"
+            }
+          }
+        ]
+      },
+      {
+        "id": 819173,
+        "title": "Curcumin & Turmeric Tag 5418411098250",
+        "conditionChaining": "any",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "contains",
+            "metadata": {
+              "comparand": "Muscle or joint aches",
+              "column": {
+                "id": "BBFRxw",
+                "key": "issues",
+                "label": "Do you have issues with any of the following:",
+                "dataType": "list",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T14:06:16.532Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you have issues with any of the following:"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "contains",
+            "metadata": {
+              "comparand": "Digestion problems",
+              "column": {
+                "id": "BBFRxw",
+                "key": "issues",
+                "label": "Do you have issues with any of the following:",
+                "dataType": "list",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T14:06:16.532Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you have issues with any of the following:"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 212941,
+            "effect": "tag_customer",
+            "metadata": {
+              "value": "5418411098250"
+            }
+          }
+        ]
+      },
+      {
+        "id": 107102,
+        "title": "Vegan Nights Tag 5357433651338",
+        "conditionChaining": "any",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "Often struggle to sleep",
+              "column": {
+                "id": "lBFnQ0",
+                "key": "sleep",
+                "label": "Do you experience any sleep issues",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T14:06:16.568Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you experience any sleep issues"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "I'm an insomniac",
+              "column": {
+                "id": "lBFnQ0",
+                "key": "sleep",
+                "label": "Do you experience any sleep issues",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T14:06:16.568Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you experience any sleep issues"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 935286,
+            "effect": "tag_customer",
+            "metadata": {
+              "value": "5357433651338"
+            }
+          }
+        ]
+      },
+      {
+        "id": 874185,
+        "title": "Brain Fuel Tag 5398882418826",
+        "conditionChaining": "any",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "contains",
+            "metadata": {
+              "comparand": "Focus and concentration",
+              "column": {
+                "id": "BBFRxw",
+                "key": "issues",
+                "label": "Do you have issues with any of the following:",
+                "dataType": "list",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T14:06:16.532Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you have issues with any of the following:"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "contains",
+            "metadata": {
+              "comparand": "Memory loss",
+              "column": {
+                "id": "BBFRxw",
+                "key": "issues",
+                "label": "Do you have issues with any of the following:",
+                "dataType": "list",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T14:06:16.532Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you have issues with any of the following:"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 584287,
+            "effect": "tag_customer",
+            "metadata": {
+              "value": "5398882418826"
+            }
+          }
+        ]
+      },
+      {
+        "id": 114063,
+        "title": "Uber Energy Tag 5418410934410",
+        "conditionChaining": "all",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "not_equals",
+            "metadata": {
+              "comparand": "I'm full of energy",
+              "column": {
+                "id": "ekFxRE",
+                "key": "energy",
+                "label": "How would you describe your energy levels?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T14:06:16.445Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "How would you describe your energy levels?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "not_blank",
+            "metadata": {
+              "column": {
+                "id": "ekFxRE",
+                "key": "energy",
+                "label": "How would you describe your energy levels?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T14:06:16.445Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "How would you describe your energy levels?"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 114172,
+            "effect": "tag_customer",
+            "metadata": {
+              "value": "5418410934410"
+            }
+          }
+        ]
+      },
+      {
+        "id": 122907,
+        "title": "Iron Tag 5068852658314 #1",
+        "conditionChaining": "all",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "Often wish I had more energy",
+              "column": {
+                "id": "ekFxRE",
+                "key": "energy",
+                "label": "How would you describe your energy levels?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T14:06:16.445Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "How would you describe your energy levels?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "Female",
+              "column": {
+                "id": "ryFDEj",
+                "key": "gender",
+                "label": "What gender are you?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:01:44.760Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "What gender are you?"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 546620,
+            "effect": "tag_customer",
+            "metadata": {
+              "value": "5068852658314"
+            }
+          }
+        ]
+      },
+      {
+        "id": 161056,
+        "title": "Iron Tag 5068852658314 #2",
+        "conditionChaining": "all",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "I'm always lacking in energy",
+              "column": {
+                "id": "ekFxRE",
+                "key": "energy",
+                "label": "How would you describe your energy levels?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T14:06:16.445Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "How would you describe your energy levels?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "Female",
+              "column": {
+                "id": "ryFDEj",
+                "key": "gender",
+                "label": "What gender are you?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:01:44.760Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "What gender are you?"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 471114,
+            "effect": "tag_customer",
+            "metadata": {
+              "value": "5068852658314"
+            }
+          }
+        ]
+      },
+      {
+        "id": 211291,
+        "title": "Choline Tag 5068853706890 #1",
+        "conditionChaining": "all",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "contains",
+            "metadata": {
+              "comparand": "Liver pain or fatty liver",
+              "column": {
+                "id": "BBFRxw",
+                "key": "issues",
+                "label": "Do you have issues with any of the following:",
+                "dataType": "list",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T14:06:16.532Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you have issues with any of the following:"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 393925,
+            "effect": "tag_customer",
+            "metadata": {
+              "value": "5068853706890"
+            }
+          }
+        ]
+      },
+      {
+        "id": 116492,
+        "title": "Choline Tag 5068853706890 #2",
+        "conditionChaining": "all",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "Pescatarian - eat fish but not meat",
+              "column": {
+                "id": "ekFxRa",
+                "key": "diet",
+                "label": "What best describes your diet?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:32:54.364Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "What best describes your diet?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "0",
+              "column": {
+                "id": "72FKM8",
+                "key": "eggs",
+                "label": "Do you eat eggs?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:51:32.619Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you eat eggs?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "0",
+              "column": {
+                "id": "37FMg0",
+                "key": "redmeat",
+                "label": "Do you eat red meat?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T13:01:58.249Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you eat red meat?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "0",
+              "column": {
+                "id": "ryFDEG",
+                "key": "whitemeat",
+                "label": "Do you eat white meat?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T13:01:58.303Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you eat white meat?"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 166155,
+            "effect": "tag_customer",
+            "metadata": {
+              "value": "5068853706890"
+            }
+          }
+        ]
+      },
+      {
+        "id": 112617,
+        "title": "Choline Tag 5068853706890 #3",
+        "conditionChaining": "all",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "Vegetarian",
+              "column": {
+                "id": "ekFxRa",
+                "key": "diet",
+                "label": "What best describes your diet?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:32:54.364Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "What best describes your diet?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "0",
+              "column": {
+                "id": "72FKM8",
+                "key": "eggs",
+                "label": "Do you eat eggs?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:51:32.619Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you eat eggs?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "0",
+              "column": {
+                "id": "37FMg0",
+                "key": "redmeat",
+                "label": "Do you eat red meat?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T13:01:58.249Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you eat red meat?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "0",
+              "column": {
+                "id": "ryFDEG",
+                "key": "whitemeat",
+                "label": "Do you eat white meat?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T13:01:58.303Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you eat white meat?"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 960905,
+            "effect": "tag_customer",
+            "metadata": {
+              "value": "5068853706890"
+            }
+          }
+        ]
+      },
+      {
+        "id": 236638,
+        "title": "Choline Tag 5068853706890 #4",
+        "conditionChaining": "all",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "Vegan",
+              "column": {
+                "id": "ekFxRa",
+                "key": "diet",
+                "label": "What best describes your diet?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:32:54.364Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "What best describes your diet?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "0",
+              "column": {
+                "id": "72FKM8",
+                "key": "eggs",
+                "label": "Do you eat eggs?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:51:32.619Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you eat eggs?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "0",
+              "column": {
+                "id": "37FMg0",
+                "key": "redmeat",
+                "label": "Do you eat red meat?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T13:01:58.249Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you eat red meat?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "0",
+              "column": {
+                "id": "ryFDEG",
+                "key": "whitemeat",
+                "label": "Do you eat white meat?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T13:01:58.303Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you eat white meat?"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 202014,
+            "effect": "tag_customer",
+            "metadata": {
+              "value": "5068853706890"
+            }
+          }
+        ]
+      },
+      {
+        "id": 978062,
+        "title": "Magnesium Tag 5068854198410 #1",
+        "conditionChaining": "all",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "matches_regex",
+            "metadata": {
+              "comparand": "^(?:[0-9]|[12][0-9]|3[00])$",
+              "column": {
+                "id": "jpFVmj",
+                "key": "legumes",
+                "label": "How often do you eat legumes and pseudograins?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T14:06:16.482Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "How often do you eat legumes and pseudograins?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "matches_regex",
+            "metadata": {
+              "comparand": "^(?:[0-9]|[12][0-9]|3[00])$",
+              "column": {
+                "id": "oPFpmM",
+                "key": "vegetables",
+                "label": "How often do you eat vegetables?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T14:06:16.543Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "How often do you eat vegetables?"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 190730,
+            "effect": "tag_customer",
+            "metadata": {
+              "value": "5068854198410"
+            }
+          }
+        ]
+      },
+      {
+        "id": 119075,
+        "title": "Magnesium Tag 5068854198410 #2",
+        "conditionChaining": "all",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "matches_regex",
+            "metadata": {
+              "comparand": "^(?:[0-9]|[12][0-9]|3[00])$",
+              "column": {
+                "id": "GNFjeD",
+                "key": "grains",
+                "label": "How often do you eat grains?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T14:06:16.471Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "How often do you eat grains?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "not_blank",
+            "metadata": {
+              "column": {
+                "id": "jpFVmj",
+                "key": "legumes",
+                "label": "How often do you eat legumes and pseudograins?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T14:06:16.482Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "How often do you eat legumes and pseudograins?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "not_blank",
+            "metadata": {
+              "column": {
+                "id": "oPFpmM",
+                "key": "vegetables",
+                "label": "How often do you eat vegetables?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T14:06:16.543Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "How often do you eat vegetables?"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 166045,
+            "effect": "tag_customer",
+            "metadata": {
+              "value": "5068854198410"
+            }
+          }
+        ]
+      },
+      {
+        "id": 731817,
+        "title": "MenoFriend Tag 5398877405322 #1",
+        "conditionChaining": "all",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "Yes",
+              "column": {
+                "id": "wXF0K4",
+                "key": "menopause",
+                "label": "Are you going through the peri-menopause or menopause?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T14:09:58.867Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Are you going through the peri-menopause or menopause?"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 173694,
+            "effect": "tag_customer",
+            "metadata": {
+              "value": "5398877405322"
+            }
+          }
+        ]
+      },
+      {
+        "id": 832315,
+        "title": "Debloat & Detox Tag 6587950629002",
+        "conditionChaining": "any",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "contains",
+            "metadata": {
+              "comparand": "Digestion problems",
+              "column": {
+                "id": "BBFRxw",
+                "key": "issues",
+                "label": "Do you have issues with any of the following:",
+                "dataType": "list",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T14:06:16.532Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you have issues with any of the following:"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "contains",
+            "metadata": {
+              "comparand": "IBS (Irritable Bowel Syndrome)",
+              "column": {
+                "id": "BBFRxw",
+                "key": "issues",
+                "label": "Do you have issues with any of the following:",
+                "dataType": "list",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T14:06:16.532Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you have issues with any of the following:"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 158257,
+            "effect": "tag_customer",
+            "metadata": {
+              "value": "6587950629002"
+            }
+          }
+        ]
+      },
+      {
+        "id": 175387,
+        "title": "PMS Hero Tag 6582256763018",
+        "conditionChaining": "all",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "Female",
+              "column": {
+                "id": "ryFDEj",
+                "key": "gender",
+                "label": "What gender are you?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:01:44.760Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "What gender are you?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "less_than_or_equal_to",
+            "metadata": {
+              "comparand": 50,
+              "column": {
+                "id": "xVFz9k",
+                "key": "age",
+                "label": "How old are you?",
+                "dataType": "integer",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:01:44.771Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "How old are you?"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "contains",
+            "metadata": {
+              "comparand": "Mood swings ",
+              "column": {
+                "id": "BBFRxw",
+                "key": "issues",
+                "label": "Do you have issues with any of the following:",
+                "dataType": "list",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T14:06:16.532Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you have issues with any of the following:"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 173385,
+            "effect": "tag_customer",
+            "metadata": {
+              "value": "6582256763018"
+            }
+          }
+        ]
+      },
+      {
+        "id": 833642,
+        "title": "Gut Works Tag 6605203570826",
+        "conditionChaining": "any",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "contains",
+            "metadata": {
+              "comparand": "Digestion problems",
+              "column": {
+                "id": "BBFRxw",
+                "key": "issues",
+                "label": "Do you have issues with any of the following:",
+                "dataType": "list",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T14:06:16.532Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you have issues with any of the following:"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "contains",
+            "metadata": {
+              "comparand": "IBS (Irritable Bowel Syndrome)",
+              "column": {
+                "id": "BBFRxw",
+                "key": "issues",
+                "label": "Do you have issues with any of the following:",
+                "dataType": "list",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T14:06:16.532Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you have issues with any of the following:"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 167286,
+            "effect": "tag_customer",
+            "metadata": {
+              "value": "6605203570826"
+            }
+          }
+        ]
+      },
+      {
+        "id": 102990,
+        "title": "Skin Saviour Tag 6782292000906",
+        "conditionChaining": "any",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "contains",
+            "metadata": {
+              "comparand": "Poor skin or hair",
+              "column": {
+                "id": "BBFRxw",
+                "key": "issues",
+                "label": "Do you have issues with any of the following:",
+                "dataType": "list",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T14:06:16.532Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you have issues with any of the following:"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 450048,
+            "effect": "tag_customer",
+            "metadata": {
+              "value": "6782292000906"
+            }
+          }
+        ]
+      },
+      {
+        "id": 569627,
+        "title": "GlucoBalance Tag 6841129762954",
+        "conditionChaining": "all",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "contains",
+            "metadata": {
+              "comparand": "High blood sugar",
+              "column": {
+                "id": "BBFRxw",
+                "key": "issues",
+                "label": "Do you have issues with any of the following:",
+                "dataType": "list",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T14:06:16.532Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you have issues with any of the following:"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 486607,
+            "effect": "tag_customer",
+            "metadata": {
+              "value": "6841129762954"
+            }
+          }
+        ]
+      },
+      {
+        "id": 205466,
+        "title": "Pregnancy Multi-nutrient Tag 6757669699722",
+        "conditionChaining": "any",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "contains",
+            "metadata": {
+              "comparand": "Trying to conceive, pregnant or breastfeeding",
+              "column": {
+                "id": "ekFLVgB",
+                "key": "are_you_trying_to_conceive",
+                "label": "Are you trying to conceive, pregnant or breastfeeding?",
+                "dataType": "list",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2022-09-28T08:48:20.515Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Are you trying to conceive, pregnant or breastfeeding?"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 920817,
+            "effect": "tag_customer",
+            "metadata": {
+              "value": "6757669699722"
+            }
+          }
+        ]
+      },
+      {
+        "id": 147766,
+        "title": "Tag customers who complete the questionnaire",
+        "conditionChaining": "all",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "not_blank",
+            "metadata": {
+              "column": {
+                "id": null,
+                "key": "email",
+                "label": "Email",
+                "dataType": "email",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": null,
+                "dedicated": true,
+                "archivedAt": null,
+                "expandedLabel": "Email"
+              }
+            }
+          },
+          {
+            "operand": null,
+            "operator": "is_valid_email",
+            "metadata": {
+              "column": {
+                "id": null,
+                "key": "email",
+                "label": "Email",
+                "dataType": "email",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": null,
+                "dedicated": true,
+                "archivedAt": null,
+                "expandedLabel": "Email"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 117314,
+            "effect": "tag_customer",
+            "metadata": {
+              "value": "dietprofile"
+            }
+          }
+        ]
+      },
+      {
+        "id": 342637,
+        "title": "Males",
+        "conditionChaining": "all",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "Male",
+              "column": {
+                "id": "ryFDEj",
+                "key": "gender",
+                "label": "What gender are you?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:01:44.760Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "What gender are you?"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 528630,
+            "effect": "tag_customer",
+            "metadata": {
+              "value": "Males"
+            }
+          }
+        ]
+      },
+      {
+        "id": 107666,
+        "title": "High exercise",
+        "conditionChaining": "all",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "5 hours or more",
+              "column": {
+                "id": "pwFNLr",
+                "key": "exercise",
+                "label": "How often do you exercise each week?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T14:06:16.512Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "How often do you exercise each week?"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 680260,
+            "effect": "tag_customer",
+            "metadata": {
+              "value": "High exercise"
+            }
+          }
+        ]
+      },
+      {
+        "id": 112869,
+        "title": "Medium exercises",
+        "conditionChaining": "all",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "2-5 hours a week",
+              "column": {
+                "id": "pwFNLr",
+                "key": "exercise",
+                "label": "How often do you exercise each week?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T14:06:16.512Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "How often do you exercise each week?"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 156114,
+            "effect": "tag_customer",
+            "metadata": {
+              "value": "Medium exercise"
+            }
+          }
+        ]
+      },
+      {
+        "id": 156702,
+        "title": "Skin and Hair issues",
+        "conditionChaining": "any",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "contains",
+            "metadata": {
+              "comparand": "Poor skin or hair",
+              "column": {
+                "id": "BBFRxw",
+                "key": "issues",
+                "label": "Do you have issues with any of the following:",
+                "dataType": "list",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T14:06:16.532Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "Do you have issues with any of the following:"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 728227,
+            "effect": "tag_customer",
+            "metadata": {
+              "value": "poor skin and hair"
+            }
+          }
+        ]
+      },
+      {
+        "id": 828669,
+        "title": "Vegetarian tag",
+        "conditionChaining": "all",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "Vegetarian",
+              "column": {
+                "id": "ekFxRa",
+                "key": "diet",
+                "label": "What best describes your diet?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:32:54.364Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "What best describes your diet?"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 130885,
+            "effect": "tag_customer",
+            "metadata": {
+              "value": "Vegetarian"
+            }
+          }
+        ]
+      },
+      {
+        "id": 143182,
+        "title": "Vegan Tag",
+        "conditionChaining": "all",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "Vegan",
+              "column": {
+                "id": "ekFxRa",
+                "key": "diet",
+                "label": "What best describes your diet?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:32:54.364Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "What best describes your diet?"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 193790,
+            "effect": "tag_customer",
+            "metadata": {
+              "value": "Vegan"
+            }
+          }
+        ]
+      },
+      {
+        "id": 911891,
+        "title": "Significantly overweight",
+        "conditionChaining": "all",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "Significantly above average weight",
+              "column": {
+                "id": "kEFLBD",
+                "key": "weight",
+                "label": "How would you describe your weight for your age and height?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:32:54.344Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "How would you describe your weight for your age and height?"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 382508,
+            "effect": "tag_customer",
+            "metadata": {
+              "value": "Significantly above average weight"
+            }
+          }
+        ]
+      },
+      {
+        "id": 122778,
+        "title": "Slightly overweight",
+        "conditionChaining": "all",
+        "conditions": [
+          {
+            "operand": null,
+            "operator": "equals",
+            "metadata": {
+              "comparand": "Slightly above average weight",
+              "column": {
+                "id": "kEFLBD",
+                "key": "weight",
+                "label": "How would you describe your weight for your age and height?",
+                "dataType": "text",
+                "favorite": false,
+                "readOnly": false,
+                "createdAt": "2021-03-21T12:32:54.344Z",
+                "dedicated": false,
+                "archivedAt": null,
+                "expandedLabel": "How would you describe your weight for your age and height?"
+              }
+            }
+          }
+        ],
+        "actions": [
+          {
+            "id": 155206,
+            "effect": "tag_customer",
+            "metadata": {
+              "value": "Slightly above average weight"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

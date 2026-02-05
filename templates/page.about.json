@@ -1,0 +1,30 @@
+{
+  "sections": {
+    "meet-the-team": {
+      "type": "meet-the-team",
+      "blocks": {
+        "77de5bd7-fdbd-49bb-b23e-0371f65c53c6": {
+          "type": "member",
+          "repeater": "{{ page.metafields.page_metafields.nutritionists.value }}",
+          "settings": {
+            "full_name": "{{ block.repeater.name.value }}",
+            "role": "{{ block.repeater.role.value }}",
+            "bio": "{{ block.repeater.bio | metafield_tag }}",
+            "image": "{{ block.repeater.image.value }}",
+            "read_more": "{{ block.repeater.read_more.value }}"
+          }
+        }
+      },
+      "block_order": [
+        "77de5bd7-fdbd-49bb-b23e-0371f65c53c6"
+      ],
+      "settings": {
+        "title": "Meet some of our team",
+        "description": "Our nutritionists have over 30 years of experience in nutrition including with the British Nutrition Foundation, the Department of Health and Children, the NHS and Nutricentre. Our product and marketing teams have unique insight having worked for supplement businesses including Holland & Barrett, Solgar and Nature’s Bounty, and our website team have worked with brands such as Wiggle and Google."
+      }
+    }
+  },
+  "order": [
+    "meet-the-team"
+  ]
+}

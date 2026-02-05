@@ -1,0 +1,21 @@
+{% layout none %}
+
+{% assign mixed_reference = page.metafields.page_metafields.mixed_reference.value %}
+
+{% paginate mixed_reference by 50 %}
+  [
+  {% for item in mixed_reference %}
+    {% assign item_description = item.description.value %}
+    {% if item_description %}
+      {% assign description = item_description.description | metafield_text %}
+    {% endif %}
+    { "url": {{ item.page.value.url | json }}, "image": {{ item.image | image_url: width: 360 | json }}, "title":
+    {{ item.title | json }}, "filters": [
+    {% for filter in item.filters.value %}
+      {{ filter | json -}}
+      {% unless forloop.last %},{% endunless %}
+    {% endfor %}
+    ], "description": {{ description | json }} }{% unless forloop.last %},{% endunless %}
+  {% endfor %}
+  ]
+{% endpaginate %}

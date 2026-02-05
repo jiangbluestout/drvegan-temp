@@ -1,0 +1,335 @@
+{% liquid
+  assign product = page.metafields.page_metafields.product_reference.value
+  assign mixed_reference = page.metafields.page_metafields.mixed_reference.value
+  assign product_references = page.metafields.page_metafields.product_references.value
+  assign featured_image = page.metafields.page_metafields.featured_image
+  assign references = page.metafields.page_metafields.refereces
+  capture slides
+    for item in mixed_reference
+      echo forloop.length
+      break
+    endfor
+  endcapture
+  assign slides = slides | times: 1 | minus: 1
+  capture products
+    for item in product_references
+      echo forloop.length
+      break
+    endfor
+  endcapture
+  assign products = products | times: 1 | minus: 1
+%}
+<div class="max-w-6xl 2xl:max-w-7xl  mx-auto py-6 2xl:py-12 px-4 sm:px-6 lg:px-8">
+  <h1 class="h1 text-center text-gray-900">{{ page.title | replace: '®', '<sup>&reg;</sup>' }}</h1>
+  <a
+    href="/pages/ingredients"
+    class="mt-4 text-sm font-medium text-teal hover:text-teal/95 flex gap-1.5 items-center justify-center"
+  >
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      fill="none"
+      viewBox="0 0 24 24"
+      stroke-width="1.5"
+      stroke="currentColor"
+      class="w-6 h-6"
+    >
+      <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 15.75L3 12m0 0l3.75-3.75M3 12h18" />
+    </svg>
+    <span>Back to ingredients</span>
+  </a>
+  {{ featured_image | image_url: width: 1200 | image_tag: class: 'object-cover object-center w-full h-[360px] py-6' }}
+  {% if page.content != blank and template.suffix != 'faq' %}
+    <div class="mt-6 mx-auto space-y-4 content list-style-leaf">{{ page.content }}</div>
+  {% endif %}
+
+  <div id="ingredient">
+    <template v-if="products.length > 0">
+      <transition
+        enter-active-class="transition transform ease-out duration-[275ms]"
+        enter-from-class="translate-y-full"
+        enter-to-class="translate-y-0"
+        leave-active-class="transition transform ease-in duration-150"
+        leave-from-class="translate-y-0"
+        leave-to-class="translate-y-full"
+      >
+        <div
+          v-show="show_confirmation"
+          v-html='`<span class="text-balance">${product} added to basket.</span><a href="${cart_url}" class="flex shrink-0 text-nowrap no-underline text-teal brightness-125">View basket</a>`'
+          class="z-50 fixed rounded-sm bottom-4 sm:bottom-12 inset-x-4 bg-gray-800 text-white font-medium shadow-xl p-4 flex items-center justify-between sm:max-w-xl sm:mx-auto"
+        ></div>
+      </transition>
+      <div class="py-6 2xl:py-12 isolate">
+        <h2 class="lg:text-center mb-6">Find it in:</h2>
+        <div class="relative">
+          {% if products > 3 %}
+            <button
+              ref="prevSlideButton"
+              @click="scrollPrevSlideIntoView()"
+              disabled
+              type="button"
+              class="z-10 disabled:invisible max-xl:hidden absolute -left-7 top-1/2 -translate-y-1/2 rounded-full border bg-white p-3 sm:p-4 ring-4 ring-offset-2 ring-offset-white ring-white"
+            >
+              {% render 'icon-arrow-long-left' %}
+              <span class="sr-only">Show previous slide</span>
+            </button>
+            <button
+              ref="nextSlideButton"
+              @click="scrollNextSlideIntoView()"
+              type="button"
+              class="z-10 disabled:invisible max-xl:hidden absolute -right-7 top-1/2 -translate-y-1/2 rounded-full border bg-white p-3 sm:p-4 ring-4 ring-offset-2 ring-offset-white ring-white"
+            >
+              {% render 'icon-arrow-long-right' %}
+              <span class="sr-only">Show next slide</span>
+            </button>
+          {% endif %}
+          <div
+            ref="slider"
+            class="flex {% if products < 4 %}lg:justify-center{% endif %} gap-4 overflow-scroll scrollbar-hidden snap-x snap-mandatory max-lg:w-screen max-lg:-mx-[50vw] max-lg:inset-x-1/2 max-lg:relative max-lg:px-4"
+          >
+            <template v-if="products != null" v-for="(product, index) in products">
+              {%- render 'product-card',
+                product: 'product',
+                isProductDialogOpen: 'product.isProductDialogOpen',
+                setIsProductDialogOpen: 'setIsProductDialogOpen(product)',
+                increaseQuantity: 'increase_quantity(product)',
+                decreaseQuantity: 'decrease_quantity(product)',
+                addToCart: 'add_to_cart(product, product.selected_variant_id, product.quantity)'
+              -%}
+            </template>
+          </div>
+        </div>
+      </div>
+    </template>
+  </div>
+  <div id="slider">
+    <template v-if="slides.length > 0">
+      <div class="py-6 2xl:py-12">
+        <h2 class="lg:text-center mb-6">Hear from our expert nutritionists</h2>
+        <div class="relative">
+          {% if slides > 2 %}
+            <button
+              ref="prevSlideButton"
+              @click="scrollPrevSlideIntoView()"
+              disabled
+              type="button"
+              class="max-xl:hidden disabled:invisible absolute -left-7 top-1/2 -translate-y-1/2 rounded-full border bg-white p-3 sm:p-4 ring-4 ring-offset-2 ring-offset-white ring-white"
+            >
+              {% render 'icon-arrow-long-left' %}
+              <span class="sr-only">Show previous slide</span>
+            </button>
+            <button
+              ref="nextSlideButton"
+              @click="scrollNextSlideIntoView()"
+              type="button"
+              class="disabled:invisible max-xl:hidden absolute -right-7 top-1/2 -translate-y-1/2 rounded-full border bg-white p-3 sm:p-4 ring-4 ring-offset-2 ring-offset-white ring-white"
+            >
+              {% render 'icon-arrow-long-right' %}
+              <span class="sr-only">Show next slide</span>
+            </button>
+          {% endif %}
+          <div
+            ref="slider"
+            class="flex gap-4 lg:gap-6 overflow-scroll scrollbar-hidden snap-x snap-mandatory max-lg:w-screen max-lg:-mx-[50vw] max-lg:inset-x-1/2 max-lg:relative max-lg:px-4"
+          >
+            <a
+              ref="slide"
+              v-for="(slide, index) in slides"
+              :href="slide.url"
+              class="w-full min-w-[352px] lg:min-w-[calc(1168px_/_3)] snap-center"
+            >
+              <div class="flex flex-col overflow-hidden">
+                <div class="flex-shrink-0">
+                  <img :src="slide.image" loading="lazy" class="aspect-square object-center object-cover w-full">
+                </div>
+                <div class="flex-1 bg-white py-6 flex flex-col justify-between">
+                  <div class="flex-1 mt-2">
+                    <p class="font-bold text-gray-900" v-html="slide.title"></p>
+                    <p class="mt-3 text-gray-500 font-light" v-html="slide.description"></p>
+                  </div>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </template>
+  </div>
+  {% if references %}
+    <div class="py-6 2xl:py-12 isolate">
+      <h2 class="lg:text-center mb-6">{{ section.settings.references_title | default: 'Evidence back studies' }}</h2>
+      <div class="content accent-teal lg:text-center">
+        {{ references | metafield_tag }}
+      </div>
+    </div>
+  {% endif %}
+</div>
+{% schema %}
+{
+  "name": "Ingredient page template",
+  "tag": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "references_title",
+      "label": "References title"
+    }
+  ]
+}
+{% endschema %}
+
+<script>
+  const Ingredient = Vue.createApp({
+    name: "Ingredient",
+    data() {
+      return {
+        cart_url: "{% if request.locale.root_url == '/' %}/cart{% else %}{{ request.locale.root_url }}/cart{% endif %}",
+        product: null,
+        show_confirmation: false
+        products: [
+          {% for product in product_references %}
+          {
+            title: {{ product.title | json }},
+            url: {{ product.url | json }},
+            type: {{ product.type | json }},
+            featured_image: {{ product.featured_image | image_url | json }},
+            has_only_default_variant: {{ product.has_only_default_variant }},
+            variants: [
+              {%- for variant in product.variants -%}
+              {
+                available: {{ variant.available }},
+                id: {{ variant.id }},
+                title: {{ variant.title | json }},
+                price: {{ variant.price | money | json }},
+                compare_at_price: {{ variant.compare_at_price | money | json }}
+                {% if product.selling_plan_groups.size > 0 %},
+                selling_plan: {
+                  id: {{ product.selling_plan_groups[0].selling_plans[0].id }},
+                  value_type: {{ product.selling_plan_groups[0].selling_plans[0].price_adjustments[0].value_type | json }},
+                  value: {{ product.selling_plan_groups[0].selling_plans[0].price_adjustments[0].value }},
+                  price: {{ variant.selling_plan_allocations[0].price | money | json }},
+                  compare_at_price: {{ variant.selling_plan_allocations[0].compare_at_price | money | json }}
+                }
+                {% endif %}
+              }{%- unless forloop.last -%},{%- endunless -%}
+              {%- endfor -%}
+            ],
+            overview: {{ product.metafields.product_metafields.overview.value | json }},
+            quantity: 1,
+            selected_variant_id: {{ product.selected_or_first_available_variant.id }},
+            selected_variant_available: {{ product.selected_or_first_available_variant.available }},
+            selected_selling_plan_id: "",
+            loading: false,
+            detailsVisible: false
+          }{% unless forloop.last %},{% endunless %}
+          {% endfor %}
+        ],
+        sliderOffset: 0
+      }
+    },
+    methods: {
+      scrollPrevSlideIntoView() {
+        this.$refs.slider.scrollBy({ left: -(this.$refs.slide[0].offsetWidth + 16), behavior: 'smooth' });
+        this.sliderOffset -= this.$refs.slide[0].offsetWidth + 16;
+      },
+      scrollNextSlideIntoView() {
+        this.$refs.slider.scrollBy({ left: this.$refs.slide[0].offsetWidth + 16, behavior: 'smooth' });
+        this.sliderOffset += this.$refs.slide[0].offsetWidth + 16;
+      },
+      decrease_quantity(product) {
+        product.quantity -= 1;
+      },
+      increase_quantity(product) {
+        product.quantity += 1;
+      },
+      add_to_cart(product, quantity, index) {
+        product.loading = true;
+        product.selected_selling_plan_id
+        ? store
+          .add_to_cart({ id, quantity, selling_plan: product.selected_selling_plan_id })
+          .then(() => this.reset_form(product))
+        : store
+          .add_to_cart({ id, quantity })
+          .then(() => this.reset_form(product))
+      },
+      money(value) {
+        return "£" + Number(value).toFixed(2)
+      },
+      reset_form(product) {
+        this.product = product.title
+        product.loading = false;
+        product.quantity = 1;
+        this.show_modal();
+      },
+      show_modal() {
+        this.show_confirmation = true;
+        setTimeout(() => {
+          this.show_confirmation = false;
+        }, 1500);
+        setTimeout(() => {
+          this.product = null;
+        }, 2000);
+      }
+    },
+    watch: {
+      sliderOffset() {
+        if (this.sliderOffset === 0) {
+          this.$refs.prevSlideButton.setAttribute('disabled', true);
+        } else {
+          this.$refs.prevSlideButton.removeAttribute('disabled');
+        }
+        if (this.sliderOffset > this.$refs.slider.scrollWidth - this.$refs.slider.offsetWidth - 16) {
+          this.$refs.nextSlideButton.setAttribute('disabled', true);
+        } else {
+          this.$refs.nextSlideButton.removeAttribute('disabled');
+        }
+      }
+    },
+  });
+  Ingredient.provide('store', store);
+  Ingredient.mount("#ingredient");
+
+  const Slider = Vue.createApp({
+    name: "Slider",
+    delimiters: ["${","}"],
+    data() {
+      return {
+        slides: [
+          {% for item in mixed_reference %}
+            {
+              title: {{ item.title | json }},
+              url: "{{ item.url }}",
+              description: {{ item.description | metafield_tag | json }},
+              image: {{ item.image | image_url: width: 600 | json }}
+            }{%- unless forloop.last -%},{%- endunless -%}
+          {% endfor %},
+        ],
+        sliderOffset: 0,
+      }
+    },
+    methods: {
+      scrollPrevSlideIntoView() {
+        this.$refs.slider.scrollBy({ left: -(this.$refs.slide[0].offsetWidth + 24), behavior: 'smooth' });
+        this.sliderOffset -= this.$refs.slide[0].offsetWidth + 24;
+      },
+      scrollNextSlideIntoView() {
+        this.$refs.slider.scrollBy({ left: this.$refs.slide[0].offsetWidth + 24, behavior: 'smooth' });
+        this.sliderOffset += this.$refs.slide[0].offsetWidth + 24;
+      },
+    },
+    watch: {
+      sliderOffset() {
+        if (this.sliderOffset === 0) {
+          this.$refs.prevSlideButton.setAttribute('disabled', true);
+        } else {
+          this.$refs.prevSlideButton.removeAttribute('disabled');
+        }
+        if (this.sliderOffset > this.$refs.slider.scrollWidth - this.$refs.slider.offsetWidth - 24) {
+          this.$refs.nextSlideButton.setAttribute('disabled', true);
+        } else {
+          this.$refs.nextSlideButton.removeAttribute('disabled');
+        }
+      }
+    },
+  });
+  Slider.mount("#slider");
+</script>

@@ -1,0 +1,110 @@
+<div class="max-w-6xl 2xl:max-w-7xl  mx-auto px-4 sm:px-6 lg:px-8 py-6">
+  {% if section.blocks %}
+    <div class="grid sm:grid-cols-4 xl:grid-cols-9 xl:grid-rows-4 bg-gray-50 p-4 gap-4">
+      {%- for block in section.blocks -%}
+        {% assign article = block.settings.article %}
+        {%- case block.type -%}
+          {%- when 'featured' -%}
+            <div class="sm:col-span-full xl:col-span-6 xl:row-span-full grid xl:grid-cols-2 bg-teal/5">
+              {% if article.image %}
+                {{ article.image | image_url: width: 768 | image_tag: class: 'w-full h-full object-cover' }}
+              {% else %}
+                {{ 'product-1' | placeholder_svg_tag }}
+              {% endif %}
+              <div class="p-4 sm:p-8 space-y-4 my-auto">
+                {{
+                  article.title
+                  | default: 'Article title'
+                  | link_to: article.url, class: 'text-2xl sm:text-3xl xl:text-4xl font-medium text-balance'
+                }}
+                <p class="text-balance">
+                  {{ article.content | strip_html | truncatewords: 25 | default: 'Article excerpt' }}
+                </p>
+                {{
+                  'Read now'
+                  | link_to: article.url,
+                    class: 'grid place-items-center sm:max-w-xs px-4 text-white focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-teal font-medium w-full h-10 text-center text-sm bg-teal'
+                }}
+              </div>
+            </div>
+          {%- else -%}
+            <div class="sm:col-span-2 xl:col-span-3 grid grid-cols-3 gap-4">
+              {% if article.image %}
+                {{ article.image | image_url: width: 200 | image_tag: class: 'aspect-square w-full object-cover' }}
+              {% else %}
+                {{ 'product-1' | placeholder_svg_tag }}
+              {% endif %}
+              <div class="flex flex-col justify-between py-2 col-span-2">
+                {{
+                  article.title
+                  | default: 'Article title'
+                  | link_to: article.url, class: 'font-medium text-balance xl:text-lg'
+                }}
+                <a href="{{ article.url }}" class="flex items-center text-teal font-medium text-sm gap-1.5">
+                  <span>Read now</span>
+                  {% render 'icon-arrow-long-right', classes: 'size-5' %}
+                </a>
+              </div>
+            </div>
+        {%- endcase -%}
+      {%- endfor -%}
+    </div>
+  {% endif %}
+</div>
+{% schema %}
+{
+  "name": "Featured articles",
+  "settings": [],
+  "blocks": [
+    {
+      "type": "featured",
+      "name": "Featured article",
+      "settings": [
+        {
+          "type": "article",
+          "id": "article",
+          "label": "Article"
+        }
+      ],
+      "limit": 1
+    },
+    {
+      "type": "complementary",
+      "name": "Complementary article",
+      "settings": [
+        {
+          "type": "article",
+          "id": "article",
+          "label": "Article"
+        }
+      ],
+      "limit": 4
+    }
+  ],
+  "presets": [
+    {
+      "name": "Featured articles",
+      "blocks": [
+        {
+          "type": "featured"
+        },
+        {
+          "type": "complementary"
+        },
+        {
+          "type": "complementary"
+        },
+        {
+          "type": "complementary"
+        },
+        {
+          "type": "complementary"
+        }
+      ]
+    }
+  ],
+  "enabled_on": {
+    "templates": ["blog"]
+  }
+}
+{% endschema %}

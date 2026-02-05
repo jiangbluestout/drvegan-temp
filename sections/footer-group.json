@@ -1,0 +1,152 @@
+{
+  "type": "footer",
+  "name": "Footer Group",
+  "sections": {
+    "incentives_JQ7dDz": {
+      "type": "incentives",
+      "blocks": {
+        "block_6kCTb6": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/change_delivery.png",
+            "title": "Flexible subscriptions",
+            "content": "Cancel, delay, pause or change the frequency any time"
+          }
+        },
+        "block_wrqYTq": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/delivery.png",
+            "title": "Free UK delivery",
+            "content": "For orders over £20"
+          }
+        },
+        "block_Dr6hJf": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/RAF.png",
+            "title": "Refer a friend & earn",
+            "content": "Give your friends £10 off & get £10 off"
+          }
+        }
+      },
+      "block_order": [
+        "block_6kCTb6",
+        "block_wrqYTq",
+        "block_Dr6hJf"
+      ],
+      "settings": {
+        "title": "",
+        "content": "",
+        "button": "",
+        "link": "",
+        "desktop_padding_top": 8,
+        "desktop_padding_bottom": 8,
+        "mobile_padding_top": 24,
+        "mobile_padding_bottom": 24,
+        "desktop_margin_top": 16,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_bottom": 16,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 16,
+        "background": "#f9fafb"
+      }
+    },
+    "custom_html_hhWWVp": {
+      "type": "custom-html",
+      "settings": {
+        "custom_html": "<div style=\" \n    --desktop-padding-top: 8px; \n    --desktop-padding-bottom: 8px; \n    --mobile-padding-top: 24px; \n    --mobile-padding-bottom: 24px; \n    --background-color: #f5f8fa; \n  \" class=\"mx-auto max-w-6xl bg-[var(--background-color)] pb-[var(--mobile-padding-bottom)] pt-[var(--mobile-padding-top)] max-xl:px-6 max-sm:px-4 lg:pb-[var(--desktop-padding-bottom)] lg:pt-[var(--desktop-padding-top)] 2xl:max-w-7xl\">\n  <div class=\"space-y-6 text-black\">\n    <div class=\"grid max-lg:divide-y lg:auto-cols-fr lg:grid-flow-col lg:gap-8\">\n      <div class=\"flex items-center p-4 max-lg:gap-8 sm:p-6 lg:flex-col lg:p-8 lg:text-center\">\n        <div class=\"klaviyo-form-RKLa6E\"><\/div>\n      <\/div>\n    <\/div>\n  <\/div>\n<\/div>",
+        "desktop_padding_top": 24,
+        "desktop_padding_bottom": 48,
+        "mobile_padding_top": 48,
+        "mobile_padding_bottom": 24,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "rgba(0,0,0,0)"
+      }
+    },
+    "footer": {
+      "type": "footer",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/gut_opt_1.jpg"
+      }
+    },
+    "supplement_finder_BBzbfq": {
+      "type": "supplement-finder",
+      "blocks": {
+        "text_page_WM6f8e": {
+          "type": "text_page",
+          "settings": {
+            "content": ""
+          }
+        },
+        "list_type_aTjibF": {
+          "type": "list_type",
+          "settings": {
+            "question": "A bit about you",
+            "description": "",
+            "type_in_question": "How old are you?",
+            "type_in_field": "age",
+            "type_in_extra_attribs": "min=\"0\" type=\"number\"",
+            "handles": "gender"
+          }
+        },
+        "icons_fNdEmV": {
+          "type": "icons",
+          "settings": {
+            "question": "Which areas would you like to improve?",
+            "description": "Select all that apply.",
+            "handles": "body, mood, womens-health, mens-health"
+          }
+        },
+        "endpage_rWxeJP": {
+          "type": "endpage",
+          "settings": {
+            "title": "Our expert nutritionists have recommended products that can support your health goals.",
+            "description": "Start your health journey today and feel the difference.",
+            "button_text": "View recommended products",
+            "email_heading": "Email recommendations",
+            "email_description": "Enter your email below to receive your recommendations straight to your inbox.",
+            "email_after": "Have a question? Email our nutritionists at <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a> and they'll be delighted to help.",
+            "email_terms": "By entering my email I agree to receive email communication from DR.VEGAN with nutrition advice and offers."
+          }
+        }
+      },
+      "block_order": [
+        "text_page_WM6f8e",
+        "list_type_aTjibF",
+        "icons_fNdEmV",
+        "endpage_rWxeJP"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "Supplement Finder",
+        "description": "<strong>DR.VEGAN<sup>®<\/sup> <i>will see you now.<\/i><\/strong> \n<br>Discover the right supplements for you in 60 seconds.",
+        "submit_endpoint": "https:\/\/insights.sitenurture.com\/app\/client_specific\/drvegan\/api\/quiz-customerdata.php?key=983yx28ryn2ctcr2y2m&email=",
+        "recommended_url": "\/pages\/supplement-finder-recommendations",
+        "advert_title_1": "",
+        "advert_title_2": "How does your diet compare & support you?",
+        "advert_text": "Our diet is always the first place to start for optimal health. Our free online Diet Profile is the 'Triage for nutrition', showing you the essential nutrients your body needs for core health goals, and the foods that provide them.",
+        "advert_button_url": "https:\/\/drvegan.com\/pages\/cf",
+        "advert_button_text": "Create your Diet Profile",
+        "advert_image": "shopify:\/\/shop_images\/Rectangle_12921.png",
+        "version": "1"
+      }
+    }
+  },
+  "order": [
+    "incentives_JQ7dDz",
+    "custom_html_hhWWVp",
+    "footer",
+    "supplement_finder_BBzbfq"
+  ]
+}

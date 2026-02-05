@@ -1,0 +1,216 @@
+<div id="search" class="py-6 sm:py-12 w-full mx-auto px-4 sm:px-6 lg:px-8">
+  <div class="">
+    <div class="max-w-3xl mx-auto relative mb-6 sm:mb-12">
+      <div class="relative border rounded-sm">
+        {% render 'icon-search', classes: 'pointer-events-none absolute top-3.5 left-3.5 size-5 text-gray-400' %}
+        <input
+          type="text"
+          placeholder="Search..."
+          name="q"
+          value="{{ search.terms | escape }}"
+          class="h-12 w-full border-0 bg-transparent pl-11 pr-4 text-black placeholder-gray-400 focus:ring-0"
+          value="{{ search.terms }}"
+          ref="searchInput"
+          data-ref="searchInput"
+          @input="handleInput($event)"
+        >
+      </div>
+      <div
+        class="absolute z-10 bg-white top-full inset-x-0 mt-1 border p-4 overflow-y-scroll scrollbar-hidden"
+        ref="results"
+        data-ref="results"
+        hidden
+      ></div>
+    </div>
+    {% if search.results != blank %}
+      {% paginate search.results by 24 %}
+        <div @click="setIsSearchOpen(false)">
+          {% comment %}
+          <div class="max-w-3xl mx-auto flex flex-col divide-y">
+            {% for item in search.results %}
+              {% case item.object_type %}
+                {% when 'product' %}
+                  <a href="{{ item.url }}" class="py-3 order-first flex items-center gap-4">
+                    {{
+                      item.featured_image
+                      | image_url: width: 640
+                      | image_tag: class: 'w-16 aspect-square object-contain'
+                    }}
+                    <h4>{{ item.title | replace: '®', '<sup>®</sup>' }}</h4>
+                    <p class="bg-gray-50 text-sm rounded-full px-2 py-0.5 border ml-auto">
+                      {{ item.object_type | capitalize }}
+                    </p>
+                    {% render 'icon-arrow-up-right', classes: 'shrink-0 size-4 text-gray-500' %}
+                  </a>
+                {%- else -%}
+                  <a
+                    href="{{ item.url }}"
+                    class="{% if item.image != blank %}py-3{% else %}py-4{% endif %} flex items-center gap-4 {% if item.object_type == 'page' %}order-last{% endif %}"
+                  >
+                    {% if item.image != blank %}
+                      {{
+                        item.image
+                        | image_url: width: 640
+                        | image_tag: class: 'w-16 aspect-square object-cover rounded-sm'
+                      }}
+                    {% endif %}
+                    <h4>{{ item.title | replace: '®', '<sup>®</sup>' }}</h4>
+                    <p class="bg-gray-50 text-sm rounded-full px-2 py-0.5 border ml-auto">
+                      {{ item.object_type | capitalize }}
+                    </p>
+                    {% render 'icon-arrow-up-right', classes: 'shrink-0 size-4 text-gray-500' %}
+                  </a>
+                  {% comment %}
+                    {% when 'page' %}
+                    {% render 'search-page', page: item %}
+                  {% endcomment %}
+              {% endcase %}
+            {% endfor %}
+          </div>
+          {% endcomment %}
+          <div class="max-w-3xl mx-auto flex flex-col divide-y">
+            {% for item in search.results %}
+              {% case item.object_type %}
+                {% when 'product' %}
+                  {% unless item.metafields.custom.hidden_from_store %}
+                    <a href="{{ item.url }}" class="py-3 order-first flex items-center gap-4">
+                      {{
+                        item.featured_image
+                        | image_url: width: 640
+                        | image_tag: class: 'w-16 aspect-square object-contain'
+                      }}
+                      <h4>{{ item.title | replace: '®', '<sup>®</sup>' }}</h4>
+                      <p class="bg-gray-50 text-sm rounded-full px-2 py-0.5 border ml-auto">
+                        {{ item.object_type | capitalize }}
+                      </p>
+                      {% render 'icon-arrow-up-right', classes: 'shrink-0 size-4 text-gray-500' %}
+                    </a>
+                  {% endunless %}
+          
+                {% else %}
+                  {%- assign hide_page = false -%}
+                  {% if item.object_type == 'page' and item.metafields.custom.hide_from_search == true %}
+                    {% assign hide_page = true %}
+                  {% endif %}
+          
+                  {% unless hide_page %}
+                    <a
+                      href="{{ item.url }}"
+                      class="{% if item.image != blank %}py-3{% else %}py-4{% endif %} flex items-center gap-4 {% if item.object_type == 'page' %}order-last{% endif %}"
+                    >
+                      {% if item.image != blank %}
+                        {{
+                          item.image
+                          | image_url: width: 640
+                          | image_tag: class: 'w-16 aspect-square object-cover rounded-sm'
+                        }}
+                      {% endif %}
+                      <h4>{{ item.title | replace: '®', '<sup>®</sup>' }}</h4>
+                      <p class="bg-gray-50 text-sm rounded-full px-2 py-0.5 border ml-auto">
+                        {{ item.object_type | capitalize }}
+                      </p>
+                      {% render 'icon-arrow-up-right', classes: 'shrink-0 size-4 text-gray-500' %}
+                    </a>
+                  {% endunless %}
+              {% endcase %}
+            {% endfor %}
+          </div>
+
+          <div class="max-w-3xl mx-auto">
+            {% render 'pagination', paginate: paginate %}
+          </div>
+        </div>
+      {% endpaginate %}
+    {% else %}
+      <div class="py-14 px-6 text-center sm:px-14">
+        <div>
+          <svg
+            class="mx-auto h-6 w-6 text-gray-400"
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+            aria-hidden="true"
+          >
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+          </svg>
+          <p class="mt-4 font-bold text-gray-900">No results found</p>
+          <p class="mt-2 text-gray-500">Your search returned no matches. Please try again.</p>
+        </div>
+      </div>
+    {% endif %}
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/vue@3/dist/vue.global.js"></script>
+
+<script>
+  function debounce(func, delay) {
+    let timeout;
+    return function (...args) {
+      clearTimeout(timeout);
+      timeout = setTimeout(() => func.apply(this, args), delay);
+    };
+  }
+
+  const Search = Vue.createApp({
+    name: 'Search',
+    data() {
+      return {};
+    },
+    methods: {
+      handleInput: debounce(async (event) => {
+        const resultsContainer = document.querySelector('[data-ref="results"]');
+        if (!event.target.value) {
+          resultsContainer.innerHTML = '';
+          resultsContainer.setAttribute('hidden', true);
+          return;
+        }
+        const results = await fetch(
+          `${window.Shopify.routes.root}search/suggest?q=${event.target.value}&section_id=predictive-search`
+        );
+        const doc = await results.text();
+        const parser = new DOMParser();
+        const parsed = parser.parseFromString(doc, 'text/html');
+        resultsContainer.innerHTML = parsed.body.innerHTML;
+        resultsContainer.removeAttribute('hidden');
+      }, 500),
+      setIsSearchOpen(value) {
+        const searchInput = document.querySelector('[data-ref="searchInput"]');
+        const results = document.querySelector('[data-ref="results"]');
+        if (value) {
+          searchInput.focus();
+          results.removeAttribute('hidden');
+        } else {
+          searchInput.blur();
+          results.setAttribute('hidden', true);
+        }
+      },
+    },
+  });
+  Search.mount('#search');
+</script>
+
+
+{% schema %}
+{
+  "name": "Header search",
+  "tag": "section",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Header search"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "Search results"
+    },
+    {
+      "type": "text",
+      "id": "description",
+      "label": "Description"
+    }
+  ]
+}
+{% endschema %}

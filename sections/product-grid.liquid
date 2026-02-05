@@ -1,0 +1,147 @@
+<style>
+  .collection-ads-block { position:relative; overflow:hidden; }
+  .collection-ads-block img { width:100%; position:absolute; aspect-ratio:0 }
+  .collection-ads-content { position:absolute; left:18px; top:50%; transform: translate(0px, -50%); max-width:150px; }
+  .collection-ads-content.white { color:#FFF;}
+  .collection-ads-content.black { color:#000; }
+   .collection-ads-block.right .collection-ads-content { left:auto; right:18px; }
+  .collection-ads-content h3 {
+    font-size: 16px;
+    line-height: 20px;
+    letter-spacing: -0.4000000059604645px;
+    text-align: left;
+  }
+   .collection-ads-content h3 br { display:none; }
+  @media(max-width:767px){
+    .collection-ads-content h3 { max-width:140px; }
+    .collection-ads-content h3 br { display:none; }
+    .collection-ads-block img{ position:relative; }
+  }
+</style>
+{% assign total_ads = 0 %}
+{% for ad in collection.metafields.collection_metafields.ads.value %}
+  {% assign total_ads = total_ads | plus: 1 %}
+{% endfor %}
+<div class="relative overflow-hidden grid sm:grid-cols-5 lg:grid-cols-3 xl:grid-cols-4 gap-x-4 xl:gap-8 xl:py-4 max-w-6xl 2xl:max-w-7xl  mx-auto">
+  {%- if collection.products.size > 0 -%}
+    {%- if collection.filters.size > 0 -%}
+      <div class="max-lg:w-screen max-lg:overflow-hidden w-full">
+        <button data-action="toggle-filters" class="h4 group flex w-full items-center gap-1.5 max-sm:px-4 py-4">
+          <div class="px-2.5">
+            {%- render 'icon-funnel', classes: 'group-hover:text-black size-5 text-gray-700 pointer-events-none' -%}
+          </div>
+          Filters
+        </button>
+        {%- render 'collection-active-filters' -%}
+        {%- render 'collection-filters' -%}
+      </div>
+    {%- endif -%}
+    {%- assign ad_counter = 0 -%}
+    {%- paginate collection.products by 16 -%}
+      {%- assign total_products = collection.products.size -%}
+{%- assign first_ad_position = 3 -%}
+{%- assign remaining_products = total_products | minus: first_ad_position -%}
+{%- assign remaining_ads = total_ads | minus: 1 -%}
+{%- assign interval = remaining_products | divided_by: remaining_ads -%}
+
+{%- assign ad_positions = first_ad_position | append: ',' -%}
+{%- for i in (1..remaining_ads) -%}
+  {%- assign increment = interval | times: i -%}
+  {%- assign position = first_ad_position | plus: increment -%}
+  {%- assign ad_positions = ad_positions | append: position | append: ',' -%}
+{%- endfor -%}
+{%- assign ad_positions_array = ad_positions | split: ',' -%}
+      <products-grid
+        data-pages="{{ paginate.pages }}"
+        data-loading="false"
+        id="collection-products-grid"
+        class="max-sm:px-4 max-lg:px-6 group relative grid xl:grid-cols-2 sm:col-span-3 lg:col-span-2 xl:col-span-3 grid-flow-row auto-rows-min gap-4"
+      >
+      {%- assign product_counter = 0 -%}
+      
+      {%- for product in collection.products -%}
+        {%- render 'product-card', 
+            product: product,
+            index: forloop.index,
+            show_rating: section.settings.show_rating
+        -%}
+        {%- assign product_counter = product_counter | plus: 1 -%}
+        {% assign new_pd_c = product_counter %}
+        {% assign new_pd_c = new_pd_c | append: "" %}
+        {%- for pos in ad_positions_array -%}
+          {% if pos == new_pd_c %}
+            {% if collection.metafields.collection_metafields.ads != blank %}
+            {% assign ads_metalist = collection.metafields.collection_metafields.ads.value %}
+                      {% for ads in ads_metalist %}
+                       {% assign next_ad_index = ad_counter | plus: 1 %} 
+          {% if forloop.index == next_ad_index %}
+            <div class="collection-ads-block {{ ads.text_alignment }}" data-ad-index="{{ pos }}">
+              {% if ads.url != blank %}
+                <a href="{{ ads.url }}">
+              {% endif %}
+                {% if ads.image %}
+                  <img src="{{ ads.image | img_url: 'master' }}" alt="Collection Ad">
+                {% endif %}
+                <div class="collection-ads-content {{ ads.text_colour }}">
+                  <h3>{{ ads.content | metafield_tag }}</h3>
+                </div>
+              {% if ads.url != blank %}</a>{% endif %}
+            </div>
+            
+            <!-- Increment ad_counter after rendering -->
+            {% assign ad_counter = ad_counter | plus: 1 %}
+            {% break %} <!-- Ensure only one ad is displayed for the current position -->
+          {% endif %}
+        {% endfor %}
+            {% endif %}  
+          {% endif %}
+        {%- endfor -%}
+      {%- endfor %}
+        <div class="group-data-[loading=true]:grid hidden place-items-center w-full h-full col-span-full order-last">
+          <div class="flex items-center gap-1.5">
+            <svg
+              class="animate-spin size-4 text-teal"
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+            >
+              <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+              <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+            </svg>
+            <p>Loading...</p>
+          </div>
+        </div>
+      </products-grid>
+      <div id="loading-spinner" class="hidden">Loading...</div>
+    {%- endpaginate -%}
+  {%- else -%}
+    <div class="max-sm:px-4 max-md:px-6 py-16 grid place-items-center sm:col-span-3 lg:col-span-2 border-2 border-dashed rounded-sm">
+      {% render 'icon-funnel', classes: 'size-12 text-gray-500' %}
+      <p>No products found. Reset your filters.</p>
+    </div>
+  {%- endif -%}
+</div>
+{%- if collection.filters.size > 0 -%}
+  <script src="{{- 'collection-filters.js' | asset_url -}}" defer></script>
+  <script src="{{- 'collection-active-filters.js' | asset_url -}}" defer></script>
+{%- endif -%}
+
+
+
+
+{% comment %}
+{% endcomment %}
+{%- if collection.products.size > 0 -%}
+  <script src="{{- 'products-grid.js' | asset_url -}}" defer></script>
+{%- endif -%}
+
+
+
+
+{%- schema -%}
+{
+  "name": "Products grid",
+  "tag": "section",
+  "settings": []
+}
+{%- endschema -%}

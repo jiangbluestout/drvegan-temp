@@ -1,0 +1,361 @@
+
+{%- assign use_metaobject = false -%}
+{%- assign benefits_block = nil -%}
+
+{%- if section.settings.benefits_metaobject != blank -%}
+  {%- assign use_metaobject = true -%}
+  {%- assign benefits_block = section.settings.benefits_metaobject -%}
+{%- endif -%}
+
+{%- assign heading = section.settings.heading -%}
+{%- if use_metaobject and benefits_block.heading != blank -%}
+  {%- assign heading = benefits_block.heading -%}
+{%- endif -%}
+
+{%- assign image_desktop = section.settings.image_desktop -%}
+{%- if use_metaobject and benefits_block.image_desktop -%}
+  {%- assign image_desktop = benefits_block.image_desktop -%}
+{%- endif -%}
+
+{%- assign image_mobile = section.settings.image_mobile -%}
+{%- if use_metaobject and benefits_block.image_mobile -%}
+  {%- assign image_mobile = benefits_block.image_mobile -%}
+{%- endif -%}
+
+{%- assign font_size_desktop = section.settings.font_size_desktop | default: 40 -%}
+{%- if use_metaobject and benefits_block.font_size_desktop != blank -%}
+  {%- assign font_size_desktop = benefits_block.font_size_desktop -%}
+{%- endif -%}
+
+{%- assign font_size_mobile = section.settings.font_size_mobile | default: 35 -%}
+{%- if use_metaobject and benefits_block.font_size_mobile != blank -%}
+  {%- assign font_size_mobile = benefits_block.font_size_mobile -%}
+{%- endif -%}
+
+{%- assign mf_items = blank -%}
+{%- if use_metaobject
+  and benefits_block.benefits
+  and benefits_block.benefits.value
+  and benefits_block.benefits.value.size > 0 -%}
+  {%- assign mf_items = benefits_block.benefits.value -%}
+{%- endif -%}
+
+{%- assign should_render = false -%}
+{%- if mf_items != blank -%}
+  {%- assign should_render = true -%}
+{%- elsif heading != blank or image_desktop != blank or image_mobile != blank or section.blocks.size > 0 -%}
+  {%- assign should_render = true -%}
+{%- endif -%}
+
+{%- if should_render -%}
+<section class="benefits-block" style="
+    margin-top: {{ section.settings.mar_top }}px;
+    margin-bottom: {{ section.settings.mar_bottom }}px;
+    padding-top: {{ section.settings.pad_top }}px;
+    padding-bottom: {{ section.settings.pad_bottom }}px;
+    ">
+  <div class="benefits-wrapper">
+
+    {% if heading != blank %}
+      <h2 class="benefits-heading">{{ heading }}</h2>
+    {% endif %}
+
+    <div class="benefits-layout">
+
+      <!-- Left -->
+      <div class="benefits-side benefits-left">
+        {% if mf_items != blank %}
+          {% for item in mf_items %}
+            {% if forloop.index0 < 2 %}
+              <div class="benefit-item">
+                <h3 class="benefit-title">{{ item.title }}</h3>
+                <p class="benefit-desc">{{ item.description }}</p>
+              </div>
+            {% endif %}
+          {% endfor %}
+        {% else %}
+          {%- assign shown_left = 0 -%}
+          {% for block in section.blocks %}
+            {% if block.type == 'benefit' and block.settings.position == 'left' %}
+              <div class="benefit-item" {{ block.shopify_attributes }}>
+                <h3 class="benefit-title">{{ block.settings.title }}</h3>
+                <p class="benefit-desc">{{ block.settings.description }}</p>
+              </div>
+
+              {%- assign shown_left = shown_left | plus: 1 -%}
+              {% if shown_left >= 2 %}
+                {% break %}
+              {% endif %}
+            {% endif %}
+          {% endfor %}
+        {% endif %}
+      </div>
+
+      <div class="benefits-center">
+        {% if image_desktop %}
+          <img
+            class="benefits-img desktop"
+            src="{{ image_desktop | image_url: width: 900 }}"
+            alt="{{ heading | escape }}"
+            loading="lazy"
+          >
+        {% endif %}
+
+        {% if image_mobile %}
+          <img
+            class="benefits-img mobile"
+            src="{{ image_mobile | image_url: width: 700 }}"
+            alt="{{ heading | escape }}"
+            loading="lazy"
+          >
+        {% endif %}
+      </div>
+
+      <!-- Right -->
+      <div class="benefits-side benefits-right">
+        {% if mf_items != blank %}
+          {% for item in mf_items %}
+            {% if forloop.index0 >= 2 and forloop.index0 < 4 %}
+              <div class="benefit-item">
+                <h3 class="benefit-title">{{ item.title }}</h3>
+                <p class="benefit-desc">{{ item.description }}</p>
+              </div>
+            {% endif %}
+          {% endfor %}
+        {% else %}
+          {%- assign shown_right = 0 -%}
+          {% for block in section.blocks %}
+            {% if block.type == 'benefit' and block.settings.position == 'right' %}
+              <div class="benefit-item" {{ block.shopify_attributes }}>
+                <h3 class="benefit-title">{{ block.settings.title }}</h3>
+                <p class="benefit-desc">{{ block.settings.description }}</p>
+              </div>
+
+              {%- assign shown_right = shown_right | plus: 1 -%}
+              {% if shown_right >= 2 %}
+                {% break %}
+              {% endif %}
+            {% endif %}
+          {% endfor %}
+        {% endif %}
+      </div>
+
+    </div>
+
+    <div class="benefits-mobile-list">
+      {% if mf_items != blank %}
+        {% for item in mf_items %}
+          <div class="benefit-item">
+            <h3 class="benefit-title">{{ item.title }}</h3>
+            <p class="benefit-desc">{{ item.description }}</p>
+          </div>
+        {% endfor %}
+      {% else %}
+        {% for block in section.blocks %}
+          {% if block.type == 'benefit' %}
+            <div class="benefit-item" {{ block.shopify_attributes }}>
+              <h3 class="benefit-title">{{ block.settings.title }}</h3>
+              <p class="benefit-desc">{{ block.settings.description }}</p>
+            </div>
+          {% endif %}
+        {% endfor %}
+      {% endif %}
+    </div>
+
+  </div>
+</section>
+
+<style>
+.benefits-block{
+  padding:10px 20px;
+  background:#fff;
+}
+.benefits-wrapper{
+  max-width:1200px;
+  margin:20px auto;
+  text-align:center;
+}
+.benefits-heading{
+  font-size: {{ font_size_desktop }}px;
+  font-weight:800;
+  margin-bottom:20px;
+}
+
+.benefits-layout{
+  display:grid;
+  grid-template-columns: 1fr 420px 1fr;
+  gap:40px;
+  align-items:center;
+}
+
+.benefits-side{
+  display:flex;
+  flex-direction:column;
+  gap:40px;
+}
+
+.benefits-left{ text-align:left; }
+.benefits-right{ text-align:right; }
+
+.benefits-center{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.benefits-img{
+  max-width:100%;
+  height:auto;
+}
+.benefits-img.mobile{ display:none; }
+
+.benefit-item{
+  text-align: center;
+}
+
+.benefit-desc{
+  margin:0;
+  font-size:16px;
+  line-height:1.5;
+  color:#555;
+  max-width: 200px;
+  margin: 0 auto;
+}
+
+.benefits-mobile-list{ display:none; }
+
+@media (max-width: 900px){
+  .benefits-layout{
+    grid-template-columns: 1fr 420px 1fr;
+  }
+}
+
+@media (max-width: 768px){
+  .benefits-heading{
+    font-size: {{ font_size_mobile }}px;
+    line-height: 100%;
+    margin-bottom: 35px;
+  }
+
+  .benefits-side{ display:none; }
+
+  .benefits-layout{
+    grid-template-columns: 1fr;
+    gap:20px;
+  }
+
+  .benefits-img.desktop{ display:none; }
+  .benefits-img.mobile{ 
+    display:block; 
+    width: 100%; 
+    max-width: 350px;
+    max-height: 350px;
+    object-fit: contain;
+    }
+
+  .benefits-mobile-list{
+    display:flex;
+    flex-direction:column;
+    gap:30px;
+    margin-top:25px;
+    text-align:center;
+  }
+
+  .benefit-title{
+    font-size:20px;
+  }
+  .benefit-desc{
+    font-size: 16px;
+    max-width: 400px;
+  }
+}
+</style>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "New Benefits Block 1",
+  "tag": "section",
+  "class": "section-benefits-block",
+  "settings": [
+    {
+      "type": "metaobject",
+      "id": "benefits_metaobject",
+      "label": "Benefits metaobject (select to use meta values)",
+      "metaobject_type": "benefits_block"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+    },
+    {
+      "type": "image_picker",
+      "id": "image_desktop",
+      "label": "Image desktop"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_mobile",
+      "label": "Image mobile"
+    },
+    {
+      "type": "range",
+      "id": "font_size_desktop",
+      "label": "Font size desktop",
+      "min": 16,
+      "max": 80,
+      "step": 1,
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "font_size_mobile",
+      "label": "Font size mobile",
+      "min": 14,
+      "max": 60,
+      "step": 1,
+      "default": 35
+    },
+    { "type": "header", "content": "Spacing" },
+    { "type": "range", "id": "mar_top", "label": "Margin top", "min": 0, "max": 120, "step": 2, "default": 0 },
+    { "type": "range", "id": "mar_bottom", "label": "Margin bottom", "min": 0, "max": 120, "step": 2, "default": 0 },
+    { "type": "range", "id": "pad_top", "label": "Padding top", "min": 0, "max": 120, "step": 2, "default": 0 },
+    { "type": "range", "id": "pad_bottom", "label": "Padding bottom", "min": 0, "max": 120, "step": 2, "default": 0 }
+  ],
+  "blocks": [
+    {
+      "type": "benefit",
+      "name": "Add Benefit",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "Benefit title"
+        },
+        {
+          "type": "textarea",
+          "id": "description",
+          "label": "Description",
+          "default": "Benefit description goes here."
+        },
+        {
+          "type": "select",
+          "id": "position",
+          "label": "Position",
+          "default": "left",
+          "options": [
+            { "value": "left", "label": "Left" },
+            { "value": "right", "label": "Right" }
+          ]
+        }
+      ]
+    }
+  ],
+  "max_blocks": 8,
+  "presets": [
+    { "name": "New Benefits Block 1" }
+  ]
+}
+{% endschema %}

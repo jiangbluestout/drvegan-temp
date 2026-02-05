@@ -1,0 +1,18 @@
+{% liquid
+  case style
+    when 'primary'
+      assign button_styles = 'bg-teal border-transparent text-white'
+    when 'secondary'
+      assign button_styles = 'bg-white border-gray-700 text-gray-700 hover:bg-gray-50'
+  endcase
+%}
+
+<button
+  type="{{ type }}"
+  {% if onclick %}
+    @click.prevent="{{ onclick }}"
+  {% endif %}
+  class="{{ button_styles }} {% if full_width %}w-full{% endif %} min-w-max border shadow-sm px-4 py-2 text-sm font-medium flex items-center justify-center focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-white focus:ring-teal">
+  {{ label }}
+</button>
+

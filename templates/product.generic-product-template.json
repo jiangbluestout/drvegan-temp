@@ -1,0 +1,337 @@
+{
+  "sections": {
+    "1736510052609e14d8": {
+      "type": "apps",
+      "settings": {}
+    },
+    "template": {
+      "type": "template-product",
+      "blocks": {
+        "title_PDK4mi": {
+          "type": "title",
+          "settings": {
+            "show_dosage": true
+          }
+        },
+        "prescription_hg6CDr": {
+          "type": "prescription",
+          "settings": {}
+        },
+        "rating": {
+          "type": "rating",
+          "settings": {}
+        },
+        "benefits_ex6eBL": {
+          "type": "benefits",
+          "settings": {}
+        },
+        "description_iEbFzB": {
+          "type": "description",
+          "settings": {}
+        },
+        "highlights_wefrfn": {
+          "type": "highlights",
+          "settings": {}
+        },
+        "product_form_EQgwGz": {
+          "type": "product-form",
+          "settings": {
+            "bundles_button_text": "I'm in a bundle! Upgrade now to start saving"
+          }
+        },
+        "subscription_benefits_U6j9Bz": {
+          "type": "subscription-benefits",
+          "settings": {
+            "heading": "",
+            "image_1": "shopify:\/\/shop_images\/the_drv_diff-01.png",
+            "title_1": "Scientifically studied ingredients",
+            "image_2": "shopify:\/\/shop_images\/money_back.png",
+            "title_2": "Money-back guarantee",
+            "image_3": "shopify:\/\/shop_images\/shipping.png",
+            "title_3": "Free UK delivery over £20",
+            "image_4": "shopify:\/\/shop_images\/loved_by_customers.png",
+            "title_4": "Loved by over 150,000 customers"
+          }
+        },
+        "tabs_twxJmB": {
+          "type": "tabs",
+          "settings": {}
+        },
+        "modal_WbQqbT": {
+          "type": "modal",
+          "disabled": true,
+          "settings": {}
+        },
+        "product_expert_block_FEwfy9": {
+          "type": "product_expert_block",
+          "settings": {
+            "expert_block": ""
+          }
+        }
+      },
+      "block_order": [
+        "title_PDK4mi",
+        "prescription_hg6CDr",
+        "rating",
+        "benefits_ex6eBL",
+        "description_iEbFzB",
+        "highlights_wefrfn",
+        "product_form_EQgwGz",
+        "subscription_benefits_U6j9Bz",
+        "tabs_twxJmB",
+        "modal_WbQqbT",
+        "product_expert_block_FEwfy9"
+      ],
+      "settings": {
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 16
+      }
+    },
+    "index_nutrient_amount_new_fqVw3Q": {
+      "type": "Index-nutrient-amount-new",
+      "settings": {
+        "bg-color": "#f9fafb"
+      }
+    },
+    "product_reviews_v2_gqxixw": {
+      "type": "product-reviews-v2",
+      "name": "Product Reviews V2",
+      "settings": {
+        "use_metafield": true,
+        "enable_quotes": true,
+        "title": "The proof is in the praise",
+        "font_size_desktop": 40,
+        "font_size_mobile": 35,
+        "sub_heading": "Trusted and recommended by customers",
+        "third_heading": "",
+        "button": "",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "research": {
+      "type": "product-research",
+      "settings": {
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_padding_left": 32,
+        "desktop_padding_right": 32,
+        "mobile_padding_left": 32,
+        "mobile_padding_right": 32
+      }
+    },
+    "advantages": {
+      "type": "product-advantages",
+      "settings": {
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32
+      }
+    },
+    "clean_zero_nasties_pyhpKC": {
+      "type": "clean-zero-nasties",
+      "name": "Clean \/ Zero Nasties",
+      "settings": {
+        "cz_metaobject": "{{ product.metafields.custom.clean_block.value }}",
+        "heading": "",
+        "subheading": "",
+        "font_size_desktop": 40,
+        "font_size_mobile": 35,
+        "mar_top": 0,
+        "mar_bottom": 0,
+        "pad_top": 50,
+        "pad_bottom": 50
+      }
+    },
+    "media_logos": {
+      "type": "media-logos",
+      "blocks": {
+        "logo_iR6kaL": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/the_standard_media_logos_81d8b3e9-8cc0-40b9-8bcb-4b5ed8c694af.png",
+            "content": "\"Dr Vegan in my opinion is one of the best brands around.\""
+          }
+        },
+        "logo_kymUPx": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/stylist_media_logos.png",
+            "content": "\"DR.VEGAN are progressive and nutritionally astounding.\""
+          }
+        },
+        "logo_687ekQ": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/the_gaurdian_media_logos.png",
+            "content": "\"DR.VEGAN is pioneering sustainable wellness, providing the quality you deserve.\""
+          }
+        },
+        "logo_z9T9DF": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/mail_online_media_logos.png",
+            "content": "\"Dr Vegan puts its consumers first. And we love to see it.\""
+          }
+        }
+      },
+      "block_order": [
+        "logo_iR6kaL",
+        "logo_kymUPx",
+        "logo_687ekQ",
+        "logo_z9T9DF"
+      ],
+      "settings": {
+        "title": "",
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 40,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background_color": "#f9fafb"
+      }
+    },
+    "content_slider_v2_6Fpq4P": {
+      "type": "content-slider-v2",
+      "blocks": {
+        "slide_ryXqKx": {
+          "type": "slide",
+          "repeater": "{{ product.metafields.product_metafields.ingredients_slider.value }}",
+          "settings": {
+            "image": "{{ block.repeater.image.value }}",
+            "title": "{{ block.repeater.title.value }}",
+            "description": "{{ block.repeater.description | metafield_tag }}",
+            "url": "{{ block.repeater.url.value }}"
+          }
+        }
+      },
+      "block_order": [
+        "slide_ryXqKx"
+      ],
+      "name": "Content slider v2",
+      "settings": {
+        "custom_ID": "",
+        "title": "Bioavailable ingredients that work harder for you",
+        "font_size_desktop": 40,
+        "font_size_mobile": 35,
+        "sub_heading": "",
+        "third_heading": "",
+        "text_alignment": "text-center",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "product_timeline_v2_CyUDey": {
+      "type": "product-timeline-v2",
+      "name": "Product Timeline V2",
+      "settings": {
+        "title": "<p>Consistency is key<\/p>",
+        "sub_heading": "",
+        "third_heading": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "product-upsells": {
+      "type": "product-upsells",
+      "settings": {
+        "title": "Frequently paired with...",
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16
+      }
+    },
+    "faq": {
+      "type": "product-faq",
+      "blocks": {
+        "faq_8iJNmj": {
+          "type": "faq",
+          "repeater": "{{ product.metafields.product_metafields.faq.value }}",
+          "settings": {
+            "question": "{{ block.repeater.question.value }}",
+            "answer": "{{ block.repeater.answer | metafield_tag }}"
+          }
+        }
+      },
+      "block_order": [
+        "faq_8iJNmj"
+      ],
+      "settings": {
+        "title": "Questions? We have answers:"
+      }
+    },
+    "founder_quote_block_aaKVF9": {
+      "type": "founder-quote-block",
+      "name": "Founder Quote Block",
+      "settings": {
+        "founder_metaobject": "{{ product.metafields.custom.founder_quote_block.value }}"
+      }
+    },
+    "article_content_slider_g6myWB": {
+      "type": "article-content-slider",
+      "blocks": {
+        "slide_WqAwGh": {
+          "type": "slide",
+          "repeater": "{{ product.metafields.product_metafields.articles_slider.value }}",
+          "settings": {
+            "image": "{{ block.repeater.image.value }}",
+            "title": "{{ block.repeater.title.value }}",
+            "description": "{{ block.repeater.description | metafield_tag }}",
+            "url": "{{ block.repeater.url.value }}"
+          }
+        }
+      },
+      "block_order": [
+        "slide_WqAwGh"
+      ],
+      "name": "Article Content slider",
+      "settings": {
+        "custom_ID": "",
+        "title": "<h2>Expert nutrition,<br\/>simplified<\/h2>",
+        "sub_heading": "",
+        "third_heading": "",
+        "text_alignment": "text-center",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "background": "#ffffff"
+      }
+    }
+  },
+  "order": [
+    "1736510052609e14d8",
+    "template",
+    "index_nutrient_amount_new_fqVw3Q",
+    "product_reviews_v2_gqxixw",
+    "research",
+    "advantages",
+    "clean_zero_nasties_pyhpKC",
+    "media_logos",
+    "content_slider_v2_6Fpq4P",
+    "product_timeline_v2_CyUDey",
+    "product-upsells",
+    "faq",
+    "founder_quote_block_aaKVF9",
+    "article_content_slider_g6myWB"
+  ]
+}

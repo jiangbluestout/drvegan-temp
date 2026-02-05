@@ -1,0 +1,48 @@
+{{ "trustpilot-rating.css" | asset_url | stylesheet_tag }}
+
+{% liquid
+  assign stars = stars | times: 1.0
+  assign full_stars = stars | floor
+  assign decimal_part = stars | minus: full_stars
+  assign decimal_value = decimal_part | times: 10 | round
+  if decimal_value == 0
+    assign blank_stars = 5 | minus: full_stars
+  else
+    assign blank_stars = 4 | minus: full_stars
+  endif
+  assign classes = classes | default: 'text-teal size-4'
+%}
+
+{% if stars < 0.5 %}
+  {% render "trustpilot-star-0" %}
+{% endif %}
+{% if stars >= 0.5 and stars < 1 %}
+  {% render "trustpilot-star-10" %}
+{% endif %}
+{% if stars >= 1 and stars < 1.5 %}
+  {% render "trustpilot-star-20" %}
+{% endif %}
+{% if stars >= 1.5 and stars < 2 %}
+  {% render "trustpilot-star-30" %}
+{% endif %}
+{% if stars >=2 and stars < 2.5 %}
+  {% render "trustpilot-star-40" %}
+{% endif %}
+{% if stars >=2.5 and stars < 3 %}
+  {% render "trustpilot-star-50" %}
+{% endif %}
+{% if stars >=3 and stars < 3.5 %}
+  {% render "trustpilot-star-60" %}
+{% endif %}
+{% if stars >=3.5 and stars < 4 %}
+  {% render "trustpilot-star-70" %}
+{% endif %}
+{% if stars >=4 and stars < 4.5 %}
+  {% render "trustpilot-star-80" %}
+{% endif %}
+{% if stars >=4.5 and stars < 5 %}
+  {% render "trustpilot-star-90" %}
+{% endif %}
+{% if stars == 5 %}
+  {% render "trustpilot-star-100" %}
+{% endif %}

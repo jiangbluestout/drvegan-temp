@@ -1,0 +1,325 @@
+{% liquid
+  assign text_alignment = section.settings.text_alignment
+  assign title = section.settings.title | replace: '®', '<sup>®</sup>'
+  assign background_brightness = section.settings.background | color_brightness
+  assign blocks_count = section.blocks.size
+%}
+
+{% if blocks_count > 0 %}
+<div id="{{ section.settings.custom_ID }}"
+  style="
+    --desktop-padding-top: {{ section.settings.desktop_padding_top }}px;
+    --desktop-padding-bottom: {{ section.settings.desktop_padding_bottom }}px;
+    --mobile-padding-top: {{ section.settings.mobile_padding_top }}px;
+    --mobile-padding-bottom: {{ section.settings.mobile_padding_bottom }}px;
+    --background-color: {{ section.settings.background }};
+  "
+  class="bg-[var(--background-color)] pb-[var(--mobile-padding-bottom)] pt-[var(--mobile-padding-top)] lg:pb-[var(--desktop-padding-bottom)] lg:pt-[var(--desktop-padding-top)]"
+>
+
+  <div class="mx-auto max-w-6xl 2xl:max-w-7xl {% if background_brightness > 186 %}text-black{% else %}text-white{% endif %}">
+
+    <!-- Title + Arrows -->
+    <div class="relative article-content-title">
+      <div class="max-lg:px-6 max-md:px-4 md:text-center">
+      {{ title }}
+      </div>
+      {% if section.settings.sub_heading != blank %}
+      <h3 class="max-lg:px-6 max-md:px-4 md:text-center">{{ section.settings.sub_heading }}</h3>
+      {% endif %}
+      {% if section.settings.third_heading != blank %}
+      <h4 class="max-lg:px-6 max-md:px-4 md:text-center">{{ section.settings.third_heading }}</h4>
+      {% endif %}
+    </div>
+<div class="ingr-container-simplified">
+    <!-- Swiper Slider -->
+    <div class="swiper mySwiper !overflow-visible mt-6 px-4 lg:px-0">
+      <div class="swiper-wrapper">
+
+        {% for block in section.blocks %}
+        {% liquid
+          assign item = block.settings
+          assign title = item.title | replace: '®', '<sup>®</sup>'
+          assign description = item.description | replace: '®', '<sup>®</sup>'
+          assign link = item.url
+        %}
+
+        <div class="swiper-slide flex flex-col max-w-[260px] !w-[320px] article-content-slider-block">
+          {% if item.image != blank %}
+            <div class="article-content-slider-img">
+            {% if link %}<a href="{{ link }}">{% endif %}
+            {{
+              item.image
+              | image_url: width: 1200
+              | image_tag: class: 'aspect-[4/3] object-cover rounded-xl w-full'
+            }}
+            {% if link %}</a>{% endif %}
+            </div>
+          {% endif %}
+
+          <div class="space-y-2 mt-3 {{ text_alignment }}">
+            {% if link %}
+            {{ title | link_to: link, class: 'h4 block' }}
+            {% else %}
+            <h4 class="h4">{{ title }}</h4>
+            {% endif %}
+            <div class="content text-sm">{{ description }}</div>
+          </div>
+
+        </div>
+        {% endfor %}
+
+      </div>
+
+
+
+    </div>
+      {% if blocks_count > 3 %}
+       <style>
+        .ingr-container-simplified .swiper-wrapper {
+            justify-content: normal!important;
+        }
+       </style>
+      <div class="swiper-button-next ingr-next">
+        <button class="swiper-prev p-2">
+          {% render 'icon-chevron-left', classes: 'size-6 text-gray-700' %}
+        </button>
+        <button class="swiper-next p-2">
+          {% render 'icon-chevron-right', classes: 'size-6 text-gray-700' %}
+        </button>
+      </div>
+      {% endif %}
+      </div>
+  </div>
+
+</div>
+{% endif %}
+<style>
+  @media (min-width:768px) {
+    .ingr-container-simplified{
+      padding: 0px 40px;
+      position: relative;
+    }
+  }
+  .ingr-container-simplified .swiper-wrapper {
+    justify-content: center;
+  }
+  .ingr-container-simplified {
+    position: relative;
+}
+
+.ingr-container-simplified .swiper-button-prev:after,.ingr-container-simplified .swiper-button-next:after{
+  display: none;
+  }
+  .ingr-container-simplified .swiper-button-prev,.ingr-container-simplified .swiper-button-next{
+      justify-content: space-between;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: auto;
+      right: 0px;
+    }
+  .article-content-slider-img {
+    position: relative;
+    display: block;
+    margin: 0px;
+    padding-bottom: 56.2%;
+    overflow: hidden;
+    border-radius: 10px;
+}
+  .article-content-slider-img img{
+    position:absolute;
+    top:0px;
+    left:0px;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+  }
+  .article-content-slider-block .content{
+    display:none;
+  }
+  .article-content-slider-block .h4.block{
+    text-align:left;
+  }
+  .swiper.mySwiper .swiper-button-next{
+  display:none;
+  }
+  .article-content-title h2 { font-size: 40px; text-align: center; line-height: normal;}
+  .article-content-title h3{ font-size:32px; margin-top:10px;text-align: center; line-height: normal;}
+  .ingr-container-simplified .swiper, swiper-container { z-index: 11;}
+
+    @media (max-width:768px) {
+    .article-content-title h2 { font-size: 35px;}
+    .ingr-container-simplified .swiper-wrapper {
+      justify-content: normal;
+    }
+
+  }
+
+
+</style>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  setTimeout(() => {
+
+    const swiperEl = document.querySelector(".mySwiper");
+    if (!swiperEl) return;
+
+    const wrapper = swiperEl.querySelector(".swiper-wrapper");
+    if (!wrapper) return;
+
+    const slides = Array.from(wrapper.querySelectorAll(".swiper-slide"));
+    const count = slides.length;
+
+    const nextBtn = document.querySelector(".ingr-next");
+    const prevBtn = document.querySelector(".ingr-prev");
+
+    slides.forEach(s => s.classList.remove("is-active"));
+
+    if (count <= 2) {
+      nextBtn?.classList.add("!hidden");
+      prevBtn?.classList.add("!hidden");
+      return;
+    }
+
+    if (count === 3) {
+  const isMobile = window.innerWidth < 768;
+
+  // DESKTOP → static, no arrows
+  if (!isMobile) {
+    nextBtn?.classList.add("!hidden");
+    prevBtn?.classList.add("!hidden");
+
+    new Swiper(".mySwiper", {
+      loop: false,
+      centeredSlides: true,
+      centeredSlidesBounds: true,
+      spaceBetween: 10,
+      slidesPerView: 5,
+      breakpoints: {
+        0: { slidesPerView: 1.9 },
+        640: { slidesPerView: 2.2 },
+        1024: { slidesPerView: 4.2 },
+        1200: { slidesPerView: 4.2 },
+      },
+    });
+
+    return;
+  }
+
+  nextBtn?.classList.remove("!hidden");
+  prevBtn?.classList.remove("!hidden");
+
+   if (!wrapper.querySelector(".manual-dup")) {
+        slides.forEach(slide => {
+          const clone = slide.cloneNode(true);
+          clone.classList.add("manual-dup");
+          wrapper.appendChild(clone);
+        });
+      }
+
+      new Swiper(".mySwiper", {
+        loop: true,
+        centeredSlides: true,
+        centeredSlidesBounds: false,
+        spaceBetween: 10,
+        slidesPerView: 2,
+        navigation: {
+          nextEl: ".ingr-next",
+          prevEl: ".ingr-prev",
+        },
+      });
+
+      return;
+    }
+
+
+    nextBtn?.classList.remove("!hidden");
+    prevBtn?.classList.remove("!hidden");
+
+    if (!wrapper.querySelector(".manual-dup")) {
+      slides.forEach(slide => {
+        const clone = slide.cloneNode(true);
+        clone.classList.add("manual-dup");
+        wrapper.appendChild(clone);
+      });
+    }
+
+    new Swiper(".mySwiper", {
+      loop: true,
+      centeredSlides: true,
+      centeredSlidesBounds: false,
+      spaceBetween: 10,
+      slidesPerView: 5,
+
+      navigation: {
+        nextEl: ".swiper-next",
+        prevEl: ".swiper-prev",
+      },
+
+      breakpoints: {
+        0: { slidesPerView: 1.9 },
+        640: { slidesPerView: 2.2 },
+        1024: { slidesPerView: 4.2 },
+        1200: { slidesPerView: 4.2 },
+      },
+    });
+
+  }, 300);
+});
+</script>
+
+
+
+{% schema %}
+{
+  "name": "Article Content slider",
+  "tag": "section",
+  "class":"customer-logout-state",
+  "settings": [
+    { "type": "text", "id": "custom_ID", "label": "Add Custom ID" },
+    { "type": "richtext", "id": "title", "label": "Title" },
+    { "type": "text", "id": "sub_heading", "label": "Sub heading" },
+    { "type": "text", "id": "third_heading", "label": "Third heading"},
+
+    { "type": "header", "content": "Styling" },
+
+    {
+      "type": "select",
+      "id": "text_alignment",
+      "label": "Text alignment",
+      "options": [
+        { "value": "text-left", "label": "Left" },
+        { "value": "text-center", "label": "Center" },
+        { "value": "text-right", "label": "Right" }
+      ],
+      "default": "text-center"
+    },
+
+    { "type": "range", "id": "desktop_padding_top", "min": 0, "max": 128, "step": 8, "unit": "px", "label": "Desktop padding top", "default": 64 },
+    { "type": "range", "id": "desktop_padding_bottom", "min": 0, "max": 128, "step": 8, "unit": "px", "label": "Desktop padding bottom", "default": 64 },
+    { "type": "range", "id": "mobile_padding_top", "min": 0, "max": 128, "step": 8, "unit": "px", "label": "Mobile padding top", "default": 32 },
+    { "type": "range", "id": "mobile_padding_bottom", "min": 0, "max": 128, "step": 8, "unit": "px", "label": "Mobile padding bottom", "default": 32 },
+
+    { "type": "color", "id": "background", "label": "Background", "default": "#ffffff" }
+  ],
+
+  "blocks": [
+    {
+      "type": "slide",
+      "name": "Slide",
+      "settings": [
+        { "type": "image_picker", "id": "image", "label": "Image" },
+        { "type": "text", "id": "title", "label": "Title" },
+        { "type": "richtext", "id": "description", "label": "Description" },
+        { "type": "url", "id": "url", "label": "Link" }
+      ]
+    }
+  ],
+
+  "presets": [
+    { "name": "Article Content slider" }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,586 @@
+.sub-month-supply-option {
+    border: 2px solid #edeff0;
+    border-radius: 16px;
+    padding: 20px 25px 15px 45px;
+    position: relative;
+    margin-top: 20px;
+
+ > span {
+    background: #edeff0;
+    border-radius: 30px;
+    padding: 1px 12px;
+    color: #000000;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 14px;
+    position: absolute;
+    top: -13px;
+    left: -15px;
+}
+  .sub-box__title {
+    font-weight: 500;
+    margin-bottom: 0px;
+    /* color:#190808; */
+  }
+  .sub-box__subtitle {
+    color: #5f6b7a;
+    font-style: italic;
+    margin-bottom: 12px;
+  }
+  .sub-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .sub-option {
+    display: block;
+  }
+  .sub-option__radio {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+  }
+  .subscription-container {
+    position: relative;
+    border: 1px solid #E5E7EB;
+    border-radius: 12px;
+    padding: 12px;
+    background: transparent;
+    transition: box-shadow .2s, border-color .2s;
+  }
+  .subscription-container.active {
+    box-shadow: 0 0 0 3px #14b8a633;
+    border-color: #14b8a6;
+  }
+  .subscription-badge {
+    position: absolute;
+    right: 12px;
+    top: -8px;
+    padding: 3px 8px;
+    border-radius: 999px;
+    background: #e6f7f5;
+    color: #0f766e;
+    font-weight: 700;
+    font-size: 12px;
+    border: 1px solid #BDE6E1;
+  }
+  .subscription-button {
+    cursor: pointer;
+  }
+  .sub-line {
+    align-items: center;
+    gap: 12px;
+  }
+  .sub-name {
+    font-weight: 700;
+    color: #0b315f;
+  }
+  .sub-prices {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .sub-price--was {
+    text-decoration: line-through;
+    color: #9aa3af;
+  }
+  .sub-price--now {
+    font-weight: 800;
+    color: #111827;
+  }
+  .sub-helper {
+    margin-top: 4px;
+    color: #5f6b7a;
+    font-size: 14px;
+  }
+  .sub-footnote {
+    text-align: center;
+    margin-top: 1px;
+    color: #5f6b7a;
+    font-style: italic;
+  }
+}
+
+
+.sub-month-supply-option .subscription-container{
+    border:none;
+    border-bottom:1px dashed #BABABA;
+    border-radius:0px;
+    padding:5px 0;
+}
+
+.sub-month-supply-option .subscription-container.active {
+    border: none;
+    border-bottom: 1px dashed #BABABA;
+    box-shadow: none;
+    border-radius: 0;
+    background:none;
+}
+.sub-month-supply-option .subscription-container .subscription-button{
+    border-radius:10px;
+    background:none;
+    padding:10px 10px !important;
+}
+
+.sub-month-supply-option .subscription-container.active .subscription-button{
+    background:#F7FBFF;
+}
+
+.sub-month-supply-option .subscription-container .subscription-button:before{
+    display:none !important;
+}
+
+.sub-month-supply-option input[type=radio]+.subscription-container .subscription-button{
+    padding:10px 10px !important;
+}
+.sub-month-supply-option .subscription-badge{
+    position:static;
+}
+.sub-month-supply-option .sub-option{ 
+    margin:0px;
+}
+.sub-month-supply-option .subscription-container .subscription-button .sub-helper{
+    text-align:left;
+    font-style:normal;
+    font-weight:normal;
+    color:#9DA3AE;
+    font-size:16px;
+    margin:0px;
+}
+.sub-month-supply-option .subscription-container.active .subscription-button .sub-helper{
+    color:#173F72;
+}
+
+.sub-month-supply-option .subscription-container .subscription-button .sub-name{
+    font-weight:normal;
+    color:#000000;
+    text-align:left;
+}
+.sub-month-supply-option .subscription-container.active .subscription-button  .sub-name{
+    font-weight:bold;
+    color:#173F72;
+}
+
+.sub-month-supply-option .subscription-container .subscription-button .subscription-badge{
+    background:#F2F5F8;
+    color:#173F72;
+    border-color:#F2F5F8;
+    font-size:14px;
+}
+.sub-month-supply-option .subscription-container.active .subscription-button .subscription-badge{
+    background:#173F72;
+    color:#ffffff;
+    border-color:#173F72;
+}
+.sub-month-supply-option .subscription-container .subscription-button .sub-helper-wp{
+    text-align:right;
+}
+
+.sub-month-supply-option .subscription-container .subscription-button .sub-prices .sub-price--was{
+    color:#9DA3AE;
+    font-weight:normal;
+}
+.sub-month-supply-option .subscription-container.active .subscription-button .sub-prices .sub-price--was{
+    color:#173F72;
+}
+
+.sub-month-supply-option .subscription-container .subscription-button .sub-prices .sub-price--now{
+    color:#000000;
+    font-weight:normal;
+}
+.sub-month-supply-option .subscription-container.active .subscription-button .sub-prices .sub-price--now{
+    color:#173F72;
+    font-weight:bold;
+}
+.sub-month-supply-option .sub-list{
+    gap:0px;
+}
+.sub-month-supply-option .sub-footnote{
+    color:#000000;
+}
+.sub-month-supply-option .sub-option:nth-last-child(1) .subscription-container{
+    border-bottom:none;
+}
+.sub-month-supply-option > .sub-box__title{
+    position:relative;
+}
+.sub-month-supply-option>.sub-box__title:before {
+    width: 15px;
+    height: 15px;
+    content: "";
+    position: absolute;
+    top: 5px;
+    left: -25px;
+    border: 2px solid #000000;
+    border-radius: 10px;
+}
+.sub-month-supply-option:has(.sub-list.open) > .sub-box__title:before{
+    background:#000000;
+}
+.sub-month-supply-option .sub-box__subtitle {
+    font-size: 16px;
+    color: #000;
+    font-style: italic;
+    margin-bottom: 10px;
+}
+
+.sub-month-supply-option:has(.sub-list.open){
+    border-color:#173F72;
+}
+.sub-month-supply-option:has(.sub-list.open)>span{
+    background:#173F72;
+    color:#ffffff;
+}
+.sub-month-supply-option .sub-footnote{
+    display:none;
+}
+.sub-month-supply-option:has(.sub-list.open) .sub-footnote{
+    display:block;
+}
+.sub-month-supply-option:has(.sub-list.open) .sub-box__title{
+    margin-bottom:4px;
+}
+
+.buy-one-op-new {
+    border: 2px solid #edeff0 !important;
+    border-radius: 16px;
+    padding: 20px 40px 20px 50px;
+    position: relative;
+    margin-top: 0px;
+}
+.buy-one-op-new:has(.multi-buy-options[style="display: flex !important;"]){
+    border: 2px solid #173f72 !important;
+}
+.buy-one-op-new.active {
+    border: 2px solid #edeff0 !important;
+    border-radius: 16px;
+    padding: 20px 25px 20px 45px;
+    position: relative;
+    margin-top: 0px;
+}
+
+.buy-one-op-new .custom-title-op {
+    font-weight: 500;
+    margin-bottom: 0;
+    /* color: #190808; */
+    position: relative;
+    text-transform: none;
+    font-size: 16px;
+    line-height: 24px;
+    width:100%;
+    text-align: left;
+}
+.buy-one-op-new .custom-title-op:before{
+    width: 15px;
+    height: 15px;
+    content: "";
+    position: absolute;
+    top: 4px;
+    left: -25px;
+    border: 2px solid #000000;
+    border-radius: 10px;
+}
+.buy-one-op-new:has(.multi-buy-options[style="display: flex !important;"]) .custom-title-op:before{
+    background: #000;
+}
+
+.buy-one-op-new .buy-one-op > .custom-label{
+    padding:0px !important;
+}
+.buy-one-op-new:has(.multi-buy-options[style="display: flex !important;"]) .custom-title-op {
+    margin-bottom: 4px;
+}
+
+.buy-one-op-new .multi-buy-options .buy-op-wp {
+    border: none;
+    border-bottom: 1px dashed #BABABA;
+    border-radius: 0;
+    padding: 5px 0;
+    margin: 0;
+}
+.buy-one-op-new .multi-buy-options .buy-op-wp:nth-last-child(1){
+    border-bottom:none;
+    padding-bottom:0px;
+}
+.buy-one-op-new .multi-buy-options input[type=radio]+label:before{
+    display:none;
+}
+.buy-one-op-new .multi-buy-options .buy-op-wp .rounded-sm {
+    padding: 10px!important;
+    border-radius: 10px;
+    background: none;
+    border: none;
+    margin: 0;
+    outline: none;
+    box-shadow: none;
+}
+.buy-one-op-new .multi-buy-options .buy-op-wp .rounded-sm.has-\[\:checked\]\:ring-teal:has(:checked){
+    background:#F7FBFF;
+}
+.buy-one-op-new .multi-buy-options .buy-op-wp input[type=radio]+label{
+    padding:0px !important;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.buy-one-op-new .multi-buy-options .buy-op-wp .multi-buy-discount{
+    position:static;
+    background: #F2F5F8;
+    color: #173F72;
+    border:1px solid #F2F5F8 ;
+    border-color: #F2F5F8;
+    font-size: 14px;
+    padding: 3px 8px;
+    border-radius: 999px;
+}
+
+.buy-one-op-new .multi-buy-options .buy-op-wp .buy-line{ text-align:left;}
+.buy-one-op-new .multi-buy-options .buy-op-wp .buy-line .text-gray-700{
+    font-weight: 400;
+    color: #000;
+    text-align: left;
+}
+
+.buy-one-op-new .multi-buy-options .buy-op-wp .rounded-sm.has-\[\:checked\]\:ring-teal:has(:checked) .text-gray-700{
+    font-weight: 700;
+    color: #173F72;
+}
+
+.buy-one-op-new .multi-buy-options .buy-op-wp .rounded-sm .buy-save-diff {
+    text-align: left;
+    font-style: normal;
+    font-weight: 400;
+    color: #9DA3AE;
+    font-size: 16px;
+    margin: 0;
+}
+.buy-one-op-new .multi-buy-options .buy-op-wp .rounded-sm.has-\[\:checked\]\:ring-teal:has(:checked) .buy-save-diff {
+    color: #173F72;
+}
+.buy-one-op-new .multi-buy-options .buy-op-wp .rounded-sm .buy-price-save-wp p{
+    color: #000;
+    font-weight: 400;
+}
+.buy-one-op-new .multi-buy-options .buy-op-wp .rounded-sm .buy-price-save-wp p {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.buy-one-op-new .multi-buy-options .buy-op-wp .rounded-sm.has-\[\:checked\]\:ring-teal:has(:checked) .buy-price-save-wp p{
+    color: #173F72;
+    font-weight: bold;
+}
+.buy-one-op-new .multi-buy-options .buy-op-wp .rounded-sm .buy-price-save-wp{
+    text-align:right;
+}
+.buy-one-op-new .multi-buy-options .buy-op-wp .rounded-sm .buy-price-save-wp p .line-through{
+    color: #9DA3AE;
+    font-weight: 400;
+}
+.buy-one-op-new .multi-buy-options .buy-op-wp .rounded-sm.has-\[\:checked\]\:ring-teal:has(:checked) .buy-price-save-wp p .line-through{
+    color: #173F72;
+    font-weight: 400;
+}
+.buy-one-op-new .multi-buy-options .buy-op-wp .multi-buy_feature_list.open .metafield-rich_text_field{
+    margin-top:10px;
+}
+.buy-one-op-new .multi-buy-options .rounded-sm.has-\[\:checked\]\:ring-teal:has(:checked) .multi-buy-discount{
+    background-color: #173F72;
+    color: #fff;
+}
+.sub-month-supply-option input[type=radio]+.subscription-container .subscription-button{
+    position:relative;
+    padding-left:30px !important;
+}
+.sub-month-supply-option input[type=radio]+.subscription-container .subscription-button .sub-name{
+    position:relative;
+}
+.sub-month-supply-option input[type=radio]+.subscription-container .subscription-button .sub-name:before{
+    content: "";
+    width:13px;
+    height:13px;
+    border:2px solid #000000;
+    border-radius:100px;
+    display:block !important;
+    position:absolute;
+    left: -19px;
+    top: 7px;
+}
+.sub-month-supply-option input[type=radio]:checked+.subscription-container .subscription-button .sub-name:before{
+    background:#173f72 url(https://cdn.shopify.com/s/files/1/0358/4501/3642/files/check_1.svg?v=1757489617) no-repeat center;
+    background-size:100% auto;
+    border:2px solid #173f72;
+}
+.buy-one-op-new .multi-buy-options .buy-op-wp .rounded-sm{
+    padding-left:30px !important;
+}
+.buy-one-op-new .multi-buy-options .buy-op-wp .rounded-sm .buy-line{ position:relative;}
+.buy-one-op-new .multi-buy-options .buy-op-wp .rounded-sm .buy-line:before{
+    content: "";
+    width:13px;
+    height:13px;
+    border:2px solid #000000;
+    border-radius:100px;
+    display:block !important;
+    position:absolute;
+    left: -19px;
+    top: 7px;
+}
+.buy-one-op-new .multi-buy-options .buy-op-wp .rounded-sm.has-\[\:checked\]\:ring-teal:has(:checked) .buy-line:before{
+    background:#173f72 url(https://cdn.shopify.com/s/files/1/0358/4501/3642/files/check_1.svg?v=1757489617) no-repeat center;
+    background-size:100% auto;
+    border:2px solid #173f72;
+}
+
+/* Small button beside "Subscribe" */
+.subs-info-btn {
+  cursor: pointer;
+  background: #eee;
+  border-radius: 50%;
+  display: inline-flex;
+  width: 18px;
+  height: 18px;
+  font-size: 12px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #aaa;
+  margin-left: 10px;
+}
+
+/* Fullscreen overlay */
+.subs-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 99999;
+}
+
+/* Popup box */
+.subs-modal-box {
+  background: #fff;
+  padding: 25px;
+  width: 500px;
+  border-radius: 10px;
+  position: relative;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.25);
+}
+
+/* Close button */
+.subs-modal-close {
+  position: absolute;
+  right: 12px;
+  top: 10px;
+  background: transparent;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+}
+.subs-modal-box ul {
+  list-style: none; 
+  padding: 0;
+  margin: 0;
+}
+.subs-modal-box ul li {
+  position: relative;
+  padding-left: 32px;
+  text-align:left;
+  font-weight:400;
+}
+
+.subs-modal-box ul li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  width: 22px;
+  height: 22px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  content: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22' viewBox='0 0 24 14' fill='none'%3E%3Cpath d='M9.57457 15.8421C9.57457 15.8421 10.0164 12.7401 7.88515 10.5902C5.75388 8.44027 2.64937 8.64064 2.64937 8.64064L2.51492 8.7739C2.51492 8.7739 2.28715 11.8768 4.41841 14.0267C6.54968 16.1766 9.65514 15.7622 9.65514 15.7622' fill='%2300909D'/%3E%3Cpath d='M12.6843 13.8216C12.6843 13.8216 16.8275 14.4889 19.7586 11.6873C22.6897 8.88566 22.4971 4.72331 22.4971 4.72331L22.322 4.54019C22.322 4.54019 18.1724 4.15954 15.2413 6.96114C12.3102 9.76274 12.7894 13.9315 12.7894 13.9315' fill='%2300909D'/%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M22.3227 4.53206C22.3227 4.53206 22.3228 4.53206 22.322 4.54019L22.3228 4.53206L22.3279 4.53455L22.503 4.71767L22.5053 4.72293L22.4971 4.72331C22.5053 4.72293 22.5053 4.72299 22.5053 4.72299L22.5053 4.72372L22.5054 4.72601C22.5055 4.72804 22.5056 4.73106 22.5057 4.73505C22.506 4.74305 22.5064 4.75494 22.5067 4.77056C22.5074 4.8018 22.508 4.84795 22.5078 4.90766C22.5074 5.0271 22.5034 5.2008 22.4895 5.41797C22.4618 5.85232 22.3942 6.46061 22.235 7.15651C21.9165 8.54824 21.2313 10.2909 19.7642 11.6932C18.297 13.0956 16.5266 13.6296 15.1233 13.8131C14.4217 13.9049 13.8117 13.909 13.3771 13.8902C13.1598 13.8808 12.9863 13.8657 12.8672 13.8529C12.838 13.8498 12.8121 13.8468 12.7896 13.8441C12.7908 13.859 12.7919 13.8721 12.7929 13.8832C12.7943 13.8988 12.7955 13.9107 12.7963 13.9186C12.7967 13.9226 12.797 13.9256 12.7972 13.9276L12.7975 13.9298L12.7975 13.9305C12.7975 13.9305 12.7975 13.9305 12.7894 13.9315C12.7813 13.9324 12.7813 13.9324 12.7813 13.9324L12.7813 13.9322L12.7812 13.9316L12.781 13.9293C12.7808 13.9273 12.7804 13.9243 12.78 13.9203C12.7792 13.9123 12.778 13.9003 12.7766 13.8847C12.7756 13.8727 12.7743 13.8584 12.773 13.842C12.7567 13.84 12.7424 13.8381 12.7304 13.8365C12.7149 13.8344 12.703 13.8327 12.6951 13.8315C12.6911 13.8309 12.6881 13.8305 12.686 13.8301L12.6838 13.8298L12.6832 13.8297L12.683 13.8297C12.683 13.8297 12.683 13.8297 12.6843 13.8216C12.6856 13.8135 12.6856 13.8136 12.6856 13.8136L12.6863 13.8137L12.6885 13.814C12.6905 13.8143 12.6935 13.8148 12.6975 13.8154C12.7054 13.8165 12.7171 13.8182 12.7326 13.8203C12.7438 13.8218 12.7568 13.8235 12.7718 13.8254C12.77 13.8028 12.7682 13.7767 12.7664 13.7474C12.759 13.6278 12.7518 13.4538 12.7522 13.2363C12.7531 12.8014 12.7848 12.1922 12.9082 11.4955C13.155 10.1021 13.7685 8.35763 15.2357 6.95524C16.7028 5.55297 18.4746 4.94725 19.8794 4.69203C20.5818 4.56442 21.1925 4.52442 21.6277 4.51633C21.8453 4.51228 22.019 4.51621 22.1383 4.52115C22.198 4.52362 22.2441 4.52635 22.2752 4.52846C22.2908 4.52951 22.3027 4.53041 22.3107 4.53105C22.3147 4.53137 22.3177 4.53162 22.3197 4.53179L22.322 4.53199L22.3226 4.53204L22.3227 4.53206ZM12.7883 13.8275C12.7865 13.8042 12.7846 13.7771 12.7827 13.7464C12.7753 13.6271 12.7681 13.4535 12.7685 13.2364C12.7694 12.8021 12.8011 12.194 12.9243 11.4983C13.1707 10.107 13.7831 8.36625 15.247 6.96704C16.711 5.56771 18.4795 4.96296 19.8823 4.7081C20.5837 4.58067 21.1935 4.54073 21.628 4.53265C21.8452 4.52861 22.0186 4.53253 22.1376 4.53746C22.1972 4.53993 22.2431 4.54265 22.2741 4.54475C22.2897 4.5458 22.3015 4.54669 22.3094 4.54732C22.3133 4.54764 22.3162 4.54788 22.3182 4.54805L22.4891 4.72673C22.4892 4.72872 22.4893 4.73169 22.4894 4.73562C22.4897 4.74355 22.49 4.75537 22.4904 4.77092C22.4911 4.80202 22.4917 4.84803 22.4915 4.9076C22.491 5.02674 22.4871 5.20011 22.4732 5.41693C22.4455 5.85058 22.378 6.45798 22.219 7.15287C21.901 8.54271 21.2169 10.282 19.7529 11.6814C18.2891 13.0806 16.5223 13.6137 15.1212 13.7969C14.4207 13.8886 13.8117 13.8927 13.3778 13.8739C13.1609 13.8646 12.9878 13.8494 12.8689 13.8367C12.8384 13.8334 12.8115 13.8303 12.7883 13.8275ZM12.6843 13.8216L12.6856 13.8135L12.6775 13.8122L12.6749 13.8284L12.683 13.8297L12.6843 13.8216ZM12.7894 13.9315L12.7813 13.9324L12.7823 13.9405L12.7985 13.9387L12.7975 13.9305L12.7894 13.9315Z' fill='%2300909D'/%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M15.7273 11.2456L15.7269 11.2459L15.7246 11.2473C15.7225 11.2485 15.7192 11.2506 15.7147 11.2534C15.7057 11.259 15.692 11.2676 15.674 11.2792C15.6379 11.3024 15.5844 11.3377 15.516 11.385C15.3792 11.4797 15.1831 11.6227 14.9479 11.8143C14.4774 12.1975 13.8518 12.7745 13.2339 13.5477C12.0977 14.9692 10.9887 17.0514 10.911 19.8159C10.9116 19.8289 10.9122 19.8417 10.9127 19.8544C10.9224 20.0746 10.9229 20.253 10.9211 20.3768C10.9201 20.4388 10.9185 20.4871 10.9172 20.5202C10.9165 20.5368 10.9159 20.5495 10.9155 20.5583C10.9152 20.5627 10.915 20.5661 10.9149 20.5685L10.9147 20.5712L10.9147 20.5723C10.9147 20.5724 10.9147 20.5725 10.7496 20.562L10.9147 20.5725L10.5843 20.5683C10.5746 20.3134 10.5734 20.0637 10.5799 19.8191C10.5593 19.3972 10.5041 18.8279 10.3684 18.2C10.0853 16.8906 9.45689 15.3485 8.08449 14.3442L7.95101 14.2466L8.14635 13.9796L8.27983 14.0773C9.74518 15.1495 10.4005 16.783 10.6917 18.1301C10.704 18.1872 10.7157 18.2438 10.7268 18.2999C11.0838 16.1847 12.0215 14.5347 12.9755 13.3411C13.611 12.546 14.2542 11.9527 14.739 11.5578C14.9815 11.3603 15.1846 11.2121 15.3277 11.1131C15.3993 11.0635 15.4559 11.0262 15.4949 11.0011C15.5144 10.9885 15.5296 10.979 15.54 10.9725C15.5452 10.9692 15.5492 10.9668 15.5521 10.965C15.5535 10.9642 15.5546 10.9635 15.5554 10.963L15.5563 10.9624L15.5566 10.9623C15.5567 10.9622 15.5568 10.9621 15.6421 11.1039L15.5568 10.9621L15.6986 10.8769L15.8691 11.1604L15.7274 11.2456L15.7273 11.2456Z' fill='%2300909D'/%3E%3C/svg%3E");
+}
+.multi-buy_feature_list_block li:empty {
+  display: none;
+}
+
+
+
+@media only screen and (max-width:749px) {
+  .sub-month-supply-option, .buy-one-op-new, .buy-one-op-new.active {
+    padding: 15px 15px 15px 35px;
+}
+  .sub-month-supply-option:has(.sub-list.open) .sub-box__title{
+    margin-bottom:0px;
+  }
+  .sub-month-supply-option .sub-box__subtitle {
+    margin-bottom: 5px;
+    line-height: normal;
+}
+  .sub-month-supply-option input[type=radio]+.subscription-container .subscription-button {
+        padding: 5px 10px!important;
+    }
+    .sub-month-supply-option .subscription-container .subscription-button .sub-name{
+        line-height:normal;
+        margin-bottom:5px;
+        font-size:14px;
+    }
+    .buy-one-op-new .multi-buy-options .buy-op-wp .buy-line .text-gray-700{
+        font-size:14px;
+    }
+    .sub-month-supply-option .subscription-container .subscription-button .sub-helper{
+        line-height:normal;
+        font-size:14px;
+    }
+    .buy-one-op-new .multi-buy-options .buy-op-wp .rounded-sm .buy-save-diff{
+        line-height:normal;
+        font-size:14px;
+    }
+    .buy-one-op-new .multi-buy-options .buy-op-wp .rounded-sm {
+        padding: 4px 10px!important;
+    }
+    .sub-month-supply-option input[type=radio]+.subscription-container .subscription-button{
+        position:relative;
+        padding-left:30px !important;
+    }
+    .buy-one-op-new .multi-buy-options .buy-op-wp .rounded-sm{
+        padding-left:30px !important;
+    }
+    .sub-month-supply-option input[type=radio]+.subscription-container .subscription-button:before{
+        top:8px;
+    }
+    .buy-one-op-new .multi-buy-options .buy-op-wp .rounded-sm:before{top:8px;}
+    .sub-month-supply-option .subscription-container .subscription-button .sub-prices .sub-price--was{
+        font-size:14px;
+    }
+    .sub-month-supply-option .subscription-container .subscription-button .sub-prices .sub-price--now{
+        font-size:14px;
+    }
+    .sub-month-supply-option .subscription-container .subscription-button .subscription-badge{
+        font-size:13px;
+    }
+    .buy-one-op-new .multi-buy-options .buy-op-wp .rounded-sm .buy-price-save-wp p{
+        font-size:14px;
+    }
+    .buy-one-op-new .multi-buy-options .buy-op-wp .multi-buy-discount{
+        font-size:13px;
+    }
+    .sub-month-supply-option input[type=radio]+.subscription-container .subscription-button .sub-name:before{
+        top:2px;
+    }
+    .buy-one-op-new .multi-buy-options .buy-op-wp .rounded-sm .buy-line:before{
+        top:4px;
+    }
+}
+@media (min-width: 750px) {
+    .product--image--sldier-ga {
+        position: sticky;
+        top: 6rem;
+        z-index: 1;
+    }
+}
+

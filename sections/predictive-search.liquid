@@ -1,0 +1,139 @@
+{% comment %}theme-check-disable ImgLazyLoading{% endcomment %}
+{%- if predictive_search.performed -%}
+  <div id="predictive-search-results" role="listbox">
+    <div class="grid sm:grid-cols-2 gap-x-8 gap-y-4">
+      {%- if predictive_search.resources.queries.size > 0 or predictive_search.resources.collections.size > 0 -%}
+        <div class="max-sm:order-1 sm:col-start-1">
+          <p class="py-1 text-xs font-medium uppercase">Suggestions</p>
+          {%- for query in predictive_search.resources.queries -%}
+            {{ query.styled_text | link_to: query.url, tabindex: -1, class: 'flex items-center w-full py-1' }}
+          {%- endfor -%}
+          {%- for collection in predictive_search.resources.collections -%}
+            <a href="{{ collection.url }}" class="flex py-1 w-full justify-between items-start" tabindex="-1">
+              <span>{{ collection.title | escape }}</span>
+              <div class="shrink-0 size-6 flex items-center justify-center text-gray-500">
+                {% render 'icon-arrow-up-right', classes: 'size-4 text-gray-500' %}
+              </div>
+            </a>
+          {%- endfor -%}
+        </div>
+      {%- endif -%}
+      {% comment %}
+      {%- if predictive_search.resources.articles.size > 0 or predictive_search.resources.pages.size > 0 -%}
+        <div class="max-sm:order-3 sm:col-start-1">
+          <p class="py-1 dk-testing text-xs font-medium uppercase">Pages</p>
+          {%- for page in predictive_search.resources.pages -%}
+            <a href="{{ page.url }}" class="flex py-1 w-full justify-between items-start" tabindex="-1">
+              <span>{{ page.title | escape | replace: '®', '<sup>®</sup>' }}</span>
+              <div class="shrink-0 size-6 flex items-center justify-center text-gray-500">
+                {% render 'icon-arrow-up-right', classes: 'size-4 text-gray-500' %}
+              </div>
+            </a>
+          {%- endfor -%}
+          {%- for article in predictive_search.resources.articles -%}
+            <a href="{{ article.url }}" class="flex py-1 w-full justify-between items-start" tabindex="-1">
+              <span>{{ article.title | escape | replace: '®', '<sup>®</sup>' }}</span>
+              <div class="shrink-0 size-6 flex items-center justify-center text-gray-500">
+                {% render 'icon-arrow-up-right', classes: 'size-4 text-gray-500' %}
+              </div>
+            </a>
+          {%- endfor -%}
+        </div>
+      {%- endif -%}
+      {% endcomment %}
+
+      {%- if predictive_search.resources.articles.size > 0 or predictive_search.resources.pages.size > 0 -%}
+        <div class="max-sm:order-3 sm:col-start-1">
+          <p class="py-1 dk-testing text-xs font-medium uppercase">Pages</p>
+      
+          {%- for page in predictive_search.resources.pages -%}
+            {% unless page.metafields.custom.hide_from_search == true %}
+              <a href="{{ page.url }}" class="flex py-1 w-full justify-between items-start" tabindex="-1">
+                <span>{{ page.title | escape | replace: '®', '<sup>®</sup>' }}</span>
+                <div class="shrink-0 size-6 flex items-center justify-center text-gray-500">
+                  {% render 'icon-arrow-up-right', classes: 'size-4 text-gray-500' %}
+                </div>
+              </a>
+            {% endunless %}
+          {%- endfor -%}
+      
+          {%- for article in predictive_search.resources.articles -%}
+            <a href="{{ article.url }}" class="flex py-1 w-full justify-between items-start" tabindex="-1">
+              <span>{{ article.title | escape | replace: '®', '<sup>®</sup>' }}</span>
+              <div class="shrink-0 size-6 flex items-center justify-center text-gray-500">
+                {% render 'icon-arrow-up-right', classes: 'size-4 text-gray-500' %}
+              </div>
+            </a>
+          {%- endfor -%}
+        </div>
+      {%- endif -%}
+
+      
+      {%- if predictive_search.resources.products.size > 0
+        or predictive_search.resources.articles.size > 0
+        or predictive_search.resources.pages.size > 0
+      -%}
+        {%- if predictive_search.resources.products.size > 0 -%}
+          <div class="max-sm:order-2 sm:col-start-2 sm:row-start-1 sm:row-span-2">
+            <p class="py-1 text-xs font-medium uppercase">Products</p>
+            <div class="flex flex-col divide-y">
+              {%- for product in predictive_search.resources.products -%}
+                {% unless product.metafields.custom.hidden_from_store %}
+                  <a
+                    href="{{ product.url }}"
+                    class="py-2 flex items-center gap-1.5 w-full font-medium text-sm"
+                    tabindex="-1"
+                  >
+                    {%- if product.featured_media != blank -%}
+                      {{
+                        product.featured_media
+                        | image_url: width: 150
+                        | image_tag: alt: product.featured_media.alt, class: 'size-16 aspect-square object-contain'
+                      }}
+                    {%- endif -%}
+                    <span>{{ product.title | replace: '®', '<sup>®</sup>' }}</span>
+                  </a>
+                {% endunless %}
+              {%- endfor -%}
+            </div>
+          </div>
+        {%- endif -%}
+      {%- endif -%}
+
+      {% comment %} {%- render 'loading-spinner', class: 'predictive-search__loading-state' -%} {% endcomment %}
+
+      <div class="max-sm:order-4 sm:col-span-full">
+        <a
+          href="/search?q={{ predictive_search.terms }}"
+          class="flex items-center gap-1.5 text-teal text-sm font-medium"
+        >
+          Search all results for "{{ predictive_search.terms }}"
+          {% render 'icon-arrow-long-right', classes: 'size-5' %}
+        </a>
+      </div>
+    </div>
+
+    {% comment %}
+      <span class="hidden" data-predictive-search-live-region-count-value>
+        {% liquid
+          assign total_results = predictive_search.resources.products.size | plus: first_column_results_size
+          if total_results == 0
+            echo 'templates.search.no_results' | t: terms: predictive_search.terms
+          else
+            echo 'templates.search.results_with_count' | t: count: total_results | append: ': '
+            if predictive_search.resources.queries.size > 0
+              assign count = predictive_search.resources.queries.size | plus: predictive_search.resources.collections.size
+              echo 'templates.search.results_suggestions_with_count' | t: count: count | append: ', '
+            endif
+            if predictive_search.resources.pages.size > 0
+              assign count = predictive_search.resources.pages.size | plus: predictive_search.resources.articles.size
+              echo 'templates.search.results_pages_with_count' | t: count: count | append: ', '
+            endif
+            if predictive_search.resources.products.size > 0
+              echo 'templates.search.results_products_with_count' | t: count: predictive_search.resources.products.size
+            endif
+          endif
+        %}
+      </span>
+    {% endcomment %}
+{%- endif -%}

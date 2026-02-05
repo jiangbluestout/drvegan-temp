@@ -1,0 +1,254 @@
+.metafield-rich_text_field ul{ list-style: no-webkit-canvas(); margin-bottom: 15px;}
+.metafield-rich_text_field ul li { text-align: left; position: relative; padding-left: 15px;}
+/* .metafield-rich_text_field ul li:before{ content: "+"; position: absolute; top: 0px; left: 0px;} */
+
+input[type=radio]+.subscription-container .subscription-button:before { width: 15px; height: 15px; content: ""; position: absolute; top: 20px; left: 20px; border: 2px solid #000000; border-radius: 10px;}
+input[type=radio]:checked+.subscription-container .subscription-button:before { background: #000000;}
+input[type=radio]+.subscription-container .subscription-button { padding-left: 45px!important; font-weight: 500;}
+
+input[type=radio]+.subscription-container .subscription-button-op:before { width: 15px; height: 15px; content: ""; position: absolute; top: 20px; left: 20px; border: 2px solid #000000; border-radius: 10px;}
+input[type=radio]:checked+.subscription-container .subscription-button-op:before { background: #000000;}
+input[type=radio]+.subscription-container .subscription-button-op { padding-left: 45px!important; font-weight: 500;} 
+
+.buy-one-op.sub-dt input[type=radio]+.mbo-title-price:before { width: 15px; height: 15px; content: ""; position: absolute; top: 20px; left: 0px; border: 2px solid #000000; border-radius: 10px;}
+.buy-one-op.sub-dt input[type=radio]:checked+.mbo-title-price:before { background: #000000;}
+.buy-one-op.sub-dt input[type=radio]+.mbo-title-price { padding-left: 25px!important; font-weight: 500; position: relative;}
+
+.multi-buy-options input[type=radio]+label:before { width: 15px; height: 15px; content: ""; position: absolute; top: 20px; left: 20px; border: 2px solid #000000; border-radius: 10px;}
+.multi-buy-options input[type=radio]:checked+label:before { background: #000000;}
+.multi-buy-options input[type=radio] + label { padding-left: 45px!important; position: relative; font-weight: 500;}
+.multi-buy-discount {
+    position: absolute;
+    top: -1.2rem;
+    padding: 2px 5px 2px 5px;
+    background-color: #e5e7eb;
+    color: #000000;
+    font-size: 13px;
+    font-weight: bold;
+    border-radius: 3px;
+    left: 22px;
+    text-transform: uppercase;
+}
+.multi-buy-options .rounded-sm.has-\[\:checked\]\:ring-teal:has(:checked) .multi-buy-discount{
+  background-color: #008D9D;
+  color: white;
+}
+.multi-buy-options .rounded-sm {
+    position: relative;
+    margin: 15px 0 0;
+}
+
+
+
+
+.electrolytes_option_block .subscription-container .subscription-badge {background-color: #e5e7eb; color: #000000; text-transform: uppercase; font-size: 13px;}
+.electrolytes_option_block .subscription-container.active .subscription-badge{background-color:#173f72;
+  color: white;}
+.electrolytes_option_block .has-\[\:checked\]\:ring-teal:has(:checked) {
+    background: #FCFFFF;
+    --tw-ring-color: #173f72;
+}
+.electrolytes_option_block input[type="radio"]:checked + label {
+    border-color: #173f72!important;
+}
+
+.electrolytes_option_block .buy-one-badge {
+    font-size: 12px;
+    background-color: #e5e7eb;
+    color: #000;
+    text-transform: uppercase;
+    position: absolute;
+    top: -0.7rem;
+    padding: 2px 5px;
+    font-weight: 700;
+    border-radius: 3px;
+    left: -9px;
+}
+
+/* .electrolytes_option_block:has(input[type=radio]:checked) .buy-one-badge{
+	background-color: #173F72;
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 12px;
+} */
+.electrolytes_option_block .has-\[\:checked\]\:ring-teal:has(:checked) .buy-one-badge{
+	background-color: #173F72;
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 12px;
+}
+
+.template-electrolytes .buy-one-op.sub-dt input[type=radio]+.mbo-title-price .font-medium.text-black .line-through.text-gray-400.mr-2{
+	margin-right: 0.3rem;
+}
+.electrolytes_option_block .buy-one-op-wapper{
+position: relative;
+}
+.electrolytes_option_block .multi-buy-options .rounded-sm.mbo-1{ order: 2;}
+.electrolytes_option_block .multi-buy-options .rounded-sm.mbo-2{ order: 1;}
+.electrolytes_option_block .buy-one-op-wapper .multi-buy-options {
+    gap: 0rem;
+    flex-wrap: wrap;
+    display: flex;
+}
+.electrolytes_option_block .has-\[\:checked\]\:ring-teal:has(:checked){
+  background: #FCFFFF;
+}
+.electrolytes_option_block .has-\[\:checked\]\:ring-teal:has(:checked) .subscription-button{
+  background: #FCFFFF;
+}
+.electrolytes_option_block .product-option input[type=radio]+label:before { width: 12px; height: 12px; content: ""; position: absolute; top: 15px; left: 16px; border: 2px solid #000000; border-radius: 10px;}
+.electrolytes_option_block .product-option input[type=radio]:checked+label:before { background: #000000;}
+.electrolytes_option_block .product-option input[type=radio]+label { padding-left: 40px!important; position: relative; font-weight: 500; border-width: 2px; border-radius: 5px;}
+/* .electrolytes_option_block {
+    padding: 20px;
+    border: 1px solid #cccccc;
+    border-radius: 15px;
+} */
+.electrolytes_option_block .inline-flex:has([data-action=decrement]) {
+    display: inline-flex!important;
+}
+.electrolytes_option_block .inline-flex>[data-action=decrement], .electrolytes_option_block .inline-flex>[data-action=increment] {
+    display: block!important;
+}
+.subscription-container{ position: static !important;}
+input[type=radio]+.subscription-container .subscription-button:after {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    content: "";
+    z-index: 1;
+}
+.subscription-wapper .sub-option{ position: relative;}
+
+
+/* @media (max-width: 767px) {
+.electrolytes_option_block {
+    padding: 15px;
+    border: 1px solid #cccccc;
+    border-radius: 10px;
+}
+} */
+
+.subscription-button p {
+    color: #1d1d1b;
+    font-size: 14px;
+    line-height: 1.25rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    padding-left: 0 !important;
+}
+.product-option.mb-4 h3 {
+    color: #1d1d1b;
+    font-size: 14px;
+    line-height: 1.25rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    padding-left: 0 !important;
+}
+@media (min-width: 1024px) {
+    .pd-advantages-left dt, .pd-advantages-right dt {
+        width: 100%;
+        min-width: 545px;
+    }
+}
+@media (min-width: 1600px){
+.pd-advantages-left dt, .pd-advantages-right dt {
+  width: 100%;
+  min-width: 610px;
+  }
+}
+#why-no-stevia p.test {
+    margin: 0 25px;
+}
+.icon-hydration {
+    width: 24px!important;
+    height: 24px!important;
+}
+
+/* YK css */
+.template-electrolytes  .subscription-button p { font-size: 16px; /*font-weight: 400; */ text-transform: unset; color: #374151; }
+.template-electrolytes  input[type=radio]+.subscription-container .subscription-button:before { width: 12px; height: 12px; left: 17px; }
+.template-electrolytes  .buy-one-op.sub-dt input[type=radio]+.mbo-title-price:before { width: 12px; height: 12px; top: 22px; left: -4px; }
+.template-electrolytes  .buy-one-op-wapper label .text-gray-700 { font-size: 16px; /*font-weight: 400; */ color: #374151; }
+.template-electrolytes .essential-preorder-initial-prices-container, .template-electrolytes .subscription-container .subscription-button .font-medium.text-black { font-weight: 500; color: #1d1d1b; font-size: 16px; }
+.template-electrolytes .electrolytes_option_block .subscription-container.active .subscription-badge { font-size: 12px; /*font-weight: 400; */ /* text-transform: capitalize; */ /* left: 22px; */ }
+.template-electrolytes input[type=radio]+.subscription-container .subscription-button { padding-left: 41px !Important; }
+.template-electrolytes .buy-one-op.sub-dt input[type=radio]+.mbo-title-price { padding-left: 20px !important; }
+
+.electrolytes_option_block label.checked {
+  border-color: #173f72 !important;
+}
+
+/* Small button beside "Subscribe" */
+.subs-info-btn {
+  cursor: pointer;
+  background: #eee;
+  border-radius: 50%;
+  display: inline-flex;
+  width: 18px;
+  height: 18px;
+  font-size: 12px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #aaa;
+  margin-left: 10px;
+  position:relative;
+  z-index:2;
+}
+
+/* Fullscreen overlay */
+.subs-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 99999;
+}
+
+/* Popup box */
+.subs-modal-box {
+  background: #fff;
+  padding: 25px;
+  width: 500px;
+  border-radius: 10px;
+  position: relative;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.25);
+}
+
+/* Close button */
+.subs-modal-close {
+  position: absolute;
+  right: 12px;
+  top: 10px;
+  background: transparent;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+}
+.subs-modal-box ul {
+  list-style: none; 
+  padding: 0;
+  margin: 0;
+}
+.subs-modal-box ul li {
+  position: relative;
+  padding-left: 32px;
+  text-align:left;
+  font-weight:400;
+}
+
+.subs-modal-box ul li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  width: 22px;
+  height: 22px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  content: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22' viewBox='0 0 24 14' fill='none'%3E%3Cpath d='M9.57457 15.8421C9.57457 15.8421 10.0164 12.7401 7.88515 10.5902C5.75388 8.44027 2.64937 8.64064 2.64937 8.64064L2.51492 8.7739C2.51492 8.7739 2.28715 11.8768 4.41841 14.0267C6.54968 16.1766 9.65514 15.7622 9.65514 15.7622' fill='%2300909D'/%3E%3Cpath d='M12.6843 13.8216C12.6843 13.8216 16.8275 14.4889 19.7586 11.6873C22.6897 8.88566 22.4971 4.72331 22.4971 4.72331L22.322 4.54019C22.322 4.54019 18.1724 4.15954 15.2413 6.96114C12.3102 9.76274 12.7894 13.9315 12.7894 13.9315' fill='%2300909D'/%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M22.3227 4.53206C22.3227 4.53206 22.3228 4.53206 22.322 4.54019L22.3228 4.53206L22.3279 4.53455L22.503 4.71767L22.5053 4.72293L22.4971 4.72331C22.5053 4.72293 22.5053 4.72299 22.5053 4.72299L22.5053 4.72372L22.5054 4.72601C22.5055 4.72804 22.5056 4.73106 22.5057 4.73505C22.506 4.74305 22.5064 4.75494 22.5067 4.77056C22.5074 4.8018 22.508 4.84795 22.5078 4.90766C22.5074 5.0271 22.5034 5.2008 22.4895 5.41797C22.4618 5.85232 22.3942 6.46061 22.235 7.15651C21.9165 8.54824 21.2313 10.2909 19.7642 11.6932C18.297 13.0956 16.5266 13.6296 15.1233 13.8131C14.4217 13.9049 13.8117 13.909 13.3771 13.8902C13.1598 13.8808 12.9863 13.8657 12.8672 13.8529C12.838 13.8498 12.8121 13.8468 12.7896 13.8441C12.7908 13.859 12.7919 13.8721 12.7929 13.8832C12.7943 13.8988 12.7955 13.9107 12.7963 13.9186C12.7967 13.9226 12.797 13.9256 12.7972 13.9276L12.7975 13.9298L12.7975 13.9305C12.7975 13.9305 12.7975 13.9305 12.7894 13.9315C12.7813 13.9324 12.7813 13.9324 12.7813 13.9324L12.7813 13.9322L12.7812 13.9316L12.781 13.9293C12.7808 13.9273 12.7804 13.9243 12.78 13.9203C12.7792 13.9123 12.778 13.9003 12.7766 13.8847C12.7756 13.8727 12.7743 13.8584 12.773 13.842C12.7567 13.84 12.7424 13.8381 12.7304 13.8365C12.7149 13.8344 12.703 13.8327 12.6951 13.8315C12.6911 13.8309 12.6881 13.8305 12.686 13.8301L12.6838 13.8298L12.6832 13.8297L12.683 13.8297C12.683 13.8297 12.683 13.8297 12.6843 13.8216C12.6856 13.8135 12.6856 13.8136 12.6856 13.8136L12.6863 13.8137L12.6885 13.814C12.6905 13.8143 12.6935 13.8148 12.6975 13.8154C12.7054 13.8165 12.7171 13.8182 12.7326 13.8203C12.7438 13.8218 12.7568 13.8235 12.7718 13.8254C12.77 13.8028 12.7682 13.7767 12.7664 13.7474C12.759 13.6278 12.7518 13.4538 12.7522 13.2363C12.7531 12.8014 12.7848 12.1922 12.9082 11.4955C13.155 10.1021 13.7685 8.35763 15.2357 6.95524C16.7028 5.55297 18.4746 4.94725 19.8794 4.69203C20.5818 4.56442 21.1925 4.52442 21.6277 4.51633C21.8453 4.51228 22.019 4.51621 22.1383 4.52115C22.198 4.52362 22.2441 4.52635 22.2752 4.52846C22.2908 4.52951 22.3027 4.53041 22.3107 4.53105C22.3147 4.53137 22.3177 4.53162 22.3197 4.53179L22.322 4.53199L22.3226 4.53204L22.3227 4.53206ZM12.7883 13.8275C12.7865 13.8042 12.7846 13.7771 12.7827 13.7464C12.7753 13.6271 12.7681 13.4535 12.7685 13.2364C12.7694 12.8021 12.8011 12.194 12.9243 11.4983C13.1707 10.107 13.7831 8.36625 15.247 6.96704C16.711 5.56771 18.4795 4.96296 19.8823 4.7081C20.5837 4.58067 21.1935 4.54073 21.628 4.53265C21.8452 4.52861 22.0186 4.53253 22.1376 4.53746C22.1972 4.53993 22.2431 4.54265 22.2741 4.54475C22.2897 4.5458 22.3015 4.54669 22.3094 4.54732C22.3133 4.54764 22.3162 4.54788 22.3182 4.54805L22.4891 4.72673C22.4892 4.72872 22.4893 4.73169 22.4894 4.73562C22.4897 4.74355 22.49 4.75537 22.4904 4.77092C22.4911 4.80202 22.4917 4.84803 22.4915 4.9076C22.491 5.02674 22.4871 5.20011 22.4732 5.41693C22.4455 5.85058 22.378 6.45798 22.219 7.15287C21.901 8.54271 21.2169 10.282 19.7529 11.6814C18.2891 13.0806 16.5223 13.6137 15.1212 13.7969C14.4207 13.8886 13.8117 13.8927 13.3778 13.8739C13.1609 13.8646 12.9878 13.8494 12.8689 13.8367C12.8384 13.8334 12.8115 13.8303 12.7883 13.8275ZM12.6843 13.8216L12.6856 13.8135L12.6775 13.8122L12.6749 13.8284L12.683 13.8297L12.6843 13.8216ZM12.7894 13.9315L12.7813 13.9324L12.7823 13.9405L12.7985 13.9387L12.7975 13.9305L12.7894 13.9315Z' fill='%2300909D'/%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M15.7273 11.2456L15.7269 11.2459L15.7246 11.2473C15.7225 11.2485 15.7192 11.2506 15.7147 11.2534C15.7057 11.259 15.692 11.2676 15.674 11.2792C15.6379 11.3024 15.5844 11.3377 15.516 11.385C15.3792 11.4797 15.1831 11.6227 14.9479 11.8143C14.4774 12.1975 13.8518 12.7745 13.2339 13.5477C12.0977 14.9692 10.9887 17.0514 10.911 19.8159C10.9116 19.8289 10.9122 19.8417 10.9127 19.8544C10.9224 20.0746 10.9229 20.253 10.9211 20.3768C10.9201 20.4388 10.9185 20.4871 10.9172 20.5202C10.9165 20.5368 10.9159 20.5495 10.9155 20.5583C10.9152 20.5627 10.915 20.5661 10.9149 20.5685L10.9147 20.5712L10.9147 20.5723C10.9147 20.5724 10.9147 20.5725 10.7496 20.562L10.9147 20.5725L10.5843 20.5683C10.5746 20.3134 10.5734 20.0637 10.5799 19.8191C10.5593 19.3972 10.5041 18.8279 10.3684 18.2C10.0853 16.8906 9.45689 15.3485 8.08449 14.3442L7.95101 14.2466L8.14635 13.9796L8.27983 14.0773C9.74518 15.1495 10.4005 16.783 10.6917 18.1301C10.704 18.1872 10.7157 18.2438 10.7268 18.2999C11.0838 16.1847 12.0215 14.5347 12.9755 13.3411C13.611 12.546 14.2542 11.9527 14.739 11.5578C14.9815 11.3603 15.1846 11.2121 15.3277 11.1131C15.3993 11.0635 15.4559 11.0262 15.4949 11.0011C15.5144 10.9885 15.5296 10.979 15.54 10.9725C15.5452 10.9692 15.5492 10.9668 15.5521 10.965C15.5535 10.9642 15.5546 10.9635 15.5554 10.963L15.5563 10.9624L15.5566 10.9623C15.5567 10.9622 15.5568 10.9621 15.6421 11.1039L15.5568 10.9621L15.6986 10.8769L15.8691 11.1604L15.7274 11.2456L15.7273 11.2456Z' fill='%2300909D'/%3E%3C/svg%3E");
+}

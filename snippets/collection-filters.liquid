@@ -1,0 +1,124 @@
+<collection-filters
+  id="collection-filters"
+  class="overflow-hidden h-full max-lg:fixed max-lg:inset-y-0 max-lg:z-50 divide-y bg-white transition-all duration-300 max-lg:bottom-0 max-lg:mt-auto max-lg:max-h-[calc(100dvh_-_0.5rem)] max-lg:w-full max-lg:translate-y-[120%] max-lg:rounded-t-2xl max-lg:data-[active]:translate-y-0 flex flex-col"
+>
+  <div class="max-lg:flex hidden p-4 flex-col gap-3">
+    <div class="flex items-center justify-between">
+      <h3 class="text-lg font-medium">Filters</h3>
+      <button
+        data-filters-drawer
+        type="button"
+        class="bg-white hover:bg-gray-50 p-2 -m-2 rounded-full text-gray-400 hover:text-gray-500 focus:outline-none focus:ring-2 focus:ring-teal"
+      >
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke="currentColor"
+          aria-hidden="true"
+          width="24"
+          height="24"
+          class="size-4"
+        >
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M6 18L18 6M6 6l12 12"></path>
+        </svg>
+      </button>
+    </div>
+  </div>
+  <div class="scrollbar-hidden flex-1 overflow-y-scroll">
+    {%- for filter in collection.filters -%}
+      <div
+        class="{% if forloop.first%}pb-4{% else %}py-4{% endif %} max-sm:px-4 max-lg:px-6 lg:px-3 py-4"
+      >
+        <div class="relative  text-black text-sm font-medium">
+          <p>{{ filter.label | replace: 'Filters: ', '' | upcase }}</p>
+        </div>
+        {%- case filter.type -%}
+          {%- when 'boolean' -%}
+            <ul class="list-none ml-0">
+              <li>
+                <label
+                  for="Filter-{{ filter.param_name }}-{{ filter.true_value.value }}"
+                  class="flex items-center gap-3"
+                >
+                  <input
+                    type="checkbox"
+                    class="rounded-sm size-4 border text-teal"
+                    name="{{ filter.param_name }}"
+                    value="{{ filter.true_value.value }}"
+                    id="Filter-{{ filter.param_name }}"
+                    {% if filter.true_value.active -%}
+                      checked
+                    {%- endif %}
+                    {% if filter.true_value.count == 0 and filter.true_value.active == false -%}
+                      disabled
+                    {%- endif -%}
+                  >
+                  {% if filter.true_value.label == 'pms' %}
+                    {{- filter.true_value.label | upcase -}}
+                  {% else %}
+                    {{- filter.true_value.label | capitalize | replace: '®', '<sup>&reg;</sup>' -}}
+                  {% endif %}
+                </label>
+              </li>
+              <li>
+                <label
+                  for="Filter-{{ filter.param_name }}-{{ filter.false_value.value }}"
+                  class="flex items-center gap-3"
+                >
+                  <input
+                    type="checkbox"
+                    class="rounded-sm size-4 border text-teal"
+                    name="{{ filter.param_name }}"
+                    value="{{ filter.false_value.value }}"
+                    id="Filter-{{ filter.param_name }}"
+                    {% if filter.false_value.active -%}
+                      checked
+                    {%- endif %}
+                    {% if filter.false_value.count == 0 and filter.false_value.active == false -%}
+                      disabled
+                    {%- endif %}
+                  >
+                  {% if filter.false_value.label == 'pms' %}
+                    {{- filter.false_value.label | upcase -}}
+                  {% else %}
+                    {{- filter.false_value.label | capitalize | replace: '®', '<sup>&reg;</sup>' -}}
+                  {% endif %}
+                </label>
+              </li>
+            </ul>
+          {%- when 'list' -%}
+            <ul class="list-none ml-0 space-y-2 pt-6">
+              {%- for filter_value in filter.values -%}
+                <li>
+                  <label
+                    for="Filter-{{ filter.param_name }}-{{ forloop.index }}"
+                    class="flex items-center gap-3 font-normal"
+                  >
+                    <input
+                      type="checkbox"
+                      class="rounded-sm size-4 border border-gray-200 text-teal focus:ring-teal -mt-0.5"
+                      name="{{ filter_value.param_name }}"
+                      value="{{ filter_value.value }}"
+                      id="Filter-{{ filter.param_name }}-{{ forloop.index }}"
+                      {%- if filter_value.active -%}
+                        checked
+                      {%- endif %}
+                      {%- if filter_value.count == 0 and filter_value.active == false -%}
+                        disabled
+                      {%- endif %}
+                    >
+                    {%- if filter_value.label == 'pms' -%}
+                      {{ filter_value.label | upcase }}
+                    {%- else -%}
+                      {{ filter_value.label | capitalize | replace: '®', '<sup>&reg;</sup>' }}
+                    {%- endif -%}
+                  </label>
+                </li>
+              {%- endfor -%}
+            </ul>
+        {%- endcase -%}
+      </div>
+    {%- endfor -%}
+  </div>
+</collection-filters>

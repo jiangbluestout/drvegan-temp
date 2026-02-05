@@ -1,0 +1,206 @@
+<div class="grid sm:grid-cols-2 border overflow-hidden w-full p-4 text-center sm:w-max sm:mx-auto">
+  <div class="w-[252px] h-[327px] mx-auto">
+    <a :href="product.url">
+      <img
+        class="w-full h-full object-cover object-center"
+        :src="product.featured_image"
+        :srcset="`${product.featured_image}?format=pjpg&width=252&height=327 1x, ${product.featured_image}?format=pjpg&width=504&height=653 2x`"
+        loading="lazy"
+      >
+    </a>
+  </div>
+  <div class="flex flex-1 flex-col">
+    <a class="mb-4 sm:my-4 !no-underline" :href="product.url">
+      <h4
+        v-if="product.title.includes('®')"
+        class="h4 text-gray-900"
+        v-html="product.title.replace('®', '<sup>&reg;</sup>')"
+      ></h4>
+      <h4 v-else class="h4 text-gray-900" v-html="product.title"></h4>
+    </a>
+    <div class="space-y-4">
+      <fieldset class="mb-4">
+        <template v-for="(variant, index) in product.variants">
+          <div v-if="variant.selling_plan && product.has_only_default_variant" class="mt-1 grid gap-4">
+            <label
+              :class="
+                [
+                !product.selected_selling_plan_id && variant.available && 'ring-2 ring-teal/25',
+                !variant.available && 'opacity-75 pointer-events-none',
+                'relative block border border-gray-300 px-4 py-3 text-left cursor-pointer focus:outline-none bg-white']
+              "
+            >
+              <input
+                type="radio"
+                v-model="product.selected_selling_plan_id"
+                :value="false"
+                @change="product.selected_variant_available = variant.available"
+                class="sr-only"
+              >
+              <div class="flex gap-2">
+                <p class="font-medium text-gray-900" v-html="variant.price"></p>
+                <p
+                  v-if="variant.compare_at_price"
+                  class="text-gray-400 line-through"
+                  v-html="variant.compare_at_price"
+                ></p>
+              </div>
+              <p v-if="product.type === 'Bundles'" class="text-sm text-gray-500">Buy once and save 10%</p>
+              <p v-else class="text-sm text-gray-500">Buy once</p>
+              <div
+                :class="[!product.selected_selling_plan_id && variant.available && 'border-teal border-2', 'absolute -inset-px border-2 pointer-events-none']"
+                aria-hidden="true"
+              ></div>
+            </label>
+            <label
+              :class="
+                [
+                product.selected_selling_plan_id && variant.available && 'ring-2 ring-teal/25',
+                !variant.available && 'opacity-75 pointer-events-none',
+                'relative block border border-gray-300 px-4 py-3 text-left cursor-pointer focus:outline-none bg-white']
+              "
+            >
+              <input
+                type="radio"
+                v-model="product.selected_selling_plan_id"
+                :value="variant.selling_plan.id"
+                @change="product.selected_variant_available = variant.available"
+                class="sr-only"
+              >
+              <p class="font-medium text-gray-900" v-html="variant.selling_plan.price"></p>
+              {% comment %} <p v-if="variant.selling_plan.value > 0" class="text-sm text-gray-500" v-html="`Subscribe & save ${variant.selling_plan.value}%`"></p> {% endcomment %}
+              <p class="text-sm text-gray-500">Subscribe & save 15%</p>
+              <div
+                :class="[product.selected_selling_plan_id && variant.available && 'border-teal border-2', 'absolute -inset-px border-2 pointer-events-none']"
+                aria-hidden="true"
+              ></div>
+            </label>
+          </div>
+          <div v-else-if="product.variants.length > 1" class="mt-4">
+            <label
+              :class="
+                [product.selected_variant_id === variant.id && variant.available && 'ring-2 ring-teal/25',
+                                product.type === 'Gift Cards' ? 'p-2' : 'px-4 py-3',
+                                !variant.available && 'opacity-75 pointer-events-none',
+                                'relative block border border-gray-300 text-left cursor-pointer focus:outline-none bg-white'
+                ]
+              "
+            >
+              <input
+                type="radio"
+                v-model="product.selected_variant_id"
+                :value="variant.id"
+                @change="product.selected_variant_available = variant.available"
+                class="sr-only"
+              >
+              <p class="font-medium text-gray-900" v-html="variant.price"></p>
+              <p v-if="product.type !== 'Gift Cards'" class="text-gray-500" v-html="variant.title"></p>
+              <div
+                :class="[product.selected_variant_id === variant.id && variant.available && 'border-teal border-2', 'absolute -inset-px border-2 pointer-events-none']"
+              ></div>
+            </label>
+          </div>
+          <div v-else class="mt-1">
+            <p v-html="variant.price" class="text-left font-medium text-gray-900"></p>
+          </div>
+        </template>
+      </fieldset>
+      {% comment %}
+        <fieldset v-if="product.discount_variant_id" class="mb-4">
+          <div class="mt-1 grid gap-4">
+            <label :class="[product.selected_variant_id === product.product_variant_id && 'ring-2 ring-teal/25', 'relative block border border-gray-300 p-4 text-left cursor-pointer focus:outline-none bg-white']">
+              <input type="radio" v-model="product.selected_variant_id" :value="product.product_variant_id" class="sr-only">
+              <div class="flex gap-2">
+                <p class="font-medium text-gray-900" v-html="product.product_variant_price"></p>
+                <p v-if="product.product_variant_compare_at_price" class="text-gray-400 line-through" v-html="product.product_variant_compare_at_price"></p>
+              </div>
+              <p class="text-sm text-gray-500">Buy once</p>
+              <div :class="[product.selected_variant_id === product.product_variant_id && 'border-teal border-2', 'absolute -inset-px border-2 pointer-events-none']" aria-hidden="true"></div>
+            </label>
+            <label :class="[product.selected_variant_id === product.discount_variant_id && 'ring-2 ring-teal/25', 'relative block border border-gray-300 p-4 text-left cursor-pointer focus:outline-none bg-white']">
+              <input type="radio" v-model="product.selected_variant_id" :value="product.discount_variant_id" class="sr-only">
+              <p class="font-medium text-gray-900" v-html="product.discount_variant_price"></p>
+              <p v-if="product.discount_variant_percentage > 0" class="text-sm text-gray-500" v-html="`Subscribe & save ${product.discount_variant_percentage}%`"></p>
+              <p v-else class="text-sm text-gray-500">Subscribe monthly</p>
+              <div :class="[product.selected_variant_id === product.discount_variant_id && 'border-teal border-2', 'absolute -inset-px border-2 pointer-events-none']" aria-hidden="true"></div>
+            </label>
+          </div>
+        </fieldset>
+        <fieldset v-else-if="product.variants" class="mb-4">
+          <div class="mt-1 grid gap-4">
+            <label
+              v-for="(variant, index) in product.variants"
+              :class="[product.selected_variant_id === variant.id && 'ring-2 ring-teal/25', 'relative block border border-gray-300 p-2 text-left cursor-pointer focus:outline-none bg-white']">
+              <input type="radio" v-model="product.selected_variant_id" :value="variant.id" class="sr-only">
+              <p class="font-medium text-gray-900" v-html="variant.price"></p>
+              <div :class="[product.selected_variant_id === variant.id && 'border-teal border-2', 'absolute -inset-px border-2 pointer-events-none']" aria-hidden="true"></div>
+            </label>
+          </div>
+        </fieldset>
+        <p v-else v-html="product.product_variant_price" class="text-left font-medium text-gray-900"></p>
+      {% endcomment %}
+      <div class="flex gap-4 items-center">
+        <span class="inline-flex">
+          <button
+            :disabled="product.quantity < 2"
+            @click="{{ decreaseQuantity }}"
+            type="button"
+            :class="
+              [
+              'disabled:text-gray-200 disabled:hover:bg-white text-gray-700 hover:bg-gray-50 relative inline-flex items-center p-1.5 border border-gray-300 bg-white text-sm font-medium  focus:z-10 focus:outline-none focus:ring-1 focus:ring-teal focus:border-teal']
+            "
+          >
+            <!-- Heroicon name: outline/minus-sm -->
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-6 w-6"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path stroke-linecap="round" stroke-linejoin="round" d="M18 12H6" />
+            </svg>
+          </button>
+          <button
+            :disabled="!product.selected_variant_available"
+            @click="{{ increaseQuantity }}"
+            type="button"
+            class="disabled:text-gray-200 disabled:hover:bg-white -ml-px relative inline-flex items-center p-1.5 border border-gray-300 bg-white text-sm font-medium text-gray-700 hover:bg-gray-50 focus:z-10 focus:outline-none focus:ring-1 focus:ring-teal focus:border-teal"
+          >
+            <!-- Heroicon name: outline/plus-sm -->
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-6 w-6"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6m0 0v6m0-6h6m-6 0H6" />
+            </svg>
+          </button>
+        </span>
+        <button
+          :disabled="!product.selected_variant_available"
+          @click.prevent="{{ addToCart }}"
+          class="disabled:opacity-50 bg-teal border border-transparent text-white w-full min-w-max shadow-sm px-4 py-2 text-sm font-medium flex items-center justify-center focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-white focus:ring-teal"
+        >
+          <svg
+            v-show="product.loading === true"
+            class="animate-spin -ml-1 mr-3 h-5 w-5 text-white"
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+          >
+            <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+            <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+          </svg>
+          <span v-if="product.loading === true">Adding...</span>
+          <span v-else-if="!product.selected_variant_available">Out of stock</span>
+          <span v-else v-html="`Add ${product.quantity} to basket`"></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>

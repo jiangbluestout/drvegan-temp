@@ -1,0 +1,41 @@
+{% liquid
+  assign stars = stars | times: 1.0
+  assign full_stars = stars | floor
+  assign decimal_part = stars | minus: full_stars
+  assign decimal_value = decimal_part | times: 10 | round
+  if decimal_value == 0
+    assign blank_stars = 5 | minus: full_stars
+  else
+    assign blank_stars = 4 | minus: full_stars
+  endif
+  assign classes = classes | default: 'text-teal size-4'
+%}
+<div class="flex gap-0.5">
+  {% for i in (1..full_stars) %}
+    {% render 'icon-star-solid', classes: classes %}
+  {% endfor %}
+  {% if decimal_value == 1 %}
+    {% render 'icon-star-solid-10', classes: classes %}
+  {% elsif decimal_value == 2 %}
+    {% render 'icon-star-solid-20', classes: classes %}
+  {% elsif decimal_value == 3 %}
+    {% render 'icon-star-solid-30', classes: classes %}
+  {% elsif decimal_value == 4 %}
+    {% render 'icon-star-solid-40', classes: classes %}
+  {% elsif decimal_value == 5 %}
+    {% render 'icon-star-solid-50', classes: classes %}
+  {% elsif decimal_value == 6 %}
+    {% render 'icon-star-solid-60', classes: classes %}
+  {% elsif decimal_value == 7 %}
+    {% render 'icon-star-solid-70', classes: classes %}
+  {% elsif decimal_value == 8 %}
+    {% render 'icon-star-solid-80', classes: classes %}
+  {% elsif decimal_value == 9 %}
+    {% render 'icon-star-solid-90', classes: classes %}
+  {% endif %}
+  {% if blank_stars %}
+    {% for i in (1..blank_stars) %}
+      {% render 'icon-star-solid-0', classes: classes %}
+    {% endfor %}
+  {% endif %}
+</div>

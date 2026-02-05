@@ -1,0 +1,313 @@
+<style>
+  .hb_faq__title span {
+    color: {{ section.settings.highlighted_word_color }}
+     !important;
+  }
+</style>
+<div class="faq-wapper id-{{ section.id }}">
+  <div class="page-width faq-wrapper-main">
+    <div class="hb_faq__header">
+      {% if section.settings.title != blank %}
+        <h2 class="hb_faq__title">
+          {{ section.settings.title }}
+        </h2>
+      {% endif %}
+      {% if section.settings.description != blank %}
+        <div class="hb_faq__description">
+          {{ section.settings.description }}
+        </div>
+      {% endif %}
+    </div>
+    <div class="faq-section">
+      {% if section.settings.desktop-image != blank or section.settings.mobile-image != blank %}
+        <div class="faq-image">
+          {% if section.settings.desktop-image != blank %}
+            <div class="faq-desktop-image">
+              <img class="fdi-img" src="{{ section.settings.desktop-image | img_url: 'master' }}">
+            </div>
+          {% endif %}
+
+          {% if section.settings.mobile-image != blank %}
+            <div class="faq-mobile-image">
+              <img class="fmi-img" src="{{ section.settings.mobile-image | img_url: 'master' }}">
+            </div>
+          {% endif %}
+        </div>
+      {% endif %}
+      <div class="faq-accordion">
+        <div class="faq-accordion-child">
+          {% for block in section.blocks %}
+            <div class="faq-item">
+              <button class="faq-question">
+                {{ block.settings.question }}
+                <span class="faq-toggle-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>{{ block.settings.answer }}</p>
+              </div>
+            </div>
+          {% endfor %}
+        </div>
+        {% if section.settings.btn_text != blank %}
+          <div class="faq-content-btn-parent">
+            <a href="{{ section.settings.btn_url }}" class="faq-accordion-btn">
+              {{ section.settings.btn_text }}
+            </a>
+          </div>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</div>
+<style>
+  .id-{{ section.id }} .faq-accordion-btn {
+    background-color: {{ section.settings.background_color}} !important;
+    color: {{ section.settings.text_color}} !important;
+  }
+  .faq-wapper {
+    max-width: 1340px;
+    width: 100%;
+    margin: 0 auto 120px;
+    padding: 0 30px;
+  }
+  .faq-wapper .faq-wrapper-main {
+    padding: 80px 50px;
+    background: #F9FAFC;
+  }
+  .faq-section {
+    display: flex;
+    justify-content: space-between;
+    gap: 54px;
+
+  }
+  .faq-desktop-image .fdi-img {
+    max-width: 576px;
+    height: 425px;
+  }
+
+  .faq-accordion {
+    width: 100%;
+  }
+
+  .faq-item {
+    margin-bottom: 16px;
+    border-bottom: 1px solid #e0e0e0;
+  }
+
+  .faq-question {
+    color: #000;
+    font-size: 16px;
+    font-style: normal;
+    line-height: 24px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding-bottom: 16px;
+  }
+
+  .faq-toggle-icon {
+    font-size: 1.2rem;
+    transition: transform 0.3s;
+  }
+
+  .faq-answer {
+    display: none;
+    padding: 0.5rem 0;
+  }
+  .faq-item.open .faq-answer {
+    display: block;
+  }
+  .faq-item.open .faq-toggle-icon {
+    transform: rotate(45deg);
+  }
+  /* changing */
+  .hb_faq__header {
+    max-width: 718px;
+    margin: 0 auto 82px;
+  }
+  .hb_faq__title {
+    font-size: 48px;
+    line-height: 1;
+    text-align: center;
+    font-family:Berthold Akzidenz-Grotesk;
+    margin: 0 0 24px;
+    letter-spacing: 0;
+    color: #000000;
+  }
+
+  .hb_faq__description {
+    font-size: 16px;
+    font-weight: 400 !important;
+    line-height: 1.5;
+    text-align: center;
+    color: #1D1D1B;
+    letter-spacing: 0;
+  }
+  .hb_faq__description p {
+    margin: 0 0 12px;
+  }
+  .hb_faq__description p:last-child {
+    margin: 0;
+  }
+  .faq-content-btn-parent {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 39px;
+  }
+  .faq-accordion-btn {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: -0.3499999940395355px;
+    text-align: center;
+    color: #374151;
+    padding: 10px 20px;
+    border-radius: 2px;
+    border: 1px solid#E5E7EB;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-transform: capitalize;
+  }
+  /* changing end */
+  @media (min-width: 992px) {
+    .faq-mobile-image {
+      display: none;
+    }
+  }
+  @media (max-width: 991px) {
+    .faq-desktop-image {
+      display: none;
+    }
+    .faq-section {
+      flex-wrap: wrap;
+      padding: 0;
+      gap: 25px;
+    }
+    .faq-wapper .faq-wrapper-main {
+      padding: 40px 0 0;
+    }
+    .faq-question {
+      font-size: 16px;
+      line-height: 12px;
+    }
+    .faq-answer {
+      font-size: 16px;
+      line-height: 20px;
+    }
+    .faq-wapper {
+      padding: 0;
+      margin-bottom:60px;
+    }
+    .faq-accordion {
+      padding: 27px;
+    }
+    /* sf */
+    .hb_faq__header {
+      margin: 0 auto 37px;
+      padding: 0 20px;
+    }
+    .hb_faq__title {
+      font-size: 26px;
+      margin: 0 0 12px;
+      line-height: 1.231;
+    }
+    .hb_faq__description {
+      line-height: 1.375;
+    }
+  }
+</style>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const faqItems = document.querySelectorAll('.faq-item');
+
+    faqItems.forEach(item => {
+      const questionButton = item.querySelector('.faq-question');
+      questionButton.addEventListener('click', () => {
+        item.classList.toggle('open');
+      });
+    });
+  });
+</script>
+
+{% schema %}
+  {
+    "name": "FAQ Section",
+    "settings": [
+      {
+        "type": "html",
+        "id": "title",
+        "label": "Title"
+      },
+      {
+        "type": "richtext",
+        "id": "description",
+        "label": "Description"
+      },
+      {
+        "type": "color",
+        "id": "highlighted_word_color",
+        "label": "Highlighted Word Color",
+        "default": "#008d9d"
+      },
+      {
+        "type": "image_picker",
+        "id": "desktop-image",
+        "label": "Desktop Image"
+      }, {
+        "type": "image_picker",
+        "id": "mobile-image",
+        "label": "Mobile Image"
+      }, {
+        "type": "text",
+        "id": "btn_text",
+        "label": "Button text",
+        "default": "Shop Now"
+      }, {
+        "type": "url",
+        "id": "btn_url",
+        "label": "Button Url"
+      },
+      {
+        "type": "color",
+        "id": "background_color",
+        "label": "Button Background color",
+        "default": "#FFFFFF"
+      },
+      {
+        "type": "color",
+        "id": "text_color",
+        "label": "Button Text color",
+        "default": "#374151"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "faq_item",
+        "name": "FAQ Item",
+        "settings": [
+          {
+            "type": "text",
+            "id": "question",
+            "label": "Question"
+          }, {
+            "type": "textarea",
+            "id": "answer",
+            "label": "Answer"
+          }
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "FAQ Section",
+        "settings": {},
+        "blocks": []
+      }
+    ]
+  }
+{% endschema %}

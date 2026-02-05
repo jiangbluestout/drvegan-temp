@@ -1,0 +1,44 @@
+{
+  "sections": {
+    "template": {
+      "type": "template-page-foods",
+      "blocks": {
+        "4020c839-3e51-405e-9309-ffced27874a0": {
+          "type": "image-with-text",
+          "repeater": "{{ page.metafields.page_metafields.foods.value }}",
+          "settings": {
+            "image": "{{ block.repeater.image.value }}",
+            "title": "{{ block.repeater.title.value }}",
+            "description": "{{ block.repeater.description | metafield_tag }}",
+            "button": "Shop now",
+            "link": "shopify:\/\/collections\/all",
+            "accent": "#008d9d"
+          }
+        },
+        "image_with_text_UAUb9f": {
+          "type": "image-with-text",
+          "disabled": true,
+          "settings": {
+            "title": "Title",
+            "description": "<p>Section description<\/p>",
+            "button": "Shop now",
+            "link": "shopify:\/\/collections\/all",
+            "accent": "#008d9d"
+          }
+        }
+      },
+      "block_order": [
+        "4020c839-3e51-405e-9309-ffced27874a0",
+        "image_with_text_UAUb9f"
+      ],
+      "settings": {
+        "heading_text": "<p>Having a healthy and varied diet is the most important contributor to a healthy mind and body. Why? Because the combinations of the foods you eat and how the nutrients within them are absorbed together is just as important as having the nutrients on their own. Whatever diet you follow, it is important to understand the nutrients you're not getting when you exclude certain foods, and where you can find these nutrients in other foods or <a href=\"https:\/\/drvegan.com\/collections\/all\">through supplements<\/a>.<\/p>",
+        "desktop_space_between": 64,
+        "mobile_space_between": 32
+      }
+    }
+  },
+  "order": [
+    "template"
+  ]
+}

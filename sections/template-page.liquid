@@ -1,0 +1,118 @@
+<div
+  style="
+    --desktop-padding-top: {{ section.settings.desktop_padding_top | append: 'px' }};
+    --desktop-padding-bottom: {{ section.settings.desktop_padding_bottom | append: 'px' }};
+    --mobile-padding-top: {{ section.settings.mobile_padding_top | append: 'px' }};
+    --mobile-padding-bottom: {{ section.settings.mobile_padding_bottom | append: 'px' }};
+    --desktop-padding-left: {{ section.settings.desktop_padding_left | append: 'px' }};
+    --desktop-padding-right: {{ section.settings.desktop_padding_right | append: 'px' }};
+    --mobile-padding-left: {{ section.settings.mobile_padding_left | append: 'px' }};
+    --mobile-padding-right: {{ section.settings.mobile_padding_right | append: 'px' }};
+    --background-color: {{ section.settings.background }};
+  "
+  class="bg-[var(--background-color)] pb-[var(--mobile-padding-bottom)] pl-[var(--mobile-padding-left)] pr-[var(--mobile-padding-right)] pt-[var(--mobile-padding-top)] lg:pb-[var(--desktop-padding-bottom)] lg:pt-[var(--desktop-padding-top)] lg:pl-[var(--desktop-padding-left)] lg:pr-[var(--desktop-padding-right)]"
+>
+<div class="max-w-6xl 2xl:max-w-7xl  mx-auto py-6 2xl:py-12 px-4 sm:px-6 lg:px-8">
+  <h1 class="h1 text-center text-gray-900">{{ page.title }}</h1>
+  {% if page.content != blank and template.suffix != 'faq' %}
+    <div class="mt-6 mx-auto space-y-4 content">{{ page.content | replace: '®', '<sup>&reg;</sup>' }}</div>
+  {% endif %}
+</div>
+</div>
+{% schema %}
+{
+  "name": "Page template",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Styling"
+    },
+    {
+      "type": "range",
+      "id": "desktop_padding_top",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Desktop padding top",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "desktop_padding_bottom",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Desktop padding bottom",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_top",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Mobile padding top",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_bottom",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Mobile padding bottom",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "desktop_padding_left",
+      "min": 0,
+      "max": 248,
+      "step": 8,
+      "unit": "px",
+      "label": "Desktop padding left",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "desktop_padding_right",
+      "min": 0,
+      "max": 248,
+      "step": 8,
+      "unit": "px",
+      "label": "Desktop padding right",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_left",
+      "min": 0,
+      "max": 248,
+      "step": 8,
+      "unit": "px",
+      "label": "Mobile padding left",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_right",
+      "min": 0,
+      "max": 248,
+      "step": 8,
+      "unit": "px",
+      "label": "Mobile padding right",
+      "default": 0
+    },
+    {
+      "type": "color",
+      "id": "background",
+      "label": "Background",
+      "default": "#ffffff"
+    }
+  ]
+}
+{% endschema %}

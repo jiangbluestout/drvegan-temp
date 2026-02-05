@@ -1,0 +1,1217 @@
+{{ 'multi-buy-options.css' | asset_url | stylesheet_tag: preload: true }}
+{{ 'product-electrolytes.css' | asset_url | stylesheet_tag: preload: true }}
+<style>
+  .product-bundle-section-row { display: flex;flex-wrap: wrap; }
+  .product-bundle-section-row .bundle-product-block { width: 50%;padding: 0 10px; }
+  .product-bundle-section-row .bundle-product-block img {  border:1px rgba(23, 63, 114, 0.24) solid; padding:0px; width:100%; height:auto; object-fit:contain; }
+  .product-bundle-section-row .bundle-product-block h2{ color:rgba(29, 29, 27, 1);font-size: 16px; font-weight: 600; line-height: 18.15px; text-align: left; margin:13px 0 28px 0;}
+  .bundle-popup-body { height: auto; max-height:calc(90vh - 50px); overflow: auto; padding:30px 30px 0px 30px; }
+  .bundles-product-btn { display:block; }
+  {% comment %} .bundles-product-btn .bundles-product { background:#173F72; font-family: akzidenz-grotesk,ui-sans-serif; font-size: 15px; font-weight: 500; line-height: 18.15px; text-align: left; color:#FFF; display:block; width:100%; text-align:center; padding:13px 15px; } {% endcomment %}
+  .bundles-product-btn .bundles-product {
+    background: #EDF8F9;
+    font-family: akzidenz-grotesk, ui-sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 18.15px;
+    text-align: left;
+    color: #008d9d;
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 13px 15px;
+  }
+  .bundle_popup.show{display:flex; }
+  .bundle_popup{ display: none; position: fixed; top: 0; left: 0; right:0; margin:0 auto; width: 100%; height: 100%; justify-content: center; align-items: center; z-index:99; max-width:660px; }
+  .bundle_popup:after { position: fixed; top: 0;left: 0; margin:0 auto; width: 100%; height: 100%; background-color: rgba(68, 68, 68, 0.4); content:''; z-index:-1; }
+  .bundle-content { background-color: white; width: 100%; text-align: center;}
+  .bundle-content .popup-info .popup-header { padding:18px 32px 18px 40px; }
+  .close-popup{ cursor:pointer; }
+  .body-no-scroll { overflow: hidden; }
+  
+@media(max-width:767px){
+  .bundle-content .popup-info .popup-header h3 { font-size:15px; }
+  .bundle-content .popup-info .popup-header { padding: 13px 7px 13px 15px; }
+  .bundle_popup { max-width:310px; }
+  .bundle-popup-body { padding:22px 11px 10px 11px; height:auto; }
+  .product-bundle-section-row .bundle-product-block img { height:auto; }
+  .product-bundle-section-row .bundle-product-block { padding:0 4px; }
+  .product-bundle-section-row .bundle-product-block h2 { font-size:13px; margin:10px 0 15px 0; }
+}
+</style>
+{% liquid
+  assign max_per_order = product.metafields.product_metafields.max_per_order
+%}
+
+<product-form
+  class="{{ classes | prepend: 'block ' | strip }} electrolytes_option_block"
+  product-name="{{ product.title }}"
+  {% if product.tags contains 'subscription only' %}
+    subscription-only
+  {% endif %}
+  {% if max_per_order %}
+    max-per-order="{{ max_per_order }}"
+  {% endif %}
+>
+  {% assign template = 'template-' | append: template.suffix %}
+  {% assign class_name = 'flex flex-col gap-4 pdp-add-form ' | append: template %}
+  {% form 'product', product, class: class_name %}
+    {% liquid
+      assign selling_plan_id = product.selected_or_first_available_selling_plan_allocation.selling_plan.id
+      assign selling_plan_price = product.selected_or_first_available_selling_plan_allocation.price | money
+      assign selling_plan_adjustment_value = product.selected_or_first_available_selling_plan_allocation.selling_plan.price_adjustments[0].value
+      if product.type == 'Bundles'
+        assign selling_plan_adjustment_value = selling_plan_adjustment_value | plus: 10
+      endif
+      assign selling_plan_adjustment_type = product.selected_or_first_available_selling_plan_allocation.selling_plan.price_adjustments[0].value_type
+      if selling_plan_adjustment_type == 'percentage'
+        assign selling_plan_adjustment_value = selling_plan_adjustment_value | append: '%'
+      endif
+      assign cart_items = cart.items | map: 'product_id'
+    %}
+
+  
+    <input class="hidden" type="hidden" name="id" value="{{ product.selected_or_first_available_variant.id }}">
+    <input class="hidden" type="text" name="quantity" value="1">
+    {% comment %}
+    <input
+      class="hidden"
+      type="text"
+      name="selling_plan"
+      value="{% if product.tags contains 'subscription only' %}{{ selling_plan_id }}{% endif %}"
+    >
+    {% endcomment %}
+    <input
+      class="hidden"
+      type="text"
+      name="selling_plan"
+      value="{{ selling_plan_id }}"
+    >
+    <input class="hidden" type="text" name="sections" value="cart-item-count,cart-subtotal,cart-item-list,cart-upsells">
+    {% if product.tags contains 'subscription only' %}
+      <input class="hidden" type="text" name="properties[_subscription_only]" value="true">
+    {% endif %}
+    {% if product.has_only_default_variant and selling_plan_id %}
+      {% if product.tags contains 'subscription only' %}
+        <p class="font-medium text-black">{{ product.price | money }}</p>
+      {% else %}
+
+
+        {% if product.metafields.custom.product_stitcher != blank %}
+          <div class="product-option mb-4">
+            <h3 class="text-lg font-semibold mb-2">CHOOSE YOUR FLAVOUR</h3>
+            <div class="flex gap-2">
+              {% for stitcher in product.metafields.custom.product_stitcher.value %}
+                {% if stitcher.metafields.custom.flavors != blank %}
+                  <input
+                    type="radio"
+                    id="custom-option-1"
+                    class="hidden peer"
+                    {% if stitcher.id == product.id %}checked{% endif %}
+                  >
+                  <label
+                    for="custom-option-1"
+                    class="relatvie cursor-pointer px-4 py-2 border rounded peer-checked:bg-teal-200 peer-checked:border-teal-500"
+                  >
+                    <a class="custom-link" href="{{ stitcher.url }}"></a>
+                    {{ stitcher.metafields.custom.flavors }}
+                  </label>
+                {% endif %}
+              {% endfor %}
+            </div>
+          </div>
+        {% elsif product.metafields.custom.select_product != blank %}
+          <div class="product-option mb-4">
+            <h3 class="text-lg font-semibold mb-2">CHOOSE YOUR FLAVOUR</h3>
+            <div class="flex gap-2">
+                 
+                  <input
+                  type="radio"
+                  id="custom-option-1"
+                  class="hidden peer"
+                  checked
+                >
+                <label
+                  for="custom-option-1"
+                  class="relatvie cursor-pointer px-4 py-2 border rounded peer-checked:bg-teal-200 peer-checked:border-teal-500"
+                >
+                  <a class="custom-link" href="{{ product.url }}"></a>
+                  {% if product.handle == 'hydrate-lemon' %}
+                    Lemon 
+                  {% else %}
+                     Orange & Pineapple
+                  {% endif %}
+                </label>
+               
+                  <input
+                  type="radio"
+                  id="custom-option-2"
+                  class="hidden peer"
+                >
+                <label
+                  for="custom-option-2"
+                  class="relatvie cursor-pointer px-4 py-2 border rounded peer-checked:bg-teal-200 peer-checked:border-teal-500"
+                >
+                    <a class="custom-link" href="{{ product.metafields.custom.select_product.value.url }}"></a>
+                    {% if product.handle == 'hydrate-lemon' %}
+                       Orange & Pineapple
+                    {% else %}
+                       Lemon
+                    {% endif %}
+                </label>
+            </div>
+          </div>
+        {% endif %}
+     
+        <style>
+          .custom-link {
+            top: 0;
+            left: 0;
+            position: absolute;
+            display: block;
+            width: 100%;
+            height: 100%;
+          }
+        </style>
+
+        <div class="grid gap-4 sm:grid-cols-2 subscription-wapper">
+            <div class="hidden items-center gap-1.5 peer-has-[:checked]:flex sm:col-start-1 sm:row-start-2">
+              {% render 'icon-shield-check-solid' %}
+              <span class="pt-0.5 text-sm font-medium text-teal">Cancel anytime.</span>
+            </div>
+          <div class="peer rounded-sm border bg-white has-[:checked]:ring-2 has-[:checked]:ring-teal has-[:checked]:ring-offset-2 sub-option">
+            <input
+              id="option-{{ product.handle }}-1"
+              type="radio"
+              name="selling_plan"
+              data-change="selling_plan"
+              class="sr-only appearance-none"
+              value="{{ selling_plan_id }}"
+              checked
+            >
+            <div class="subscription-container demo3">
+                  {% if product.metafields.custom.subscription_badge_text != blank %}
+              <span class="subscription-badge">{{ product.metafields.custom.subscription_badge_text }}</span>
+              {% else %}
+                <span class="subscription-badge"> Save {{  selling_plan_adjustment_value }} </span>
+              {% endif %}
+              <label
+                for="option-{{ product.handle }}-1"
+                class="block cursor-pointer px-3 py-2 {% if product.has_only_default_variant != false %} subscription-button-op {% else %} subscription-button  {% endif %}"
+              >
+                <p class="text-gray-700">
+                  Subscribe
+                 {% if product.metafields.custom.subscribe_benefits_info != blank %}
+                  <span class="subs-info-btn" data-subs-modal>i</span>
+                 {% endif %}
+                </p>
+
+              <!-- CENTER POPUP MODAL -->
+              {% if product.metafields.custom.subscribe_benefits_info != blank %}
+
+                <div class="subs-modal-overlay js-subs-modal" id="subsModal">
+                  <div class="subs-modal-box">
+                      <button class="subs-modal-close js-subs-close" id="subsClose" type="button">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true" width="24" height="24" class="size-5 pointer-events-none text-gray-700 group-hover:text-black">
+                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M6 18L18 6M6 6l12 12"></path>
+                        </svg>
+                      </button>
+                        {{ product.metafields.custom.subscribe_benefits_info | metafield_tag }}
+                    </div>
+                </div>
+               {% endif %}
+
+                {% assign current_variant = product.selected_or_first_available_variant %}
+                <p class="font-medium text-black">
+                  {% if current_variant.compare_at_price > current_variant.price %}
+                    <span class="line-through text-gray-400 mr-2">
+                      {{ current_variant.compare_at_price | money }}
+                    </span>
+                    {{ selling_plan_price }}
+                  {% else %}
+                    <span class="line-through text-gray-400 mr-2">
+                      {{ current_variant.price | money }}
+                    </span>
+                    {{ selling_plan_price }}
+                  {% endif %}
+                </p>
+              </label>
+            </div>
+
+            <div class="subscription_feature_list" style="height: auto;">
+                <div class="monthly_subscription_feature_list">
+                  {% if product.metafields.custom.monthly_subscription_feature_list != blank %}
+                     {{ product.metafields.custom.monthly_subscription_feature_list | metafield_tag }}
+                  {% endif %}
+                </div>
+            </div>
+
+          </div>
+          <div class="buy-one-op-wapper">
+          <div class="rounded-sm border bg-white {% if product.has_only_default_variant != false %} has-[:checked]:ring-2 has-[:checked]:ring-teal has-[:checked]:ring-offset-2 sub-dt {% endif %} buy-one-op">
+            <input
+              id="option-{{ product.handle }}-2"
+              type="radio"
+              name="selling_plan"
+              data-change="selling_plan"
+              class="sr-only appearance-none"
+              value=""
+              
+            >
+            {% if product.has_only_default_variant == false %}
+              <label
+              for="option-{{ product.handle }}-2"
+              class="block cursor-pointer px-3 py-2 mbo-title-price custom-label"
+            >
+              <p class="custom-title-op">{{ product.options[0] }}</p>
+              <!-- <p class="font-medium text-black">{{ product.selected_or_first_available_variant.price | money }}</p> -->
+            </label>
+              
+            {% else %}
+             <label
+              for="option-{{ product.handle }}-2"
+              class="block cursor-pointer px-3 py-2 mbo-title-price demo1"
+            >
+                <p class="text-gray-700">
+                Buy once <span class="month-sub"><span class="subscription-dot">•</span> Save </span> 10%
+              </p>
+               {% assign current_variant = product.selected_or_first_available_variant %}
+                <p class="font-medium text-black price-onetime">
+                  {% if current_variant.compare_at_price > current_variant.price %}
+                    <span class="line-through text-gray-400 mr-2">
+                      {{ current_variant.compare_at_price | money }}
+                    </span>
+                  {% endif %}
+                 {{ product.selected_or_first_available_variant.price | money }}
+                </p>
+            </label>
+            {% endif %}
+          </div>
+            {% if product.has_only_default_variant == false %}
+              <div class="{% if product.variants.size > 2 %}block w-full{% else %}grid sm:grid-cols-1{% endif %} gap-3">
+                <div class="multi-buy-options welcome">
+                {%- for variant in product.variants -%}
+                  {% assign hide_option = variant.metafields.custom.multi_buy_option_hide %}
+                  {% if hide_option != true %}
+                  <div class="flex-1 {% if product.gift_card? %}text-center{% endif %} rounded-sm border bg-white has-[:checked]:ring-2 has-[:checked]:ring-teal has-[:checked]:ring-offset-2 has-[:checked]:bg-teal-100">
+                    <input
+                      id="option-{{ product.handle }}-{{ forloop.index }}-mb"
+                      type="radio"
+                      name="options"
+                      data-change="variant"
+                      class="sr-only appearance-none peer"
+                      value="{{ variant.id }}"
+                      data-value="{{ forloop.index }}"
+                    >
+                    <label
+                      for="option-{{ product.handle }}-{{ forloop.index }}-mb"
+                      class="block cursor-pointer px-3 py-2 peer-checked:bg-teal-200 peer-checked:border-teal-500 multi-buy-label"
+                    >
+                      {% unless product.gift_card? %}
+                        {% assign title_parts = variant.title | split: " - " %}
+                      <p class="text-gray-700">
+                        <span>{{ title_parts[0] }}</span> 
+                        {% if title_parts[1] %}
+                          <span class="mult-option-save "><span class="subscription-dot">•</span> {{ title_parts[1] }}</span>
+                        {% endif %}
+                      </p>
+                      {% endunless %}
+                     <p class="font-medium text-black">
+                        <span class="line-through text-gray-400 mr-2">
+                          {{ variant.compare_at_price | money }}
+                        </span>
+                        {{ variant.price | money }}
+                      </p>
+                       </label>
+                  </div>
+                  {% endif %}
+                  {%- endfor -%}
+                </div>
+              </div>
+           {% endif%}
+        </div>
+        </div>
+          {% endif %}
+      
+      {% elsif product.has_only_default_variant or product.variants.size == 1 %}
+        <p class="font-medium text-black">{{ product.price | money }}</p>
+      {% elsif product.has_only_default_variant == false %}
+        
+
+        <!-- <div class="custom-variant hidden">
+        <select name="id" id="variant-selector">
+          {%- for variant in product.variants -%}
+            <option value="{{ variant.id }}">{{ variant.title }}</option>
+          {%- endfor -%}
+        </select>
+        </div> -->
+          
+
+        {% if product.metafields.custom.product_stitcher != blank %}
+          <div class="product-option mb-4">
+            <h3 class="text-lg font-semibold mb-2">CHOOSE YOUR FLAVOUR</h3>
+            <div class="flex gap-2">
+              {% for stitcher in product.metafields.custom.product_stitcher.value %}
+                {% if stitcher.metafields.custom.flavors != blank %}
+                  <input
+                    type="radio"
+                    id="custom-option-1"
+                    class="hidden peer"
+                    {% if stitcher.id == product.id %}checked{% endif %}
+                  >
+                  <label
+                    for="custom-option-1"
+                    class="relatvie cursor-pointer px-4 py-2 border rounded peer-checked:bg-teal-200 peer-checked:border-teal-500"
+                  >
+                    <a class="custom-link" href="{{ stitcher.url }}"></a>
+                    {{ stitcher.metafields.custom.flavors }}
+                  </label>
+                {% endif %}
+              {% endfor %}
+            </div>
+          </div>
+        {% elsif product.metafields.custom.select_product != blank %}
+          <div class="product-option mb-4">
+            <h3 class="text-lg font-semibold mb-2">CHOOSE YOUR FLAVOUR</h3>
+            <div class="flex gap-2">
+                 
+                  <input
+                  type="radio"
+                  id="custom-option-1"
+                  class="hidden peer"
+                  checked
+                >
+                <label
+                  for="custom-option-1"
+                  class="relatvie cursor-pointer px-4 py-2 border rounded peer-checked:bg-teal-200 peer-checked:border-teal-500"
+                >
+                  <a class="custom-link" href="{{ product.url }}"></a>
+                  {% if product.handle == 'hydrate-lemon' %}
+                    Lemon 
+                  {% else %}
+                     Orange & Pineapple
+                  {% endif %}
+                </label>
+               
+                  <input
+                  type="radio"
+                  id="custom-option-2"
+                  class="hidden peer"
+                >
+                <label
+                  for="custom-option-2"
+                  class="relatvie cursor-pointer px-4 py-2 border rounded peer-checked:bg-teal-200 peer-checked:border-teal-500"
+                >
+                    <a class="custom-link" href="{{ product.metafields.custom.select_product.value.url }}"></a>
+                    {% if product.handle == 'hydrate-lemon' %}
+                       Orange & Pineapple
+                    {% else %}
+                       Lemon
+                    {% endif %}
+                </label>
+            </div>
+          </div>
+        {% endif %}
+
+        <style>
+          .custom-link {
+            top: 0;
+            left: 0;
+            position: absolute;
+            display: block;
+            width: 100%;
+            height: 100%;
+          }
+        </style>
+
+        {% for option in product.options_with_values %}
+          <div class="product-option mb-4 test1">
+            <h3 class="text-lg font-semibold mb-2">{{ option.name }}</h3>
+
+            <div class="flex gap-2">
+              {% for value in option.values %}
+
+                {% assign matching_variant = product.variants | where: 'option' | first %}
+                {% for variant in product.variants %}
+                  {% if variant.options contains value %}
+                    {% assign matching_variant = variant %}
+                    {% break %}
+                  {% endif %}
+                {% endfor %}
+
+                <input
+                  type="radio"
+                  id="option-{{ option.name | handle }}-{{ value | handle }}"
+                  name="options[{{ option.position }}]"
+                  value="{{ matching_variant.id }}"
+                  class="hidden peer"
+                  data-change="variant"
+                  data-variant-id="{{ matching_variant.id }}"
+                  {% if option.selected_value == value %}checked{% endif %}
+                >
+
+               
+                  {% assign subs_price = matching_variant.selling_plan_allocations.first.price| money %}
+                   <input
+                      id="option-{{ product.handle }}-{{ forloop.index }}-mb"
+                      type="radio"
+                      name="options"
+                      data-change="variant"
+                      class="sr-only appearance-none peer additional-css"
+                      value="{{ matching_variant.id }}"
+                      data-value="{{ forloop.index }}"
+                      data-variant-id="{{ matching_variant.id }}"
+                      data-price="{{matching_variant.price | money}}"
+                      data-compare-price="{% if matching_variant.compare_at_price > matching_variant.price %}{{matching_variant.compare_at_price | money}}{% endif %}"
+                      data-discount="{{ matching_variant.metafields.custom.subscription_discount_percentage }}"
+                      data-buy-once-dis="{{ matching_variant.metafields.custom.buy_once_discount_percentage }}"
+                      data-subs-price="{{subs_price}}"
+                      {% if value == '30 Sachets' %}js-quantity-30-days{% endif %}
+                      js-product-variant-options
+                    >
+
+                <label
+                  for="option-{{ product.handle }}-{{ forloop.index }}-mb"
+                  class="cursor-pointer px-4 py-2 border rounded peer-checked:bg-teal-200 peer-checked:border-teal-500"
+                >
+                  {{ value }}
+                </label>
+              {% endfor %}
+            </div>
+          </div>
+        {% endfor %}
+  
+        <div class="grid gap-4 sm:grid-cols-1 subscription-wapper">
+            <div class="hidden items-center gap-1.5 peer-has-[:checked]:flex sm:col-start-1 sm:row-start-2">
+              {% render 'icon-shield-check-solid' %}
+              <span class="pt-0.5 text-sm font-medium text-teal">Cancel anytime.</span>
+            </div>
+          
+          
+           <div class="peer rounded-sm border bg-white has-[:checked]:ring-2 has-[:checked]:ring-teal has-[:checked]:ring-offset-2 sub-option">
+            <input
+              id="option-{{ product.handle }}-1"
+              type="radio"
+              name="selling_plan"
+              data-change="selling_plan"
+              class="sr-only appearance-none"
+              value="{{ selling_plan_id }}"
+              checked
+              js-subs-option
+            >
+            <div class="subscription-container active demo5">
+
+              {% comment %} {% if product.metafields.custom.subscription_badge_text != blank %}
+              <span class="subscription-badge">{{ product.metafields.custom.subscription_badge_text }}</span>
+              {% else %}
+              <span class="subscription-badge">Save {{  selling_plan_adjustment_value }} </span>
+              {% endif %} {% endcomment %}
+
+            
+              <span class="subscription-badge" js-subs-discount></span>
+
+              <label
+                for="option-{{ product.handle }}-1"
+                class="block cursor-pointer px-3 py-2 {% if product.has_only_default_variant != false %} subscription-button-op {% else %} subscription-button  {% endif %}"
+              >
+                <p class="text-gray-700 sub-info-ext">
+                  {% comment %}
+                  {{ selling_plan_adjustment_value | prepend: 'Monthly subscription <span class="month-sub"><span class="subscription-dot">•</span> Save </span>' }}
+                  {% endcomment %}
+                  Subscribe
+                 {% if product.metafields.custom.subscribe_benefits_info != blank %}
+                  <span class="subs-info-btn" data-subs-modal>i</span>
+                 {% endif %}
+                </p>
+
+                       <!-- CENTER POPUP MODAL -->
+              {% if product.metafields.custom.subscribe_benefits_info != blank %}
+                <div class="subs-modal-overlay" id="subsModal">
+                  <div class="subs-modal-box">
+                      <button class="subs-modal-close" id="subsClose" type="button">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true" width="24" height="24" class="size-5 pointer-events-none text-gray-700 group-hover:text-black">
+                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M6 18L18 6M6 6l12 12"></path>
+                        </svg>
+                      </button>
+                        {{ product.metafields.custom.subscribe_benefits_info | metafield_tag }}
+                    </div>
+                </div>
+               {% endif %}
+
+                {% comment %}
+                <p class="font-medium text-black subs-price" js-subs-price>{{ selling_plan_price }}</p>
+                {% endcomment %}
+                {% assign current_variant = product.selected_or_first_available_variant %}
+                <p class="font-medium text-black mr-4 ml-auto">
+                  {% if current_variant.compare_at_price > current_variant.price %}
+                    <span class="line-through text-gray-400 mr-4 ml-auto">
+                      {{ current_variant.compare_at_price | money }}
+                    </span>
+                    <p class="font-medium text-black subs-price" js-subs-price>{{ selling_plan_price }}</p>
+                  {% else %}
+                    <span class="line-through text-gray-400 mr-4 ml-auto" js-current-price>
+                      {{ current_variant.price | money }}
+                    </span>
+                    <p class="font-medium text-black subs-price" js-subs-price>{{ selling_plan_price }}</p>
+                  {% endif %}
+                </p>
+              </label>
+            </div>
+             <div class="subscription_feature_list" style="height: auto;">
+                <div class="monthly_subscription_feature_list">
+                  {% if product.metafields.custom.monthly_subscription_feature_list != blank %}
+                     {{ product.metafields.custom.monthly_subscription_feature_list | metafield_tag }}
+                  {% endif %}
+                </div>
+             </div>
+          </div>
+          <div class="buy-one-op-wapper">
+          <div class="rounded-sm border bg-white has-[:checked]:ring-2 has-[:checked]:ring-teal has-[:checked]:ring-offset-2 buy-one-op sub-dt">
+            <span class="buy-one-badge" js-buy-discount="" style="display: inline-block;"></span>
+            <input
+              id="option-{{ product.handle }}-2"
+              type="radio"
+              name="selling_plan"
+              data-change="selling_plan"
+              class="sr-only appearance-none"
+              value=""
+              
+              
+            >
+             <label
+              for="option-{{ product.handle }}-2"
+              class="block cursor-pointer px-3 py-2 mbo-title-price"
+            >
+                <p class="text-gray-700">
+                Buy once {% if product.type == 'Bundles' %} and save 10%{% endif %}
+              </p>
+               {% assign current_variant = product.selected_or_first_available_variant %}
+                <p class="font-medium text-black">
+                  <span class="line-through text-gray-400 mr-2" js-onetime-compare>
+                    {% if current_variant.compare_at_price > current_variant.price %}
+                      {{ current_variant.compare_at_price | money }}
+                    {% endif %}
+                  </span>
+                  <span js-onetime-price>
+                    {{ current_variant.price | money }}
+                  </span>
+                </p>
+
+            </label>
+          </div>
+             </div>
+           <div class="buy-one-op-wapper test hidden">
+          <div class="rounded-sm border bg-white {% if product.has_only_default_variant != false %} has-[:checked]:ring-2 has-[:checked]:ring-teal has-[:checked]:ring-offset-2 sub-dt {% endif %} buy-one-op">
+            <input
+              id="option-{{ product.handle }}-2"
+              type="radio"
+              name="selling_plan"
+              data-change="selling_plan"
+              class="sr-only appearance-none"
+              value=""
+              checked
+              
+            >
+            {% if product.has_only_default_variant == false %}
+              <label
+              for="option-{{ product.handle }}-2"
+              class="block cursor-pointer px-3 py-2 mbo-title-price custom-label"
+            >
+              <p class="custom-title-op">{{ product.options[0] }}</p>
+              <!-- <p class="font-medium text-black">{{ product.selected_or_first_available_variant.price | money }}</p> -->
+            </label>
+              
+            {% else %}
+             <label
+              for="option-{{ product.handle }}-2"
+              class="block cursor-pointer px-3 py-2 mbo-title-price"
+            >
+                <p class="text-gray-700">
+                Buy once {% if product.type == 'Bundles' %} and save 10%{% endif %}
+              </p>
+               {% assign current_variant = product.selected_or_first_available_variant %}
+                <p class="font-medium text-black">
+                  {% if current_variant.compare_at_price > current_variant.price %}
+                    <span class="line-through text-gray-400 mr-2">
+                      {{ current_variant.compare_at_price | money }}
+                    </span>
+                  {% endif %}
+                  {{ product.selected_or_first_available_variant.price | money }}
+                </p>
+            </label>
+            {% endif %}
+          </div>
+            {% if product.has_only_default_variant == false %}
+              <div class="{% if product.variants.size > 2 %}block w-full{% else %}grid sm:grid-cols-1{% endif %} gap-3">
+                <div class="multi-buy-options testing">
+                {%- for variant in product.variants -%}
+                  {% assign hide_option = variant.metafields.custom.multi_buy_option_hide %}
+                  {% if hide_option != true %}
+                  <div class="flex-1 {% if product.gift_card? %}text-center{% endif %} rounded-sm border bg-white has-[:checked]:ring-2 has-[:checked]:ring-teal has-[:checked]:ring-offset-2 has-[:checked]:bg-teal-100">
+                    <input
+                      id="option-{{ product.handle }}-{{ forloop.index }}-mb"
+                      type="radio"
+                      name="options"
+                      data-change="variant"
+                      class="sr-only appearance-none peer"
+                      value="{{ variant.id }}"
+                      data-value="{{ forloop.index }}"
+                      data-variant-id="{{ variant.id }}"
+                    >
+                    <label
+                      for="option-{{ product.handle }}-{{ forloop.index }}-mb"
+                      class="block cursor-pointer px-3 py-2 peer-checked:bg-teal-200 peer-checked:border-teal-500 multi-buy-label"
+                    >
+                      {% unless product.gift_card? %}
+                        {% assign title_parts = variant.title | split: " - " %}
+                      <p class="text-gray-700">
+                        <span>{{ title_parts[0] }}</span> 
+                        {% if title_parts[1] %}
+                          <span class="mult-option-save "><span class="subscription-dot">•</span> {{ title_parts[1] }}</span>
+                        {% endif %}
+                      </p>
+                      {% endunless %}
+                      <p class="font-medium text-black">
+                      <span class="line-through text-gray-400 mr-2">
+                        {{ variant.compare_at_price | money }}
+                      </span>
+                      {{ variant.price | money }}
+                      </p>
+                       </label>
+                  </div>
+                  {% endif %}
+                {%- endfor -%}
+                </div>
+              </div>
+           {% endif%}
+        </div>
+        </div>
+        
+        {% else %}
+        <div class="{% if product.variants.size > 2 %}flex w-full{% else %}grid sm:grid-cols-2{% endif %} gap-3">
+          {%- for variant in product.variants -%}
+            <div class="flex-1 {% if product.gift_card? %}text-center{% endif %} rounded-sm border bg-white has-[:checked]:ring-2 has-[:checked]:ring-teal has-[:checked]:ring-offset-2">
+              <input
+                id="option-{{ product.handle }}-{{ forloop.index }}"
+                type="radio"
+                name="options"
+                data-change="variant"
+                class="sr-only appearance-none"
+                value="{{ variant.id }}"
+              >
+              <label
+                for="option-{{ product.handle }}-{{ forloop.index }}"
+                class="block cursor-pointer px-3 py-2"
+              >
+                <p class="font-medium text-black">{{ variant.price | money }}</p>
+                {% unless product.gift_card? %}
+                  <p class="text-gray-700">
+                    {{ variant.title }}
+                  </p>
+                {% endunless %}
+              </label>
+            </div>
+          {%- endfor -%}
+        </div>
+         {% endif %}
+
+
+    {% comment %}
+    {% if product.metafields.custom.multi_buy_option != blank and product.metafields.custom.multi_buy_option_price != blank and product.metafields.custom.multi_buy_discount != blank %}
+      <h4>Buy once options</h4>
+      <div class="multi-buy-options">
+        {% for option in product.metafields.custom.multi_buy_option.value %}
+          {% assign price = product.metafields.custom.multi_buy_option_price.value[forloop.index0] %}
+          {% assign discount = product.metafields.custom.multi_buy_discount.value[forloop.index0] %}
+          <div class="option" data-value="{{ option }}" data-price="{{ price }}" onclick="updatePrice(this)">
+            <span>{{ option }} month supply</span>
+            {% if forloop.first == false and discount != blank and discount > 0 %}
+              <span class="mult-option-save {% if option >= 3 %}mos-space{% endif %}" ><span class="subscription-dot">•</span> Save {{ discount }}%</span>
+            {% endif %}
+            <p class="option-price"><strong>${{ price }}</strong></p>
+          </div>
+        {% endfor %}
+      </div>
+    
+      <!-- This input will be added dynamically when an option is selected -->
+      <div id="price-input-container"></div>
+    {% endif %}
+    {% endcomment %}
+
+    <div class="flex gap-3">
+      {% unless product.tags contains 'subscription only' %}
+        <span class="inline-flex">
+          <button
+            disabled
+            type="button"
+            data-action="decrement"
+            class="grid place-items-center rounded-l-sm border bg-white p-2 text-gray-700  hover:bg-gray-50 focus:z-10 focus:outline-none focus:ring-2 focus:ring-teal focus:ring-offset-2 focus:ring-offset-white disabled:text-gray-200 disabled:hover:bg-white"
+          >
+            {% render 'icon-minus', classes: 'size-5 pointer-events-none' %}
+          </button>
+          <button
+            type="button"
+            {% unless product.available %}
+              disabled
+            {% endunless %}
+            data-action="increment"
+            class="-ml-px grid place-items-center rounded-r-sm border bg-white p-2 text-gray-700 hover:bg-gray-50 focus:z-10 focus:outline-none focus:ring-2 focus:ring-teal focus:ring-offset-2 focus:ring-offset-white disabled:text-gray-200 disabled:hover:bg-white"
+          >
+            {% render 'icon-plus', classes: 'size-5 pointer-events-none' %}
+          </button>
+        </span>
+      {% endunless %}
+      {% if product.available %}
+        <button
+          type="submit"
+          {% if cart_items contains product.id and product.metafields.product_metafields.show_qty_selectors == false %}
+            disabled
+          {% endif %}
+
+          class="sub-btn-pdp group/submit flex w-full min-w-max items-center justify-center rounded-sm border border-transparent bg-teal px-3 py-2 text-sm font-medium text-white shadow-sm focus:outline-none focus:ring-2 focus:ring-teal focus:ring-offset-2 focus:ring-offset-white disabled:opacity-50 data-[loading]:pointer-events-none uppercase"
+        >
+          <span data-quantity class="block group-data-[loading]/submit:hidden">
+            {%- if product.tags contains 'subscription only' %}Subscribe{% else %}Add to basket{% endif -%}
+          </span>
+          <svg
+            class="-ml-1 mr-3 hidden h-5 w-5 animate-spin text-white group-data-[loading]/submit:block"
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+          >
+            <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+          </svg>
+          <span class="hidden group-data-[loading]/submit:block">Adding...</span>
+        </button>
+      {% else %}
+        <button
+          type="submit"
+          disabled
+          class="flex w-full min-w-max items-center justify-center rounded-sm border border-transparent bg-gray-200 px-3 py-2 text-sm font-medium text-gray-700 focus:outline-none focus:ring-2 focus:ring-teal focus:ring-offset-2 focus:ring-offset-white"
+        >
+          Out of stock
+        </button>
+      {% endif %}
+    </div>
+    {% assign has_bundle_upsell = '' %}
+    {% for b in section.blocks %}
+      {% if b.type == 'bundle-upsell' %}
+        {% assign has_bundle_upsell = 'true' %}
+      {% endif %}
+    {% endfor %}
+
+    {% if product.metafields.custom.product_list != blank and has_bundle_upsell == '' %}
+      {% for block in section.blocks %}
+        {% if block.type == "product-form" %}
+          <div class="bundles-product-btn">
+            {% if block.settings.bundles_button_text != blank %}
+              <button
+                type="button"
+                class="btn bundles-product flex w-full min-w-max items-center justify-center rounded-sm border border-transparent bg-teal px-3 py-2 text-sm font-medium text-white shadow-sm focus:outline-none focus:ring-2 focus:ring-teal focus:ring-offset-2 focus:ring-offset-white disabled:opacity-50 data-[loading]:pointer-events-none"
+                id="show_bundle_products"
+              >
+                {{ block.settings.bundles_button_text }}
+              </button>
+            {% endif %}
+          </div>
+        {% endif %}
+      {% endfor %}
+    {% endif %}
+
+  {% endform %}
+</product-form>
+<div id="bundle_products_popup" class="bundle_popup">
+    <div class="bundle-content" id="bundle-content">
+      <div class="popup-info">
+        <div class="popup-header sticky top-0 inset-x-0 w-full bg-white z-10 border-b">
+          <div class="flex items-start justify-between">
+            <h3 class="text-lg font-medium">Available Bundles</h3>
+            <div class="-mr-1 h-7 flex items-center">
+              <button
+                type="button"
+                class="bg-white close-popup hover:bg-gray-50 p-2 rounded-full text-gray-700 focus:outline-none focus:ring-2 focus:ring-teal"
+              >
+                {% render 'icon-x', classes: 'size-5' %}
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="bundle-popup-body">
+          <div class="product-bundle-section-row">
+              {%- if product.metafields.custom.product_list != blank -%}
+                  {%- for product_list in product.metafields.custom.product_list.value -%}
+                    <div class="bundle-product-block">
+                     <a href="{{ product_list.url }}"> 
+                        <img src={{product_list | img_url: '300x'}}>
+                        <h2>{{ product_list.title }}</h2>
+                      </a>
+                    </div>
+                  {%- endfor -%}
+              {%- endif -%}
+          </div>
+        </div>
+      </div>
+    </div>
+</div>
+
+<script>
+  
+
+  setTimeout(()=>{
+    if(document.querySelector('[js-quantity-30-days]')) {
+      document.querySelector('[js-quantity-30-days]').click();
+    }
+    document.querySelectorAll('[js-product-variant-options]').forEach((item)=> {
+      item.classList.remove('additional-css');
+    });
+  }, 2500);
+
+  if(document.querySelector('[js-subs-option]')) {
+    document.querySelector('[js-subs-option]').checked = true;
+  }
+
+// Global updatePrices function
+function updatePrices(radio, scope = document) {
+  if (!radio) return;
+
+  const oneTimePriceContainer = scope.querySelector('[js-onetime-price]');
+  const oneTimeCompareContainer = scope.querySelector('[js-onetime-compare]');
+  const subsContainer = scope.querySelector('[js-subs-price]');
+  const currentPriceContainer = scope.querySelector('[js-current-price]');
+  const subsDiscountContainer = scope.querySelector('[js-subs-discount]');
+  const buyDiscountContainer = scope.querySelector('[js-buy-discount]');
+
+  const oneTimePrice = radio.getAttribute('data-price');
+  const comparePrice = radio.getAttribute('data-compare-price');
+  const subsPrice = radio.getAttribute('data-subs-price');
+  const subsDiscount = radio.getAttribute('data-discount');
+  const buyOnceDiscount = radio.getAttribute('data-buy-once-dis');
+
+  if (oneTimePriceContainer) oneTimePriceContainer.innerHTML = oneTimePrice || "";
+
+  if (oneTimeCompareContainer) {
+    if (comparePrice && comparePrice !== oneTimePrice) {
+      oneTimeCompareContainer.innerHTML = comparePrice;
+      oneTimeCompareContainer.style.display = "inline-block";
+    } else {
+      oneTimeCompareContainer.innerHTML = "";
+      oneTimeCompareContainer.style.display = "none";
+    }
+  }
+
+  if (subsContainer) subsContainer.innerHTML = subsPrice || "";
+  if (currentPriceContainer) currentPriceContainer.innerHTML = oneTimePrice || "";
+
+  if (subsDiscountContainer) {
+    if (subsDiscount) {
+      subsDiscountContainer.innerHTML = `Save ${subsDiscount}`;
+      subsDiscountContainer.style.display = "inline-block";
+    } else {
+      subsDiscountContainer.innerHTML = "";
+      subsDiscountContainer.style.display = "none";
+    }
+  }
+
+  if (buyDiscountContainer) {
+    if (buyOnceDiscount) {
+      buyDiscountContainer.innerHTML = `Save ${buyOnceDiscount}`;
+      buyDiscountContainer.style.display = "inline-block";
+    } else {
+      buyDiscountContainer.innerHTML = "";
+      buyDiscountContainer.style.display = "none";
+    }
+  }
+}
+
+// ===== Event-based initialization like setupSubsBuyOnceToggle =====
+document.addEventListener("setupVariantPrices:init", e => {
+  const scope = e.detail?.scope || document;
+
+  scope.querySelectorAll('input[data-change="variant"][data-price]').forEach(radio => {
+    radio.addEventListener('change', () => updatePrices(radio, scope));
+  });
+
+  const selectedRadio = scope.querySelector('input[data-change="variant"][data-price]:checked');
+  if (selectedRadio) {
+    updatePrices(selectedRadio, scope);
+  }
+});
+
+// ===== Run on page load globally =====
+document.addEventListener("DOMContentLoaded", () => {
+  document.dispatchEvent(new CustomEvent("setupVariantPrices:init", { detail: { scope: document } }));
+});
+
+function updateCheckedStyles(scope = document) {
+  scope.querySelectorAll('.electrolytes_option_block input[type=radio]').forEach(radio => {
+    const label = scope.querySelector(`label[for="${radio.id}"]`);
+    if (!label) return;
+
+    if (radio.checked) label.classList.add('checked');
+    else label.classList.remove('checked');
+
+    radio.addEventListener('change', () => {
+      scope.querySelectorAll('.electrolytes_option_block label').forEach(l => l.classList.remove('checked'));
+      label.classList.add('checked');
+    });
+  });
+}
+
+</script>
+
+<!-- <script>
+  // Build dynamic variant map from Liquid
+  const variantMap = {
+    {% for variant in product.variants %}
+      "{{ variant.option1 }} / {{ variant.option2 }}": {{ variant.id }}{% unless forloop.last %},{% endunless %}
+    {% endfor %}
+  };
+
+  function updateHiddenVariantId(variantId) {
+    const hiddenInput = document.querySelector('form.pdp-add-form input[name="id"]');
+    console.log('hiddenInput', hiddenInput);
+    if (hiddenInput) {
+      hiddenInput.value = variantId;
+      console.log('variantId', variantId);
+    }
+  }
+
+  // When user changes flavour or pack size
+  function updateVariantFromOptions() {
+    const flavour = document.querySelector('input[name="options[1]"]:checked')?.value;
+    const packSize = document.querySelector('input[name="options[2]"]:checked')?.value;
+
+    const key = `${flavour} / ${packSize}`;
+    const variantId = variantMap[key];
+
+    if (variantId) {
+      updateHiddenVariantId(variantId);
+
+      // Optional: visually check the variant radio for consistency
+      const variantRadio = document.querySelector(`input[data-change="variant"][value="${variantId}"]`);
+      if (variantRadio) variantRadio.checked = true;
+    }
+  }
+
+  // When a multi-buy variant radio is clicked
+  function updateVariantFromMultiBuyRadios() {
+    document.querySelectorAll('input[data-change="variant"]').forEach(radio => {
+      radio.addEventListener('change', function () {
+        console.log('TEST DEMO', this.value);
+        updateHiddenVariantId(this.value);
+      });
+    });
+  }
+
+  // Watch for all changes
+  document.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('input[name^="options["]').forEach(radio => {
+      console.log('RUN RUN');
+      radio.addEventListener('change', updateVariantFromOptions);
+    });
+
+    updateVariantFromMultiBuyRadios();
+    updateVariantFromOptions(); // Initialize once
+  });
+</script> -->
+
+
+<style>
+
+input[type="radio"]:checked + label {
+  border-color: #008d9d;
+}
+
+
+   .multi-buy-options {
+      display: block;
+      flex-direction: column;
+      gap: 10px;
+    }
+    
+    .multi-buy-options .option {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 20px!important;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+    }
+    
+    .multi-buy-options .option-title {
+      font-size: 16px;
+      color: #333;
+      flex: 1;
+      gap: 6px;
+    }
+    
+    .multi-buy-options .option-price {
+      font-size: 16px;
+      font-weight: bold;
+      text-align: right;
+      min-width: 80px;
+    }
+
+.peer:checked {
+  border-color: teal;
+  ring: 2px solid teal;
+  ring-offset: 2px;
+}
+.subscription-container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.subscription-button {
+  text-align: center;
+  padding: 8px 5px;
+  padding-bottom:0px;
+  cursor: pointer;
+  border-radius: 8px;
+  background-color: white;
+}
+.subscription-badge {
+    position: absolute;
+    top: -1.2rem;
+    padding: 2px 5px 2px 5px;
+    background-color: #008D9D;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 3px;
+
+}
+.subscription-wapper {
+    margin-top: 30px;
+}
+.grid.gap-4.sm\:grid-cols-2 {
+    margin-top: 10px;
+}
+/* multi-buy-options css */
+  
+.multi-buy-options {
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.option {
+    display: flex;
+    padding: 15px 0px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: border-color 0.3s ease, background-color 0.3s ease;
+    flex: 1 1 22%;
+    justify-content: center;
+}
+.option:hover {
+  border-color: rgb(0 141 157);
+}
+.option.selected {
+    background-color: #eaf0f0;
+    border-color: rgb(0 141 157);
+}
+.subscription-badge {
+    left: -10px;
+}
+.subscription-button {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px !important;
+    width: 100%;
+}
+.subscription-container .month-sub {
+    margin-left: 12px;
+}
+.subscription-dot {
+    display: inline-flex;
+    width: 5px;
+    height: 5px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #1d1d1b;
+    color: #000;
+    font-size: 12px;
+    margin-right: 6px;
+}
+#variant-meta-data h4 {
+    margin-bottom: 10px;
+}
+.mult-option-save.mos-space {
+    margin-left: -31.5%;
+}
+@media (max-width: 600px) {
+  .option {
+    flex: 1 1 45%; 
+  }
+  .mult-option-save {
+      margin-left: 0 !important;
+      font-size: 15px;
+  }
+  .subs-modal-box {
+    margin:0 15px;
+  }
+}
+
+
+{% comment %} .electrolytes_option_block .product-option input[type=radio].additional-css:checked+label:before {
+      background: transparent !important;
+} {% endcomment %}
+.electrolytes_option_block .product-option input[type="radio"].additional-css:checked + label {
+    border-color: #e5e7eb;   
+}
+
+.electrolytes_option_block .product-option input[type=radio].additional-css[js-quantity-30-days]+label:before {
+      background: #000 !important;
+}
+{% comment %} .electrolytes_option_block .product-option input[type="radio"].additional-css[js-quantity-30-days]+ label {
+    border-color: #008d9d !important;   
+} {% endcomment %}
+
+</style>
+
+<script>
+document.getElementById("show_bundle_products").addEventListener("click", function() {
+    var contentDiv = document.getElementById("bundle_products_popup");
+    contentDiv.classList.toggle("show");
+    document.body.classList.toggle("body-no-scroll");
+});
+document.querySelector(".close-popup").addEventListener("click", function() {
+    var contentDiv = document.getElementById("bundle_products_popup");
+    contentDiv.classList.remove("show");
+    document.body.classList.remove("body-no-scroll");
+});om
+</script>
+
+
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const modal = document.getElementById("subsModal");
+  const openBtn = document.querySelector("[data-subs-modal]");
+  const closeBtn = document.getElementById("subsClose");
+
+  openBtn.addEventListener("click", () => {
+    modal.style.display = "flex";
+    document.body.style.overflow = "hidden";
+  });
+
+  closeBtn.addEventListener("click", (e) => {
+    e.preventDefault();
+    e.stopPropagation();
+    modal.style.display = "none";
+    document.body.style.overflow = "";
+  });
+
+  modal.addEventListener("click", (e) => {
+    console.log("dsff");
+    if (e.target === modal) {
+      modal.style.display = "none";
+      document.body.style.overflow = "";
+    }
+  });
+});
+
+</script>

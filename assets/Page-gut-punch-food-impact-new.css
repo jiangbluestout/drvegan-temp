@@ -1,0 +1,202 @@
+.Page_gut_punch_food_impact_new {
+    height: 1000px;
+}
+.Page_gut_punch_food_impact_inner_new {
+    position: sticky;
+    top: -272px;
+    height: 25px;
+}
+.Page_gut_punch_food_impact_inner_image_main {
+    width: 100%;
+    margin: 0px;
+} 
+  .Page_gut_punch_food_impact_inner_details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 1fr;
+    grid-column-gap: 0px;
+    grid-row-gap: 33px;
+    justify-items: center;
+    max-width: 1332px;
+    margin: auto;
+    width: 100%;
+    padding: 0px 25px;
+}
+ .Page_gut_punch_food_impact_inner_title_main p {
+    color: #000;
+    font-size: 20px;
+    line-height: 24px;
+} 
+.Page_gut_punch_food_impact_inner_image_details {
+    position: relative;
+}  
+
+.image_position_0 {
+    margin-left: -51px;
+}
+.Page_gut_punch_food_impact_inner_title_number_0 {
+    position: absolute;
+    top: 6px;
+    right: -55px;
+}
+
+.Page_gut_punch_food_impact_inner_title_number_1 {
+    position: absolute;
+    right: 165px;
+    top: 17px;
+} 
+.image_position_1 {
+    margin-top: 95px;
+    margin-left: -33px;
+}
+
+.Page_gut_punch_food_impact_inner_title_number_2 {
+    position: absolute;
+    top: -40px;
+    right: 35px;
+} 
+.image_position_2 {
+    margin-left: -93px;
+    margin-top: 28px;
+}
+
+.Page_gut_punch_food_impact_inner_title_number_3 {
+    position: absolute;
+    bottom: 15px;
+    left: -15px;
+}  
+.image_position_3 {
+    margin-left: 80px;
+}
+
+.Page_gut_punch_food_impact_inner_title_number_4 {
+    position: absolute;
+    top: 8px;
+    right: 0px;
+} 
+.image_position_4 {
+    margin-top: 33px;
+}
+
+.Page_gut_punch_food_impact_inner_title_number_5 {
+    position: absolute;
+    top: 0;
+    left: -15px;
+}  
+.image_position_5 {
+    margin-top: 8px;
+    margin-left: 63px;
+}
+@media (max-width: 1279px){
+    .Page_gut_punch_food_impact_inner_new {
+        top: -300px;
+    }
+}
+@media (max-width: 1024px){
+
+.Page_gut_punch_food_impact_inner_title_main p {
+    font-size: 14px;
+}
+.Page_gut_punch_food_impact_inner_title_number_0 {
+    right: -35px;
+} 
+.Page_gut_punch_food_impact_inner_title_number_1 {
+    right: 104px;
+    top: 0px;
+}
+.Page_gut_punch_food_impact_inner_title_number_2 {
+    top: -25px;
+    right: 25px;
+}  
+.Page_gut_punch_food_impact_inner_title_number_3 {
+    bottom: 40px;
+    left: 5px;
+}  
+.Page_gut_punch_food_impact_inner_title_number_4 {
+    top: -10px;
+}
+.Page_gut_punch_food_impact_inner_title_number_5 {
+    left: 0px;
+}
+.Page_gut_punch_food_impact_inner_details {
+    padding: 0 25px 48px;
+}  
+}
+
+@media (max-width: 749px){
+.Page_gut_punch_food_impact_inner_details {
+    grid-template-columns: repeat(2, 1fr);
+    grid-row-gap: 19px;
+}
+.Page_gut_punch_food_impact_inner_title_main p {
+    font-size: 10px;
+    line-height: 10px;
+}   
+.Page_gut_punch_food_impact_inner_new {
+    top: -110px;
+}
+.Page_gut_for_order_set_mobile_5 {
+    order: 6;
+}  
+.Page_gut_for_order_set_mobile_4 {
+    order: 4;
+}  
+.Page_gut_for_order_set_mobile_3 {
+    order: 2;
+}
+.Page_gut_for_order_set_mobile_2 {
+    order: 5;
+}
+.Page_gut_for_order_set_mobile_1 {
+    order: 3;
+}
+.Page_gut_for_order_set_mobile_0 {
+    order: 1;
+}  
+  
+.image_position_0 {
+    margin-left: -22px;
+} 
+
+.Page_gut_punch_food_impact_inner_title_number_1 {
+    right: 30px;
+}
+.image_position_1 {
+    margin-top: 0px;
+    margin-left: 35px;
+}
+
+.image_position_2 {
+    margin-left: 15px;
+    margin-top: 0px;
+}  
+.Page_gut_punch_food_impact_inner_title_number_2 {
+    top: -25px;
+    right: 50px;
+}
+
+.Page_gut_punch_food_impact_inner_title_number_3 {
+    bottom: 15px;
+    left: -15px;
+}   
+.image_position_3 {
+    margin-top: 10px;
+    margin-left: 17px;
+} 
+  
+.image_position_4 {
+    margin-top: 26px;
+}  
+.Page_gut_punch_food_impact_inner_title_number_4 {
+    top: 0px;
+}  
+
+.image_position_5 {
+    margin-top: 43px;
+    margin-left: 0px;
+}  
+.Page_gut_punch_food_impact_inner_title_number_5 {
+    left: -50px;
+    top: 75px;
+}  
+}

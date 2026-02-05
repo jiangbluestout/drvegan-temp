@@ -1,0 +1,13 @@
+{
+  "parent": "product.meno-product-template.json",
+  "context": {
+    "market": "united-states"
+  },
+  "sections": {
+    "rich_text_GJ3iNF": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
+    }
+  }
+}

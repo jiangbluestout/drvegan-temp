@@ -1,0 +1,159 @@
+<div class="Page_gut_punch_three_video_new is-hidden">
+  <div class="page-width Page_gut_punch_three_video_inner_new">
+    <div class="swiper-container" js-video-slider>
+      <div class="swiper-wrapper Page_gut_punch_three_video_inner_flex">
+        {% for block in section.blocks %}
+          {% if block.settings.video != blank or block.settings.youtube_url != blank %}
+            <div class="swiper-slide">
+              <div class="Page_gut_punch_three_video_main">
+                  {% unless block.settings.youtube_url != blank %}
+                <div class="button" js-video-btn>
+                  {% if block.settings.thumb-image != blank %}
+                    <div class="hb_thumbnail-image">
+                      <img src="{{ block.settings.thumb-image | img_url: '500x' }}" alt="">
+                    </div>
+                  {% endif %}
+                  <svg xmlns="http://www.w3.org/2000/svg" width="66" height="67" viewBox="0 0 66 67" fill="none">
+                    <path d="M33 0.875977C14.7675 0.875977 0 15.6469 0 33.8835C0 52.1202 14.7675 66.8911 33 66.8911C51.2325 66.8911 66 52.1202 66 33.8835C66 15.6469 51.2325 0.875977 33 0.875977ZM26.4 48.737V19.0301L46.2 33.8835L26.4 48.737Z" fill="#DEC6BC" />
+                  </svg>
+                </div>
+                {% endunless %}
+                {% if block.settings.youtube_url != blank %}
+              {% assign video_id = block.settings.youtube_url | split: 'youtu.be/' | last | split: '?' | first %}
+                  <iframe width="560" height="315" src="https://www.youtube.com/embed/{{ video_id }}" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                {% else %}
+                  {{ block.settings.video | video_tag: controls: false, class: 'videos', preload: 'none' }}
+                {% endif %}
+
+                <div id="player"></div>
+                <div class="bar"></div>
+                      
+              </div>
+            </div>
+          {% endif %}
+        {% endfor %}
+      </div>
+
+      <div class="hb-swiper-slider-btn hb-swiper-slider-next-btn" js-video-section-next-btn>
+        <svg width="7" height="14" viewBox="0 0 7 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0.700001 14C0.910001 14 1.05 13.9222 1.19 13.7667L6.79 7.54444C6.93 7.38889 7 7.15556 7 7C7 6.76667 6.93 6.61111 6.79 6.45556L1.19 0.233333C0.91 -0.0777778 0.49 -0.0777778 0.21 0.233333C-0.0699997 0.544444 -0.0699997 1.01111 0.21 1.32222L5.32 7L0.21 12.6778C-0.0699997 12.9889 -0.0699997 13.4556 0.21 13.7667C0.35 13.9222 0.490001 14 0.700001 14Z" fill="#008D9D" />
+        </svg>
+      </div>
+
+      <div class="hb-swiper-slider-btn hb-swiper-slider-prev-btn" js-video-section-prev-btn>
+        <svg width="7" height="14" viewBox="0 0 7 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M6.3 14C6.09 14 5.95 13.9222 5.81 13.7667L0.21 7.54444C0.0700001 7.38889 0 7.15556 0 7C0 6.76667 0.0700001 6.61111 0.21 6.45556L5.81 0.233333C6.09 -0.0777778 6.51 -0.0777778 6.79 0.233333C7.07 0.544444 7.07 1.01111 6.79 1.32222L1.68 7L6.79 12.6778C7.07 12.9889 7.07 13.4556 6.79 13.7667C6.65 13.9222 6.51 14 6.3 14Z" fill="#008D9D" />
+        </svg>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  .is-hidden {
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+  }
+  .Page_gut_punch_three_video_new { padding: 0 30px; }
+  .hb_thumbnail-image {
+    width: 102%; height: 102%; position: absolute;
+  }
+  .hb_thumbnail-image img {
+    width: 100%; height: 100%; object-fit: cover; display: block;
+  }
+  .playing .hb_thumbnail-image { display: none; }
+  .Page_gut_punch_three_video_main {
+    position: relative;
+    width: 100%;
+    padding-bottom: 450px;
+    height: 0;
+    border-radius: 15px;
+    overflow: hidden;
+  }
+  .Page_gut_punch_three_video_main .button svg { position: relative; }
+  .Page_gut_punch_three_video_main.playing .button svg { display: none; }
+  .Page_gut_punch_three_video_main iframe,
+  .Page_gut_punch_three_video_main video {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .button {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    color: white;
+    font-size: 3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    text-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+  }
+  .bar {
+    height: 5px;
+    background: red;
+    width: 0;
+    position: absolute;
+    bottom: 0;
+    z-index: 2;
+  }
+  .Page_gut_punch_three_video_inner_flex { display: flex; column-gap: 0; }
+  .Page_gut_punch_three_video_inner_new {
+    max-width: 853px;
+    width: 100%;
+    margin: 0 auto 120px;
+  }
+  @media (max-width: 1199px) {
+    .Page_gut_punch_three_video_inner_new { max-width: 870px; }
+  }
+  @media (max-width: 990px) {
+    .Page_gut_punch_three_video_inner_new { max-width: 680px; }
+  }
+  @media (max-width: 989px) {
+    .Page_gut_punch_three_video_inner_new { margin-bottom: 60px; }
+    .Page_gut_punch_three_video_main { padding-bottom: 534px; }
+    .Page_gut_punch_three_video_new { padding: 0 25px; overflow: hidden; }
+  }
+  @media (max-width: 767px) {
+    .Page_gut_punch_three_video_new .swiper-container { overflow: visible; }
+  }
+</style>
+
+{% schema %}
+{
+  "name": "Gut Punch Three Video",
+  "settings": [],
+  "blocks": [
+    {
+      "name": "Add Video",
+      "type": "Add-Video",
+      "settings": [
+        {
+          "type": "video",
+          "id": "video",
+          "label": "Shopify-hosted Video"
+        },
+        {
+          "type": "url",
+          "id": "youtube_url",
+          "label": "YouTube Video URL"
+        },
+        {
+          "type": "image_picker",
+          "id": "thumb-image",
+          "label": "Thumbnail Image"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Gut Punch Three Video"
+    }
+  ]
+}
+{% endschema %}

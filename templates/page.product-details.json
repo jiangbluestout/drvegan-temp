@@ -1,0 +1,13 @@
+{
+  "sections": {
+    "template": {
+      "type": "template-page-product-details",
+      "settings": {
+        "slider_title": "Hear from our expert nutritionists"
+      }
+    }
+  },
+  "order": [
+    "template"
+  ]
+}

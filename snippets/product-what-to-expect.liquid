@@ -1,0 +1,39 @@
+{% assign heading = title | default: 'What to expect?' %}
+
+<article id="{{ block.settings.title | default: heading | handleize }}" class="max-w-6xl 2xl:max-w-7xl mx-auto max-sm:px-4 max-lg:px-6 scroll-mt-[143px] {{ class}}">
+  <h2 class="lg:text-center mb-6">
+    {{ block.settings.title | default: heading -}}
+  </h2>
+  <div class="grid grid-cols-5 lg:grid-cols-9 max-w-4xl mx-auto">
+    <div class="col-span-4 max-lg:hidden">
+      {% for slot in timeline %}
+        {% assign even = forloop.index | modulo: 2 %}
+        <div class="-mt-1.5 pb-8 lg:pb-4 space-y-2 {% unless even == 0 %}invisible{% endunless %}">
+          <h4>
+            {{ slot.title | replace: '®', '<sup>®</sup>' }}
+          </h4>
+          {{ slot.description | metafield_tag | replace: '®', '<sup>®</sup>' }}
+        </div>
+      {% endfor %}
+    </div>
+    <div class="col-span-5">
+      {%- for slot in timeline -%}
+        <div class="flex">
+          <div class="relative isolate w-1/5">
+            <div class="w-2 h-2 rounded-full bg-teal mx-auto ring-1 ring-teal">&nbsp;</div>
+            {% unless forloop.last %}
+              <div class="w-0.5 h-full pt-2 relative -z-10 bg-gray-200 mx-auto">&nbsp;</div>
+            {% endunless %}
+          </div>
+          {% assign even = forloop.index | modulo: 2 %}
+          <div class="-mt-1.5 pb-8 lg:pb-4 space-y-2 {% if even == 0 %}lg:invisible{% endif %} w-4/5">
+            <h4>
+              {{ slot.title | replace: '®', '<sup>®</sup>' }}
+            </h4>
+            {{ slot.description | metafield_tag | replace: '®', '<sup>®</sup>' }}
+          </div>
+        </div>
+      {%- endfor -%}
+    </div>
+  </div>
+</article>

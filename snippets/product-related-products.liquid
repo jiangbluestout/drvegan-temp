@@ -1,0 +1,14 @@
+<section class="relative w-screen overflow-hidden inset-x-1/2 -mx-[50vw]">
+  <h2 class="h2 text-gray-900 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 lg:text-center">Related products...</h2>
+  <div class="relative flex gap-4 mt-8 snap-x snap-mandatory overflow-x-auto scrollbar-hidden pr-remainder lg:justify-center">
+    <template v-if="related_products != null" v-for="(product, index) in related_products">
+      {% render 'product-card',
+        horizontalScrolling: true,
+        increaseQuantity: "increase_quantity('related_products', index)", 
+        decreaseQuantity: "decrease_quantity('related_products', index)",
+        setDetailsVisible: "setDetailsVisible('related_products', index)", 
+        addToCart: "add_to_cart(product.selected_variant_id, product.quantity, 'related_products', index)" 
+      %}
+    </template>
+  </div>
+</section>

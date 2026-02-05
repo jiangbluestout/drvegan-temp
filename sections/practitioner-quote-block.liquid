@@ -1,0 +1,349 @@
+{% liquid
+
+  assign use_meta = false
+  assign blocks_data = blank
+  assign slide_count = 0
+  assign has_multiple = false
+
+  if section.settings.practitioner_metaobject != blank
+    assign use_meta = true
+    assign blocks_data = section.settings.practitioner_metaobject
+  elsif section.blocks.size > 0
+    assign blocks_data = section.blocks
+  endif
+
+  if blocks_data != blank
+    if use_meta
+      assign slide_count = blocks_data.size
+    else
+      assign slide_count = 0
+      for b in blocks_data
+        if b.type == 'quote'
+          assign slide_count = slide_count | plus: 1
+        endif
+      endfor
+    endif
+  endif
+
+  if slide_count > 1
+    assign has_multiple = true
+  endif
+%}
+
+{% if blocks_data != blank %}
+
+<style>
+  .shopify-section.practitioner_Quote_block{
+    max-width:100%;
+    padding:0 20px;
+  }
+  .practitioner_Quote_block {
+    padding: 0 0px;
+    position: relative;
+    max-width: 85rem;
+    margin: 0px auto;
+  }
+  .practitioner_Quote_block .swiper-button-prev:after , .practitioner_Quote_block .swiper-button-next:after{
+    display:none;
+  }
+
+  .practitioner-swiper {
+    margin: 40px auto;
+    position: relative;
+    border-radius: 24px;
+    background: #233a6e;
+  }
+  .practitioner-swiper .swiper-slide{
+    height:auto;
+  }
+
+  .practitioner-block {
+    background: var(--practitioner-bg, #233a6e);
+    padding: 40px 20px;
+    border-radius: 24px;
+    text-align: center;
+    color: #ffffff;
+  }
+
+  .practitioner-block h2 {
+    font-size: var(--practitioner-font-desktop, 28px);
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+
+  .practitioner-block h3 {
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 25px;
+  }
+
+  .practitioner-block .quote-text {
+    max-width: 548px;
+    margin: 55px auto 10px;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  .practitioner-block .name {
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 20px;
+    margin-top: 10px;
+  }
+
+  .practitioner-block h2.heading_mob {
+    display: none;
+  }
+
+  .practitioner_Quote_block .swiper-button-prev,
+  .practitioner_Quote_block .swiper-button-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 30;
+    width: 40px;
+    height: 40px;
+    background: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color:#000000;
+  }
+
+  .practitioner-swiper .swiper-button-prev { left: -55px; }
+  .practitioner-swiper .swiper-button-next { right: -55px; }
+
+  .practitioner-swiper .swiper-button-prev::after,
+  .practitioner-swiper .swiper-button-next::after { display: none; }
+
+  .practitioner-swiper svg { color: #000; }
+
+  @media (max-width: 1535px){
+    .practitioner_Quote_block{ max-width: 77rem; }
+  }
+
+  @media (max-width: 1024px) {
+    .practitioner-swiper .swiper-button-prev { left: -30px; }
+    .practitioner-swiper .swiper-button-next { right: -30px; }
+    .practitioner_Quote_block .swiper-button-prev,
+    .practitioner_Quote_block .swiper-button-next{ display:none; }
+  }
+
+  @media (max-width: 768px) {
+    .practitioner_Quote_block{ padding:0px; }
+    .practitioner-block { padding: 60px 20px; border-radius: 16px; }
+
+    .practitioner-block h2.heading_mob {
+      font-size: var(--practitioner-font-mobile, 20px);
+      max-width: 200px;
+      margin: 0 auto;
+      line-height: normal;
+    }
+    .practitioner-block h2.heading_mob {
+      display:block;
+    }
+
+    .practitioner-block h2 {
+      font-size: var(--practitioner-font-mobile, 20px);
+      max-width: 200px;
+      margin: 0 auto;
+      line-height: normal;
+    }
+    .practitioner-block h2.heading_desktop {
+      display: none;
+    }
+
+    .practitioner-block .quote-text { margin-top: 30px; }
+
+    .practitioner-swiper .swiper-button-prev,
+    .practitioner-swiper .swiper-button-next { display: none !important; }
+  }
+</style>
+
+<div class="practitioner_Quote_block">
+  <div class="swiper practitioner-swiper max-w-6xl 2xl:max-w-7xl pct-wp" id="practitionerSwiper">
+    <div class="swiper-wrapper">
+
+      {% if use_meta %}
+        {% for block in blocks_data %}
+          {% liquid
+            assign heading = block.heading
+            assign heading_mob = block.heading_mobile
+            assign sub_heading = block.sub_heading
+            assign quote = block.quote
+            assign name = block.name_credentials
+            assign image = block.image
+            assign font_desktop = block.font_size_desktop
+            assign font_mobile = block.font_size_mobile
+            assign bg_color = block.background_color
+          %}
+          <div class="swiper-slide">
+            <div class="practitioner-block"
+              style="
+                --practitioner-bg: {{ bg_color | default: '#233a6e' }};
+                --practitioner-font-desktop: {{ font_desktop | default: 28 }}px;
+                --practitioner-font-mobile: {{ font_mobile | default: 20 }}px;
+              "
+            >
+              {% if heading %}
+                <h2 class="heading_desktop">{{ heading }}</h2>
+                <h2 class="heading_mob">{{ heading_mob }}</h2>
+              {% endif %}
+
+              {% if sub_heading %}<h3>{{ sub_heading }}</h3>{% endif %}
+              {% if quote %}<p class="quote-text">{{ quote }}</p>{% endif %}
+              
+
+              {% if image %}
+                <img
+                  src="{{ image | image_url: width: 120 }}"
+                  alt="Practitioner Image"
+                  style="width:80px; height:80px; border-radius:50%; margin:0 auto;"
+                  loading="lazy"
+                >
+              {% endif %}
+              {% if name %}<div class="name">{{ name }}</div>{% endif %}
+            </div>
+          </div>
+        {% endfor %}
+
+      {% else %}
+        {% for block in blocks_data %}
+          {% if block.type == 'quote' %}
+            <div class="swiper-slide" {{ block.shopify_attributes }}>
+              <div class="practitioner-block"
+                style="
+                  --practitioner-bg: {{ block.settings.background_color | default: '#233a6e' }};
+                  --practitioner-font-desktop: {{ block.settings.font_size_desktop | default: 28 }}px;
+                  --practitioner-font-mobile: {{ block.settings.font_size_mobile | default: 20 }}px;
+                "
+              >
+                {% if block.settings.heading != blank %}
+                  <h2 class="heading_desktop">{{ block.settings.heading }}</h2>
+                  <h2 class="heading_mob">{{ block.settings.heading_mobile }}</h2>
+                {% endif %}
+
+                {% if block.settings.sub_heading != blank %}<h3>{{ block.settings.sub_heading }}</h3>{% endif %}
+                {% if block.settings.quote != blank %}<p class="quote-text">{{ block.settings.quote }}</p>{% endif %}
+                
+
+                {% if block.settings.image != blank %}
+                  <img
+                    src="{{ block.settings.image | image_url: width: 120 }}"
+                    alt="Practitioner Image"
+                    style="width:80px; height:80px; border-radius:50%; margin:0 auto;"
+                    loading="lazy"
+                  >
+                {% endif %}
+                {% if block.settings.name_credentials != blank %}<div class="name">{{ block.settings.name_credentials }}</div>{% endif %}
+              </div>
+            </div>
+          {% endif %}
+        {% endfor %}
+      {% endif %}
+
+    </div>
+  </div>
+
+  {% if has_multiple %}
+    <div class="swiper-button-prev">
+      <button aria-label="Previous slide">
+        {% render 'icon-chevron-left', classes: 'size-6 pointer-events-none' %}
+      </button>
+    </div>
+
+    <div class="swiper-button-next">
+      <button aria-label="Next slide">
+        {% render 'icon-chevron-right', classes: 'size-6 pointer-events-none' %}
+      </button>
+    </div>
+  {% endif %}
+</div>
+
+<script>
+(function () {
+  function initPractitionerSwiper() {
+    var el = document.querySelector('#practitionerSwiper');
+    if (!el || typeof Swiper === 'undefined') return;
+    if (el.classList.contains('swiper-initialized')) return;
+
+    var hasMultiple = {{ has_multiple | json }};
+
+    new Swiper(el, {
+      loop: hasMultiple,
+      slidesPerView: 1,
+      spaceBetween: 20,
+      autoHeight: false,
+      allowTouchMove: hasMultiple,
+      navigation: hasMultiple ? {
+        nextEl: '.practitioner_Quote_block .swiper-button-next',
+        prevEl: '.practitioner_Quote_block .swiper-button-prev'
+      } : false
+    });
+  }
+
+  document.addEventListener('DOMContentLoaded', initPractitionerSwiper);
+  document.addEventListener('shopify:section:load', initPractitionerSwiper);
+})();
+</script>
+
+{% endif %}
+
+
+{% schema %}
+{
+  "name": "Practitioner Quote Block",
+  "class": "practitioner_Quote_block",
+  "settings": [
+    {
+      "type": "metaobject_list",
+      "id": "practitioner_metaobject",
+      "label": "Select Practitioner Quotes (Metaobject)",
+      "metaobject_type": "practitioner_quote_block"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "quote",
+      "name": "Quote",
+      "settings": [
+        { "type": "text", "id": "heading", "label": "Heading" },
+        { "type": "text", "id": "heading_mobile", "label": "Heading Mobile" },
+        { "type": "text", "id": "sub_heading", "label": "Sub Heading" },
+        { "type": "textarea", "id": "quote", "label": "Quote" },
+        { "type": "text", "id": "name_credentials", "label": "Name & Credentials" },
+        { "type": "image_picker", "id": "image", "label": "Image" },
+        {
+          "type": "range",
+          "id": "font_size_desktop",
+          "label": "Font Size Desktop",
+          "min": 10,
+          "max": 100,
+          "step": 1,
+          "unit": "px",
+          "default": 40
+        },
+        {
+          "type": "range",
+          "id": "font_size_mobile",
+          "label": "Font Size Mobile",
+          "min": 10,
+          "max": 100,
+          "step": 1,
+          "unit": "px",
+          "default": 35
+        },
+        {
+          "type": "color",
+          "id": "background_color",
+          "label": "Background Color",
+          "default": "#233a6e"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    { "name": "Practitioner Quote Block" }
+  ]
+}
+{% endschema %}

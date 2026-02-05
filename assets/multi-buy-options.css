@@ -1,0 +1,203 @@
+.multi-buy-options label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px 15px 20px !important;
+    border-radius: 5px;
+}
+.mult-option-save {
+    margin-left: 30px;
+    font-size: 15px;
+}
+.subscription-wapper {
+    display: block;
+}
+.mbo-title-price {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px !important;
+    border-radius: 5px;
+    padding-left: 0 !important;
+}
+.buy-one-op-wapper.active {
+    border: solid 2px #008d9d;
+    margin: 20px 0;
+    border-radius: 4px;
+}
+.buy-one-op-wapper {
+    margin: 15px 0;
+}
+.multi-buy-options .rounded-sm {
+    margin: 10px 0;
+}
+
+.custom-label {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.subscription-button-op {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px !important;
+    width: 100%;
+    cursor: pointer;
+    border-radius: 8px;
+    background-color: white;
+}
+.buy-one-op-wapper.active .buy-one-op {
+    border-bottom: none;
+}
+.subscription-wapper .hidden.items-center {
+    margin-top: 8px;
+  display:none;
+}
+.subscription-wapper .space-y-2.text-black {
+    margin-top: 8px;
+}
+.custom-title-op {
+    /* color: #1d1d1b; */
+    font-size: 14px;
+    line-height: 1.25rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    padding-left: 0 !important;
+}
+.subscription-wapper .flex.gap-3 {
+    margin-bottom: 15px;
+}
+.buy-one-op-wapper {
+    border: solid 2px #008d9d;
+    margin: 15px 0;
+    border-radius: 4px;
+}
+.buy-one-op-wapper {
+  border:none !important;
+}
+.rounded-sm.border.bg-white.buy-one-op {
+    border-left: none;
+    border-right: none;
+    border-bottom: none;
+    border-top: none;
+}
+.sub-dt {
+    border-color: #e5e7eb;
+    align-items: center;
+    padding: 0px 20px !important;
+    border-radius: 5px;
+    border-style: solid!important;
+    border-color: #e5e7eb!important;
+    padding-right: 0 !important;
+}
+.sub-dt .month-sub {
+    margin-left: 12px;
+}
+.subscription-wapper .sub-option {
+    margin-top: 20px;
+    display: inline-block;
+    width: 100%;
+}
+.subscription-wapper {
+    margin-top: 0!important;
+}
+.rounded-sm.border.bg-white.buy-one-op {
+    background: transparent;
+}
+@media (max-width: 400px) {
+    .subscription-button p.font-medium.text-black {
+        font-size: 13px;
+    }
+    .subscription-button p.text-gray-700, 
+    .custom-title-op {
+        font-size: 13px;
+    }
+}
+
+
+
+.subscription_feature_list,
+.multi-buy_feature_list {
+  overflow: hidden;
+  transition: max-height 0.4s ease;
+  max-height: 0;
+}
+
+.subscription_feature_list.open,
+.multi-buy_feature_list.open {
+}
+
+
+
+.metafield-rich_text_field ul{ list-style: no-webkit-canvas(); margin-bottom: 15px;}
+.metafield-rich_text_field ul li { text-align: left; position: relative; padding-left: 15px;}
+.subscription_feature_list .metafield-rich_text_field ul li:before{ content: "+"; position: absolute; top: 0px; left: 0px;}
+.monthly_subscription_feature_list .metafield-rich_text_field ul li {
+    list-style: none;
+}
+
+input[type=radio]+.subscription-container .subscription-button:before { width: 15px; height: 15px; content: ""; position: absolute; top: 20px; left: 20px; border: 2px solid #000000; border-radius: 10px;}
+input[type=radio]:checked+.subscription-container .subscription-button:before { background: #000000;}
+input[type=radio]+.subscription-container .subscription-button { padding-left: 45px!important; font-weight: 500;}
+
+input[type=radio]+.subscription-container .subscription-button-op:before { width: 15px; height: 15px; content: ""; position: absolute; top: 20px; left: 20px; border: 2px solid #000000; border-radius: 10px;}
+input[type=radio]:checked+.subscription-container .subscription-button-op:before { background: #000000;}
+input[type=radio]+.subscription-container .subscription-button-op { padding-left: 45px!important; font-weight: 500;} 
+
+.buy-one-op.sub-dt input[type=radio]+.mbo-title-price:before { width: 15px; height: 15px; content: ""; position: absolute; top: 20px; left: 0px; border: 2px solid #000000; border-radius: 10px;}
+.buy-one-op.sub-dt input[type=radio]:checked+.mbo-title-price:before { background: #000000;}
+.buy-one-op.sub-dt input[type=radio]+.mbo-title-price { padding-left: 25px!important; font-weight: 500; position: relative;}
+
+.multi-buy-options input[type=radio]+label:before { width: 15px; height: 15px; content: ""; position: absolute; top: 20px; left: 20px; border: 2px solid #000000; border-radius: 10px;}
+.multi-buy-options input[type=radio]:checked+label:before { background: #000000;}
+.multi-buy-options input[type=radio] + label { padding-left: 45px!important; position: relative; font-weight: 500;}
+.multi-buy-discount {
+    position: absolute;
+    top: -1.2rem;
+    padding: 2px 5px 2px 5px;
+    background-color: #e5e7eb;
+    color: #000000;
+    font-size: 13px;
+    font-weight: bold;
+    border-radius: 3px;
+    left: -10px;
+    text-transform: uppercase;
+}
+.multi-buy-options .rounded-sm.has-\[\:checked\]\:ring-teal:has(:checked) .multi-buy-discount{
+  background-color: #008D9D;
+  color: white;
+}
+.multi-buy-options .rounded-sm {
+    position: relative;
+    margin: 15px 0 0;
+}
+
+.subscription-container .subscription-badge {background-color: #e5e7eb; color: #000000; text-transform: uppercase; font-size: 13px;}
+.subscription-container.active .subscription-badge{background-color:#173f72;
+  color: white;}
+.multi-buy-options .rounded-sm.mbo-1{ order: 2;}
+.multi-buy-options .rounded-sm.mbo-2{ order: 1;}
+.buy-one-op-wapper .multi-buy-options {
+    gap: 0rem;
+    flex-wrap: wrap;
+    display: flex;
+}
+.has-\[\:checked\]\:ring-teal:has(:checked){
+  background: #FCFFFF;
+}
+.has-\[\:checked\]\:ring-teal:has(:checked) .subscription-button{
+  background: #FCFFFF;
+}
+
+.buy-one-op-new:has(.multi-buy-options[style="display: flex;"]) .custom-title-op:before{
+    background: #000;
+}
+
+
+.sub-info-ext {
+    text-transform: capitalize !important;
+    font-size: inherit !important;
+    color: rgb(55 65 81 / var(--tw-text-opacity))!important;
+}

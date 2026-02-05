@@ -1,0 +1,602 @@
+{
+  "sections": {
+    "template": {
+      "type": "template-page",
+      "settings": {
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "background": "#ffffff"
+      }
+    },
+    "rich_text_eANzzK": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "title": "Subscriptions",
+        "content": "",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "rich_text_khjLnt": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "title": "Support",
+        "content": "<p>Our service is rated 'Excellent' by our customers and we're passionate about keeping it that way. If you have a question at any time, about any of your supplements or subscriptions, or would like to ask our nutritionists a question, just email us at <a href=\"mailto:team@drvegan.com\"><strong>team@drvegan.com<\/strong><\/a> and we'll be on hand to support. <\/p>",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "faq_YwDTmW": {
+      "type": "faq",
+      "blocks": {
+        "question_Y6BHtQ": {
+          "type": "question",
+          "settings": {
+            "title": "How much is delivery?",
+            "answer": "<p>All UK orders over £20 are sent FREE via Royal Mail. We also offer Express Delivery via courier as an option.<br\/><br\/>Orders under £20 carry a £3.50 delivery charge.<br\/><br\/>DR.VEGAN® supplements are packaged in planet-friendly pouches which arrive through your letterbox.<br\/><br\/>Have a question about delivery?<a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "question_aQcYcr": {
+          "type": "question",
+          "settings": {
+            "title": "When will I receive my order?",
+            "answer": "<p>Our subscription service ensures you’ll never run out of your essential vitamins and they will arrive through your letterbox each month. You can change, delay, pause or cancel your delivery at any time.<\/p><p>Our orders are sent Royal Mail 48 hour tracked and arrive within 3-5 working days.<\/p><p>In periods where we experience exceptionally high demand, deliveries may take longer.<\/p><p>International deliveries vary according to the country of order and can take 10-21 working days to be delivered. <\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "question_hramc9": {
+          "type": "question",
+          "settings": {
+            "title": "Can I cancel or amend my order?",
+            "answer": "<p>Our flexible subscription service means you can pause, reschedule or cancel your order at any time before it is processed and shipped. We process subscription orders 4 days before your scheduled delivery date to ensure you never run out.<\/p><p>For first time or one-off orders, once your order is placed, unfortunately it can’t be amended or cancelled. This includes changing your delivery address or payment method, or changing products.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "question_bHXjwa": {
+          "type": "question",
+          "settings": {
+            "title": "Can I return my order?",
+            "answer": "<p>Yes. We accept returns for any unopened pouches and DR.VEGAN pill tins within 14 days of delivery for a refund.<\/p><p>Read our <a href=\"https:\/\/drvegan.com\/pages\/returns-policy\">Returns Policy<\/a> for more information.<\/p><p>Have a question on returns? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_Y6BHtQ",
+        "question_aQcYcr",
+        "question_hramc9",
+        "question_bHXjwa"
+      ],
+      "settings": {
+        "title": "Order & Delivery"
+      }
+    },
+    "quick_links_byz7br": {
+      "type": "quick-links",
+      "blocks": {
+        "link_nCixax": {
+          "type": "link",
+          "settings": {
+            "title": "Subscriptions",
+            "description": "",
+            "text_color": "#000000",
+            "button": "Learn more",
+            "link": "shopify:\/\/pages\/dr-vegan-subscriptions",
+            "button_color": "#ffffff",
+            "button_text_color": "#000000",
+            "background_type": "color",
+            "background": "#f9fafb"
+          }
+        },
+        "link_BJneXf": {
+          "type": "link",
+          "settings": {
+            "title": "Shipping policy",
+            "description": "",
+            "text_color": "#000000",
+            "button": "Read now",
+            "link": "shopify:\/\/pages\/shipping-policy",
+            "button_color": "#ffffff",
+            "button_text_color": "#000000",
+            "background_type": "color",
+            "background": "#f9fafb"
+          }
+        },
+        "link_DjAn4G": {
+          "type": "link",
+          "settings": {
+            "title": "Returns policy",
+            "description": "",
+            "text_color": "#000000",
+            "button": "Read now",
+            "link": "shopify:\/\/pages\/returns-policy",
+            "button_color": "#ffffff",
+            "button_text_color": "#000000",
+            "background_type": "color",
+            "background": "#f9fafb"
+          }
+        }
+      },
+      "block_order": [
+        "link_nCixax",
+        "link_BJneXf",
+        "link_DjAn4G"
+      ],
+      "settings": {
+        "shape": "rectangle",
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 16,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 16
+      }
+    },
+    "faq_RdcXBe": {
+      "type": "faq",
+      "blocks": {
+        "question_qXTGX8": {
+          "type": "question",
+          "settings": {
+            "title": "Are DR.VEGAN® supplements allergen-free?",
+            "answer": "<p>Yes, <a href=\"https:\/\/drvegan.com\/collections\/all\">DR.VEGAN supplements<\/a> are free of allergens including:<\/p><p>•  Wheat, Gluten, Milk, Dairy, Lactose, Soya<\/p><p>•  Sugar, Starch<\/p><p>•  Celery<\/p><p>•  Crustacean – such as prawns, crabs and lobsters<\/p><p>•  Gluten and cereals containing gluten – including wheat (such as spelt, Khorasan), rye, barley, and oats<\/p><p>•  Eggs<\/p><p>•  Fish<\/p><p>•  Lupin<\/p><p>•  Molluscs – such as mussels and oysters<\/p><p>•  MustardTree nuts – including almonds, hazelnuts, walnuts, brazil nuts, cashew, pecans, pistachios, and macadamia nuts<\/p><p>•  Nuts and Peanuts<\/p><p>•  Sesame seeds<\/p><p>•  Soybeans<\/p><p>•  Sulphur dioxide and sulphites <\/p><p>•  Non-GMO<\/p><p>•  And free of any artificial preservatives, flavours, colourings and sweeteners.<\/p><p>Have a question? Contact our team <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "question_BNCwnb": {
+          "type": "question",
+          "settings": {
+            "title": "Are DR.VEGAN® supplements gluten-free?",
+            "answer": "<p>Yes. All DR.VEGAN® supplements are Gluten-free.<\/p>"
+          }
+        },
+        "question_PgVG6G": {
+          "type": "question",
+          "settings": {
+            "title": "Are DR.VEGAN® supplements non-GMO?",
+            "answer": "<p>Yes, all DR.VEGAN® supplements are non-GMO.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_qXTGX8",
+        "question_BNCwnb",
+        "question_PgVG6G"
+      ],
+      "settings": {
+        "title": "Allergy Information"
+      }
+    },
+    "product_features_KipThw": {
+      "type": "product-features",
+      "settings": {
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 16,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background_color": "#ffffff"
+      }
+    },
+    "image_with_text_6RxaMJ": {
+      "type": "image-with-text",
+      "settings": {
+        "order": "image-first",
+        "image": "shopify:\/\/shop_images\/capsule.png",
+        "title": "Can I break the capsule open if I can't swallow it?",
+        "description": "<p>Yes, one of the great advantages of our capsules is that you can break them open and add them to your food and drink, and it doesn’t affect the efficacy of your supplements.  The supplements in our range that we don’t advise this for are our pre and probiotic, Gut Works®, Skin Saviour®, HeartPro®, pH Hero®, Women's ProMulti, Men's ProMulti and GastroAid which are better taken on an empty stomach up to 20 minutes before or after a hot meal. <\/p>",
+        "button": "",
+        "link": "",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "text": "",
+        "background": "",
+        "accent": ""
+      }
+    },
+    "rich_text_QJiwaA": {
+      "type": "rich-text",
+      "settings": {
+        "title": "Nutrition Support",
+        "content": "",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "quick_links_tbVRx8": {
+      "type": "quick-links",
+      "blocks": {
+        "link_378wJg": {
+          "type": "link",
+          "settings": {
+            "title": "Health goals",
+            "description": "",
+            "text_color": "#173f72",
+            "button": "Learn more",
+            "link": "https:\/\/drvegan.com\/pages\/health-goals",
+            "button_color": "#173f72",
+            "button_text_color": "#ffffff",
+            "background_type": "color",
+            "background": "#f7faff"
+          }
+        },
+        "link_freRKk": {
+          "type": "link",
+          "settings": {
+            "title": "Vitamins & minerals",
+            "description": "",
+            "text_color": "#173f72",
+            "button": "Learn more",
+            "link": "https:\/\/drvegan.com\/pages\/vitamins-minerals",
+            "button_color": "#173f72",
+            "button_text_color": "#ffffff",
+            "background_type": "color",
+            "background": "#f7faff"
+          }
+        },
+        "link_rzqxFW": {
+          "type": "link",
+          "settings": {
+            "title": "Food groups",
+            "description": "",
+            "text_color": "#173f72",
+            "button": "Learn more",
+            "link": "https:\/\/drvegan.com\/pages\/foods",
+            "button_color": "#173f72",
+            "button_text_color": "#f7faff",
+            "background_type": "color",
+            "background": "#f7faff"
+          }
+        }
+      },
+      "block_order": [
+        "link_378wJg",
+        "link_freRKk",
+        "link_rzqxFW"
+      ],
+      "settings": {
+        "shape": "rectangle",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 16,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 16
+      }
+    },
+    "quick_links_Kafjgx": {
+      "type": "quick-links",
+      "blocks": {
+        "link_RprJ4X": {
+          "type": "link",
+          "settings": {
+            "title": "Menopause Hub",
+            "description": "Tips and expert advice to support you through the menopause.",
+            "text_color": "#173f72",
+            "button": "Explore now",
+            "link": "shopify:\/\/pages\/menopause-hub",
+            "button_color": "#173f72",
+            "button_text_color": "#ffffff",
+            "background_type": "color",
+            "background": "#f7faff"
+          }
+        },
+        "link_MzrXkH": {
+          "type": "link",
+          "settings": {
+            "title": "Gut Hub",
+            "description": "Tips and expert advice to support your gut health.",
+            "text_color": "#173f72",
+            "button": "Explore now",
+            "link": "shopify:\/\/pages\/gut-punch",
+            "button_color": "#173f72",
+            "button_text_color": "#ffffff",
+            "background_type": "color",
+            "background": "#f7faff"
+          }
+        }
+      },
+      "block_order": [
+        "link_RprJ4X",
+        "link_MzrXkH"
+      ],
+      "settings": {
+        "shape": "rectangle",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 16,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 16
+      }
+    },
+    "quick_links_fBCEYc": {
+      "type": "quick-links",
+      "blocks": {
+        "link_DchqPT": {
+          "type": "link",
+          "settings": {
+            "title": "",
+            "description": "",
+            "text_color": "#1d1d1b",
+            "button": "Questions about nutrition",
+            "link": "shopify:\/\/pages\/faq",
+            "button_color": "#ffffff",
+            "button_text_color": "#1d1d1b",
+            "background_type": "color",
+            "background": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "link_DchqPT"
+      ],
+      "settings": {
+        "shape": "rectangle",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 16,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 16
+      }
+    },
+    "faq_DBBYjD": {
+      "type": "faq",
+      "blocks": {
+        "question_cMzQM8": {
+          "type": "question",
+          "settings": {
+            "title": "Women's Health",
+            "answer": "<ul><li><strong>Dr Katie Hodgkinson<\/strong> from Hampshire Health & Hormones: <a href=\"https:\/\/healthandhormones.co.uk\/\" target=\"_blank\" title=\"https:\/\/healthandhormones.co.uk\/\">https:\/\/healthandhormones.co.uk\/<\/a><\/li><li><strong>Dr Laura Wyness<\/strong>: <a href=\"https:\/\/www.laurawyness.com\/\" target=\"_blank\" title=\"https:\/\/www.laurawyness.com\/\">https:\/\/www.laurawyness.com\/<\/a><\/li><li><strong>Richa Puri<\/strong> from The Fertility Pharmacist: <a href=\"https:\/\/www.thefertilitypharmacist.co.uk\/\" target=\"_blank\" title=\"https:\/\/www.thefertilitypharmacist.co.uk\/\">https:\/\/www.thefertilitypharmacist.co.uk\/<\/a><\/li><li><strong>Kat & Val <\/strong>from The Health Boost: <a href=\"https:\/\/www.thehealthboost.co.uk\/\" target=\"_blank\" title=\"https:\/\/www.thehealthboost.co.uk\/\">https:\/\/www.thehealthboost.co.uk\/<\/a><\/li><li><strong>Emma Watts<\/strong>, The Menopause Mentor: <a href=\"https:\/\/www.themenopausementor.com\/\" title=\"https:\/\/www.themenopausementor.com\/\">https:\/\/www.themenopausementor.com\/<\/a><\/li><li><strong>Gail Madalena<\/strong> from The Natural Balance: <a href=\"https:\/\/www.thenaturalbalance.net\/\" target=\"_blank\" title=\"https:\/\/www.thenaturalbalance.net\/\">https:\/\/www.thenaturalbalance.net\/<\/a><\/li><li><strong>Charlotte Hunter<\/strong>: <a href=\"https:\/\/charlottehunternutrition.co.uk\/\" target=\"_blank\" title=\"https:\/\/charlottehunternutrition.co.uk\/\">https:\/\/charlottehunternutrition.co.uk\/<\/a><\/li><li><strong>Alex Gear<\/strong> from Nutrition for Life: <a href=\"https:\/\/www.nutritionforlife.co.uk\/\" target=\"_blank\" title=\"https:\/\/www.nutritionforlife.co.uk\/\">https:\/\/www.nutritionforlife.co.uk\/<\/a><\/li><li><strong>Karen Mason & Kamala Kinesiology:<\/strong> <a href=\"https:\/\/kamalakinesiology.com\/\" target=\"_blank\" title=\"https:\/\/kamalakinesiology.com\">https:\/\/kamalakinesiology.com<\/a><\/li><li><strong>Kim Parker: <\/strong><a href=\"http:\/\/www.kimparkernutrition.com\/\" target=\"_blank\" title=\"http:\/\/www.kimparkernutrition.com\/\">http:\/\/www.kimparkernutrition.com\/<\/a><\/li><li><strong>Nudrat Chagtai:<\/strong> <a href=\"http:\/\/www.nourishbynudrat.com\/\" target=\"_blank\" title=\"http:\/\/www.nourishbynudrat.com\/\">http:\/\/www.nourishbynudrat.com\/<\/a><\/li><li><strong>Virginia Hills: <\/strong><a href=\"https:\/\/virginiahillsnutrition.com\/\" target=\"_blank\" title=\"https:\/\/virginiahillsnutrition.com\/\">https:\/\/virginiahillsnutrition.com\/<\/a><\/li><li><strong>Olianna Gourlis Clinic of Nutritional & Functional Medicine:<\/strong> <a href=\"http:\/\/www.naturopathy-med.com\/\" target=\"_blank\" title=\"http:\/\/www.naturopathy-med.com\">http:\/\/www.naturopathy-med.com<\/a><\/li><li><strong>Deb Armstrong:<\/strong> <a href=\"http:\/\/dpptrainfit.com\/\" target=\"_blank\" title=\"http:\/\/dpptrainfit.com\/\">http:\/\/dpptrainfit.com\/<\/a><\/li><\/ul>"
+          }
+        },
+        "question_3i4cGc": {
+          "type": "question",
+          "settings": {
+            "title": "Gut Health",
+            "answer": "<ul><li><strong>Dale Pinnock,<\/strong> The Medicinal Chef: <a href=\"https:\/\/www.dalepinnock.com\/\" target=\"_blank\" title=\"https:\/\/www.dalepinnock.com\/\">https:\/\/www.dalepinnock.com\/<\/a><\/li><li><strong>Evie Whitehead<\/strong>: <a href=\"https:\/\/www.evienutrition.co.uk\/\" target=\"_blank\" title=\"https:\/\/www.evienutrition.co.uk\/\">https:\/\/www.evienutrition.co.uk\/<\/a><\/li><li><strong>Mike Murphy<\/strong> from Saffron Wellness: <a href=\"https:\/\/www.saffronwellness.com\/\" target=\"_blank\" title=\"https:\/\/www.saffronwellness.com\/\">https:\/\/www.saffronwellness.com\/<\/a><\/li><li><strong>Mark Killick<\/strong>: <a href=\"https:\/\/www.mknutrition.co.uk\/\" target=\"_blank\" title=\"https:\/\/www.mknutrition.co.uk\/\">https:\/\/www.mknutrition.co.uk\/<\/a><\/li><li><strong>Martin Cohen<\/strong> from The IBS & Gut Health Clinic: <a href=\"https:\/\/ibsguthealthclinic.co.uk\/locations\/wilmslow\/\" target=\"_blank\" title=\"https:\/\/ibsguthealthclinic.co.uk\/locations\/wilmslow\/\">https:\/\/ibsguthealthclinic.co.uk\/locations\/wilmslow\/<\/a><\/li><li><strong>Hannah Richards<\/strong> from The Gut Clinic: <a href=\"https:\/\/www.thegutclinic.net\/about-me\" target=\"_blank\" title=\"https:\/\/www.thegutclinic.net\/about-me\">https:\/\/www.thegutclinic.net\/about-me<\/a><\/li><li><strong>Carmen Martinez-Vidal<\/strong> from Nutrition Diets: <a href=\"https:\/\/nutritiondiets.co.uk\/\" target=\"_blank\" title=\"https:\/\/nutritiondiets.co.uk\/\">https:\/\/nutritiondiets.co.uk\/<\/a><\/li><li><strong>Kelly Mulhall<\/strong> from The Natural Balance: <a href=\"https:\/\/www.thenaturalbalance.net\/\" target=\"_blank\" title=\"https:\/\/www.thenaturalbalance.net\/\">https:\/\/www.thenaturalbalance.net\/<\/a><\/li><li><strong>Sharon Kallos<\/strong> from Kallos Nutrition: <a href=\"https:\/\/www.kallosnutrition.com\/\" target=\"_blank\"><span style=\"text-decoration:underline\">https:\/\/www.kallosnutrition.com\/<\/span><\/a><\/li><li><strong>Julie Silver:<\/strong> <a href=\"https:\/\/www.juliesilver.co.uk\/\" target=\"_blank\" title=\"https:\/\/www.juliesilver.co.uk\/\">https:\/\/www.juliesilver.co.uk\/<\/a><\/li><li><strong>Olianna Gourlis Clinic of Nutritional & Functional Medicine:<\/strong> <a href=\"http:\/\/www.naturopathy-med.com\/\" target=\"_blank\" title=\"http:\/\/www.naturopathy-med.com\">http:\/\/www.naturopathy-med.com<\/a><\/li><li><strong>Deb Armstrong:<\/strong> <a href=\"http:\/\/dpptrainfit.com\/\" target=\"_blank\" title=\"http:\/\/dpptrainfit.com\/\">http:\/\/dpptrainfit.com\/<\/a><\/li><li><strong>Olivier Sanchez: <\/strong><a href=\"https:\/\/www.nutrunity.com\/\" target=\"_blank\" title=\"https:\/\/www.nutrunity.com\/\">https:\/\/www.nutrunity.com\/<\/a><\/li><li><strong>Judy Watson: <\/strong><a href=\"http:\/\/www.kenergetics.com\/\" target=\"_blank\" title=\"http:\/\/www.kenergetics.com\/\">http:\/\/www.kenergetics.com\/<\/a><\/li><li><strong>Kim Parker: <\/strong><a href=\"http:\/\/www.kimparkernutrition.com\/\" target=\"_blank\" title=\"http:\/\/www.kimparkernutrition.com\/\">http:\/\/www.kimparkernutrition.com\/<\/a><\/li><li><strong>Michael Rogan: <\/strong><a href=\"http:\/\/www.reclaimyourhealth.co.uk\/\" target=\"_blank\" title=\"http:\/\/www.reclaimyourhealth.co.uk\/\">http:\/\/www.reclaimyourhealth.co.uk\/<\/a><\/li><\/ul>"
+          }
+        },
+        "question_R8iVr4": {
+          "type": "question",
+          "settings": {
+            "title": "Other Specialists",
+            "answer": "<ul><li><strong>Dr Rachel Gow<\/strong>, ADHD specialist: <a href=\"http:\/\/drrachelvgow.com\/\" target=\"_blank\"><span style=\"text-decoration:underline\">http:\/\/drrachelvgow.com\/<\/span><\/a><\/li><li><strong>VJ Hamilton<\/strong>, The Autoimmune Nutritionist: <a href=\"https:\/\/theautoimmunitynutritionist.com\/\" target=\"_blank\"><span style=\"text-decoration:underline\">https:\/\/theautoimmunitynutritionist.com\/<\/span><\/a><\/li><li><strong>Jo Gamble<\/strong> from Embracing Nutrition: <a href=\"https:\/\/embracingnutrition.co.uk\/\" target=\"_blank\"><span style=\"text-decoration:underline\">https:\/\/embracingnutrition.co.uk\/<\/span><\/a><\/li><li><strong>Ella Kaur<\/strong>, Autoimmune Nutritionist: <a href=\"https:\/\/www.nutritionist-resource.org.uk\/nutritionists\/ariella-kaur-maan\" target=\"_blank\"><span style=\"text-decoration:underline\">https:\/\/www.nutritionist-resource.org.uk\/nutritionists\/ariella-kaur-maan<\/span><\/a><\/li><li><strong>Jeneve Clark<\/strong> from Nature's Physician Nutrition: <a href=\"https:\/\/www.naturesphysiciannutrition.com\/\" target=\"_blank\"><span style=\"text-decoration:underline\">https:\/\/www.naturesphysiciannutrition.com\/<\/span><\/a><\/li><li><strong>Kennet Robertsen: <\/strong><a href=\"http:\/\/www.kenergetics.com\/\" target=\"_blank\" title=\"http:\/\/www.kenergetics.com\/\">http:\/\/www.kenergetics.com\/<\/a><\/li><\/ul>"
+          }
+        }
+      },
+      "block_order": [
+        "question_cMzQM8",
+        "question_3i4cGc",
+        "question_R8iVr4"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "Looking for a 1:1 consultation? We recommend these experts"
+      }
+    },
+    "quick_links_YtLPJi": {
+      "type": "quick-links",
+      "blocks": {
+        "link_DwTzKX": {
+          "type": "link",
+          "settings": {
+            "title": "Looking for a 1:1 consultation?",
+            "description": "We recommend these experts in our practitioner directory",
+            "text_color": "#1d1d1b",
+            "button": "Practitioner Directory",
+            "link": "shopify:\/\/pages\/practitioner-directory",
+            "button_color": "#ffffff",
+            "button_text_color": "#1d1d1b",
+            "background_type": "color",
+            "background": "#f9fafb"
+          }
+        }
+      },
+      "block_order": [
+        "link_DwTzKX"
+      ],
+      "name": "Quick links",
+      "settings": {
+        "shape": "rectangle",
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 16,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 16
+      }
+    },
+    "rich_text_9hTUHU": {
+      "type": "rich-text",
+      "settings": {
+        "title": "Uncompromising quality",
+        "content": "<p>Formulated by expert nutritionists, our supplements are made in the U.K. by specialist manufacturers certified by BRCGS, GMP, and US FDA. DR.VEGAN® is a member of the HFMA (Health Food Manufacturers Association) and Vegan Society, and selected formulas are certified by Informed Sport for use by professional athletes.<\/p>",
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "media_logos_HXnDVd": {
+      "type": "media-logos",
+      "blocks": {
+        "logo_w38rgX": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/VEGAN_LOGO.png",
+            "content": ""
+          }
+        },
+        "logo_TzcHJU": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/GMP_LOGO.png",
+            "content": ""
+          }
+        },
+        "logo_ipRhdR": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/HFMA_Member_Crest_no_background.png",
+            "content": ""
+          }
+        }
+      },
+      "block_order": [
+        "logo_w38rgX",
+        "logo_TzcHJU",
+        "logo_ipRhdR"
+      ],
+      "settings": {
+        "title": "",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 48,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 40,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background_color": "#ffffff"
+      }
+    },
+    "rich_text_J444p6": {
+      "type": "rich-text",
+      "settings": {
+        "title": "",
+        "content": "<p><a href=\"\/pages\/privacy-policy\" target=\"_blank\" title=\"Privacy policy\">Privacy policy<\/a> • <a href=\"\/pages\/terms-of-service\" target=\"_blank\" title=\"Terms of Service\">Terms & Conditions<\/a><\/p>",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    }
+  },
+  "order": [
+    "template",
+    "rich_text_eANzzK",
+    "rich_text_khjLnt",
+    "faq_YwDTmW",
+    "quick_links_byz7br",
+    "faq_RdcXBe",
+    "product_features_KipThw",
+    "image_with_text_6RxaMJ",
+    "rich_text_QJiwaA",
+    "quick_links_tbVRx8",
+    "quick_links_Kafjgx",
+    "quick_links_fBCEYc",
+    "faq_DBBYjD",
+    "quick_links_YtLPJi",
+    "rich_text_9hTUHU",
+    "media_logos_HXnDVd",
+    "rich_text_J444p6"
+  ]
+}

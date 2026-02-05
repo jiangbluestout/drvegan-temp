@@ -1,0 +1,32 @@
+{
+  "sections": {
+    "template": {
+      "type": "template-page-vitamins",
+      "blocks": {
+        "image_with_text_yqcait": {
+          "type": "image-with-text",
+          "repeater": "{{ page.metafields.page_metafields.vitamins_minerals.value }}",
+          "settings": {
+            "image": "{{ block.repeater.image.value }}",
+            "title": "{{ block.repeater.title.value }}",
+            "description": "{{ block.repeater.description | metafield_tag }}",
+            "button": "{{ block.repeater.button.value }}",
+            "link": "{{ block.repeater.link.value }}",
+            "accent": "#008d9d"
+          }
+        }
+      },
+      "block_order": [
+        "image_with_text_yqcait"
+      ],
+      "settings": {
+        "heading_text": "<p>Whatever diet we follow, a healthy and varied diet can give us most of the nutrients we need to support our body's needs, from concentration, digestion and a healthy heart to strengthening our bones and muscles, building our immunity, energy, and much more. However it can be difficult to get all the necessary nutrients if you follow a certain diet type, or you're simply on the move all the time, so supplements are often necessary to give your body the vitamins and minerals it needs.<\/p>",
+        "desktop_space_between": 64,
+        "mobile_space_between": 32
+      }
+    }
+  },
+  "order": [
+    "template"
+  ]
+}

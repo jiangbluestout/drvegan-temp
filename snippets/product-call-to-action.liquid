@@ -1,0 +1,30 @@
+<div class="bg-gray-50 mt-4 sm:py-8 relative aspect-[3/1] grid place-items-center">
+  <div class="max-w-md max-lg:mx-auto {% if block.settings.text_alignment == 'left' %}lg:mr-auto{% else %}lg:ml-auto{% endif %} text-center py-16 px-4 lg:px-16 sm:py-20">
+    <div class="absolute inset-0">
+      {%- if block.settings.image -%}
+        {{
+          block.settings.image
+          | image_url: width: 1920
+          | image_tag: alt: block.settings.image.alt, loading: 'lazy', class: 'h-full w-full object-cover'
+        }}
+      {%- else -%}
+        {{ 'lifestyle-2' | placeholder_svg_tag: 'h-full w-full object-cover' }}
+      {%- endif -%}
+      <div class="absolute inset-0 max-lg:bg-black/50 mix-blend-multiply"></div>
+    </div>
+    <div class="relative">
+      <h2 class="h2 text-white whitespace-pre-line">{{ block.settings.title }}</h2>
+      <p class="mt-4 leading-6 text-white whitespace-pre-line">{{ block.settings.description }}</p>
+      {% if block.settings.button_text and block.settings.button_url %}
+        <div class="mt-10">
+          <a
+            href="{{ block.settings.button_url }}"
+            class="uppercase inline-flex justify-center py-2 px-4 border border-transparent shadow-sm text-sm font-medium text-white bg-teal hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-teal"
+          >
+            {{ block.settings.button_text }}
+          </a>
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</div>

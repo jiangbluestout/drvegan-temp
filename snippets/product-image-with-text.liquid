@@ -1,0 +1,59 @@
+{%- if block.settings.image -%}
+  {%- capture image -%}
+    <div class="order-first sm:order-none">
+      <div class="overflow-hidden">
+        {{ block.settings.image | image_url: width: 500 | image_tag: alt: block.settings.image.alt, loading: 'lazy', class: 'w-full h-full object-cover object-center aspect-square md:aspect-[3/4] lg:aspect-square' }}
+      </div>
+    </div>
+  {%- endcapture -%}
+{%- else -%}
+  {%- capture image -%}
+    <div class="order-first sm:order-none px-4 sm:px-0">
+      <div class="overflow-hidden">
+        {{ 'image' | placeholder_svg_tag: 'w-full h-full object-cover object-center aspect-square md:aspect-[3/4] lg:aspect-square' }}
+      </div>
+    </div>
+  {%- endcapture -%}
+{%- endif -%}
+
+{% capture content %}
+  {% liquid 
+    case block.settings.accent_color
+      when 'teal'
+        assign title_classes = 'accent-teal'
+        assign button_classes = button_classes | append: ' focus:ring-teal bg-teal'
+      when 'orange'
+        assign title_classes = 'accent-orange'
+        assign button_classes = button_classes | append: ' focus:ring-orange bg-orange'
+      when 'green'
+        assign title_classes = 'accent-green'
+        assign button_classes = button_classes | append: ' focus:ring-green bg-green'
+      when 'red'
+        assign title_classes = 'accent-red'
+        assign button_classes = button_classes | append: ' focus:ring-red bg-red'
+    endcase
+  %}
+  <div class="self-center px-4 sm:px-0">
+    <h2 class="text-2xl sm:text-4xl font-bold tracking-tight mb-4 md:mb-6 whitespace-normal lg:whitespace-pre-line {{ title_classes }}">{{ block.settings.title }}</h2>
+    <div class="mb-6 md:mb-8 font-light whitespace-normal lg:whitespace-pre-line space-y-4 content">{{ block.settings.description | replace: '®', '<sup>&reg;</sup>' }}</div>
+    {% if block.settings.button_text and block.settings.button_url %}
+    <div class="mt-10">
+      <a href="{{ block.settings.button_url }}" class="uppercase inline-flex justify-center py-2 px-4 border shadow-sm text-sm font-medium focus:outline-none focus:ring-2 focus:ring-offset-2 {{ button_style }}">
+        {{ block.settings.button_text }}
+      </a>
+    </div>
+    {% endif %}
+  </div>
+{% endcapture %}
+
+<div class="bg-white py-6">
+  <div class="grid md:grid-cols-2 gap-8 lg:gap-12">
+    {%- if block.settings.order == 'image-first' -%}
+      {{ image }}
+      {{ content }}
+    {%- else -%}
+      {{ content }}
+      {{ image }}
+    {%- endif -%}
+  </div>
+</div>

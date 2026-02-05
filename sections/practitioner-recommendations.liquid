@@ -1,0 +1,172 @@
+{% if customer %}
+    {% assign customer_firstname_last = customer.first_name | last %}
+    {% assign tags = customer.tags | join: ' ' %}
+    {% if customer.tags contains 'dietprofile' %}
+      {% assign products = collections['diet-profile-products'].products %}
+    {% endif %}
+{% endif %}
+{%- if customer and customer.tags contains 'dietprofile' -%}
+  <div id="{{ section.settings.custom_ID }}" class="result-recommendations-wrapper max-w-6xl mx-auto text-center 2xl:max-w-7xl">
+          {%- if section.settings.heading != blank -%}
+            <h2>
+              {{ section.settings.heading }}
+            </h2>
+          {%- endif -%}
+          {%- if section.settings.sub_heading != blank -%}
+            <p class="recommendations-subtitle">{{ section.settings.sub_heading }}</p>
+          {%- endif -%}
+        
+          {%- if section.settings.middle_text != blank -%}
+             <p class="recommendations-middle-part border border-dashed px-4 py-4 text-center">
+                      {{ section.settings.middle_text }}
+             </p>
+            {%- endif -%}
+  
+          <div class="scrollbar-hidden grid snap-x snap-mandatory gap-4 overflow-x-scroll sm:grid-cols-2 lg:grid-cols-3">
+             {% paginate products by 1000 %}
+              
+                    {% for product in products %}
+                      {%- assign product_id = product.id -%}
+                      {%- if tags contains product_id -%}
+                        {% render 'product-card', product: product, classes: 'shrink-0 grow-0 snap-start' %}
+                      {%- endif -%}
+                    {% endfor %}
+        
+              {% endpaginate %}
+  
+          </div>
+  
+         {%- if section.settings.btn_text != blank -%} 
+             <button class="button btn-recommendations" js-recommendations-add>{{ section.settings.btn_text }}</button>
+          {%- endif -%}
+        <div class="error-message hidden" js-addtocart-error></div>
+</div>
+
+  <script>
+ document.querySelectorAll('[js-recommendations-add]').forEach((addBtn) => {
+  addBtn.addEventListener("click", async (event) => {
+    addBtn.classList.add('btn-loading');
+
+    const formData = [];
+
+    document.querySelectorAll('.result-recommendations-wrapper .product-card').forEach((item) => {
+      const variantID = item.getAttribute('data-variant-id');
+      if (variantID) {
+        formData.push({ id: variantID, quantity: 1 });
+      }
+    });
+
+
+    if(formData.length == 0) {
+       addBtn.classList.remove('btn-loading');
+      const errorElement = document.querySelector('[js-addtocart-error]');
+      if (errorElement) {
+        errorElement.classList.remove('hidden');
+        errorElement.innerHTML = 'Products are sold out!';
+        setTimeout(() => {
+          errorElement.classList.add('hidden');
+          errorElement.innerHTML = '';
+        }, 5000);
+      }
+      return false;
+    }
+    else {
+      try {
+      const response = await fetch(window.Shopify.routes.root + 'cart/add.js', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({
+          items: formData,
+          sections: "cart-item-count,cart-subtotal,cart-item-list,cart-upsells"
+        }),
+      });
+
+      //const data = await response.json();
+
+      if (!response.ok) {
+       // throw new Error(data.message || 'Failed to add items to cart');
+      }
+
+      addBtn.classList.remove('btn-loading');
+
+      const { sections } = await response.json();
+      console.log("Updated Sections:", sections);
+
+      for (const [key, value] of Object.entries(sections)) {
+        const sectionElement = document.querySelector(`#${key}`);
+        if (sectionElement) {
+          sectionElement.innerHTML = new DOMParser()
+            .parseFromString(value, "text/html")
+            .body.innerHTML;
+        }
+      }
+      
+      if(typeof showRecommendations == 'function') showRecommendations();
+      
+      const cartDrawer = document.querySelector("cart-drawer");
+      if (cartDrawer) {
+        cartDrawer.openDrawer(); // 🚀 Calls the existing openDrawer method
+      }
+    
+    } catch (error) {
+      console.log('Error reflect')
+      console.error('Error:', error);
+      addBtn.classList.remove('btn-loading');
+
+      const errorElement = document.querySelector('[js-addtocart-error]');
+      if (errorElement) {
+        errorElement.classList.remove('hidden');
+        errorElement.innerHTML = error.message;
+        setTimeout(() => {
+          errorElement.classList.add('hidden');
+          errorElement.innerHTML = '';
+        }, 5000);
+      }
+    }
+    }
+    
+  });
+});
+
+</script>
+{%- endif -%}
+
+{% schema %}
+  {
+    "name": "Result Recommendations",
+    "settings": [
+      {
+        "type": "text",
+        "id": "custom_ID",
+        "label": "Add Custom ID"
+      },
+      {
+        "type":"text",
+        "id": "heading",
+         "label": "Heading"
+      },
+      {
+        "type":"text",
+        "id": "sub_heading",
+         "label": "Sub Heading"
+      },
+      {
+        "type":"textarea",
+        "id": "middle_text",
+         "label": "Middle text"
+      },
+      {
+        "type":"text",
+        "id": "btn_text",
+        "label": "Button text"
+      }
+    ],
+     "presets": [
+      {
+        "name": "Result Recommendations"
+      }
+    ]
+  }
+{% endschema %}

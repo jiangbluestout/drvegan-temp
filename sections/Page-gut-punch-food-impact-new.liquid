@@ -1,0 +1,174 @@
+{{ 'Page-gut-punch-food-impact-new.css' | asset_url | stylesheet_tag }}
+<style>
+  .Page_gut_punch_food_impact_new .Page_gut_page_rich_text_inner_heading_new h2 span {
+    color: {{ section.settings.highlighted_word_color }} !important;
+  }
+</style>
+<div class="Page_gut_punch_food_impact_new">
+  <div class="Page_gut_punch_food_impact_inner_new">
+    <div class="Page_gut_punch_food_impact_inner_title_new">
+        {% if section.settings.description != blank or section.settings.heading != blank %}
+          <div
+            style="
+              --desktop-padding-top: {{ section.settings.desktop_padding_top | append: 'px' }};
+              --desktop-padding-bottom: {{ section.settings.desktop_padding_bottom | append: 'px' }};
+              --mobile-padding-top: {{ section.settings.mobile_padding_top | append: 'px' }};
+              --mobile-padding-bottom: {{ section.settings.mobile_padding_bottom | append: 'px' }};
+              --background: {{ section.settings.background }}
+            "
+            class="Page_gut_page_rich_text_new {{ section.settings.class-name }} pb-[var(--mobile-padding-bottom)] pt-[var(--mobile-padding-top)] md:pb-[var(--desktop-padding-bottom)] md:pt-[var(--desktop-padding-top)]">
+            <div class="Page_gut_page_rich_text_inner_new">
+              <div class="page-width">
+                <div class="Page_gut_page_rich_text_inner_details_new">
+                  {% if section.settings.heading != blank %}
+                    <div class="Page_gut_page_rich_text_inner_heading_new">
+                      <h2>{{ section.settings.heading }}</h2>
+                    </div>
+                  {% endif %} 
+          
+                  {% if section.settings.description != blank %}
+                    <div class="Page_gut_page_rich_text_inner_description_new">
+                      {{ section.settings.description }}
+                    </div>
+                  {% endif %}  
+                </div>
+              </div>
+            </div>
+          </div>
+        {% endif %} 
+      </div>
+
+    <div class="Page_gut_punch_food_impact_inner_details"> 
+      {% for block in section.blocks %}
+
+        {% style %}
+          @media (min-width: 1025px){
+          .Page_gut_punch_food_impact_inner_image_main_{{ forloop.index0 }}{
+            max-width: {{ block.settings.image-size }}px;
+          }
+          }
+          @media (max-width: 1024px){
+          .Page_gut_punch_food_impact_inner_image_main_{{ forloop.index0 }}{
+            max-width: {{ block.settings.image-size-mobile }}px;
+          }
+          }
+        {% endstyle %}
+        
+        <div class="Page_gut_punch_food_impact_inner_details_main button_container Page_gut_for_order_set_mobile_{{ forloop.index0 }}">
+          <div class="Page_gut_punch_food_impact_inner_image_details">
+            <div class="Page_gut_punch_food_impact_inner_image_main_{{ forloop.index0 }}" js-btn-trigger>
+              <img class="image_position_{{ forloop.index0 }}" src="{{ block.settings.food-image | img_url: 'master' }}">
+            </div>
+            <div class="Page_gut_punch_food_impact_inner_title_main Page_gut_punch_food_impact_inner_title_number_{{ forloop.index0 }}">
+              <p>{{ block.settings.food-title }}</p>
+            </div>
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+
+</div>
+
+
+{% schema %}
+  {
+    "name": "Gut Punch Food Impact",
+    "settings": [
+      {
+        "type": "text",
+        "id": "class-name",
+        "label": "Class Name"
+      },
+      {
+        "type": "html",
+        "id": "heading",
+        "label": "Heading"
+      },
+      {
+        "type": "color",
+        "id": "highlighted_word_color",
+        "label": "Highlighted Word Color",
+        "default": "#008d9d"
+      },
+      {
+        "type": "richtext",
+        "id": "description",
+        "label": "Description"
+      },
+      {
+      "type": "range",
+      "id": "desktop_padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "label": "Desktop padding top",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "desktop_padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "label": "Desktop padding bottom",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "label": "Mobile padding top",
+      "default": 32
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "label": "Mobile padding bottom",
+      "default": 32
+    }
+    ],
+    "blocks": [
+    {
+      "name": "Add Food",
+      "type": "Add-Food",
+      "settings": [
+      {
+        "type": "image_picker",
+        "id": "food-image",
+        "label": "Food Image"
+      },
+      {
+        "type": "text",
+        "id": "image-size",
+        "label": "Image Size in PX"
+      },
+      {
+        "type": "text",
+        "id": "image-size-mobile",
+        "label": "Image Size Mobile in PX"
+      },
+      {
+        "type": "text",
+        "id": "food-title",
+        "label": "Food Title"
+      }
+      ]
+    }
+  ],
+    "presets": [
+      {
+        "name": "Gut Punch Food Impact"
+      }
+    ]
+  }
+{% endschema %}

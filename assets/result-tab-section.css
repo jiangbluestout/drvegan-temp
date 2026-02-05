@@ -1,0 +1,16 @@
+.Result_tab_section_main { padding: 0 0 40px; }
+.Result_tabs_grid { display: flex; gap: 40px; flex-wrap: wrap;justify-content: center; }
+
+.sticky-nav {
+    position: fixed !important;
+    top: 97px;
+    width: 100%;
+    z-index: 1000;
+    background-color: #FFF;
+  }
+
+.Result_tab_section_main .border-gray-200 { padding: 0 20px; }
+
+@media (max-width: 1024px){
+  .sticky-nav { top: 89px; } 
+}

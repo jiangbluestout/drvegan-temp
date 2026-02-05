@@ -1,0 +1,625 @@
+{
+  "sections": {
+    "1736510052609e14d8": {
+      "type": "apps",
+      "settings": {}
+    },
+    "template": {
+      "type": "template-product",
+      "blocks": {
+        "title_PDK4mi": {
+          "type": "title",
+          "settings": {
+            "show_dosage": true
+          }
+        },
+        "prescription_hg6CDr": {
+          "type": "prescription",
+          "settings": {}
+        },
+        "rating": {
+          "type": "rating",
+          "settings": {}
+        },
+        "benefits_ex6eBL": {
+          "type": "benefits",
+          "settings": {}
+        },
+        "description_iEbFzB": {
+          "type": "description",
+          "settings": {}
+        },
+        "highlights_wefrfn": {
+          "type": "highlights",
+          "settings": {}
+        },
+        "product_form_EQgwGz": {
+          "type": "product-form",
+          "settings": {
+            "bundles_button_text": "I'm in a bundle! Upgrade now to start saving"
+          }
+        },
+        "subscription_benefits_j4WamX": {
+          "type": "subscription-benefits",
+          "settings": {
+            "heading": "",
+            "image_1": "shopify:\/\/shop_images\/the_drv_diff-01.png",
+            "title_1": "Scientifically studied ingredients",
+            "image_2": "shopify:\/\/shop_images\/money_back.png",
+            "title_2": "Money-back guarantee",
+            "image_3": "shopify:\/\/shop_images\/shipping.png",
+            "title_3": "Free UK delivery over £20",
+            "image_4": "shopify:\/\/shop_images\/loved_by_customers.png",
+            "title_4": "Loved by over 150,000 customers"
+          }
+        },
+        "tabs_twxJmB": {
+          "type": "tabs",
+          "settings": {}
+        },
+        "modal_WbQqbT": {
+          "type": "modal",
+          "settings": {}
+        },
+        "custom_html_D4Yrke": {
+          "type": "custom-html",
+          "disabled": true,
+          "settings": {
+            "html": "<div class=\"quiz-promo-block\">\n  <div class=\"quiz-promo-inner\">\n    <h3>Not sure where to begin?<\/h3>\n    <p><i><strong>Let our Virtual Nutritionist help.<\/strong><\/i><\/p>\n    <a href=\"https:\/\/drvegan.com\/pages\/cf\" class=\"quiz-button\">Try now<\/a>\n  <\/div>\n<\/div>\n\n<style>\n  .quiz-promo-block {\n    max-width: 1080px;\n    margin: px auto;\n    padding: 0;\n  }\n\n  .quiz-promo-inner {\n    background-color: #EAF8F9;\n    border-radius: 8px;\n    padding: 16px 12px;\n    text-align: center;\n  }\n\n  .quiz-promo-inner h3 {\n    font-size: 16px;\n    margin-bottom: 4px;\n    font-weight: 600;\n    color: #008d9d;\n  }\n\n  .quiz-promo-inner p {\n    font-size: 14px;\n    color: #008d9d;\n    margin-bottom: 16px;\n  }\n\n  .quiz-button {\n    display: inline-block;\n    background-color: #008d9d;\n    color: #fff;\n    padding: 10px 20px;\n    border-radius: 3px;\n    text-decoration: none;\n    font-weight: 600;\n    font-size: 13px;\n    transition: background-color 0.3s ease;\n  }\n\n  .quiz-button:hover {\n    background-color: #006b7d;\n  }\n<\/style>"
+          }
+        }
+      },
+      "block_order": [
+        "title_PDK4mi",
+        "prescription_hg6CDr",
+        "rating",
+        "benefits_ex6eBL",
+        "description_iEbFzB",
+        "highlights_wefrfn",
+        "product_form_EQgwGz",
+        "subscription_benefits_j4WamX",
+        "tabs_twxJmB",
+        "modal_WbQqbT",
+        "custom_html_D4Yrke"
+      ],
+      "settings": {
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 16
+      }
+    },
+    "product-features": {
+      "type": "product-features",
+      "settings": {
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 16,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background_color": "#ffffff"
+      }
+    },
+    "ingredients-slider": {
+      "type": "content-slider",
+      "blocks": {
+        "slide_rHGGLJ": {
+          "type": "slide",
+          "repeater": "{{ product.metafields.product_metafields.ingredients_slider.value }}",
+          "settings": {
+            "image": "{{ block.repeater.image.value }}",
+            "title": "{{ block.repeater.title.value }}",
+            "description": "{{ block.repeater.description | metafield_tag }}",
+            "url": "{{ block.repeater.url.value }}"
+          }
+        }
+      },
+      "block_order": [
+        "slide_rHGGLJ"
+      ],
+      "settings": {
+        "custom_ID": "",
+        "title": "Effective ingredients",
+        "text_alignment": "text-center",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "background": "#ffffff"
+      }
+    },
+    "research": {
+      "type": "product-research",
+      "settings": {
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_padding_left": 32,
+        "desktop_padding_right": 32,
+        "mobile_padding_left": 32,
+        "mobile_padding_right": 32
+      }
+    },
+    "index_nutrient_amount_new_fqVw3Q": {
+      "type": "Index-nutrient-amount-new",
+      "settings": {
+        "bg-color": "#ffffff"
+      }
+    },
+    "reviews": {
+      "type": "product-reviews",
+      "settings": {
+        "title": "Read customer reviews",
+        "button": "Read all reviews",
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 16,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 16,
+        "background": "#ffffff"
+      }
+    },
+    "custom_html_pA6fbm": {
+      "type": "custom-html",
+      "settings": {
+        "custom_html": "<style>\n  .svg-wrapper {\n    display: flex;\n    justify-content: center; \n    align-items: center; \n    height: 100%; \n  }\n\n  .svg-container {\n    width: 200px; \n    height: auto; \n  }\n\n  @media (max-width: 768px) { \n    .svg-container {\n      width: 250px; \n    }\n  }\n\n  @media (min-width: 769px) { \n    .svg-container {\n      width: 300px; \n    }\n  }\n<\/style>\n\n<div class=\"svg-wrapper\">\n  <a href=\"https:\/\/uk.trustpilot.com\/review\/drvegan.com\" target=\"_blank\" rel=\"noopener noreferrer\">\n    <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0358\/4501\/3642\/files\/tp.svg?v=1734465238\" class=\"svg-container\" alt=\"Trustpilot Review\">\n  <\/a>\n<\/div>",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 16,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 16,
+        "background": "#ffffff"
+      }
+    },
+    "advantages": {
+      "type": "product-advantages",
+      "settings": {
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32
+      }
+    },
+    "custom_html_pbjmJN": {
+      "type": "custom-html",
+      "name": "Custom HTML",
+      "settings": {
+        "custom_html": "<meta charset=\"UTF-8\">\n<title>Flavour Slider Block - Light 750ml Right<\/title>\n<style>\n  \/* Container to isolate all styles *\/\n  .flavour-slider-container {\n    background-color: #448bbb;\n    font-family: sans-serif;\n    color: white;\n    text-align: center;\n    padding: 10px 20px;\n    margin: 0 auto;\n    max-width: 1280px;\n    border-radius: 8px;\n    box-sizing: border-box;\n  }\n\n  .flavour-slider-container .flavour-slider-block {\n    padding: 50px;\n  }\n\n  .flavour-slider-container .heading {\n    color: white !important;\n    font-size: 24px;\n    font-weight: bold;\n    margin-bottom: 30px;\n    user-select: none;\n  }\n\n  .flavour-slider-container .labels-top {\n    display: flex;\n    justify-content: space-between;\n    margin-bottom: 10px;\n    font-size: 14px;\n    font-weight: 500;\n    flex-direction: row;\n  }\n\n  .flavour-slider-container .labels-top div {\n    flex: 1;\n    text-align: center;\n    color: white;\n    user-select: none;\n  }\n\n  .flavour-slider-container .labels-top div:first-child {\n    text-align: left;\n    padding-left: 5px;\n  }\n\n  .flavour-slider-container .labels-top div:last-child {\n    text-align: right;\n    padding-right: 5px;\n  }\n\n  .flavour-slider-container .slider-wrapper {\n    position: relative;\n    padding: 0 14px;\n    box-sizing: border-box;\n    overflow: hidden;\n  }\n\n  .flavour-slider-container input[type=range] {\n    -webkit-appearance: none;\n    width: calc(100% + 28px);\n    height: 14px;\n    border-radius: 7px;\n    background: linear-gradient(to right, rgba(255,255,255,1), rgba(255,255,255,0.1));\n    outline: none;\n    margin: 0;\n    padding: 0;\n    box-sizing: content-box;\n    position: relative;\n    left: -14px;\n  }\n\n  .flavour-slider-container input[type=range]::-webkit-slider-thumb {\n    -webkit-appearance: none;\n    appearance: none;\n    width: 28px;\n    height: 28px;\n    border-radius: 50%;\n    background: white;\n    border: 3px solid #448bbb;\n    cursor: pointer;\n    margin-top: -7px;\n    position: relative;\n    z-index: 1;\n  }\n\n  .flavour-slider-container input[type=range]::-moz-range-thumb {\n    width: 28px;\n    height: 28px;\n    border-radius: 50%;\n    background: white;\n    border: 3px solid #ed7e23;\n    cursor: pointer;\n    position: relative;\n    z-index: 1;\n  }\n\n  .flavour-slider-container .ml-display {\n    margin-top: 25px;\n    font-size: 18px;\n    font-weight: bold;\n    color: white;\n    user-select: none;\n  }\n\n  .flavour-slider-container .description {\n    font-style: italic;\n    margin-top: 6px;\n    font-size: 14px;\n    color: white;\n    user-select: none;\n    max-width: 400px;\n    margin-left: auto;\n    margin-right: auto;\n  }\n\n  \/* Mobile adjustments *\/\n  @media (max-width: 600px) {\n    .flavour-slider-container {\n      padding: 20px 10px;\n      border-radius: 0; \/* Remove rounded corners on mobile *\/\n    }\n\n    .flavour-slider-container .flavour-slider-block {\n      padding: 30px 15px;\n    }\n\n    .flavour-slider-container .heading {\n      font-size: 18px;\n      margin-bottom: 20px;\n    }\n\n    .flavour-slider-container .labels-top {\n      font-size: 12px;\n    }\n\n    .flavour-slider-container .ml-display {\n      font-size: 16px;\n    }\n\n    .flavour-slider-container .description {\n      font-size: 13px;\n      max-width: 90%;\n    }\n\n    .flavour-slider-container input[type=range] {\n      height: 10px;\n    }\n\n    .flavour-slider-container input[type=range]::-webkit-slider-thumb {\n      width: 24px;\n      height: 24px;\n      margin-top: -7px;\n      box-shadow: none !important;\n      outline: none !important;\n    }\n\n    .flavour-slider-container input[type=range]::-moz-range-thumb {\n      width: 24px;\n      height: 24px;\n      box-shadow: none !important;\n      outline: none !important;\n    }\n  }\n<\/style>\n\n<div class=\"flavour-slider-container\">\n  <div class=\"flavour-slider-block\">\n    <div class=\"heading\">Find your flavour groove<\/div>\n\n    <div class=\"slider-wrapper\">\n      <div class=\"labels-top\">\n        <div>Strong flavour<\/div>\n        <div>Medium flavour<\/div>\n        <div>Light flavour<\/div>\n      <\/div>\n\n      <input type=\"range\" min=\"0\" max=\"2\" step=\"1\" id=\"flavourSlider\" value=\"1\">\n\n      <div class=\"ml-display\" id=\"mlOutput\">500ml<\/div>\n      <div class=\"description\" id=\"flavourDescription\">\n        For those who like it bold and packed with punch\n      <\/div>\n    <\/div>\n  <\/div>\n<\/div>\n\n<script>\n  (function(){\n    const container = document.querySelector('.flavour-slider-container');\n    const slider = container.querySelector('#flavourSlider');\n    const output = container.querySelector('#mlOutput');\n    const description = container.querySelector('#flavourDescription');\n\n    const options = [\n      { ml: '250ml', text: 'For those who like it bold and packed with punch' },\n      { ml: '500ml', text: 'The perfect balance — great taste, every time' },\n      { ml: '750ml', text: 'Refreshingly light, the best taste to keep it easy' }\n    ];\n\n    function updateOutput(val) {\n      output.textContent = options[val].ml;\n      description.textContent = options[val].text;\n    }\n\n    slider.addEventListener('input', function () {\n      updateOutput(this.value);\n    });\n\n    updateOutput(slider.value);\n  })();\n<\/script>",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 48,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 40,
+        "background": "#ffffff"
+      }
+    },
+    "incentives_3UxBFQ": {
+      "type": "incentives",
+      "blocks": {
+        "block_HPYykP": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Open_2.svg",
+            "title": "Open",
+            "content": ""
+          }
+        },
+        "block_HadHXp": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Pour_1.svg",
+            "title": "Pour",
+            "content": ""
+          }
+        },
+        "block_9d77ch": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Mix_1.svg",
+            "title": "Mix",
+            "content": ""
+          }
+        },
+        "block_An7RQG": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Drink_1.svg",
+            "title": "Sip & enjoy!",
+            "content": ""
+          }
+        }
+      },
+      "block_order": [
+        "block_HPYykP",
+        "block_HadHXp",
+        "block_9d77ch",
+        "block_An7RQG"
+      ],
+      "name": "Incentives",
+      "settings": {
+        "title": "Add water, sip and enjoy",
+        "content": "",
+        "button": "",
+        "link": "",
+        "desktop_padding_top": 40,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 0,
+        "desktop_margin_top": 16,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "incentives_wznG8D": {
+      "type": "incentives",
+      "blocks": {
+        "block_PJcdyA": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Open_2.svg",
+            "title": "Open",
+            "content": ""
+          }
+        },
+        "block_pkaKQ6": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Pour_2.svg",
+            "title": "Pour into your bottle",
+            "content": ""
+          }
+        },
+        "block_ehjiqz": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Mix_2.svg",
+            "title": "Shake",
+            "content": ""
+          }
+        },
+        "block_6wRqUN": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Drink_2.svg",
+            "title": "Enjoy!",
+            "content": ""
+          }
+        }
+      },
+      "block_order": [
+        "block_PJcdyA",
+        "block_pkaKQ6",
+        "block_ehjiqz",
+        "block_6wRqUN"
+      ],
+      "name": "Incentives",
+      "settings": {
+        "title": "On the go? No problem",
+        "content": "",
+        "button": "",
+        "link": "",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 24,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 32,
+        "desktop_margin_top": 16,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_bottom": 64,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 40,
+        "background": "#ffffff"
+      }
+    },
+    "media_logos": {
+      "type": "media-logos",
+      "blocks": {
+        "logo_iR6kaL": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/the_standard_media_logos_81d8b3e9-8cc0-40b9-8bcb-4b5ed8c694af.png",
+            "content": "\"Dr Vegan in my opinion is one of the best brands around.\""
+          }
+        },
+        "logo_kymUPx": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/stylist_media_logos.png",
+            "content": "\"DR.VEGAN are progressive and nutritionally astounding.\""
+          }
+        },
+        "logo_687ekQ": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/the_gaurdian_media_logos.png",
+            "content": "\"DR.VEGAN is pioneering sustainable wellness, providing the quality you deserve.\""
+          }
+        },
+        "logo_z9T9DF": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/mail_online_media_logos.png",
+            "content": "\"Dr Vegan puts its consumers first. And we love to see it.\""
+          }
+        }
+      },
+      "block_order": [
+        "logo_iR6kaL",
+        "logo_kymUPx",
+        "logo_687ekQ",
+        "logo_z9T9DF"
+      ],
+      "settings": {
+        "title": "",
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 40,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background_color": "#f9fafb"
+      }
+    },
+    "timeline": {
+      "type": "product-timeline",
+      "settings": {
+        "title": "What to look forward to",
+        "padding_top": 48,
+        "padding_bottom": 48
+      }
+    },
+    "incentives_bfj4UN": {
+      "type": "incentives",
+      "blocks": {
+        "block_WAdHUM": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/cancel_anytime.png",
+            "title": "Cancel at any time",
+            "content": "With no fee, all online in your account. No ties, no contracts."
+          }
+        },
+        "block_BzbVe8": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/change_delivery.png",
+            "title": "Change the delivery frequency",
+            "content": "Select a frequency that suits you, between 28-90 days."
+          }
+        },
+        "block_TYmP7C": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/pause_subscription.png",
+            "title": "Delay or pause at any time",
+            "content": "If you need to, we understand you may want a break."
+          }
+        }
+      },
+      "block_order": [
+        "block_WAdHUM",
+        "block_BzbVe8",
+        "block_TYmP7C"
+      ],
+      "settings": {
+        "title": "Subscribe and save 15%",
+        "content": "When you subscribe to any DR.VEGAN® supplement, you're in complete control.",
+        "button": "Learn more",
+        "link": "https:\/\/drvegan.com\/pages\/dr-vegan-subscriptions",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_margin_top": 16,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "product-upsells": {
+      "type": "product-upsells",
+      "settings": {
+        "title": "Frequently paired with...",
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16
+      }
+    },
+    "faq": {
+      "type": "product-faq",
+      "blocks": {
+        "faq_8iJNmj": {
+          "type": "faq",
+          "repeater": "{{ product.metafields.product_metafields.faq.value }}",
+          "settings": {
+            "question": "{{ block.repeater.question.value }}",
+            "answer": "{{ block.repeater.answer | metafield_tag }}"
+          }
+        }
+      },
+      "block_order": [
+        "faq_8iJNmj"
+      ],
+      "settings": {
+        "title": "Questions? We have answers:"
+      }
+    },
+    "call-to-action-AshwSs": {
+      "type": "product-call-to-action",
+      "disabled": true,
+      "settings": {
+        "image": "shopify:\/\/shop_images\/page_blocks_diet_profile_new_aug_24.jpg",
+        "image_mobile": "shopify:\/\/shop_images\/page_blocks_mobile_aug_24.jpg",
+        "title": "<br>NOT SURE WHAT YOUR DIET IS MISSING?",
+        "description": "Discover the nutrients your body needs and what it may be missing with our free Diet Profile.",
+        "button": "Create your free Diet Profile",
+        "link": "shopify:\/\/pages\/virtual-nutritionist",
+        "text_alignment": "left",
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 16,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "text_color": "#ffffff",
+        "button_color": "#ffffff",
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "text_color_mobile": "#ffffff",
+        "button_color_mobile": "#ffffff"
+      }
+    },
+    "call-to-action-8iJNmj": {
+      "type": "product-call-to-action",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/page_blocks_sustainability_new_aug_24.jpg",
+        "image_mobile": "shopify:\/\/shop_images\/page_blocks_mobile_sustainablity_aug_24.jpg",
+        "title": "PLANET POSITIVE",
+        "description": "<strong>\"Sustainable packaging too which is important as most places use too much plastic!\"<\/strong><p> - Jakob, DR.VEGAN® customer.<\/p><p>\n<br>It's easy to make the right choice and help protect our planet. Our customers have already helped save over 20 tonnes of plastic waste.<\/p>",
+        "button": "",
+        "link": "",
+        "text_alignment": "right",
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 16,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "text_color": "#ffffff",
+        "button_color": "#ffffff",
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "text_color_mobile": "#ffffff",
+        "button_color_mobile": "#ffffff"
+      }
+    },
+    "articles-slider": {
+      "type": "content-slider",
+      "blocks": {
+        "slide_fHnFTD": {
+          "type": "slide",
+          "repeater": "{{ product.metafields.product_metafields.articles_slider.value }}",
+          "settings": {
+            "image": "{{ block.repeater.image.value }}",
+            "title": "{{ block.repeater.title.value }}",
+            "description": "{{ block.repeater.description | metafield_tag }}",
+            "url": "{{ block.repeater.url.value }}"
+          }
+        }
+      },
+      "block_order": [
+        "slide_fHnFTD"
+      ],
+      "settings": {
+        "custom_ID": "",
+        "title": "Hear from our expert nutritionists",
+        "text_alignment": "text-center",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "background": "#ffffff"
+      }
+    },
+    "logo-clouds": {
+      "type": "logo-clouds",
+      "disabled": true,
+      "settings": {
+        "title": "As seen in..."
+      }
+    },
+    "custom_html_cRrimx": {
+      "type": "custom-html",
+      "name": "Custom HTML",
+      "settings": {
+        "custom_html": "<div class=\"comparison-container\">\n  <style>\n    .comparison-container {\n      overflow-x: auto;\n      padding: 20px;\n      font-family: 'Inter', sans-serif;\n      margin-top: 0;\n      padding-top: 0;\n    }\n\n    .comparison-grid {\n      display: grid;\n      grid-template-columns: 180px 200px repeat(3, 1fr);\n      max-width: 1000px;\n      margin: 0 auto;\n      direction: ltr;\n      overflow: visible;\n    }\n\n    .cell {\n      padding: 8px 12px;\n      text-align: center;\n      font-size: 13px;\n      background: white;\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      flex-direction: column;\n      border-bottom: 1px solid #e0e0e0;\n    }\n\n    .label {\n      text-align: left;\n      font-weight: bold;\n      background: white;\n      color: #000;\n      align-items: flex-start;\n      padding-top: 8px;\n      padding-bottom: 8px;\n    }\n\n    .product {\n      background-color: #003366;\n      font-weight: 600;\n      border-bottom: 1px solid white;\n      position: relative;\n      z-index: 1;\n    }\n\n    .white-text {\n      color: white !important;\n    }\n\n    \/* Apply same size to all header images *\/\n    .comparison-grid .top-rounded img {\n      max-height: 80px;\n      margin-bottom: 6px;\n    }\n\n    .product-name {\n      font-size: 14px;\n      font-weight: 600;\n      color: white;\n    }\n\n    .comparison-grid .top-rounded:not(.product) .product-name {\n      color: #000;\n      font-weight: bold;\n    }\n\n    .top-rounded {\n      border-top-left-radius: 16px;\n      border-top-right-radius: 16px;\n      overflow: visible;\n    }\n\n    .bottom-rounded {\n      border-radius: 0 0 16px 16px;\n      border-bottom: none;\n    }\n\n    .comparison-grid .cell:nth-last-child(-n+5) {\n      border-bottom: none;\n    }\n\n    @media (max-width: 768px) {\n      .comparison-grid {\n        grid-template-columns: 120px 120px 120px 120px 120px;\n      }\n\n      .cell {\n        font-size: 12.5px;\n        padding: 8px 10px;\n      }\n    }\n  <\/style>\n\n  <div class=\"comparison-grid\">\n    <!-- Headings -->\n    <div class=\"cell label top-rounded\"> <\/div>\n    <div class=\"cell product top-rounded\">\n      <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0358\/4501\/3642\/files\/dual_flavour.png?v=1751465901\" alt=\"Your Product\">\n      <div class=\"product-name\">Hydrate+<\/div>\n    <\/div>\n    <div class=\"cell top-rounded\">\n      <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0358\/4501\/3642\/files\/comparison_image_bottle.png?v=1752151967\" alt=\"Bottle\">\n      <div class=\"product-name\">Bottle<\/div>\n    <\/div>\n    <div class=\"cell top-rounded\">\n      <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0358\/4501\/3642\/files\/comparison_image_sachet.png?v=1752151966\" alt=\"Sachet\">\n      <div class=\"product-name\">Sachet<\/div>\n    <\/div>\n    <div class=\"cell top-rounded\">\n      <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0358\/4501\/3642\/files\/comparison_image_Effervescent.png?v=1752151965\" alt=\"Effervescent\">\n      <div class=\"product-name\">Effervescent<\/div>\n    <\/div>\n\n    <!-- Row: Price -->\n    <div class=\"cell label\">Price per serving<\/div>\n    <div class=\"cell product white-text\">£1.16<\/div>\n    <div class=\"cell\">£1.00<\/div>\n    <div class=\"cell\">£1.40<\/div>\n    <div class=\"cell\">£0.40<\/div>\n\n    <!-- Row: Sodium -->\n    <div class=\"cell label\">Sodium<\/div>\n    <div class=\"cell product white-text\">600mg<\/div>\n    <div class=\"cell\">630mg<\/div>\n    <div class=\"cell\">200mg<\/div>\n    <div class=\"cell\">250mg<\/div>\n\n    <!-- Row: Potassium -->\n    <div class=\"cell label\">Potassium<\/div>\n    <div class=\"cell product white-text\">250mg<\/div>\n    <div class=\"cell\">x<\/div>\n    <div class=\"cell\">200mg<\/div>\n    <div class=\"cell\">70mg<\/div>\n\n    <!-- Row: Calcium -->\n    <div class=\"cell label\">Calcium<\/div>\n    <div class=\"cell product white-text\">250mg<\/div>\n    <div class=\"cell\">x<\/div>\n    <div class=\"cell\">x<\/div>\n    <div class=\"cell\">9mg<\/div>\n\n    <!-- Row: Magnesium -->\n    <div class=\"cell label\">Magnesium<\/div>\n    <div class=\"cell product white-text\">150mg<\/div>\n    <div class=\"cell\">x<\/div>\n    <div class=\"cell\">25mg<\/div>\n    <div class=\"cell\">56mg<\/div>\n\n    <!-- Row: Chloride -->\n    <div class=\"cell label\">Chloride<\/div>\n    <div class=\"cell product white-text\">221mg<\/div>\n    <div class=\"cell\">x<\/div>\n    <div class=\"cell\">300mg<\/div>\n    <div class=\"cell\">x<\/div>\n\n    <!-- Row: Vitamin C -->\n    <div class=\"cell label\">Vitamin C<\/div>\n    <div class=\"cell product white-text\">300mg<\/div>\n    <div class=\"cell\">x<\/div>\n    <div class=\"cell\">100mg<\/div>\n    <div class=\"cell\">28mg<\/div>\n\n    <!-- Row: L-Taurine -->\n    <div class=\"cell label\">L-Taurine<\/div>\n    <div class=\"cell product white-text\">300mg<\/div>\n    <div class=\"cell\">x<\/div>\n    <div class=\"cell\">x<\/div>\n    <div class=\"cell\">x<\/div>\n\n    <!-- Row: Vitamin B12 -->\n    <div class=\"cell label\">Vitamin B12<\/div>\n    <div class=\"cell product white-text\">300mcg<\/div>\n    <div class=\"cell\">0.43mcg<\/div>\n    <div class=\"cell\">100mcg<\/div>\n    <div class=\"cell\">x<\/div>\n\n    <!-- Row: Sugar, Stevia, or Artificial Sweetener -->\n    <div class=\"cell label\">Sugar, Stevia, or<br>Artificial Sweetener<\/div>\n    <div class=\"cell product white-text\">x<\/div>\n    <div class=\"cell\">Yes<\/div>\n    <div class=\"cell\">Yes<\/div>\n    <div class=\"cell\">Yes<\/div>\n\n    <!-- Row: Synthetic additives -->\n    <div class=\"cell label\">Synthetic additives<\/div>\n    <div class=\"cell product white-text\">x<\/div>\n    <div class=\"cell\">Yes<\/div>\n    <div class=\"cell\">Yes<\/div>\n    <div class=\"cell\">Yes<\/div>\n\n    <!-- Row: Binding additives -->\n    <div class=\"cell label bottom-rounded\">Binding additives<\/div>\n    <div class=\"cell product white-text bottom-rounded\">x<\/div>\n    <div class=\"cell bottom-rounded\">No<\/div>\n    <div class=\"cell bottom-rounded\">No<\/div>\n    <div class=\"cell bottom-rounded\">Yes<\/div>\n  <\/div>\n<\/div>",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 16,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 16,
+        "background": "#ffffff"
+      }
+    }
+  },
+  "order": [
+    "1736510052609e14d8",
+    "template",
+    "product-features",
+    "ingredients-slider",
+    "research",
+    "index_nutrient_amount_new_fqVw3Q",
+    "reviews",
+    "custom_html_pA6fbm",
+    "advantages",
+    "custom_html_pbjmJN",
+    "incentives_3UxBFQ",
+    "incentives_wznG8D",
+    "media_logos",
+    "timeline",
+    "incentives_bfj4UN",
+    "product-upsells",
+    "faq",
+    "call-to-action-AshwSs",
+    "call-to-action-8iJNmj",
+    "articles-slider",
+    "logo-clouds",
+    "custom_html_cRrimx"
+  ]
+}

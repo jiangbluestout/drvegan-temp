@@ -1,0 +1,516 @@
+{
+  "sections": {
+    "image_full_width": {
+      "type": "image-full-width",
+      "disabled": true,
+      "settings": {
+        "image": "shopify:\/\/shop_images\/collections_subs_bf5f414c-0d4f-41b0-bf78-8f162723b13b.jpg",
+        "mobile_image": "shopify:\/\/shop_images\/Subs_mobile.jpg",
+        "title": "Get a free pill tin",
+        "description": "<p>On your first subscription order.<\/p>",
+        "button": "Shop now",
+        "link": "shopify:\/\/collections\/all",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "text": "#ffffff",
+        "button_text": "#008d9d",
+        "background": "",
+        "button_background": "#ffffff"
+      }
+    },
+    "image_with_text_ByJKBa": {
+      "type": "image-with-text",
+      "disabled": true,
+      "name": "Image with text",
+      "settings": {
+        "order": "image-first",
+        "image": "shopify:\/\/shop_images\/subs.png",
+        "title": "When you subscribe to any DR.VEGAN® supplement, you're in complete control.",
+        "description": "<h3><strong>Never have to think about reordering again.<\/strong><\/h3><p>\"Subscription service is really impressive with good communication and deliveries always being on time, with a little extra time usually so you never run out.\" - David<\/p>",
+        "button": "",
+        "link": "",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "text": "",
+        "background": "",
+        "accent": ""
+      }
+    },
+    "custom_html_9eJMNb": {
+      "type": "custom-html",
+      "disabled": true,
+      "name": "Custom HTML",
+      "settings": {
+        "custom_html": "<div class=\"wave-strip-container\">\n  <div class=\"wave-strip\">\n    <div class=\"wave-img\" style=\"--offset: 0;\"><img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0358\/4501\/3642\/files\/EIA_2.png?v=1712665927\" alt=\"Image 1\"><\/div>\n    <div class=\"wave-img\" style=\"--offset: 20px;\"><img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0358\/4501\/3642\/files\/Peri_6046ae53-7f0d-41d0-97b6-ae858ac9e7b9.jpg?v=1752846490\" alt=\"Image 2\"><\/div>\n    <div class=\"wave-img\" style=\"--offset: 0;\"><img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0358\/4501\/3642\/files\/Omega.jpg?v=1752846490\" alt=\"Image 3\"><\/div>\n    <div class=\"wave-img\" style=\"--offset: 20px;\"><img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0358\/4501\/3642\/files\/Gut_works_b0677849-3953-4fa1-9c35-168085a581f9.jpg?v=1752846490\" alt=\"Image 4\"><\/div>\n    <div class=\"wave-img\" style=\"--offset: 0;\"><img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0358\/4501\/3642\/files\/hair_saviour.jpg?v=1752846489\" alt=\"Image 5\"><\/div>\n  <\/div>\n<\/div>\n\n<style>\n  .wave-strip-container {\n    max-width: 900px;\n    margin: 0 auto;\n    padding: 1rem;\n  }\n\n  .wave-strip {\n    display: flex;\n    flex-wrap: wrap;\n    justify-content: center;\n    gap: 15px;\n  }\n\n  .wave-img {\n    transform: translateY(var(--offset));\n    transition: transform 0.3s ease;\n  }\n\n  .wave-img img {\n    width: 150px;\n    height: 150px;\n    object-fit: cover;\n    display: block;\n    border-radius: 12px;\n  }\n\n  @media (max-width: 640px) {\n    .wave-strip {\n      gap: 12px 8px; \/* smaller vertical + horizontal gap *\/\n    }\n\n    .wave-img {\n      transform: translateY(var(--offset)); \/* KEEP wave effect *\/\n    }\n\n    .wave-strip > .wave-img:nth-child(-n+3) {\n      flex: 1 1 30%;\n      max-width: 30%;\n    }\n\n    .wave-strip > .wave-img:nth-child(n+4) {\n      flex: 1 1 40%;\n      max-width: 40%;\n    }\n\n    .wave-img img {\n      width: 110px;\n      height: 110px;\n    }\n  }\n<\/style>",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "rich_text_qBJMtp": {
+      "type": "rich-text",
+      "settings": {
+        "title": "When you subscribe to any DR.VEGAN® supplement, you're in complete control.",
+        "content": "<h3><strong>Never have to think about reordering again.<\/strong><\/h3><p>\"Subscription service is really impressive with good communication and deliveries always being on time, with a little extra time usually so you never run out.\" - David<\/p>",
+        "desktop_padding_top": 24,
+        "desktop_padding_bottom": 24,
+        "mobile_padding_top": 24,
+        "mobile_padding_bottom": 32,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "rich_text_n9a7FX": {
+      "type": "rich-text",
+      "settings": {
+        "title": "How it works",
+        "content": "",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "custom_html_NEWbgh": {
+      "type": "custom-html",
+      "name": "Custom HTML",
+      "settings": {
+        "custom_html": "<meta charset=\"UTF-8\">\n  <title>3 Steps<\/title>\n  <style>\n    .steps-section {\n      padding: 4rem 1rem;\n      background-color: #fff;\n    }\n\n    .container {\n      max-width: 1200px;\n      margin: 0 auto;\n      padding: 0 1rem;\n    }\n\n    .steps-wrapper {\n      display: grid;\n      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));\n      gap: 2rem;\n    }\n\n    .step-card {\n      background: #fdfdfd;\n      border-radius: 16px;\n      padding: 2rem;\n      text-align: center;\n      box-shadow: 0 10px 25px rgba(0,0,0,0.07);\n      transition: transform 0.3s ease;\n    }\n\n    .step-card:hover {\n      transform: translateY(-5px);\n    }\n\n    .step-icon {\n      font-size: 2.5rem;\n      margin-bottom: 1rem;\n    }\n\n    .step-number {\n      font-size: 0.9rem;\n      font-weight: 600;\n      color: #888;\n      text-transform: uppercase;\n      letter-spacing: 1px;\n    }\n\n    .step-title {\n      font-size: 1.25rem;\n      font-weight: 700;\n      margin: 0.5rem 0;\n      color: #222;\n    }\n\n    .step-text {\n      font-size: 1rem;\n      color: #555;\n    }\n  <\/style>\n\n\n\n  <section class=\"steps-section\">\n    <div class=\"container\">\n      <div class=\"steps-wrapper\">\n\n        <div class=\"step-card\">\n          <div class=\"step-number\">Step 1<\/div>\n          <div class=\"step-title\">Getting started<\/div>\n          <p class=\"step-text\">Add your favourite supplements as a subscription – choose the plan that works for you. 1 pouch each month, 2 pouches every two months, or 3 pouches every three months.<\/p>\n        <\/div>\n\n        <div class=\"step-card\">\n          <div class=\"step-number\">Step 2<\/div>\n          <div class=\"step-title\">Save<\/div>\n          <p class=\"step-text\">Save up to 20% on every order AND get a free pill tin if it's your first supplement subscription. Plus, enjoy options for free deilvery.<\/p>\n        <\/div>\n\n        <div class=\"step-card\">\n          <div class=\"step-number\">Step 3<\/div>\n          <div class=\"step-title\">On repeat<\/div>\n          <p class=\"step-text\">Get your supplements delivered on time, however that looks for you. <br><br>A flexible subscription at your fingertips.<\/p>\n        <\/div>\n\n      <\/div>\n    <\/div>\n  <\/section>",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 16,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 16,
+        "background": "#ffffff"
+      }
+    },
+    "stats_4TpEmc": {
+      "type": "stats",
+      "blocks": {
+        "block_kV94KF": {
+          "type": "block",
+          "settings": {
+            "stat": "1",
+            "description": "Add your favourite supplements as a subscription – choose the plan that works for you. 1 pouch each month, 2 pouches every two months, or 3 pouches every three months."
+          }
+        },
+        "block_ata6DX": {
+          "type": "block",
+          "settings": {
+            "stat": "2",
+            "description": "Save up to 20% on every order AND get a free pill tin if it's your first subscription."
+          }
+        },
+        "block_kzd6ht": {
+          "type": "block",
+          "settings": {
+            "stat": "3",
+            "description": "Get your supplements delivered on time, when it suits you."
+          }
+        }
+      },
+      "block_order": [
+        "block_kV94KF",
+        "block_ata6DX",
+        "block_kzd6ht"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "content": "",
+        "button": "",
+        "link": "",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#f9fafc"
+      }
+    },
+    "incentives_Uw7bdJ": {
+      "type": "incentives",
+      "blocks": {
+        "block_mcitXF": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/cancel_anytime.png",
+            "title": "Cancel at any time",
+            "content": "With no fee, all online in your account. No ties, no contracts."
+          }
+        },
+        "block_hp6xka": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/change_delivery.png",
+            "title": "Change the delivery frequency",
+            "content": "Select a frequency that suits you, between 28-90 days."
+          }
+        },
+        "block_cMGMLc": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/pause_subscription.png",
+            "title": "Delay or pause at any time",
+            "content": "If you need to, we understand you may want a break."
+          }
+        }
+      },
+      "block_order": [
+        "block_mcitXF",
+        "block_hp6xka",
+        "block_cMGMLc"
+      ],
+      "settings": {
+        "title": "Benefits of subscribing",
+        "content": "",
+        "button": "",
+        "link": "",
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_margin_top": 16,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "custom_liquid_LpkU3e": {
+      "type": "custom-liquid",
+      "name": "Custom Liquid",
+      "settings": {
+        "custom_liquid": "<div class=\"custom-review-bubbles\">\n  <style>\n    .custom-review-bubbles {\n      padding: 5rem 1.5rem;\n      background: #fff;\n      font-family: inherit;\n      position: relative;\n      z-index: 1;\n    }\n\n    .review-bubble-container {\n      max-width: 1200px;\n      margin: 0 auto;\n      display: flex;\n      gap: 2rem;\n      justify-content: center;\n      align-items: center;\n      flex-wrap: nowrap;\n    }\n\n    .speech-bubble.small {\n      background: #fafafa;\n      border-radius: 1.5rem;\n      padding: 2rem;\n      max-width: 280px;\n      font-style: regular;\n      font-size: 1rem;\n      line-height: 1.2; \/* reduced line spacing *\/\n      position: relative;\n      box-sizing: border-box;\n      flex-shrink: 0;\n    }\n\n    .speech-bubble.big {\n      background: #fafafa;\n      border-radius: 1.5rem;\n      padding: 3.5rem 2rem 3.5rem;\n      max-width: 400px;\n      font-style: regular;\n      font-size: 1.2rem;\n      line-height: 1.2; \/* reduced line spacing *\/\n      position: relative;\n      box-sizing: border-box;\n      flex-shrink: 0;\n      margin-left: auto;\n      margin-right: auto;\n\n      display: flex;\n      flex-direction: column;\n      justify-content: center;\n      min-height: 280px;\n    }\n\n    \/* Bubble tails - flush *\/\n    .speech-bubble::after {\n      content: \"\";\n      position: absolute;\n      bottom: 0;\n      left: 2.5rem;\n      width: 0;\n      height: 0;\n      border-style: solid;\n      border-width: 14px 14px 0 0;\n      border-color: #f5f5f5 transparent transparent transparent;\n      transform: translateY(100%);\n    }\n\n    .speech-bubble.small::after {\n      left: 1.5rem;\n    }\n\n    strong {\n      font-weight: 600;\n    }\n\n    .reviewer {\n      font-style: normal;\n      font-size: 0.875rem;\n      color: #555;\n      margin-top: 0;\n    }\n\n    \/* Emojis upright *\/\n    .speech-bubble .emoji {\n      position: absolute;\n      font-size: 2rem;\n      pointer-events: none;\n      user-select: none;\n      opacity: 0.9;\n      z-index: 10;\n      animation: floaty 4s ease-in-out infinite;\n      font-style: normal;\n    }\n\n    \/* Big bubble emojis *\/\n    .speech-bubble.big .emoji:nth-child(1) {\n      top: -26px;\n      left: -26px;\n      animation-delay: 0s;\n    }\n    .speech-bubble.big .emoji:nth-child(2) {\n      bottom: 18px;\n      right: -28px;\n      font-size: 2.5rem;\n      animation-delay: 1.5s;\n    }\n    .speech-bubble.big .emoji:nth-child(3) {\n      top: 28px;\n      right: 30%;\n      font-size: 1.8rem;\n      animation-delay: 3s;\n    }\n\n    \/* Smaller bubble emojis *\/\n    .speech-bubble.small .emoji:nth-child(1) {\n      top: -14px;\n      left: -14px;\n      animation-delay: 0.8s;\n    }\n    .speech-bubble.small .emoji:nth-child(2) {\n      bottom: 10px;\n      right: -14px;\n      font-size: 1.6rem;\n      animation-delay: 2.2s;\n    }\n\n    @keyframes floaty {\n      0%, 100% {\n        transform: translateY(0);\n      }\n      50% {\n        transform: translateY(-8px);\n      }\n    }\n\n    \/* Responsive stack on mobile *\/\n    @media (max-width: 767px) {\n      .review-bubble-container {\n        flex-direction: column;\n        align-items: center;\n        flex-wrap: wrap;\n      }\n\n      .speech-bubble.big,\n      .speech-bubble.small {\n        max-width: 90vw;\n        margin-left: 0 !important;\n        margin-right: 0 !important;\n      }\n    }\n  <\/style>\n\n  <div class=\"review-bubble-container\">\n    <div class=\"speech-bubble small\">\n      <span class=\"emoji\">💖<\/span>\n      <span class=\"emoji\">❤️<\/span>\n      <strong>\"Excellent products and I never run out with my monthly subscription.\"<\/strong>  \n      <div class=\"reviewer\">- Ali<\/div>\n    <\/div>\n\n    <div class=\"speech-bubble big\">\n      <span class=\"emoji\">🌟<\/span>\n      <span class=\"emoji\">✨<\/span>\n      <strong>\"Super easy to manage subscription, good price and flawless deliveries.\"<\/strong> \n      <div class=\"reviewer\">- Elodie<\/div>\n    <\/div>\n\n    <div class=\"speech-bubble small\">\n      <span class=\"emoji\">⭐️<\/span>\n      <span class=\"emoji\">💫<\/span>\n      <strong>\"I was a bit nervous about joining the monthly subscription but rest assured, it is very clear and easy to cancel at any time.\"<\/strong> \n      <div class=\"reviewer\">- Maria<\/div>\n    <\/div>\n  <\/div>\n<\/div>",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "image_with_text_6pYJkR": {
+      "type": "image-with-text",
+      "disabled": true,
+      "settings": {
+        "order": "image-first",
+        "image": "shopify:\/\/shop_images\/claudia_meno.jpg",
+        "title": "Save 15% on every order",
+        "description": "<p>We want to deliver our naturally sourced and plant-based supplements to you as efficiently as possible. When you subscribe it helps our team plan and saves costs, which we pass on to you, so we give you <strong>15% off every order<\/strong> when you subscribe.<\/p>",
+        "button": "Shop now",
+        "link": "shopify:\/\/collections\/all",
+        "desktop_padding_top": 32,
+        "desktop_padding_bottom": 32,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "text": "",
+        "background": "",
+        "accent": "#008d9d"
+      }
+    },
+    "image_with_text_YAHkEc": {
+      "type": "image-with-text",
+      "disabled": true,
+      "settings": {
+        "order": "text-first",
+        "image": "shopify:\/\/shop_images\/EIA_2.png",
+        "title": "What our customers say...",
+        "description": "<p><strong>\"Super easy to manage subscription, good price and flawless deliveries.\"<\/strong><br\/>- Elodie<\/p><p><strong>\"Excellent products and I never run out with my monthly subscription.\"<\/strong><br\/> - Ali<\/p><p><strong>\"I was a bit nervous about joining the monthly subscription but rest assured, it is very clear and easy to cancel at any time.\"<\/strong><br\/>- Maria<\/p>",
+        "button": "Shop now",
+        "link": "shopify:\/\/collections\/all",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "text": "",
+        "background": "",
+        "accent": "#008d9d"
+      }
+    },
+    "featured_collections_A4cmkh": {
+      "type": "featured-collections",
+      "settings": {
+        "collection_list": [
+          "most-subscribed-products"
+        ],
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 16,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 16,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0
+      }
+    },
+    "custom_liquid_TQ8BHR": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "name": "Custom Liquid",
+      "settings": {
+        "custom_liquid": "<style>\n  .reviewsio-carousel-container {\n    max-width: 1300px; \/* desktop width *\/\n    margin: 0 auto;    \/* center it *\/\n    padding: 0 15px;   \/* side padding for mobile *\/\n  }\n\n  @media (max-width: 768px) {\n    .reviewsio-carousel-container {\n      max-width: 100%;  \/* full width on mobile *\/\n      padding: 0 10px;  \/* tighter padding on small screens *\/\n    }\n  }\n<\/style>\n\n<div class=\"reviewsio-carousel-container\">\n  <div id=\"reviewsio-carousel-widget\"><\/div>\n<\/div>\n\n<script src=\"https:\/\/widget.reviews.io\/carousel-inline-iframeless\/dist.js?_t=2025090309\"><\/script>\n<link rel=\"stylesheet\" href=\"https:\/\/assets.reviews.io\/css\/widgets\/carousel-widget.css?_t=2025090309\">\n<link rel=\"stylesheet\" href=\"https:\/\/assets.reviews.io\/iconfont\/reviewsio-icons\/style.css?_t=2025090309\">\n\n<script>\nnew carouselInlineWidget('reviewsio-carousel-widget',{\n  store: 'www.drvegan.com',\n  lang: 'en',\n  carousel_type: 'default',\n  styles_carousel: 'CarouselWidget--sideHeader',\n  \/* your existing options and styles here *\/\n});\n<\/script>",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "custom_html_C8eRfx": {
+      "type": "custom-html",
+      "name": "Custom HTML",
+      "settings": {
+        "custom_html": "<style>\n  .reviewsio-carousel-container {\n    max-width: 1300px; \/* desktop width *\/\n    margin: 0 auto;    \/* center it *\/\n    padding: 0 15px;   \/* side padding for mobile *\/\n  }\n\n  @media (max-width: 768px) {\n    .reviewsio-carousel-container {\n      max-width: 100%;  \/* full width on mobile *\/\n      padding: 0 10px;  \/* tighter padding on small screens *\/\n    }\n  }\n<\/style>\n\n<div class=\"reviewsio-carousel-container\">\n  <div id=\"reviewsio-carousel-widget\"><\/div>\n<\/div>\n\n<script src=\"https:\/\/widget.reviews.io\/carousel-inline-iframeless\/dist.js?_t=2025090309\"><\/script>\n<link rel=\"stylesheet\" href=\"https:\/\/assets.reviews.io\/css\/widgets\/carousel-widget.css?_t=2025090309\">\n<link rel=\"stylesheet\" href=\"https:\/\/assets.reviews.io\/iconfont\/reviewsio-icons\/style.css?_t=2025090309\">\n\n<script>\nnew carouselInlineWidget('reviewsio-carousel-widget',{\n  store: 'www.drvegan.com',\n  lang: 'en',\n  carousel_type: 'default',\n  styles_carousel: 'CarouselWidget--sideHeader',\n  \/* your existing options and styles here *\/\n});\n<\/script>",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 16,
+        "desktop_margin_bottom": 16,
+        "mobile_margin_top": 16,
+        "mobile_margin_bottom": 16,
+        "background": "#ffffff"
+      }
+    },
+    "faq_gLprAm": {
+      "type": "faq",
+      "blocks": {
+        "question_3iCtyW": {
+          "type": "question",
+          "settings": {
+            "title": "When will I notice a difference?",
+            "answer": "<p>Consistency is key.<\/p><p>All our bodies and diets are unique and the time it takes for you to feel the full benefits of our supplements can vary according to many factors including gender, weight, age, diet, hormones, exercise, stress, existing health conditions, existing nutrient deficiencies, and many other factors.<\/p><p>If you're not sure, you can contact our team of expert nutritionists: <a href=\"mailto:team@drvegan.com\">team@drvegan.com<\/a><\/p>"
+          }
+        },
+        "question_WKPhdG": {
+          "type": "question",
+          "settings": {
+            "title": "How do I see all of my subscriptions?",
+            "answer": "<p>To see all your subscriptions, log in to your account &gt; click 'manage subscriptions' and you will be able to see everything you are currently subscribed to.  <\/p>"
+          }
+        },
+        "question_hADfjR": {
+          "type": "question",
+          "settings": {
+            "title": "Can I swap the product(s) I’m subscribed to?",
+            "answer": "<p>Yes. Log into your account &gt; head to your subscription portal &gt; click ‘Manage this subscription’ next to the product you wish to swap and select the product you’d like to replace it.<\/p>"
+          }
+        },
+        "question_eAF6nM": {
+          "type": "question",
+          "settings": {
+            "title": "How do I swap, delay, reschedule or pause my order?",
+            "answer": "<p>After your first order on Subscribe & Save, you'll receive an email inviting you to create an account. This enables you to change the frequency of your delivery from the default 30 days to any frequency you wish, between every 28 - 90 days.<\/p><p>Simply click on the link in your email, create a password using the email you ordered with, and you're in complete control.<\/p><p>Once you create your account, you can edit, swap, delay, reschedule, pause and cancel your subscriptions at any time.  You can also edit your address details, view all your upcoming and past orders and reactivate any cancelled or paused subscriptions.  It's your account, you're in control. <\/p>"
+          }
+        },
+        "question_Bdrjad": {
+          "type": "question",
+          "settings": {
+            "title": "I need my subscription sooner than I thought. Is this possible?",
+            "answer": "<p>Yes, log into your account &gt; head to your subscription portal &gt; select ‘Send now’ and we will process your order right away.<\/p>"
+          }
+        },
+        "question_AzPzV8": {
+          "type": "question",
+          "settings": {
+            "title": "Can I change the frequency of my subscription?",
+            "answer": "<p>Yes, log into your account &gt; head to your subscription portal &gt; click the button that says ‘Manage subscriptions’ and on each product you wish you amend select ‘Manage this subscription’. <\/p><p>You can then increase or decrease the frequency of your subscription as well as amend your quantities. Make sure to save changes when done.<\/p>"
+          }
+        },
+        "question_WgcDe6": {
+          "type": "question",
+          "settings": {
+            "title": "I don’t need my subscription this month. Can I skip an order?",
+            "answer": "<p>You can. Log into your account &gt; head to your subscription portal &gt; click ‘Skip’ to move your next charge. At this point you can also choose to gift your order to a loved one.<\/p>"
+          }
+        },
+        "question_JhnJzM": {
+          "type": "question",
+          "settings": {
+            "title": "Do I need to give notice to reschedule an order?",
+            "answer": "<p>Before each order, you'll receive an email at least 3 days before it is due to be packed and dispatched. If you wish to reschedule your order, pause or cancel your subscription, just go into your account and update your order. <strong>If you are changing the delivery date or cancelling your subscription, you need to update your subscription at least 24 hours before the dispatch date. <\/strong><\/p><p>Once your recurring order has been dispatched and you receive an email confirming it has been shipped, it will be too late to change the order. If you forget to amend your order and need to return it, that's no problem, you can just return it to us at the address below with a completed returns form which you can download and print <a href=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0358\/4501\/3642\/files\/DV_returns_label.pdf?v=1590347871\" target=\"_blank\" title=\"Returns form\">here<\/a>: <\/p><p>DR.VEGAN Ltd<br\/>Green Snow<br\/>Unit 15-17<br\/>Mortimers Industrial Estate<br\/>Romsey Road<br\/>Ower, Romsey<br\/>SO51 6AF<\/p><p>We'll refund you as soon as we receive your returned items. <\/p>"
+          }
+        },
+        "question_TcyJDJ": {
+          "type": "question",
+          "settings": {
+            "title": "How can I add a product to my subscription?",
+            "answer": "<p>Log into your account &gt; head to your subscription portal &gt; navigate to the ‘You may also like’ block at the bottom of the page and browse the products. <\/p><p>Click ‘Add’ on the product you wish to add to your subscription and choose whether you’d like to try it as a one time add on or if you’d like to add it to your repeat subscription.<\/p>"
+          }
+        },
+        "question_UWbwkF": {
+          "type": "question",
+          "settings": {
+            "title": "Can I change my address?",
+            "answer": "<p>If you have a house move coming up, be sure to amend your delivery address in your subscription account as well as your DR.VEGAN customer account to ensure you don't miss an order. You can access your subscription account <a href=\"https:\/\/drvegan.com\/account\/login\">here<\/a>.<\/p>"
+          }
+        },
+        "question_bqHTyy": {
+          "type": "question",
+          "settings": {
+            "title": "Can I cancel my subscription?",
+            "answer": "<p>You can cancel your subscription at any time. It's important to cancel your subscription <em>at least<\/em> 24 hours before delivery is due. If you cancel your subscription within 24 hours of the date your order is due to be dispatched, it will still be delivered. To receive a refund and return your item, just email us at <strong>team@drvegan.com<\/strong> and we will refund you for your item and provide details of how to return it. <\/p>"
+          }
+        },
+        "question_qJMnCm": {
+          "type": "question",
+          "settings": {
+            "title": "How do I see my past cancelled \/ paused subscriptions?",
+            "answer": "<p>To see all your past subscriptions, log in to your account &gt; click 'manage subscriptions' &gt; click 'inactive' subscriptions.<\/p>"
+          }
+        },
+        "question_VyrDAb": {
+          "type": "question",
+          "settings": {
+            "title": "Can I reactivate my account?",
+            "answer": "<p>If you paused or cancelled your subscription, you can reactivate it by logging into your account &gt; head to your subscription portal &gt; click manage subscription &gt; toggle from 'inactive' to 'reactivate'.<\/p>"
+          }
+        },
+        "question_PnG9Rf": {
+          "type": "question",
+          "settings": {
+            "title": "Can I update my payment method?",
+            "answer": "<p>Yes, log into your account &gt; head to your subscription portal &gt; click the button that says address and payment details &gt; select 'manage payment methods' &gt; press the edit button &gt; hit save.<\/p><p>If you paid via ShopPay or PayPal when setting up your subscription: when you go to edit your payment methods &gt; you will be prompted to send an edit link to your email where you will be able to make your changes.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_3iCtyW",
+        "question_WKPhdG",
+        "question_hADfjR",
+        "question_eAF6nM",
+        "question_Bdrjad",
+        "question_AzPzV8",
+        "question_WgcDe6",
+        "question_JhnJzM",
+        "question_TcyJDJ",
+        "question_UWbwkF",
+        "question_bqHTyy",
+        "question_qJMnCm",
+        "question_VyrDAb",
+        "question_PnG9Rf"
+      ],
+      "settings": {
+        "title": "Managing your subscription"
+      }
+    },
+    "rich_text_khjLnt": {
+      "type": "rich-text",
+      "settings": {
+        "title": "Support",
+        "content": "<p>Our service is rated 'Excellent' by our customers and we're passionate about keeping it that way. If you have a question at any time, about any of your supplements or subscriptions, or would like to ask our nutritionists a question, just email us at <a href=\"mailto:team@drvegan.com\"><strong>team@drvegan.com<\/strong><\/a> and we'll be on hand to support. <\/p>",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    }
+  },
+  "order": [
+    "image_full_width",
+    "image_with_text_ByJKBa",
+    "custom_html_9eJMNb",
+    "rich_text_qBJMtp",
+    "rich_text_n9a7FX",
+    "custom_html_NEWbgh",
+    "stats_4TpEmc",
+    "incentives_Uw7bdJ",
+    "custom_liquid_LpkU3e",
+    "image_with_text_6pYJkR",
+    "image_with_text_YAHkEc",
+    "featured_collections_A4cmkh",
+    "custom_liquid_TQ8BHR",
+    "custom_html_C8eRfx",
+    "faq_gLprAm",
+    "rich_text_khjLnt"
+  ]
+}

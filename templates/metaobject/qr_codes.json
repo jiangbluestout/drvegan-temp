@@ -1,0 +1,18 @@
+{
+  "sections": {
+    "custom_liquid_bJcWeG": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "Hello",
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "background": "#ffffff"
+      }
+    }
+  },
+  "order": [
+    "custom_liquid_bJcWeG"
+  ]
+}

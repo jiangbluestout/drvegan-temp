@@ -1,0 +1,187 @@
+{
+  "current": {
+    "checkout_logo_image": "shopify:\/\/shop_images\/drvegan_logo.png",
+    "checkout_accent_color": "#00909d",
+    "checkout_button_color": "#00909d",
+    "checkout_error_color": "#ff6d6d",
+    "sections": {
+      "recharge-faqs": {
+        "type": "recharge-faqs",
+        "blocks": {
+          "faq_rjzQ9i": {
+            "type": "FAQ",
+            "settings": {
+              "question": "Can I swap the product(s) I’m subscribed to?",
+              "answer": "Click ‘Manage this subscription’ next to the product you wish to swap and select the product you’d like to replace it."
+            }
+          },
+          "faq_VdwUQ4": {
+            "type": "FAQ",
+            "settings": {
+              "question": "How can I add a product to my subscription?",
+              "answer": "Navigate to the ‘You may also like’ block at the bottom of the page and browse the products.\nClick ‘Add’ on the product you wish to add to your subscription and choose whether you’d like to try it as a one time add on or if you’d like to add it to your repeat subscription."
+            }
+          },
+          "faq_63W68P": {
+            "type": "FAQ",
+            "settings": {
+              "question": "When will I notice a difference?",
+              "answer": "<p>Consistency is key.\n\nAll our bodies and diets are unique and the time it takes for you to feel the full benefits of our supplements can vary according to many factors including gender, weight, age, diet, hormones, exercise, stress, existing health conditions, existing nutrient deficiencies, and many other factors.\n\nIf you're not sure, you can contact our team of expert nutritionists: team@drvegan.com<\/p>"
+            }
+          }
+        },
+        "block_order": [
+          "faq_rjzQ9i",
+          "faq_VdwUQ4",
+          "faq_63W68P"
+        ],
+        "settings": {
+          "heading": "FAQs"
+        }
+      },
+      "recharge-refer-friend": {
+        "type": "recharge-refer-friend",
+        "settings": {
+          "heading": "Meet your Virtual Nutritionist",
+          "text": "Our free Virtual Nutritionist will provide recommendations to support your health goals, without the guesswork.",
+          "button_text": "START CHAT",
+          "button_url": "https:\/\/drvegan.com\/pages\/cf"
+        }
+      }
+    },
+    "content_for_index": [],
+    "blocks": {
+      "855628211100114053": {
+        "type": "shopify:\/\/apps\/klaviyo-email-marketing-sms\/blocks\/klaviyo-onsite-embed\/2632fe16-c075-4321-a88b-50b567f42507",
+        "disabled": false,
+        "settings": {}
+      },
+      "9776720720251544092": {
+        "type": "shopify:\/\/apps\/helium-customer-fields\/blocks\/app-embed\/bab58598-3e6a-4377-aaaa-97189b15f131",
+        "disabled": false,
+        "settings": {
+          "registration_form_id": "",
+          "edit_account_form_id": "",
+          "edit_account_link_text": "Edit account",
+          "edit_account_heading": "Edit account",
+          "edit_account_back_link_text": "Back to account",
+          "enable_js_api": false
+        }
+      },
+      "6174324309569838175": {
+        "type": "shopify:\/\/apps\/smile-loyalty-rewards\/blocks\/smile-shopify-app\/2fae4e25-1841-4ea2-bc02-bd548478c4f6",
+        "disabled": false,
+        "settings": {}
+      },
+      "13440586637131102011": {
+        "type": "shopify:\/\/apps\/tinycookie\/blocks\/cookie-embed\/b65baef5-7248-4353-8fd9-b676240311dc",
+        "disabled": false,
+        "settings": {
+          "custom_css": ""
+        }
+      },
+      "17368511000352060744": {
+        "type": "shopify:\/\/apps\/goaffpro-affiliate-marketing\/blocks\/goaffpro-embedded-pixel\/2f4d802b-86c2-47e4-8096-ae1aa3efbab2",
+        "disabled": false,
+        "settings": {}
+      },
+      "17151115064775110295": {
+        "type": "shopify:\/\/apps\/recharge-subscriptions\/blocks\/recharge-theme\/371eed76-0b44-4869-9813-730372ea378e",
+        "disabled": false,
+        "settings": {
+          "color_brand": "#173f72",
+          "contrast_color": "#ffffff",
+          "color_brand_secondary": "#008d9d",
+          "corners": "8px",
+          "app_background": "#ffffff",
+          "app_container": 1200,
+          "app_vertical_padding": 32,
+          "images_aspect_ratio": "1",
+          "cards_background": "#ffffff",
+          "cards_border_color": "rgba(0,0,0,0)"
+        }
+      },
+      "13032431537939414215": {
+        "type": "shopify:\/\/apps\/revhope-countdown-timer-bar\/blocks\/app-embed-block\/ebb004f1-bc37-4e90-8960-e02292092449",
+        "disabled": false,
+        "settings": {}
+      },
+      "10605408327587305396": {
+        "type": "shopify:\/\/apps\/eg-auto-add-to-cart\/blocks\/app-embed\/0f7d4f74-1e89-4820-aec4-6564d7e535d2",
+        "disabled": false,
+        "settings": {
+          "version": "v3"
+        }
+      },
+      "18128612654622612671": {
+        "type": "shopify:\/\/apps\/selecty\/blocks\/app-embed\/a005a4a7-4aa2-4155-9c2b-0ab41acbf99c",
+        "disabled": false,
+        "settings": {}
+      },
+      "5134484470793087125": {
+        "type": "shopify:\/\/apps\/vitals\/blocks\/app-embed\/aeb48102-2a5a-4f39-bdbd-d8d49f4e20b8",
+        "disabled": false,
+        "settings": {}
+      },
+      "6608128144474173581": {
+        "type": "shopify:\/\/apps\/wisernotify-sales-popup\/blocks\/pixel\/98f78e65-6b3d-4305-9b6d-7d8650f1a727",
+        "disabled": false,
+        "settings": {}
+      },
+      "15393088698543645836": {
+        "type": "shopify:\/\/apps\/essential-preorder\/blocks\/app-embed\/bb7e7a06-2a82-4e7d-8984-c3918deb1c2a",
+        "disabled": false,
+        "settings": {}
+      },
+      "7107336029660443536": {
+        "type": "shopify:\/\/apps\/progressify-multi-bar-upsells\/blocks\/embed\/82c18c6a-85d2-42a6-aa30-f91433549659",
+        "disabled": false,
+        "settings": {}
+      },
+      "2567389343055140935": {
+        "type": "shopify:\/\/apps\/microsoft-clarity\/blocks\/clarity_js\/31c3d126-8116-4b4a-8ba1-baeda7c4aeea",
+        "disabled": false,
+        "settings": {}
+      },
+      "10830403595879607806": {
+        "type": "shopify:\/\/apps\/reviews-io\/blocks\/reviewsio-core\/92a082e5-b297-4e88-b428-ac96cbc505f9",
+        "disabled": false,
+        "settings": {
+          "url_key": "REVIEWS.io",
+          "lang": "auto",
+          "enable_syndication": false
+        }
+      },
+      "16274361319697914395": {
+        "type": "shopify:\/\/apps\/reviews-io\/blocks\/reviewsio-floating\/92a082e5-b297-4e88-b428-ac96cbc505f9",
+        "disabled": true,
+        "settings": {
+          "widget_id": "",
+          "show_all": true,
+          "show_index": true,
+          "show_product": true,
+          "show_collection": true,
+          "show_cart": true
+        }
+      },
+      "16798170927650018749": {
+        "type": "shopify:\/\/apps\/recharge-subscriptions\/blocks\/storefront-experiences\/371eed76-0b44-4869-9813-730372ea378e",
+        "disabled": false,
+        "settings": {}
+      },
+      "10916521990990469871": {
+        "type": "shopify:\/\/apps\/checkout-links\/blocks\/checkout-links-global\/32d5a837-1b66-4971-9555-10bf9c39826e",
+        "disabled": false,
+        "settings": {}
+      },
+      "3999180998444345382": {
+        "type": "shopify:\/\/apps\/convert-experiences\/blocks\/convert-tracking\/2eacdd19-b384-4180-b32c-b323a6d9e27e",
+        "disabled": false,
+        "settings": {}
+      }
+    }
+  },
+  "presets": {
+    "Default": {}
+  }
+}

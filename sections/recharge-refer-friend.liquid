@@ -1,0 +1,54 @@
+
+
+<div class="recharge-refer-friend">
+  <div class="recharge-refer-friend-inner">
+
+    <div class="recharge-refer-friend-wrapper bg-teal text-white text-center p-6 flex flex-col items-center justify-between gap-4">
+      <div class="space-y-4 text-wrapper">
+         {%- if section.settings.heading != blank -%}
+            <h3 class="h3 text-white">{{ section.settings.heading }}</h3>
+         {%- endif -%}
+         {%- if section.settings.text != blank -%}
+             <div class="text-content">
+             {{ section.settings.text }}
+             </div>
+         {%- endif -%}
+      </div>
+       {%- if section.settings.button_url != blank -%}    
+      <a class="btn uppercase bg-white border border-transparent text-teal max-w-xs shadow-sm px-4 py-2 text-sm font-medium flex items-center justify-center focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-teal focus:ring-white" href="#smile-home">
+        {{ section.settings.button_text }}
+      </a>
+    {%- endif -%}
+    </div>
+    
+    
+  </div>
+</div>
+
+{% schema %}
+  {
+    "name": "Recharge Refer Friend",
+    "settings": [
+      {
+        "type": "text",
+        "id": "heading",
+        "label": "Heading"
+      },
+      {
+        "type": "textarea",
+        "id": "text",
+        "label": "Text"
+      },
+      {
+        "type": "text",
+        "id": "button_text",
+        "label": "Button text"
+      },
+      {
+        "type": "url",
+        "id": "button_url",
+        "label": "Button link"
+      }
+    ]
+  }
+{% endschema %}

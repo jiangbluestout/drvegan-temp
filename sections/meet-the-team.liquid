@@ -1,0 +1,105 @@
+<div class="bg-white">
+  <div class="mx-auto py-12 px-4 max-w-6xl 2xl:max-w-7xl  sm:px-6 lg:px-8 lg:py-24">
+    <div class="space-y-12 lg:grid lg:grid-cols-3 lg:gap-8 lg:space-y-0">
+      <div class="space-y-5 sm:space-y-4 max-lg:text-center">
+        <h2>{{ section.settings.title }}</h2>
+        <p>{{ section.settings.description }}</p>
+      </div>
+      <div class="lg:col-span-2">
+        <div
+          role="list"
+          class="space-y-12 sm:divide-y sm:divide-gray-200 sm:space-y-0 sm:-mt-8 lg:gap-x-8 lg:space-y-0"
+        >
+          {% for block in section.blocks %}
+            <div class="sm:py-8">
+              <div class="space-y-4 sm:grid sm:grid-cols-3 sm:items-start sm:gap-6 sm:space-y-0">
+                {{
+                  block.settings.image
+                  | image_url: width: 640
+                  | image_tag:
+                    alt: block.settings.full_name,
+                    class: 'size-full aspect-square object-cover object-center'
+                }}
+                <div class="sm:col-span-2">
+                  <div class="space-y-4">
+                    <div class="text-lg leading-6 font-medium space-y-1">
+                      <h3 class="h3">{{ block.settings.full_name }}</h3>
+                      <p class="text-teal">{{ block.settings.role }}</p>
+                    </div>
+                    <div class="content">
+                      {{ block.settings.bio }}
+                    </div>
+                    {% if block.settings.read_more %}
+                      {{
+                        'Read more →'
+                        | link_to: block.settings.read_more.url,
+                          class: 'block text-sm font-medium text-teal hover:text-teal/95 no-underline'
+                      }}
+                    {% endif %}
+                  </div>
+                </div>
+              </div>
+            </div>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Meet the team",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title"
+    },
+    {
+      "type": "textarea",
+      "id": "description",
+      "label": "Description",
+      "default": "Description"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "member",
+      "name": "Member",
+      "settings": [
+        {
+          "type": "text",
+          "id": "full_name",
+          "label": "Name"
+        },
+        {
+          "type": "text",
+          "id": "role",
+          "label": "Role"
+        },
+        {
+          "type": "richtext",
+          "id": "bio",
+          "label": "Bio"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "page",
+          "id": "read_more",
+          "label": "Read more link"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Meet the team"
+    }
+  ]
+}
+{% endschema %}

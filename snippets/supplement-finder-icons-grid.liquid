@@ -1,0 +1,60 @@
+<div class="py-6 md:py-8">
+  <div class="mx-auto text-center">
+    <div class="mb-6 space-y-3">
+      <h3>{{ block.settings.question }}</h3>
+      <p>{{ block.settings.description }}</p>
+    </div>
+    {% assign types = block.settings.handles | replace: ' ', '' | split: ',' %}
+    {% for type in types %}
+      {% assign metaobject_parent = shop.metaobjects.supplement_finder_bundle[type] %}
+      {% if metaobject_parent %}
+        {% assign type_print = metaobject_parent.name | handleize %}
+        <div
+          class="px- mb-5 border-b border-gray-200 pb-5 last:mb-0 last:border-0 last:pb-0"
+          {% if metaobject_parent.conditional.value %}
+            data-conditional="{{ metaobject_parent.conditional.value }}"
+          {% endif %}
+        >
+          <h4 class="uppercase">
+            {{ metaobject_parent.name | upcase }}
+          </h4>
+          <ul class="mt-5 flex list-none flex-wrap items-start justify-center gap-4">
+            {% for metaobject in metaobject_parent.bundle.value %}
+              <li
+                class="w-[calc(50%-(1rem))] text-center min-[400px]:w-[calc(25%-(3rem/3))] min-[500px]:w-[calc(20%-(4rem/4))]"
+                {% if metaobject.conditional.value %}
+                  data-conditional="{{ metaobject.conditional.value }}"
+                {% endif %}
+              >
+                <label
+                  for="option_{{ type_print }}_{{ forloop.index }}"
+                  class="flex flex-col items-center gap-2.5 hover:cursor-pointer"
+                >
+                  <input
+                    data-change-validation
+                    id="option_{{ type_print }}_{{ forloop.index }}"
+                    type="checkbox"
+                    class="peer sr-only"
+                    name="{{ type_print }}"
+                    data-products="{% for product in metaobject.products.value %}{{ product.handle }}{% unless forloop.last %},{%endunless%}{% endfor %}"
+                    value="{{ metaobject.answer.value }}"
+                  >
+                  <div class="grid size-12 items-center overflow-hidden rounded-full bg-white peer-checked:ring-2 peer-checked:ring-teal peer-checked:ring-offset-2 peer-checked:ring-offset-navy">
+                    {{
+                      metaobject.icon.value
+                      | image_url: width: 100
+                      | image_tag: class: 'size-8 aspect-square object-center object-cover mx-auto'
+                    }}
+                  </div>
+                  <p class="mx-auto text-sm leading-4 peer-checked:font-medium">
+                    {{- metaobject.answer.value -}}
+                  </p>
+                </label>
+              </li>
+            {% endfor %}
+          </ul>
+        </div>
+      {% endif %}
+    {% endfor %}
+  </div>
+</div>

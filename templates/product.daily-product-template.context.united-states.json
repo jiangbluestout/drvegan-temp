@@ -1,0 +1,12 @@
+{
+  "parent": "product.daily-product-template.json",
+  "context": {
+    "market": "united-states"
+  },
+  "sections": {
+    "template": {
+      "settings": {},
+      "blocks": {}
+    }
+  }
+}

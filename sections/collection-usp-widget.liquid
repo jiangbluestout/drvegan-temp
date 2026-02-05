@@ -1,0 +1,53 @@
+{% liquid
+  assign features = 'vegan, vegetarian, allergen-free, additives-free, gluten-free, dairy-free, lactose-free, non-gmo, halal, kosher, kind on stomach, easy to swallow'
+  assign array = features | split: ', '
+%}
+<div class="px-4 sm:px-6 lg:px-8 py-2 overflow-hidden scrollbar-hidden flex items-center gap-8 bg-gray-50 border-b border-gray-200">
+  {% for item in array %}
+    <div class="flex items-center gap-3 relative">
+      {% liquid
+        case item
+          when 'vegan'
+            render 'icon-vegan', classes: 'size-7 text-gray-500'
+          when 'vegetarian'
+            render 'icon-vegetarian', classes: 'size-7 text-gray-500'
+          when 'allergen-free'
+            render 'icon-allergen-free', classes: 'size-7 text-gray-500'
+          when 'additives-free'
+            render 'icon-additives-free', classes: 'size-7 text-gray-500'
+          when 'gluten-free'
+            render 'icon-gluten-free', classes: 'size-7 text-gray-500'
+          when 'dairy-free'
+            render 'icon-dairy-free', classes: 'size-7 text-gray-500'
+          when 'lactose-free'
+            render 'icon-lactose-free', classes: 'size-7 text-gray-500'
+          when 'non-gmo'
+            render 'icon-non-gmo', classes: 'size-7 text-gray-500'
+          when 'halal'
+            render 'icon-halal', classes: 'size-7 text-gray-500'
+          when 'kosher'
+            render 'icon-kosher', classes: 'size-7 text-gray-500'
+          when 'kind on stomach'
+            render 'icon-kind-on-stomach', classes: 'size-7 text-gray-500'
+          when 'easy to swallow'
+            render 'icon-easy-to-swallow', classes: 'size-7 text-gray-500'
+        endcase
+      %}
+      <p class="whitespace-nowrap text-black text-sm">{{ item | capitalize }}</p>
+    </div>
+  {% endfor %}
+</div>
+
+{% schema %}
+{
+  "name": "USP Widget",
+  "tag": "section",
+  "settings": [],
+  "presets": [
+    {
+      "name": "USP Widget",
+      "settings": {}
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,143 @@
+<!-- This example requires Tailwind CSS v2.0+ -->
+<div class="mx-auto max-w-6xl  px-4 py-12 sm:px-6 lg:px-8 2xl:max-w-7xl">
+  <section aria-labelledby="order-heading">
+    <h1 class="h1 text-gray-900">Order Details</h1>
+
+    <div class="mt-2 border-b border-gray-200 pb-5 text-sm sm:flex sm:justify-between">
+      <dl class="flex">
+        <dt class="text-gray-500">Order number&nbsp;</dt>
+        <dd class="font-medium text-gray-900">{{ order.name }}</dd>
+        <dt>
+          <span class="sr-only">Date</span>
+          <span class="mx-2 text-gray-400" aria-hidden="true">&middot;</span>
+        </dt>
+        <dd class="font-medium text-gray-900">
+          <time datetime="2021-03-22">{{ order.created_at | date: format: 'date' }}</time>
+        </dd>
+      </dl>
+      <div class="mt-4 sm:mt-0">
+        <a href="{{ routes.account_url }}" class="font-medium text-teal hover:text-teal/95"
+          >Back to account<span aria-hidden="true"> &rarr;</span></a
+        >
+      </div>
+    </div>
+
+    {% for line_item in order.line_items %}
+      <div class="flex space-x-6 border-b border-gray-200 py-10">
+        <div class="size-28">
+          {{ line_item.product.featured_image | image_url: width: 300 | image_tag: class: 'w-full aspect-square' }}
+        </div>
+        <div class="flex flex-auto flex-col">
+          <div>
+            <a href="{{ line_item.product.url }}">
+              <h4 class="font-medium">{{ line_item.title | replace: '®', '<sup>&reg;</sup>' }}</h4>
+            </a>
+          </div>
+          <div class="mt-6 flex flex-1 items-end">
+            <dl class="flex flex-col gap-2 divide-y divide-gray-200 text-sm">
+              <div class="flex gap-2">
+                <dt class="font-medium ">Purchase type</dt>
+                <dd class="">
+                  {% if line_item.selling_plan_allocation != blank %}
+                    Subscription
+                  {% else %}
+                    One-time purchase
+                  {% endif %}
+                </dd>
+              </div>
+              <div class="flex gap-2 pt-2">
+                <dt class="font-medium">Quantity</dt>
+                <dd class="">{{ line_item.quantity }}</dd>
+              </div>
+              <div class="flex gap-2 pt-2">
+                <dt class="font-medium ">Price</dt>
+                <dd class="">{{ line_item.final_price | money }}</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    {% endfor %}
+
+    <div class="sm:ml-28 sm:pl-6">
+      <h3 class="sr-only">Your information</h3>
+
+      <h4 class="sr-only">Addresses</h4>
+      <dl class="grid grid-cols-2 gap-x-6 py-10 text-sm">
+        <div>
+          <dt class="font-medium text-gray-900">Shipping address</dt>
+          <dd class="mt-2 text-gray-700">
+            <address class="not-italic">
+              <span class="block">{{ order.shipping_address.name }}</span>
+              <span class="block">{{ order.shipping_address.address1 }}</span>
+              <span class="block">{{ order.shipping_address.city }}, {{ order.shipping_address.zip }}</span>
+            </address>
+          </dd>
+        </div>
+        <div>
+          <dt class="font-medium text-gray-900">Billing address</dt>
+          <dd class="mt-2 text-gray-700">
+            <address class="not-italic">
+              <span class="block">{{ order.billing_address.name }}</span>
+              <span class="block">{{ order.billing_address.address1 }}</span>
+              <span class="block">{{ order.billing_address.city }}, {{ order.shipping_address.zip }}</span>
+            </address>
+          </dd>
+        </div>
+      </dl>
+
+      <h3 class="sr-only">Summary</h3>
+
+      <dl class="space-y-6 border-t border-gray-200 pt-10 text-sm">
+        <div class="flex justify-between">
+          <dt class="font-medium text-gray-900">Subtotal</dt>
+          <dd class="text-gray-700">{{ order.subtotal_price | money }}</dd>
+        </div>
+        <div class="flex justify-between">
+          <dt class="flex font-medium text-gray-900">
+            Discount
+            {% if order.discount_applications.size > 0 %}
+              {% for discount_application in order.discount_applications %}
+                <span class="ml-2 rounded-full bg-gray-200 px-2 py-0.5 text-xs uppercase text-gray-600">
+                  {{- discount_application.title -}}
+                </span>
+              {% endfor %}
+            {% endif %}
+          </dt>
+          {% if order.discount_applications.size > 0 %}
+            {% for discount_application in order.discount_applications %}
+              <dd class="text-gray-700">
+                -{{ discount_application.total_allocated_amount | money }}
+                (
+                {%- case discount_application.value_type -%}
+                  {%- when 'fixed_amount' -%}
+                  {%- else -%}
+                    {{ discount_application.value | round: 0 }}%
+                {%- endcase -%}
+
+                )
+              </dd>
+            {% endfor %}
+          {% else %}
+            <dd class="text-gray-700">{{ '0' | money }}</dd>
+          {% endif %}
+        </div>
+        <div class="flex justify-between">
+          <dt class="font-medium text-gray-900">Shipping</dt>
+          <dd class="text-gray-700">{{ order.shipping_price | money }}</dd>
+        </div>
+        <div class="flex justify-between">
+          <dt class="font-medium text-gray-900">Total</dt>
+          <dd class="font-medium text-gray-900">{{ order.total_price | money }}</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+</div>
+
+{% schema %}
+{
+  "name": "Customer order",
+  "settings": []
+}
+{% endschema %}

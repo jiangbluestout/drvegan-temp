@@ -1,0 +1,17 @@
+{
+  "parent": "product.probiotics-template.json",
+  "context": {
+    "market": "united-states"
+  },
+  "sections": {
+    "template": {
+      "settings": {},
+      "blocks": {
+        "subscription_benefits_ixCnXB": {
+          "disabled": true,
+          "settings": {}
+        }
+      }
+    }
+  }
+}

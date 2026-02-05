@@ -1,0 +1,43 @@
+{{ "trustpilot-rating.css" | asset_url | stylesheet_tag }}
+
+{% liquid
+  assign stars = stars | times: 1.0
+  assign full_stars = stars | floor
+  assign decimal_part = stars | minus: full_stars
+  assign decimal_value = decimal_part | times: 10 | round
+  if decimal_value == 0
+    assign blank_stars = 5 | minus: full_stars
+  else
+    assign blank_stars = 4 | minus: full_stars
+  endif
+  assign classes = classes | default: 'text-teal size-4'
+%}
+<div class="flex gap-0.5">
+  {% for i in (1..full_stars) %}
+    {% render 'trustpilot-star', classes: classes %}
+  {% endfor %}
+  {% if decimal_value == 1 %}
+    {% render 'trustpilot-star-10', classes: classes %}
+  {% elsif decimal_value == 2 %}
+    {% render 'trustpilot-star-20', classes: classes %}
+  {% elsif decimal_value == 3 %}
+    {% render 'trustpilot-star-30', classes: classes %}
+  {% elsif decimal_value == 4 %}
+    {% render 'trustpilot-star-40', classes: classes %}
+  {% elsif decimal_value == 5 %}
+    {% render 'trustpilot-star-50', classes: classes %}
+  {% elsif decimal_value == 6 %}
+    {% render 'trustpilot-star-60', classes: classes %}
+  {% elsif decimal_value == 7 %}
+    {% render 'trustpilot-star-70', classes: classes %}
+  {% elsif decimal_value == 8 %}
+    {% render 'trustpilot-star-80', classes: classes %}
+  {% elsif decimal_value == 9 %}
+    {% render 'trustpilot-star-90', classes: classes %}
+  {% endif %}
+  {% if blank_stars %}
+    {% for i in (1..blank_stars) %}
+      {% render 'trustpilot-star-0', classes: classes %}
+    {% endfor %}
+  {% endif %}
+</div>

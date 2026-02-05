@@ -1,0 +1,43 @@
+{% liquid
+  layout none
+  assign testimonials = product.metafields.product_metafields.testimonials.value
+%}
+
+<dialog
+  data-testimonials
+  {% comment %} @apply scrollbar-hidden fixed inset-y-0 z-50 flex h-[100dvh] w-full flex-col divide-y bg-white transition-all duration-300 max-sm:bottom-0 max-sm:mt-auto max-sm:max-h-[calc(100dvh_-_0.5rem)] max-sm:w-screen max-sm:translate-y-[120%] max-sm:rounded-t-2xl max-sm:data-[active]:translate-y-0 sm:right-0 sm:translate-x-full sm:data-[active]:translate-x-0 md:max-w-md; {% endcomment %}
+
+  class="max-lg:rounded-t-2xl max-lg:!max-w-full w-full lg:max-w-3xl lg:mx-auto max-lg:!mx-0 max-lg:!mb-0 max-lg:mt-auto max-lg:max-h-[calc(100dvh_-_0.5rem)] max-h-[60dvh] h-full pointer-events-none open:pointer-events-auto open:animate-fade-in drop-shadow-lg overflow-hidden open:backdrop:backdrop-blur-xs"
+>
+  <div data-popup class="fixed top-4 right-4 empty:hidden z-10 space-y-4"></div>
+  <div class="h-full overflow-y-scroll scrollbar-hidden flex flex-col gap-8 py-6 px-4 sm:px-6 lg:px-8">
+    <h2 class="pr-12">{{ product.title | append: ' reviews' | replace: '®', '<sup>&reg;</sup>' }}</h2>
+    {% for testimonial in testimonials %}
+      {% assign stars = testimonial.rating | times: 1.0 %}
+      <blockquote class="flex flex-col gap-3">
+        {% render 'icon-blockquote', classes: 'flex-shrink-0 text-gray-300 size-4' %}
+        <p>{{ testimonial.description }}</p>
+        {% render 'rating', stars: stars %}
+        <cite class="mt-2 block font-medium not-italic text-sm text-gray-700">
+          {{- testimonial.author -}}
+        </cite>
+      </blockquote>
+    {% endfor %}
+    
+    <div id="end-of-list" class="flex justify-center w-full">
+      <svg
+        class="animate-spin -ml-1 mr-3 h-5 w-5 text-teal"
+        xmlns="http://www.w3.org/2000/svg"
+        fill="none"
+        viewBox="0 0 24 24"
+      >
+        <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+      </svg>
+    </div>
+    <form method="dialog" class="absolute top-6 right-6">
+      <button class="group -m-2 p-2 outline-none focus:outline-none focus:bg-gray-100 hover:bg-gray-100 rounded-full">
+        {% render 'icon-x' %}
+      </button>
+    </form>
+  </div>
+</dialog>

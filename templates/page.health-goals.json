@@ -1,0 +1,44 @@
+{
+  "sections": {
+    "template": {
+      "type": "template-page-health-goals",
+      "blocks": {
+        "b866519e-732c-4163-95a2-d2746b3faf05": {
+          "type": "image-with-text",
+          "repeater": "{{ page.metafields.page_metafields.needs.value }}",
+          "settings": {
+            "image": "{{ block.repeater.image.value }}",
+            "title": "{{ block.repeater.title.value }}",
+            "description": "{{ block.repeater.description | metafield_tag }}",
+            "button": "Shop now",
+            "link": "shopify:\/\/collections\/all",
+            "accent": "#008d9d"
+          }
+        },
+        "fde58ec4-91fa-4150-a1da-4782ed884bda": {
+          "type": "image-with-text",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/sleep_product_block_images.png",
+            "title": "Sleep",
+            "description": "<p>A healthy sleep pattern is vital for physical and mental health. Sleep can help support the immune system and improve our mood, concentration and decision-making. While we sleep, our bodies engage in numerous necessary functions, from self-repair and restoration to memory consolidation. Poor sleep can results in major health consequences.<\/p><p>A good night's sleep is much more than what time you go to sleep, <a href=\"\/blogs\/articles\/how-your-food-impacts-your-sleep-quality\" title=\"How diet impacts your sleep quality\">what you eat plays an important role in your sleep quality<\/a>. A change in eating habits can disrupt your sleep. This is why nourishing your body with a balanced diet rich in sleep-supporting nutrients is important for a restful night's sleep. <\/p><p>If you suffer from poor sleep, you're not alone; our research of over 12,000 women and men showed that <a href=\"\/blogs\/articles\/suffering-poor-sleep-youre-not-alone\" title=\"Suffering poor sleep? You're not alone\">42% regularly struggle to sleep or are insomniacs<\/a>. A shocking 73% of people have trouble sleeping at least 3 nights a week. Discover our advanced nootropic formula, <a href=\"\/products\/vegan-nights-relax-sleep\" title=\"Vegan Nights®\">Vegan Nights®<\/a>. 80% of people who take it enjoy better sleep. If you <a href=\"https:\/\/drvegan.com\/blogs\/articles\/what-is-cortisol\" title=\"cortisol anxiety\">experience anxiety<\/a> in the evenings, we recommend our <a href=\"https:\/\/drvegan.com\/products\/ashwagandha-ksm-66\" title=\"ashwagandha ksm-66\">Ashwagandha KSM-66®<\/a> with Vegan Nights® for <a href=\"https:\/\/drvegan.com\/blogs\/articles\/foods-and-nutrients-that-can-help-and-hinder-sleep\">better sleep<\/a>. <\/p>",
+            "button": "Shop now",
+            "link": "shopify:\/\/collections\/all",
+            "accent": "#008d9d"
+          }
+        }
+      },
+      "block_order": [
+        "b866519e-732c-4163-95a2-d2746b3faf05",
+        "fde58ec4-91fa-4150-a1da-4782ed884bda"
+      ],
+      "settings": {
+        "heading_text": "<p>Most foods provide our bodies with essential nutrients. In cases different foods will provide similar nutrients but our bodies can't absorb them in the same way. Some nutrients support common functions in our bodies, and others provide unique benefits. It's a complex area and here we simplify some of the foods and their nutrients that are the best contributors to supporting your health goals.<\/p>",
+        "desktop_space_between": 64,
+        "mobile_space_between": 32
+      }
+    }
+  },
+  "order": [
+    "template"
+  ]
+}

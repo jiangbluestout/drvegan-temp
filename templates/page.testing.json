@@ -1,0 +1,331 @@
+{
+  "sections": {
+    "template": {
+      "type": "template-page",
+      "disabled": true,
+      "settings": {
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "background": "#ffffff"
+      }
+    },
+    "blocks_WriKPH": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_7e6bd00_77p6JG": {
+          "type": "ai_gen_block_7e6bd00",
+          "settings": {
+            "banner_image_desktop": "shopify:\/\/shop_images\/black_friday_banner_desktop.jpg",
+            "banner_image_mobile": "shopify:\/\/shop_images\/black_friday_mobile.jpg",
+            "small_text": "Up to",
+            "large_text": "50% Off",
+            "rotating_text_1": "Everything",
+            "rotating_text_2": "Women's Health",
+            "rotating_text_3": "Gut Health",
+            "rotating_text_4": "Men's Health",
+            "rotating_text_5": "Stress & Sleep",
+            "rotating_text_6": "Beauty",
+            "subline": "",
+            "rotation_speed": 2000,
+            "small_text_spacing": 8,
+            "rotating_text_spacing": 15,
+            "subline_spacing": 50,
+            "button_spacing": 20,
+            "button_text": "Shop Now",
+            "button_link": "shopify:\/\/collections\/all",
+            "button_font_size": 16,
+            "button_font_weight": "600",
+            "button_padding_vertical": 14,
+            "button_padding_horizontal": 32,
+            "button_border_radius": 4,
+            "button_border_width": 0,
+            "button_bg_color": "#ffffff",
+            "button_text_color": "#1d1d1b",
+            "button_border_color": "#ffffff",
+            "button_hover_bg_color": "#008d9d",
+            "button_hover_text_color": "#ffffff",
+            "button_hover_border_color": "#008d9d",
+            "text_color": "#ffffff",
+            "small_text_size": 24,
+            "small_text_weight": "400",
+            "large_text_size": 96,
+            "large_text_weight": "900",
+            "rotating_text_size": 72,
+            "rotating_text_weight": "600",
+            "subline_size": 18,
+            "subline_weight": "400",
+            "background_color": "#000000"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_7e6bd00_77p6JG"
+      ],
+      "settings": {}
+    },
+    "rich_text_eANzzK": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "title": "Subscriptions",
+        "content": "",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "rich_text_FnYJiY": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "title": "Wellness tailored to your needs.",
+        "content": "<p>When you subscribe to any DR.VEGAN® supplement, you're in complete control.<\/p>",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "incentives_EJ3gLD": {
+      "type": "incentives",
+      "blocks": {
+        "block_htiQbb": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/cancel_anytime.png",
+            "title": "Cancel at any time",
+            "content": "With no fee, all online in your\naccount. No ties, no contracts."
+          }
+        },
+        "block_ejpqAf": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/change_delivery.png",
+            "title": "Change the delivery frequency",
+            "content": "Select a frequency that suits you, between 28-90 days."
+          }
+        },
+        "block_B3TzMw": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/pause_subscription.png",
+            "title": "Delay or pause at any time",
+            "content": "If you need to, we understand you may\nwant a break."
+          }
+        }
+      },
+      "block_order": [
+        "block_htiQbb",
+        "block_ejpqAf",
+        "block_B3TzMw"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "Managing your subscriptions",
+        "content": "",
+        "button": "",
+        "link": "",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_margin_top": 16,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "rich_text_Tt33VB": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "title": "What our customers say...",
+        "content": "<p>\"Super easy to manage subscription, good price and flawless deliveries.\"<strong> <\/strong>- Elodie<\/p><p>\"Excellent products and I never run out with my monthly subscription.\" - Ali<\/p><p>\"I was a bit nervous about joining the monthly subscription but rest assured, it is very clear and easy to cancel at any time.\" - Maria<\/p>",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "rich_text_hkYLwR": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "title": "Save 15% on every order",
+        "content": "<p>We want to deliver our naturally sourced and plant-based supplements to you as efficiently as possible.  When you subscribe it helps our team plan and saves costs, which we pass on to you, so we give you 15% off every order when you subscribe.  <\/p>",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "rich_text_KAWhfz": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "title": "Changing address",
+        "content": "<p>If you have a house move coming up, be sure to amend your delivery address in your subscription account as well as your DR.VEGAN® customer account to ensure you don't miss an order. You can access your subscription account <a href=\"https:\/\/drvegan.com\/account\/login\">here<\/a>.<\/p>",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "rich_text_z4QrCA": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "title": "Your account",
+        "content": "<p>After your first order on Subscribe & Save, you'll receive an email inviting you to create an account.  This enables you to change the frequency of your delivery from the default 30 days to any frequency you wish, between every 28 - 90 days.<\/p><p>Simply click on the link in your email, create a password using the email you ordered with, and you're in complete control.<\/p><p>Once you create your account, you can edit, swap, delay, reschedule, pause and cancel your subscriptions at any time.  You can also edit your address details, view all your upcoming and past orders and reactivate any cancelled or paused subscriptions.  It's your account, you're in control. <\/p>",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "rich_text_eeUf8M": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "title": "Rescheduling Orders & Cancelling Subscriptions",
+        "content": "<p>Before each order, you'll receive an email at least 3 days before it is due to be packed and dispatched. If you wish to reschedule your order, pause or cancel your subscription, just go into your account and update your order. <strong>If you are changing the delivery date or cancelling your subscription, you need to update your subscription at least 24 hours before the dispatch date. <\/strong><\/p><p>Once your recurring order has been dispatched and you receive an email confirming it has been shipped, it will be too late to change the order. If you forget to amend your order and need to return it, that's no problem, you can just return it to us at the address below with a completed returns form which you can download and print <a href=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0358\/4501\/3642\/files\/DV_returns_label.pdf?v=1590347871\" target=\"_blank\" title=\"Returns form\">here<\/a>: <\/p><p>DR.VEGAN Ltd<br\/>Green Snow<br\/>Unit 15-17<br\/>Mortimers Industrial Estate<br\/>Romsey Road<br\/>Ower, Romsey<br\/>SO51 6AF<\/p><p>We'll refund you as soon as we receive your returned items. <\/p><p>You can cancel your subscription at any time. It's important to cancel your subscription <em>at least<\/em> 24 hours before delivery is due. If you cancel your subscription within 24 hours of the date your order is due to be dispatched, it will still be delivered. To receive a refund and return your item, just email us at <strong>team@drvegan.com<\/strong> and we will refund you for your item and provide details of how to return it. <\/p>",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "rich_text_gBFHje": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "title": "Managing your subscriptions",
+        "content": "<h3>Changing address<\/h3><p>If you have a house move coming up, be sure to amend your delivery address in your subscription account as well as your DR.VEGAN® customer account to ensure you don't miss an order. You can access your subscription account <a href=\"https:\/\/drvegan.com\/account\/login\">here<\/a>.<\/p><h3>Your account<\/h3><p>After your first order on Subscribe & Save, you'll receive an email inviting you to create an account.  This enables you to change the frequency of your delivery from the default 30 days to any frequency you wish, between every 28 - 90 days.<\/p><p>Simply click on the link in your email, create a password using the email you ordered with, and you're in complete control.<\/p><p>Once you create your account, you can edit, swap, delay, reschedule, pause and cancel your subscriptions at any time.  You can also edit your address details, view all your upcoming and past orders and reactivate any cancelled or paused subscriptions.  It's your account, you're in control. <\/p><h3>Rescheduling Orders & Cancelling Subscriptions<\/h3><p>Before each order, you'll receive an email at least 3 days before it is due to be packed and dispatched. If you wish to reschedule your order, pause or cancel your subscription, just go into your account and update your order. <strong>If you are changing the delivery date or cancelling your subscription, you need to update your subscription at least 24 hours before the dispatch date. <\/strong><\/p><p>Once your recurring order has been dispatched and you receive an email confirming it has been shipped, it will be too late to change the order. If you forget to amend your order and need to return it, that's no problem, you can just return it to us at the address below with a completed returns form which you can download and print <a href=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0358\/4501\/3642\/files\/DV_returns_label.pdf?v=1590347871\" target=\"_blank\" title=\"Returns form\">here<\/a>: <\/p><p>DR.VEGAN Ltd<br\/>Green Snow<br\/>Unit 15-17<br\/>Mortimers Industrial Estate<br\/>Romsey Road<br\/>Ower, Romsey<br\/>SO51 6AF<\/p><p>We'll refund you as soon as we receive your returned items. <\/p><p>You can cancel your subscription at any time. It's important to cancel your subscription <em>at least<\/em> 24 hours before delivery is due. If you cancel your subscription within 24 hours of the date your order is due to be dispatched, it will still be delivered. To receive a refund and return your item, just email us at <strong>team@drvegan.com<\/strong> and we will refund you for your item and provide details of how to return it. <\/p>",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    },
+    "rich_text_khjLnt": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "title": "Support",
+        "content": "<p>Our service is rated 'Excellent' by our customers and we're passionate about keeping it that way. If you have a question at any time, about any of your supplements or subscriptions, or would like to ask our nutritionists a question, just email us at <a href=\"mailto:team@drvegan.com\"><strong>team@drvegan.com<\/strong><\/a> and we'll be on hand to support. <\/p>",
+        "desktop_padding_top": 64,
+        "desktop_padding_bottom": 64,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "desktop_padding_left": 0,
+        "desktop_padding_right": 0,
+        "mobile_padding_left": 0,
+        "mobile_padding_right": 0,
+        "desktop_margin_top": 0,
+        "desktop_margin_bottom": 0,
+        "mobile_margin_top": 0,
+        "mobile_margin_bottom": 0,
+        "background": "#ffffff"
+      }
+    }
+  },
+  "order": [
+    "template",
+    "blocks_WriKPH",
+    "rich_text_eANzzK",
+    "rich_text_FnYJiY",
+    "incentives_EJ3gLD",
+    "rich_text_Tt33VB",
+    "rich_text_hkYLwR",
+    "rich_text_KAWhfz",
+    "rich_text_z4QrCA",
+    "rich_text_eeUf8M",
+    "rich_text_gBFHje",
+    "rich_text_khjLnt"
+  ]
+}

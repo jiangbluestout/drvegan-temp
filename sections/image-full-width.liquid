@@ -1,0 +1,160 @@
+{% liquid
+  assign title = section.settings.title | replace: '®', '<sup>&reg;</sup>'
+  assign description = section.settings.description | replace: '®', '<sup>&reg;</sup>'
+  assign button = section.settings.button | replace: '®', '<sup>&reg;</sup>'
+  assign link = section.settings.link
+%}
+
+<div
+  style="
+    --text-color: {{ section.settings.text }};
+    --background-color: {{ section.settings.background }};
+    --button-color: {{ section.settings.button_text }};
+    --button-background: {{ section.settings.button_background }};
+  "
+  class="grid h-[40rem] place-items-center max-lg:h-[calc(100svh_-_var(--header-group-height))]"
+>
+  <picture class="col-[1] row-[1] h-[40rem] w-full max-lg:h-[calc(100svh_-_var(--header-group-height))]">
+    <source srcset="{{ section.settings.image | image_url: width: 1920 }}" media="(min-width: 1024px)">
+    <source srcset="{{ section.settings.image | image_url: width: 1024 }}" media="(min-width: 768px)">
+    {{
+      section.settings.mobile_image
+      | image_url: width: 640
+      | image_tag: class: 'size-full object-center object-cover'
+    }}
+  </picture>
+  <div class="col-[1] row-[1] w-full max-w-6xl text-[var(--text-color)] max-xl:p-8 max-lg:mt-auto max-lg:p-6 max-sm:p-4 2xl:max-w-7xl">
+    <div class="w-full space-y-4 font-normal lg:max-w-sm">
+      {% if title %}
+        <h2 class="h-hero !font-bold uppercase !tracking-normal">
+          {{ title }}
+        </h2>
+      {% endif %}
+      {% if description %}
+        <p>
+          {{ description }}
+        </p>
+      {% endif %}
+      {% if button and link %}
+        {{
+          button
+          | link_to: link,
+            class: 'inline-block max-sm:w-full min-w-[50%] text-center text-[var(--button-color)] bg-[var(--button-background)] rounded-sm shadow-sm px-4 py-2 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-[var(--button-color)] focus:ring-[var(--button-background)]'
+        }}
+      {% endif %}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Image full-width",
+  "tag": "section",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Content"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Desktop"
+    },
+    {
+      "type": "image_picker",
+      "id": "mobile_image",
+      "label": "Mobile",
+      "info": "Image for mobile devices. If left blank, the desktop image will be used."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "title",
+      "label": "Title"
+    },
+    {
+      "type": "richtext",
+      "id": "description",
+      "label": "Description"
+    },
+    {
+      "type": "text",
+      "id": "button",
+      "label": "Button"
+    },
+    {
+      "type": "url",
+      "id": "link",
+      "label": "Link"
+    },
+    {
+      "type": "header",
+      "content": "Styling"
+    },
+    {
+      "type": "range",
+      "id": "desktop_padding_top",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Desktop padding top",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "desktop_padding_bottom",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Desktop padding bottom",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_top",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Mobile padding top",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_bottom",
+      "min": 0,
+      "max": 128,
+      "step": 8,
+      "unit": "px",
+      "label": "Mobile padding bottom",
+      "default": 0
+    },
+    {
+      "type": "color",
+      "id": "text",
+      "label": "Text"
+    },
+    {
+      "type": "color",
+      "id": "button_text",
+      "label": "Button text"
+    },
+    {
+      "type": "color",
+      "id": "background",
+      "label": "Background"
+    },
+    {
+      "type": "color",
+      "id": "button_background",
+      "label": "Button background"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Image full-width"
+    }
+  ]
+}
+{% endschema %}

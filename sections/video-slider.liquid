@@ -1,0 +1,180 @@
+<video-slider data-muted="false" class="group/slider block max-w-7xl mx-auto py-6 xl:px-8">
+  <h2 class="text-center max-sm:px-4 max-lg:px-6 pb-4">{{ section.settings.heading }}</h2>
+  <div
+    data-track-container
+    class=" overflow-hidden sm:px-0 px-4 data-[fullscreen]:px-0 w-full group data-[fullscreen]:fixed grid grid-flow-col data-[fullscreen]:z-50 data-[fullscreen]:inset-0 data-[fullscreen]:bg-black"
+  >
+    <div class="overflow-hidden relative group-data-[fullscreen]:col-span-3">
+      <div
+        data-track-videos
+        class="scrollbar-hidden flex gap-4 overflow-scroll group-data-[fullscreen]:block group-data-[fullscreen]:snap-y snap-x snap-mandatory group-data-[fullscreen]:h-screen"
+      >
+        {% for block in section.blocks %}
+          {% liquid
+            assign video = block.settings.video
+          %}
+          <video-player
+            data-fullscreen="false"
+            data-muted="false"
+            video-id="{{ video.id }}{{ forloop.index }}"
+            class="relative group/video flex group-data-[fullscreen]:size-full w-[292px] shrink-0 cursor-pointer snap-start"
+          >
+            <div class="relative size-full group-data-[fullscreen]:flex-1 {% if product != blank %}bg-gray-200{% endif %}">
+              {% comment %} Video and video controls for mute and fullscreen {% endcomment %}
+              <div class="relative mx-auto w-fit">
+                {{
+                  video
+                  | video_tag: image_size: '400x', controls: false, class: 'h-full group-data-[fullscreen]:h-screen'
+                }}
+                <button
+                  data-video-action="playback"
+                  class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-white/50 rounded-full p-3 text-white group-data-[playback]/video:opacity-0"
+                >
+                  {% render 'icon-play', classes: 'size-5 text-white pointer-events-none' %}
+                </button>
+                <div class="absolute flex items-center justify-between bottom-4 inset-x-4">
+                  <p class="text-white font-medium">{{ video.duration | divided_by: 1000 | date: '%M:%S' }}</p>
+                  <div class="flex items-center gap-1.5 ">
+                    <button
+                      data-video-action="mute"
+                      class="hover:bg-white/50 rounded-full p-3 group-data-[fullscreen]:hidden block "
+                    >
+                      {% render 'icon-speaker',
+                        classes: 'size-5 text-white group-data-[muted=false]/video:block hidden pointer-events-none'
+                      %}
+                      {% render 'icon-mute',
+                        classes: 'size-5 text-white group-data-[muted=false]/video:hidden block pointer-events-none'
+                      %}
+                    </button>
+
+                    <button
+                      data-video-action="fullscreen"
+                      class="hover:bg-white/50 rounded-full p-3 group-data-[fullscreen]:hidden"
+                    >
+                      {% render 'icon-full-screen', classes: 'size-5 text-white pointer-events-none' %}
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </video-player>
+        {% endfor %}
+      </div>
+      {% comment %} Navigation buttons {% endcomment %}
+      <button
+        data-action="prev"
+        class="absolute group-data-[fullscreen]:left-4 top-1/2 group-data-[fullscreen]:!-translate-y-[calc(50%_+_2rem)] -translate-y-1/2 left-0 disabled:opacity-50  bg-white/50 hover:bg-white/75 rounded-full p-3 text-white"
+      >
+        {% render 'icon-arrow-long-left',
+          classes: 'size-5 text-white pointer-events-none group-data-[fullscreen]:rotate-90'
+        %}
+      </button>
+      <button
+        data-action="next"
+        class="absolute group-data-[fullscreen]:left-4 group-data-[fullscreen]:right-auto top-1/2 group-data-[fullscreen]:!-translate-y-[calc(50%_-_2rem)] -translate-y-1/2 right-0 disabled:opacity-50 bg-white/50 hover:bg-white/75 rounded-full p-3 text-white"
+      >
+        {% render 'icon-arrow-long-right',
+          classes: 'size-5 text-white pointer-events-none group-data-[fullscreen]:rotate-90'
+        %}
+      </button>
+      {% comment %} Close and Share buttons fullscreen {% endcomment %}
+      <div class="  group-data-[fullscreen]:flex-col group-data-[fullscreen]:flex hidden absolute top-4 left-4  gap-4 items-center ">
+        <button data-action="exit-fullscreen" class="bg-white/50 hover:bg-white/75 rounded-full p-3">
+          {% render 'icon-x', classes: 'size-5 text-white pointer-events-none' %}
+        </button>
+        {% render 'show-button' %}
+      </div>
+      {% comment %} Mute button fullscreen {% endcomment %}
+
+      <div class="group/slider group-data-[fullscreen]:block absolute hidden bottom-4 sm:group-data-[fullscreen]:left-4 group-data-[fullscreen]:right-4 ">
+        <button data-action="mute" class=" bg-white/50 hover:bg-white/75 rounded-full p-3 text-white">
+          {% render 'icon-speaker',
+            classes: 'size-5 text-white group-data-[muted=false]/slider:block hidden pointer-events-none'
+          %}
+          {% render 'icon-mute',
+            classes: 'size-5 text-white group-data-[muted=false]/slider:hidden block pointer-events-none'
+          %}
+        </button>
+      </div>
+    </div>
+    <div
+      data-track-products
+      class="sm:relative group-data-[fullscreen]:flex sm:group-data-[fullscreen]:bottom-0 overflow-hidden hidden max-w-sm w-full bg-white"
+    >
+      {% for block in section.blocks %}
+        {% assign product = block.settings.product %}
+        {% comment %} Product recommendation {% endcomment %}
+        {%- if product != blank -%}
+          <div
+            data-product="{{ product.title }} for block {{ forloop.index }}"
+            class="transition-all absolute sm:inset-0 group-data-[fullscreen]:flex group-data-[fullscreen]:bottom-20 group-data-[fullscreen]:sm:h-screen max-md:absolute md:bottom-16 hidden max-md:inset-x-4 sm:flex-col sm:space-y-4 w-full max-w-xs sm:max-w-sm h-max p-4 bg-white mx-auto rounded-md sm:rounded-none items-center"
+          >
+            <h4>
+              {{ product.title | replace: '®', '<sup>&reg;</sup>' }}
+            </h4>
+            <div class="flex flex-col gap-2 items-center ml-auto sm:mx-auto">
+              {{
+                product.featured_image
+                | image_url: width: 640
+                | image_tag: class: 'sm:size-24 size-16 object-contain aspect-square'
+              }}
+              <p class="font-medium">{{ product.price | money }}</p>
+            </div>
+          </div>
+        {% else %}
+          <div
+            class=" "
+          ></div>
+        {%- endif -%}
+      {% endfor %}
+    </div>
+  </div>
+</video-slider>
+<script src="{{ 'video-slider.js' | asset_url }}" defer></script>
+
+{% schema %}
+{
+  "name": "Video slider",
+  "tag": "section",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading"
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_video_looping",
+      "label": "Play video in a loop",
+      "default": false
+    }
+  ],
+  "blocks": [
+    {
+      "name": "Video",
+      "type": "video",
+      "settings": [
+        {
+          "type": "video",
+          "id": "video",
+          "label": "Video"
+        },
+        {
+          "type": "product",
+          "id": "product",
+          "label": "Product"
+        },
+        {
+          "type": "header",
+          "content": "Section padding"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Video slider"
+    }
+  ]
+}
+{% endschema %}

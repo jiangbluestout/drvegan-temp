@@ -1,0 +1,521 @@
+<section
+  id="PillCallout-{{ section.id }}"
+  class="pill-callout"
+  style="
+    --pc-radius: {{ section.settings.radius }}px;
+    --pc-max-width: {{ section.settings.max_width }}px;
+    {% comment %} --pc-padding: {{ section.settings.padding }}px; {% endcomment %}
+    margin-top: {{ section.settings.mar_top }}px;
+    margin-bottom: {{ section.settings.mar_bottom }}px;
+    padding-top: {{ section.settings.pad_top }}px;
+    padding-bottom: {{ section.settings.pad_bottom }}px;
+  "
+>
+  {%- liquid
+    assign pill_list = blank
+    if product != blank and product.metafields.custom.pill_callout != blank
+      assign pill_list = product.metafields.custom.pill_callout.value
+    endif
+
+    assign mo = blank
+    if pill_list != blank
+      assign mo = pill_list.first
+    endif
+
+    assign heading_value = section.settings.heading
+    assign desktop_img = section.settings.image_desktop
+    assign mobile_img  = section.settings.image_mobile
+
+    if mo != blank
+      if mo.heading != blank and mo.heading.value != blank
+        assign heading_value = mo.heading.value
+      endif
+
+      if mo.image_desktop != blank and mo.image_desktop.value != blank
+        assign desktop_img = mo.image_desktop.value
+      endif
+
+      if mo.image_mobile != blank and mo.image_mobile.value != blank
+        assign mobile_img = mo.image_mobile.value
+      endif
+    endif
+  -%}
+
+  <div class="pill-callout__wrap">
+    <div class="pill-callout__media" aria-label="{{ heading_value | escape }}">
+      <picture class="pill-callout__picture">
+        {% if mobile_img != blank %}
+          <source
+            media="(max-width: 749px)"
+            srcset="
+              {{ mobile_img | image_url: width: 750 }} 750w,
+              {{ mobile_img | image_url: width: 1000 }} 1000w
+            "
+            sizes="100vw"
+          >
+        {% endif %}
+
+        {% if desktop_img != blank %}
+          {{ desktop_img | image_url: width: 1800 | image_tag:
+            loading: 'lazy',
+            class: 'pill-callout__img',
+            sizes: '(min-width: 750px) min(100vw, var(--pc-max-width)), 100vw',
+            widths: '900,1200,1500,1800'
+          }}
+        {% elsif mobile_img != blank %}
+          {{ mobile_img | image_url: width: 1200 | image_tag: loading: 'lazy', class: 'pill-callout__img' }}
+        {% else %}
+          <div class="pill-callout__placeholder">
+            Upload background images in section settings OR fill product metafield "custom.pill_callout".
+          </div>
+        {% endif %}
+      </picture>
+
+      {%- if heading_value != blank -%}
+        <div class="pill-callout__heading pill-callout__heading--{{ section.settings.heading_size }}">
+          {{ heading_value | escape }}
+        </div>
+      {%- endif -%}
+
+      <div class="pill-callout__overlays">
+
+        {% if mo != blank and mo.tooltips != blank and mo.tooltips.value != blank %}
+          {% for tip in mo.tooltips.value limit: 2 %}
+            {%- liquid
+              assign x = tip.x.value
+              assign y = tip.y.value
+              assign x_m = tip.x_mobile.value
+              assign y_m = tip.y_mobile.value
+              assign align = tip.align.value | default: 'left'
+              assign default_open = tip.default_open.value
+            -%}
+
+            <div
+              class="pill-tooltip pill-tooltip--{{ align }} {% if default_open %}is-open{% endif %}"
+              style="
+                --pt-x: {{ x }}%;
+                --pt-y: {{ y }}%;
+                --pt-xm: {{ x_m }}%;
+                --pt-ym: {{ y_m }}%;
+              "
+            >
+              <button
+                type="button"
+                class="pill-tooltip__btn"
+                aria-expanded="{% if default_open %}true{% else %}false{% endif %}"
+              >
+                <span class="pill-tooltip__icon" aria-hidden="true">+</span>
+                <span class="pill-tooltip__icon minus" aria-hidden="true">-</span>
+
+                <span class="pill-tooltip__content">
+                  <span class="pill-tooltip__title">
+                    {{ tip.title.value | default: "Tooltip" | escape }}
+                  </span>
+
+                  <span class="pill-tooltip__text">
+                    {{ tip.text.value }}
+                  </span>
+                </span>
+              </button>
+            </div>
+          {% endfor %}
+
+        {% else %}
+          {% for block in section.blocks %}
+            {% if block.type == "tooltip" %}
+              {%- liquid
+                assign x = block.settings.x
+                assign y = block.settings.y
+                assign x_m = block.settings.x_mobile
+                assign y_m = block.settings.y_mobile
+                assign align = block.settings.align
+                assign default_open = block.settings.default_open
+              -%}
+
+              <div
+                class="pill-tooltip pill-tooltip--{{ align }} {% if default_open %}is-open{% endif %}"
+                style="
+                  --pt-x: {{ x }}%;
+                  --pt-y: {{ y }}%;
+                  --pt-xm: {{ x_m }}%;
+                  --pt-ym: {{ y_m }}%;
+                "
+                {{ block.shopify_attributes }}
+              >
+                <button
+                  type="button"
+                  class="pill-tooltip__btn"
+                  aria-expanded="{% if default_open %}true{% else %}false{% endif %}"
+                >
+                  <span class="pill-tooltip__icon" aria-hidden="true">+</span>
+                  <span class="pill-tooltip__icon minus" aria-hidden="true">-</span>
+
+                  <span class="pill-tooltip__content">
+                    <span class="pill-tooltip__title">
+                      {{ block.settings.title | default: "Tooltip" | escape }}
+                    </span>
+
+                    <span class="pill-tooltip__text">
+                      {{ block.settings.text }}
+                    </span>
+                  </span>
+                </button>
+              </div>
+            {% endif %}
+          {% endfor %}
+        {% endif %}
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const root = document.getElementById("PillCallout-{{ section.id }}");
+      if (!root) return;
+
+      root.querySelectorAll(".pill-tooltip").forEach((tip) => {
+        const btn = tip.querySelector(".pill-tooltip__btn");
+        if (!btn) return;
+        btn.setAttribute("aria-expanded", tip.classList.contains("is-open") ? "true" : "false");
+      });
+
+      root.addEventListener("click", (e) => {
+        const btn = e.target.closest(".pill-tooltip__btn");
+        if (!btn) return;
+
+        const tip = btn.closest(".pill-tooltip");
+        if (!tip) return;
+
+        const isOpen = tip.classList.contains("is-open");
+
+        if ({{ section.settings.close_others | json }}) {
+          root.querySelectorAll(".pill-tooltip.is-open").forEach((t) => {
+            if (t !== tip) {
+              t.classList.remove("is-open");
+              const b = t.querySelector(".pill-tooltip__btn");
+              if (b) b.setAttribute("aria-expanded", "false");
+            }
+          });
+        }
+
+        tip.classList.toggle("is-open", !isOpen);
+        btn.setAttribute("aria-expanded", (!isOpen).toString());
+      });
+    })();
+  </script>
+
+  <style>
+    #PillCallout-{{ section.id }} {
+      width: 100%;
+      padding: 0;
+    }
+
+    #PillCallout-{{ section.id }} .pill-callout__wrap{
+      max-width: var(--pc-max-width);
+      margin: 0 auto 40px;
+      padding: var(--pc-padding);
+      box-sizing: border-box;
+    }
+
+    #PillCallout-{{ section.id }} .pill-callout__media{
+      position: relative;
+      border-radius: var(--pc-radius);
+      overflow: hidden;
+      background: rgba(0,0,0,0.15);
+    }
+
+    #PillCallout-{{ section.id }} .pill-callout__picture,
+    #PillCallout-{{ section.id }} .pill-callout__img{
+      display: block;
+      width: 100%;
+      height: auto;
+      
+    }
+    
+    @media (min-width: 1280px){
+        #PillCallout-{{ section.id }} .pill-callout__img{
+      height: 386px;
+      object-fit:cover;
+    }
+    }
+
+    #PillCallout-{{ section.id }} .pill-callout__placeholder{
+      padding: 80px 16px;
+      text-align: center;
+      color: #fff;
+      font-size: 14px;
+    }
+
+    #PillCallout-{{ section.id }} .pill-callout__heading{
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      width: min(92%, 1100px);
+      text-align: center;
+
+      color: #fff;
+      font-weight: 500;
+      line-height: 1.05;
+      text-shadow: 0 2px 20px rgba(0,0,0,0.25);
+      pointer-events: none;
+      z-index: 2;
+    }
+    #PillCallout-{{ section.id }} .pill-callout__heading--small{ font-size: 28px; }
+    #PillCallout-{{ section.id }} .pill-callout__heading--medium{ font-size: 40px; }
+    #PillCallout-{{ section.id }} .pill-callout__heading--large{ font-size: 72px; }
+
+    @media (max-width: 749px){
+      #PillCallout-{{ section.id }} .pill-callout__heading--small{ font-size: 22px; }
+      #PillCallout-{{ section.id }} .pill-callout__heading--medium{ font-size: 35px; }
+      #PillCallout-{{ section.id }} .pill-callout__heading--large{ font-size: 44px; }
+    }
+
+    #PillCallout-{{ section.id }} .pill-callout__overlays{
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 3;
+    }
+    .pill-callout__overlays .pill-tooltip:first-child .pill-tooltip__btn{
+      flex-direction: row-reverse;
+    }
+
+    #PillCallout-{{ section.id }} .pill-tooltip{
+      position: absolute;
+      left: var(--pt-x);
+      top: var(--pt-y);
+      transform: translate(-50%, -50%);
+      pointer-events: auto;
+      max-width: min(700px, 78%);
+    }
+
+    @media (max-width: 749px){
+      #PillCallout-{{ section.id }} .pill-tooltip{
+        left: var(--pt-xm);
+        top: var(--pt-ym);
+        max-width: min(700px, 88%);
+      }
+    }
+
+    #PillCallout-{{ section.id }} .pill-tooltip--left { transform: translate(0%, -50%); }
+    #PillCallout-{{ section.id }} .pill-tooltip--right{ transform: translate(-100%, -50%); }
+    #PillCallout-{{ section.id }} .pill-tooltip--center{ transform: translate(-50%, -50%); }
+
+    #PillCallout-{{ section.id }} .pill-tooltip__btn{
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+
+      border: 1px solid rgba(255,255,255,0.75);
+      background: rgba(255,255,255,0.10);
+      color: #fff;
+
+      padding: 10px 15px;
+      border-radius: 5px;
+
+      cursor: pointer;
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      text-align: left;
+    }
+
+    #PillCallout-{{ section.id }} .pill-tooltip__icon{
+      width: 26px;
+      height: 26px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.75);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex: 0 0 auto;
+      font-weight: 100;
+      line-height: 1;
+      margin-top: 2px;
+    }
+
+    #PillCallout-{{ section.id }} .pill-tooltip__title{
+      display: block;
+      font-size: 20px;
+      font-weight: 500;
+      line-height: 1.1;
+      font-style: italic;
+    }
+
+    #PillCallout-{{ section.id }} .pill-tooltip__text{
+      display: block;
+      font-size: 16px;
+      line-height: 1.35;
+
+      opacity: 0;
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height .25s ease, opacity .2s ease;
+    }
+
+    #PillCallout-{{ section.id }} .pill-tooltip.is-open .pill-tooltip__text{
+      max-height: 240px;
+      opacity: 0.95;
+    }
+
+    #PillCallout-{{ section.id }} .pill-tooltip:not(.is-open) .pill-tooltip__btn{
+      width: auto;
+      padding: 10px 16px;
+      align-items: center;
+      max-width: 200px;
+    }
+
+    #PillCallout-{{ section.id }} .pill-tooltip:not(.is-open) .pill-tooltip__icon{
+      margin-top: 0;
+    }
+
+    .pill-callout__overlays .pill-tooltip.is-open{
+      left: 67% !important;
+    }
+    .pill-callout__overlays .pill-tooltip:first-child.is-open{
+      left: 32% !important;
+    }
+
+    @media (min-width: 992px) and (max-width: 1199px) {
+      .pill-callout__overlays .pill-tooltip{
+        left: 64% !important;
+      }
+      .pill-callout__overlays .pill-tooltip:first-child{
+        left: 36% !important;
+      }
+      .pill-callout__overlays .pill-tooltip.is-open{
+        left: 69% !important;
+      }
+      .pill-callout__overlays .pill-tooltip:first-child.is-open{
+        left: 31% !important;
+      }
+      #PillCallout-{{ section.id }} .pill-callout__wrap{
+        margin: 0 20px 40px;
+      }
+    }
+
+    @media (min-width: 768px) and (max-width: 991px) {
+      .pill-callout__overlays .pill-tooltip{
+        left: 67% !important;
+      }
+      .pill-callout__overlays .pill-tooltip:first-child{
+        left: 33% !important;
+      }
+      .pill-callout__overlays .pill-tooltip.is-open{
+        left: 70% !important;
+      }
+      .pill-callout__overlays .pill-tooltip:first-child.is-open{
+        left: 26% !important;
+      }
+      .pill-callout__wrap{
+        padding: 0 20px !important;
+      }
+    }
+
+    @media (max-width: 749px){
+      #PillCallout-{{ section.id }} .pill-tooltip__title{ font-size: 18px; }
+      #PillCallout-{{ section.id }} .pill-tooltip__text{ font-size: 15px; }
+      .pill-tooltip .pill-tooltip__btn{ max-width: 300px; }
+      .pill-tooltip.is-open{ width: 300px; }
+
+      .pill-callout__overlays .pill-tooltip:first-child.is-open { left: 50% !important; }
+      .pill-callout__overlays .pill-tooltip.is-open { left: 50% !important; }
+      .pill-callout__wrap{ padding: 0 20px !important; }
+    }
+    @media (max-width: 1535px) {
+    .pill-callout__wrap {
+        max-width: 72rem !important;
+        margin: 40px auto;
+    }
+}
+
+    #PillCallout-{{ section.id }} .pill-tooltip__text p{ margin: 0; max-width: 220px; }
+
+    .pill-tooltip.pill-tooltip--center.is-open span.pill-tooltip__icon.minus {
+      display: flex !important;
+    }
+    .pill-tooltip.pill-tooltip--center span.pill-tooltip__icon.minus {
+      display: none!important;
+    }
+    .pill-tooltip.pill-tooltip--center.is-open span.pill-tooltip__icon {
+      display: none!important;
+    }
+  </style>
+</section>
+
+{% schema %}
+{
+  "name": "Pill callout block",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading (fallback)", "default": "2 in 1 superior formula" },
+    {
+      "type": "select",
+      "id": "heading_size",
+      "label": "Heading size",
+      "default": "large",
+      "options": [
+        { "value": "small", "label": "Small" },
+        { "value": "medium", "label": "Medium" },
+        { "value": "large", "label": "Large" }
+      ]
+    },
+    { "type": "image_picker", "id": "image_desktop", "label": "Background image (Desktop - fallback)" },
+    { "type": "image_picker", "id": "image_mobile", "label": "Background image (Mobile - fallback)" },
+    { "type": "range", "id": "radius", "label": "Rounded corners", "min": 0, "max": 60, "step": 2, "default": 40 },
+    { "type": "range", "id": "max_width", "label": "Max width", "min": 600, "max": 1600, "step": 10, "default": 1400 },
+    { "type": "checkbox", "id": "close_others", "label": "Close other tooltip when one opens", "default": true },
+    { "type": "range", "id": "mar_top", "label": "Margin top", "min": 0, "max": 120, "step": 2, "default": 0 },
+    { "type": "range", "id": "mar_bottom", "label": "Margin bottom", "min": 0, "max": 120, "step": 2, "default": 0 },
+    { "type": "range", "id": "pad_top", "label": "Padding top", "min": 0, "max": 120, "step": 2, "default": 0 },
+    { "type": "range", "id": "pad_bottom", "label": "Padding bottom", "min": 0, "max": 120, "step": 2, "default": 0 }
+  ],
+  "blocks": [
+    {
+      "type": "tooltip",
+      "name": "Tooltip",
+      "limit": 2,
+      "settings": [
+        { "type": "text", "id": "title", "label": "Pill title", "default": "Multivitamin" },
+        {
+          "type": "richtext",
+          "id": "text",
+          "label": "Expanded text",
+          "default": "<p>Live cultures and botanicals for optimal gut and digestive health.</p>"
+        },
+        {
+          "type": "select",
+          "id": "align",
+          "label": "Anchor align",
+          "default": "left",
+          "options": [
+            { "value": "left", "label": "Left edge" },
+            { "value": "center", "label": "Center" },
+            { "value": "right", "label": "Right edge" }
+          ]
+        },
+        { "type": "range", "id": "x", "label": "Position X (Desktop %)", "min": 0, "max": 100, "step": 1, "default": 18 },
+        { "type": "range", "id": "y", "label": "Position Y (Desktop %)", "min": 0, "max": 100, "step": 1, "default": 18 },
+        { "type": "range", "id": "x_mobile", "label": "Position X (Mobile %)", "min": 0, "max": 100, "step": 1, "default": 10 },
+        { "type": "range", "id": "y_mobile", "label": "Position Y (Mobile %)", "min": 0, "max": 100, "step": 1, "default": 12 },
+        { "type": "checkbox", "id": "default_open", "label": "Open by default", "default": false }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Pill callout block",
+      "blocks": [
+        {
+          "type": "tooltip",
+          "settings": { "title": "Multivitamin", "align": "left", "x": 18, "y": 18, "x_mobile": 10, "y_mobile": 12 }
+        },
+        {
+          "type": "tooltip",
+          "settings": { "title": "Probiotics", "align": "right", "x": 82, "y": 62, "x_mobile": 90, "y_mobile": 74 }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}
